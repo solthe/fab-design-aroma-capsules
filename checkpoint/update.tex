@@ -1,0 +1,41 @@
+% 6.4420 project checkpoint: one-page written update. Compiles with pdfLaTeX.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.55in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\pagestyle{empty}
+\newcommand{\sect}[1]{\vspace{2pt}{\normalsize\bfseries #1}\par}
+
+\begin{document}
+
+{\large\bfseries Programming Aroma in Time: Project Checkpoint}\\[1pt]
+Sol Choi (solch@mit.edu) \quad 6.4420 \quad November 17, 2026
+
+\sect{1\quad Project direction}
+The goal is the same as in the proposal: pick when each of two aromas starts in the mouth (lime and lavender) and design a layered edible capsule that releases them on that schedule. The input is now one hand-sketched release curve per aroma, and the output is a 2D capsule map that gives the material (isomalt, gelatin, cocoa butter) and the aroma (none, lime, lavender) at every point, revolved into a sphere of 6\,mm radius. Two things changed since the proposal. First, instead of tuning a few layer thicknesses with Bayesian optimization, I now optimize every point of the map with gradients; Bayesian optimization stays as one of the baselines. Second, I dropped the bite model and the FEniCSx crack study for now. The bite speed-up I had used (3 times faster after 3\,s) had no source, and I would rather report a simpler model than a number I cannot defend. The thin-shell formula from the proposal remains the fallback if a crack rule is needed later.
+
+\sect{2\quad Algorithmic method}
+The simulator is written in JAX so that gradients reach every point of the map. A solid-fraction field $\phi$ shrinks inward at the dissolution speed $v$ of the local material, $\partial_t\phi=-v\,|\nabla\phi|$. The aroma carried by the solid goes into one well-mixed volume of mouth air as the solid disappears, and that air clears at a rate of 0.2 per second. The loss compares simulated and sketched curves through the running total (which still gives a gradient when the two curves do not overlap in time) plus half the curve itself (which sharpens the shape), each scaled per aroma. The optimizer starts from a random four-layer capsule with noise and runs Adam for 200 steps, with gradients through every time step. The material and aroma choices at each point start soft and are tightened (softmax sharpness from 1 to 8), a 0.45\,mm filter keeps features at a buildable size, and the final design is rounded to one material and one aroma per point, simulated again, and scored. I keep the best of three starts. Lime and lavender carry equal total amounts, so the design controls only when and in what shape each aroma comes out. This adapts density-based topology optimization, usually used for static shapes, to a dissolving process in time with a release curve as the target.
+
+\sect{3\quad Progress and results}
+The simulator matches the exact shrinking-sphere solution to within 0.03, conserves aroma mass, converges as the time step shrinks, and its gradients match finite differences (6 tests pass). I compared five methods on the same simulator, loss and three sketched targets: A a mixed matrix, B coated particles, C the best of 20 random layered designs, D Bayesian optimization (60 runs), and E topology optimization (lower loss is better).
+
+\begin{center}\small
+\begin{tabular}{lccccc}
+Target & A & B & C & D & E \\ \hline
+sequential & 0.169 & 0.053 & 0.638 & 0.095 & \textbf{0.020} \\
+lavender first & 0.219 & 0.057 & 0.513 & 0.058 & \textbf{0.014} \\
+burst, then sustain & 0.358 & 0.090 & 0.890 & 0.106 & \textbf{0.023} \\
+\end{tabular}
+\end{center}
+
+Topology optimization has the lowest loss on all three targets, with each aroma starting within 2\,s of the sketch. Its designs put the earlier aroma near the surface and the later aroma in a ring deeper inside, with an aroma-free center. Some caveats go with this result. Topology optimization used about 600 gradient steps and each baseline at most 72 runs with one seed, so the comparison is not at equal compute. All methods fall short of the sharp lime peak (topology optimization reaches 45 to 82\% of its height). The dissolution speeds, mouth clearance and aroma amounts are placeholders. In a sensitivity test with the designs held fixed, scaling all speeds by $\pm10\%$ raises the loss of the topology designs from 0.019 to between 0.027 and 0.030, and they still win on all three targets. At $\pm30\%$ they lose one target, and halving the mouth clearance hurts most. If a bite is added to a fixed design the result gets much worse, but re-optimizing with a bite of $3\times$ at 3\,s gives losses of 0.015, 0.011 and 0.023, so the ranking holds (it also holds at $2\times$). A design tuned for one bite setting scores 6 to 30 times worse under another, so the bite assumption matters more than the speeds, and with a bite the optimizer shifts toward slower materials.
+
+\sect{4\quad Next steps and evaluation}
+The next step is to ground the numbers that decide timing: dissolution speeds for the three materials and the mouth clearance rate, from the literature or a short dissolution measurement. After that I will re-optimize under the uncertain values, which is the proposal's 10\% check, add a concentric-layer constraint so the result can be made by coating or dipping, and fabricate one capsule if time allows. Success is judged on three numbers from the simulated curves: each aroma's start time within 3\,s of the sketch (met so far on all three targets), the overlap of the two curves (0.12 to 0.21 for topology optimization), and the loss against the baselines. For a fairer comparison I will run the baselines for several seeds and with a matched compute budget, and I will check the simulator against one published release curve (Harrison et al., 1998).
+
+\end{document}

@@ -74,3 +74,17 @@ three targets for speeds x0.9 and x1.1, loses one target at x1.3, and loses most
 | bite x2 / x3 at 3 s | 0.198 / 0.332 | 0.196 / 0.324 | 1/3 |
 
 Designs were not re-optimized under the perturbed values, so this is a conservative test.
+
+## Re-optimized with a bite (`compare_bite.py`, `runs/baselines_bite2.json`, `runs/baselines_bite3.json`)
+
+Full A to E comparison rerun with the speed-up on after 3 s. E loss against the best baseline:
+
+| Target | no bite | bite x2 | bite x3 |
+|---|---|---|---|
+| sequential | 0.020 vs 0.053 | 0.015 vs 0.049 | 0.015 vs 0.067 |
+| lavender first | 0.014 vs 0.057 | 0.011 vs 0.032 | 0.011 vs 0.020 |
+| burst, sustain | 0.023 vs 0.090 | 0.024 vs 0.090 | 0.023 vs 0.103 |
+
+E wins every target at every bite setting. Designs do not transfer: mean loss of E designs optimized for one setting and scored under another
+is 0.017 to 0.019 on their own setting and 0.096 to 0.475 on a different one. With a bite the optimizer uses more gelatin and cocoa butter
+(isomalt share falls from 0.60 to 0.93 without a bite to 0.16 to 0.57 at x3).
