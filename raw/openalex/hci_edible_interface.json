@@ -1,0 +1,2905 @@
+{
+ "query_id": "hci_edible_interface",
+ "cluster": "hci",
+ "query": "edible interface flavor experience",
+ "results": [
+  {
+   "id": "https://openalex.org/W7153791659",
+   "doi": "https://doi.org/10.1145/3772363.3798477",
+   "title": "Mnemonic Mixology: Data Materialization of Personal Memories",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5133467674",
+      "display_name": "Junzhe Guo",
+      "orcid": "https://orcid.org/0009-0008-6920-5246",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-6920-5246"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Junzhe Guo",
+     "raw_affiliation_strings": [
+      "Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0008-6920-5246",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5065137802",
+      "display_name": "Xiaoyang Wu",
+      "orcid": "https://orcid.org/0009-0006-9687-8441",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-9687-8441"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xiaoyang Wu",
+     "raw_affiliation_strings": [
+      "Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-9687-8441",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5133439440",
+      "display_name": "Ariel Adhidevara",
+      "orcid": "https://orcid.org/0009-0007-9577-6950",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-9577-6950"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ariel Adhidevara",
+     "raw_affiliation_strings": [
+      "MDes - Mediums, Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-9577-6950",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "MDes - Mediums, Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5098402317",
+      "display_name": "Riddhi Kasar",
+      "orcid": "https://orcid.org/0009-0003-3207-176X",
+      "observed_orcids": [
+       "https://orcid.org/0009-0003-3207-176X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Riddhi Kasar",
+     "raw_affiliation_strings": [
+      "Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0003-3207-176X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064143503",
+      "display_name": "Xinyu Liu",
+      "orcid": "https://orcid.org/0000-0002-6855-4734",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6855-4734",
+       "https://orcid.org/0009-0002-7567-6286"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xinyu Liu",
+     "raw_affiliation_strings": [
+      "Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0002-7567-6286",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5122064088",
+      "display_name": "Sicen Wan",
+      "orcid": "https://orcid.org/0009-0007-2229-3026",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-2229-3026"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I136199984",
+       "display_name": "Harvard University",
+       "ror": "https://ror.org/03vek6s52",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sicen Wan",
+     "raw_affiliation_strings": [
+      "Harvard University, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-2229-3026",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Harvard University, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I136199984"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5101577450",
+      "display_name": "Hiroshi Ishii",
+      "orcid": "https://orcid.org/0000-0003-4918-8908",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4918-8908",
+       "https://orcid.org/0000-0001-9829-7743"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405268810",
+       "display_name": "MIT Media Lab",
+       "ror": "https://ror.org/0253jyq40",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405268810"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I63966007",
+       "display_name": "Massachusetts Institute of Technology",
+       "ror": "https://ror.org/042nb2s44",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I63966007"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Hiroshi Ishii",
+     "raw_affiliation_strings": [
+      "MIT Media Lab, Massachusetts Institute of Technology, Cambridge, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-4918-8908",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "MIT Media Lab, Massachusetts Institute of Technology, Cambridge, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I4405268810",
+        "https://openalex.org/I63966007"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3772363.3798477",
+    "doi": "https://doi.org/10.1145/3772363.3798477",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3772363.3798477",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407087610",
+     "display_name": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "Traditional": [
+     0
+    ],
+    "methods": [
+     1
+    ],
+    "of": [
+     2,
+     120
+    ],
+    "preserving": [
+     3
+    ],
+    "memories": [
+     4,
+     77,
+     130
+    ],
+    "primarily": [
+     5
+    ],
+    "rely": [
+     6
+    ],
+    "on": [
+     7,
+     139
+    ],
+    "visually-oriented": [
+     8
+    ],
+    "media": [
+     9
+    ],
+    "such": [
+     10
+    ],
+    "as": [
+     11
+    ],
+    "images,": [
+     12
+    ],
+    "videos,": [
+     13
+    ],
+    "and": [
+     14,
+     59,
+     90,
+     100,
+     125,
+     141
+    ],
+    "text,": [
+     15
+    ],
+    "often": [
+     16
+    ],
+    "solidifying": [
+     17
+    ],
+    "personal": [
+     18,
+     42,
+     102
+    ],
+    "experiences": [
+     19
+    ],
+    "into": [
+     20,
+     47,
+     73,
+     104,
+     122
+    ],
+    "records": [
+     21
+    ],
+    "that": [
+     22
+    ],
+    "can": [
+     23,
+     131
+    ],
+    "be": [
+     24,
+     79,
+     132
+    ],
+    "viewed": [
+     25
+    ],
+    "but": [
+     26
+    ],
+    "are": [
+     27
+    ],
+    "difficult": [
+     28
+    ],
+    "to": [
+     29,
+     62,
+     78,
+     97
+    ],
+    "perceive": [
+     30
+    ],
+    "in": [
+     31,
+     81
+    ],
+    "a": [
+     32,
+     38,
+     48,
+     64,
+     74,
+     91,
+     112
+    ],
+    "deeper": [
+     33
+    ],
+    "sense.": [
+     34
+    ],
+    "Mnemonic": [
+     35,
+     115
+    ],
+    "Mixology": [
+     36,
+     116
+    ],
+    "explores": [
+     37
+    ],
+    "different": [
+     39
+    ],
+    "medium:": [
+     40
+    ],
+    "transforming": [
+     41,
+     101
+    ],
+    "stories": [
+     43
+    ],
+    "told": [
+     44
+    ],
+    "by": [
+     45
+    ],
+    "users": [
+     46
+    ],
+    "tangible": [
+     49,
+     92,
+     126
+    ],
+    "taste": [
+     50
+    ],
+    "experience.": [
+     51
+    ],
+    "The": [
+     52
+    ],
+    "system": [
+     53
+    ],
+    "analyzes": [
+     54
+    ],
+    "the": [
+     55,
+     118
+    ],
+    "user\u2019s": [
+     56
+    ],
+    "narrative": [
+     57
+    ],
+    "content": [
+     58
+    ],
+    "emotional": [
+     60
+    ],
+    "characteristics": [
+     61
+    ],
+    "generate": [
+     63
+    ],
+    "corresponding": [
+     65
+    ],
+    "flavor": [
+     66,
+     98
+    ],
+    "combination,": [
+     67
+    ],
+    "which": [
+     68
+    ],
+    "is": [
+     69
+    ],
+    "then": [
+     70
+    ],
+    "automatically": [
+     71
+    ],
+    "mixed": [
+     72
+    ],
+    "cocktail,": [
+     75
+    ],
+    "allowing": [
+     76
+    ],
+    "reawakened": [
+     80
+    ],
+    "an": [
+     82,
+     105
+    ],
+    "embodied": [
+     83
+    ],
+    "way.": [
+     84
+    ],
+    "This": [
+     85
+    ],
+    "project": [
+     86
+    ],
+    "combines": [
+     87
+    ],
+    "artificial": [
+     88
+    ],
+    "intelligence": [
+     89
+    ],
+    "interface,": [
+     93
+    ],
+    "mapping": [
+     94
+    ],
+    "subjective": [
+     95
+    ],
+    "narratives": [
+     96
+    ],
+    "parameters": [
+     99
+    ],
+    "data": [
+     103,
+     123
+    ],
+    "edible": [
+     106
+    ],
+    "physical": [
+     107
+    ],
+    "medium.": [
+     108
+    ],
+    "By": [
+     109
+    ],
+    "introducing": [
+     110
+    ],
+    "taste,": [
+     111
+    ],
+    "non-visual": [
+     113
+    ],
+    "sense,": [
+     114
+    ],
+    "expands": [
+     117
+    ],
+    "boundaries": [
+     119
+    ],
+    "research": [
+     121
+    ],
+    "physicalization": [
+     124
+    ],
+    "interaction,": [
+     127
+    ],
+    "demonstrating": [
+     128
+    ],
+    "how": [
+     129
+    ],
+    "re-experienced": [
+     133
+    ],
+    "through": [
+     134
+    ],
+    "sensory": [
+     135
+    ],
+    "cues": [
+     136
+    ],
+    "without": [
+     137
+    ],
+    "relying": [
+     138
+    ],
+    "categorization": [
+     140
+    ],
+    "retrieval.": [
+     142
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3772363.3798477",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7221444145",
+   "doi": "https://doi.org/10.13925/j.cnki.gsxb.20250746",
+   "title": "Research progress on peeling characteristics of kiwifruit",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5158379975",
+      "display_name": "Le Chenxi",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Le Chenxi",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5115596567",
+      "display_name": "Lihong Huang",
+      "orcid": "https://orcid.org/0000-0002-5179-474X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5179-474X"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Huang Lihong",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5158401911",
+      "display_name": "Liao Guanglian",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Liao Guanglian",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5158285787",
+      "display_name": "Jia Dongfeng",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Jia Dongfeng",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5033476888",
+      "display_name": "Tao Junjie",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Tao Junjie",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5158380146",
+      "display_name": "Huang Chunhui",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Huang Chunhui",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:doaj.org/article:401b5534ef8e482085262c3cceb4ee46",
+    "doi": "https://doi.org/10.13925/j.cnki.gsxb.20250746",
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/401b5534ef8e482085262c3cceb4ee46",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Guoshu xuebao, Vol 43, Iss 9, Pp 2597-2606 (2026)",
+    "raw_type": "article"
+   },
+   "abstract_inverted_index": {
+    "Kiwifruit": [
+     0
+    ],
+    "(Actinidia": [
+     1
+    ],
+    "spp.)": [
+     2
+    ],
+    "is": [
+     3,
+     26,
+     34,
+     76,
+     92,
+     165,
+     214,
+     301,
+     305,
+     356,
+     426,
+     433,
+     449,
+     481,
+     598,
+     626,
+     653,
+     753,
+     766
+    ],
+    "a": [
+     4,
+     37,
+     93,
+     144,
+     154,
+     166,
+     197,
+     203,
+     215,
+     240,
+     245,
+     250,
+     270,
+     311,
+     320,
+     422,
+     482,
+     572,
+     588,
+     877
+    ],
+    "globally": [
+     5
+    ],
+    "important": [
+     6
+    ],
+    "horticultural": [
+     7
+    ],
+    "crop,": [
+     8
+    ],
+    "valued": [
+     9
+    ],
+    "for": [
+     10,
+     134,
+     170,
+     205,
+     484,
+     945
+    ],
+    "its": [
+     11,
+     19,
+     174,
+     207
+    ],
+    "unique": [
+     12,
+     155
+    ],
+    "flavor": [
+     13
+    ],
+    "and": [
+     14,
+     33,
+     46,
+     86,
+     105,
+     119,
+     126,
+     201,
+     225,
+     253,
+     262,
+     276,
+     283,
+     293,
+     310,
+     335,
+     415,
+     437,
+     445,
+     467,
+     473,
+     499,
+     554,
+     563,
+     607,
+     693,
+     721,
+     788,
+     793,
+     805,
+     818,
+     838,
+     848,
+     894,
+     919,
+     942,
+     958
+    ],
+    "outstanding": [
+     15
+    ],
+    "nutritional": [
+     16,
+     54
+    ],
+    "properties,": [
+     17
+    ],
+    "especially": [
+     18,
+     532
+    ],
+    "high": [
+     20,
+     454
+    ],
+    "vitamin": [
+     21
+    ],
+    "C": [
+     22
+    ],
+    "content.": [
+     23
+    ],
+    "Fruit": [
+     24
+    ],
+    "quality": [
+     25
+    ],
+    "the": [
+     27,
+     61,
+     66,
+     184,
+     220,
+     257,
+     296,
+     350,
+     434,
+     453,
+     525,
+     529,
+     533,
+     539,
+     560,
+     619,
+     637,
+     657,
+     663,
+     672,
+     697,
+     767,
+     786,
+     797,
+     833,
+     863,
+     869,
+     883,
+     916,
+     931,
+     946,
+     956,
+     961
+    ],
+    "core": [
+     28
+    ],
+    "focus": [
+     29
+    ],
+    "of": [
+     30,
+     40,
+     64,
+     187,
+     212,
+     222,
+     259,
+     280,
+     287,
+     313,
+     324,
+     327,
+     338,
+     365,
+     374,
+     386,
+     456,
+     528,
+     541,
+     559,
+     621,
+     683,
+     771,
+     790,
+     821,
+     871,
+     930,
+     949,
+     960
+    ],
+    "postharvest": [
+     31
+    ],
+    "research": [
+     32,
+     75,
+     182,
+     594,
+     701,
+     904
+    ],
+    "assessed": [
+     35
+    ],
+    "by": [
+     36,
+     160,
+     219,
+     360,
+     428,
+     452,
+     507,
+     545,
+     900
+    ],
+    "complete": [
+     38
+    ],
+    "set": [
+     39
+    ],
+    "external": [
+     41
+    ],
+    "(e.g.,": [
+     42,
+     48,
+     100
+    ],
+    "size,": [
+     43
+    ],
+    "color,": [
+     44
+    ],
+    "shape)": [
+     45
+    ],
+    "internal": [
+     47
+    ],
+    "flavor,": [
+     49
+    ],
+    "sugar-acid": [
+     50
+    ],
+    "ratio,": [
+     51
+    ],
+    "soluble": [
+     52
+    ],
+    "solids,": [
+     53
+    ],
+    "components)": [
+     55
+    ],
+    "attributes.": [
+     56
+    ],
+    "However,": [
+     57
+    ],
+    "peelability,": [
+     58
+    ],
+    "that": [
+     59,
+     354,
+     596,
+     618,
+     750,
+     922
+    ],
+    "is,": [
+     60
+    ],
+    "difficulty": [
+     62
+    ],
+    "level": [
+     63
+    ],
+    "peeling": [
+     65,
+     111,
+     185,
+     375,
+     387,
+     457,
+     486,
+     798,
+     826,
+     834
+    ],
+    "fruit": [
+     67,
+     137,
+     163,
+     213,
+     478,
+     537,
+     791,
+     825
+    ],
+    "skin,": [
+     68
+    ],
+    "has": [
+     69,
+     141,
+     239,
+     367,
+     402,
+     440,
+     708
+    ],
+    "relatively": [
+     70,
+     246
+    ],
+    "few": [
+     71,
+     413
+    ],
+    "systematic": [
+     72
+    ],
+    "studies.": [
+     73
+    ],
+    "Current": [
+     74
+    ],
+    "mainly": [
+     77
+    ],
+    "focused": [
+     78
+    ],
+    "on": [
+     79,
+     183,
+     192,
+     379,
+     702
+    ],
+    "easily": [
+     80
+    ],
+    "peeled": [
+     81
+    ],
+    "fruits": [
+     82
+    ],
+    "such": [
+     83,
+     372,
+     492,
+     547,
+     651
+    ],
+    "as": [
+     84,
+     143,
+     493,
+     548
+    ],
+    "citrus": [
+     85
+    ],
+    "bananas.": [
+     87
+    ],
+    "For": [
+     88,
+     592
+    ],
+    "kiwifruit,": [
+     89,
+     188,
+     593
+    ],
+    "poor": [
+     90
+    ],
+    "peelability": [
+     91,
+     140,
+     211,
+     355,
+     366,
+     425,
+     597,
+     870
+    ],
+    "common": [
+     94
+    ],
+    "issue": [
+     95
+    ],
+    "among": [
+     96,
+     459
+    ],
+    "commercially": [
+     97
+    ],
+    "dominant": [
+     98
+    ],
+    "cultivars": [
+     99,
+     114,
+     570,
+     586
+    ],
+    "A.": [
+     101,
+     106,
+     193,
+     235,
+     260,
+     263,
+     339,
+     461,
+     623,
+     649,
+     676,
+     691,
+     694,
+     723,
+     822,
+     872,
+     935
+    ],
+    "chinensis": [
+     102,
+     104,
+     107,
+     261,
+     692
+    ],
+    "var.": [
+     103,
+     108
+    ],
+    "deliciosa).": [
+     109
+    ],
+    "Manual": [
+     110
+    ],
+    "with": [
+     112,
+     189,
+     244,
+     307,
+     509,
+     580,
+     601,
+     832,
+     910
+    ],
+    "these": [
+     113,
+     399,
+     841
+    ],
+    "often": [
+     115
+    ],
+    "causes": [
+     116
+    ],
+    "flesh": [
+     117
+    ],
+    "damage": [
+     118
+    ],
+    "juice": [
+     120
+    ],
+    "loss,": [
+     121
+    ],
+    "which": [
+     122,
+     288,
+     318,
+     405,
+     480,
+     511,
+     755,
+     782,
+     897
+    ],
+    "impairs": [
+     123
+    ],
+    "consumer": [
+     124,
+     132
+    ],
+    "experience": [
+     125
+    ],
+    "may": [
+     127,
+     661,
+     756
+    ],
+    "reduce": [
+     128
+    ],
+    "consumers'repurchase": [
+     129
+    ],
+    "intention.": [
+     130
+    ],
+    "As": [
+     131
+    ],
+    "demand": [
+     133
+    ],
+    "convenient,": [
+     135
+    ],
+    "ready-to-eat": [
+     136
+    ],
+    "increases,": [
+     138
+    ],
+    "enhancing": [
+     139,
+     955
+    ],
+    "emerged": [
+     142
+    ],
+    "crucial": [
+     145
+    ],
+    "breeding": [
+     146,
+     171,
+     948
+    ],
+    "objective": [
+     147,
+     384
+    ],
+    "to": [
+     148,
+     173,
+     195,
+     290,
+     295,
+     382,
+     523,
+     557,
+     665,
+     843,
+     852,
+     891,
+     913
+    ],
+    "improve": [
+     149
+    ],
+    "industry": [
+     150
+    ],
+    "efficiency.": [
+     151
+    ],
+    "Actinidia": [
+     152,
+     298
+    ],
+    "eriantha,": [
+     153,
+     194
+    ],
+    "Chinese": [
+     156
+    ],
+    "kiwifruit": [
+     157,
+     229,
+     812,
+     952,
+     962
+    ],
+    "species": [
+     158
+    ],
+    "characterized": [
+     159
+    ],
+    "dense": [
+     161
+    ],
+    "white": [
+     162,
+     577
+    ],
+    "trichomes,": [
+     164
+    ],
+    "key": [
+     167,
+     764
+    ],
+    "genetic": [
+     168,
+     917
+    ],
+    "resource": [
+     169
+    ],
+    "due": [
+     172
+    ],
+    "remarkably": [
+     175
+    ],
+    "easy-peeling": [
+     176,
+     334,
+     408,
+     569,
+     644,
+     720,
+     738,
+     776,
+     932
+    ],
+    "phenotype.": [
+     177
+    ],
+    "This": [
+     178,
+     448,
+     659,
+     747,
+     886
+    ],
+    "review": [
+     179
+    ],
+    "synthesized": [
+     180
+    ],
+    "recent": [
+     181
+    ],
+    "characteristics": [
+     186
+    ],
+    "particular": [
+     190
+    ],
+    "emphasis": [
+     191
+    ],
+    "construct": [
+     196
+    ],
+    "preliminary": [
+     198
+    ],
+    "theoretical": [
+     199,
+     940
+    ],
+    "framework": [
+     200
+    ],
+    "provide": [
+     202,
+     938
+    ],
+    "basis": [
+     204
+    ],
+    "elucidating": [
+     206
+    ],
+    "underlying": [
+     208
+    ],
+    "mechanisms.": [
+     209
+    ],
+    "The": [
+     210,
+     517
+    ],
+    "complex": [
+     216
+    ],
+    "trait": [
+     217
+    ],
+    "influenced": [
+     218
+    ],
+    "interplay": [
+     221
+    ],
+    "structural,": [
+     223
+    ],
+    "physiological,": [
+     224
+    ],
+    "molecular": [
+     226,
+     698,
+     943
+    ],
+    "factors.": [
+     227,
+     430
+    ],
+    "Anatomically,": [
+     228
+    ],
+    "peel": [
+     230,
+     300,
+     497,
+     515,
+     620,
+     664,
+     759
+    ],
+    "exhibits": [
+     231
+    ],
+    "considerable": [
+     232,
+     438
+    ],
+    "interspecific": [
+     233
+    ],
+    "diversity.": [
+     234
+    ],
+    "arguta": [
+     236
+    ],
+    "(hardy": [
+     237
+    ],
+    "kiwifruit)": [
+     238
+    ],
+    "smooth,": [
+     241
+    ],
+    "edible": [
+     242
+    ],
+    "skin": [
+     243
+    ],
+    "simple": [
+     247
+    ],
+    "structure": [
+     248
+    ],
+    "comprising": [
+     249
+    ],
+    "cuticle,": [
+     251
+    ],
+    "epidermis,": [
+     252
+    ],
+    "hypodermis.": [
+     254
+    ],
+    "In": [
+     255,
+     567,
+     640,
+     856
+    ],
+    "contrast,": [
+     256,
+     641
+    ],
+    "peels": [
+     258,
+     792
+    ],
+    "deliciosa": [
+     264,
+     624,
+     647
+    ],
+    "are": [
+     265,
+     898
+    ],
+    "more": [
+     266,
+     383,
+     573,
+     589
+    ],
+    "structurally": [
+     267,
+     302
+    ],
+    "complex,": [
+     268
+    ],
+    "featuring": [
+     269
+    ],
+    "periderm": [
+     271
+    ],
+    "(formed": [
+     272
+    ],
+    "from": [
+     273,
+     369,
+     418,
+     671,
+     876
+    ],
+    "collapsed": [
+     274
+    ],
+    "epidermal": [
+     275
+    ],
+    "hypodermal": [
+     277
+    ],
+    "cells,": [
+     278,
+     317
+    ],
+    "layers": [
+     279,
+     326,
+     866
+    ],
+    "thick-walled": [
+     281,
+     328
+    ],
+    "sclereids,": [
+     282
+    ],
+    "embedded": [
+     284
+    ],
+    "condensed": [
+     285
+    ],
+    "phenolics\u2014all": [
+     286
+    ],
+    "contribute": [
+     289
+    ],
+    "their": [
+     291
+    ],
+    "toughness": [
+     292
+    ],
+    "adhesion": [
+     294
+    ],
+    "flesh.": [
+     297,
+     673
+    ],
+    "eriantha": [
+     299,
+     340,
+     462,
+     677,
+     724,
+     873,
+     936
+    ],
+    "distinct:": [
+     303
+    ],
+    "it": [
+     304
+    ],
+    "covered": [
+     306
+    ],
+    "abundant": [
+     308,
+     581
+    ],
+    "trichomes": [
+     309
+    ],
+    "layer": [
+     312,
+     348
+    ],
+    "non-collapsed": [
+     314
+    ],
+    "dead": [
+     315
+    ],
+    "surface": [
+     316
+    ],
+    "overlie": [
+     319
+    ],
+    "well-developed": [
+     321
+    ],
+    "hypodermis": [
+     322
+    ],
+    "consisting": [
+     323
+    ],
+    "multiple": [
+     325,
+     429
+    ],
+    "cells.": [
+     329
+    ],
+    "Interestingly,": [
+     330
+    ],
+    "comparative": [
+     331
+    ],
+    "studies": [
+     332,
+     616
+    ],
+    "between": [
+     333,
+     719
+    ],
+    "difficult-peeling": [
+     336,
+     419,
+     585,
+     690,
+     722
+    ],
+    "genotypes": [
+     337,
+     678
+    ],
+    "have": [
+     341,
+     571,
+     587,
+     808,
+     827
+    ],
+    "revealed": [
+     342,
+     714
+    ],
+    "no": [
+     343,
+     740
+    ],
+    "consistent,": [
+     344
+    ],
+    "distinct": [
+     345
+    ],
+    "histological": [
+     346
+    ],
+    "separation": [
+     347,
+     380,
+     865
+    ],
+    "at": [
+     349,
+     734,
+     882
+    ],
+    "peel-pulp": [
+     351,
+     884
+    ],
+    "interface,": [
+     352
+    ],
+    "suggesting": [
+     353
+    ],
+    "not": [
+     357
+    ],
+    "primarily": [
+     358
+    ],
+    "governed": [
+     359
+    ],
+    "gross": [
+     361
+    ],
+    "anatomical": [
+     362
+    ],
+    "differentiation.": [
+     363
+    ],
+    "Evaluation": [
+     364
+    ],
+    "evolved": [
+     368
+    ],
+    "subjective": [
+     370
+    ],
+    "metrics": [
+     371
+    ],
+    "as\u201cnumber": [
+     373
+    ],
+    "strokes\u201dand\u201cpeeling": [
+     376
+    ],
+    "score\u201d": [
+     377
+    ],
+    "(based": [
+     378
+    ],
+    "cleanliness)": [
+     381
+    ],
+    "measurements": [
+     385
+    ],
+    "force": [
+     388,
+     392
+    ],
+    "obtained": [
+     389
+    ],
+    "using": [
+     390
+    ],
+    "mechanical": [
+     391
+    ],
+    "gauges.": [
+     393
+    ],
+    "An": [
+     394
+    ],
+    "integrated": [
+     395,
+     816
+    ],
+    "assessment": [
+     396
+    ],
+    "system": [
+     397
+    ],
+    "utilizing": [
+     398
+    ],
+    "three": [
+     400
+    ],
+    "parameters": [
+     401
+    ],
+    "been": [
+     403,
+     441,
+     809
+    ],
+    "established,": [
+     404
+    ],
+    "clearly": [
+     406,
+     450
+    ],
+    "distinguishes": [
+     407
+    ],
+    "phenotypes": [
+     409
+    ],
+    "(requiring": [
+     410
+    ],
+    "low": [
+     411
+    ],
+    "force,": [
+     412
+    ],
+    "strokes,": [
+     414
+    ],
+    "clean": [
+     416
+    ],
+    "separation)": [
+     417
+    ],
+    "ones.": [
+     420
+    ],
+    "From": [
+     421
+    ],
+    "physiological": [
+     423,
+     520,
+     911
+    ],
+    "perspective,": [
+     424
+    ],
+    "regulated": [
+     427,
+     880
+    ],
+    "Genetic": [
+     431
+    ],
+    "background": [
+     432
+    ],
+    "fundamental": [
+     435
+    ],
+    "determinant,": [
+     436
+    ],
+    "variation": [
+     439
+    ],
+    "observed": [
+     442
+    ],
+    "both": [
+     443
+    ],
+    "within": [
+     444
+    ],
+    "across": [
+     446
+    ],
+    "species.": [
+     447
+    ],
+    "demonstrated": [
+     451
+    ],
+    "diversity": [
+     455
+    ],
+    "scores": [
+     458
+    ],
+    "wild": [
+     460
+    ],
+    "germplasm.": [
+     463
+    ],
+    "Plant": [
+     464
+    ],
+    "growth": [
+     465
+    ],
+    "regulators": [
+     466
+    ],
+    "calcium": [
+     468,
+     634
+    ],
+    "play": [
+     469
+    ],
+    "modulating": [
+     470
+    ],
+    "roles.": [
+     471
+    ],
+    "Ethylene": [
+     472
+    ],
+    "abscisic": [
+     474
+    ],
+    "acid": [
+     475
+    ],
+    "(ABA)": [
+     476
+    ],
+    "promote": [
+     477
+    ],
+    "softening,": [
+     479
+    ],
+    "prerequisite": [
+     483
+    ],
+    "easy": [
+     485
+    ],
+    "in": [
+     487,
+     604,
+     628,
+     642,
+     737,
+     775,
+     811,
+     846,
+     867,
+     934
+    ],
+    "many": [
+     488
+    ],
+    "fruits,": [
+     489
+    ],
+    "while": [
+     490,
+     668,
+     727
+    ],
+    "auxins": [
+     491
+    ],
+    "NAA": [
+     494
+    ],
+    "can": [
+     495,
+     512,
+     783
+    ],
+    "increase": [
+     496,
+     514
+    ],
+    "thickness": [
+     498
+    ],
+    "delay": [
+     500
+    ],
+    "softening.": [
+     501,
+     813
+    ],
+    "Calcium": [
+     502
+    ],
+    "ions": [
+     503
+    ],
+    "strengthen": [
+     504
+    ],
+    "cell": [
+     505,
+     530,
+     542,
+     561,
+     612,
+     684,
+     853
+    ],
+    "walls": [
+     506
+    ],
+    "cross-linking": [
+     508
+    ],
+    "pectin,": [
+     510
+    ],
+    "potentially": [
+     513,
+     784
+    ],
+    "integrity.": [
+     516
+    ],
+    "most": [
+     518
+    ],
+    "critical": [
+     519
+    ],
+    "determinant": [
+     521
+    ],
+    "appears": [
+     522
+    ],
+    "be": [
+     524
+    ],
+    "dynamic": [
+     526
+    ],
+    "remodeling": [
+     527
+    ],
+    "wall,": [
+     531
+    ],
+    "pectin": [
+     534,
+     551,
+     605,
+     630,
+     652,
+     751,
+     806,
+     892
+    ],
+    "matrix.": [
+     535
+    ],
+    "During": [
+     536
+    ],
+    "ripening,": [
+     538
+    ],
+    "degradation": [
+     540,
+     682
+    ],
+    "wall": [
+     543,
+     562,
+     613,
+     685,
+     854
+    ],
+    "polysaccharides": [
+     544
+    ],
+    "enzymes": [
+     546
+    ],
+    "polygalacturonase": [
+     549
+    ],
+    "(PG),": [
+     550
+    ],
+    "methylesterase": [
+     552,
+     807
+    ],
+    "(PME),": [
+     553
+    ],
+    "\u03b2-galactosidase": [
+     555,
+     802
+    ],
+    "leads": [
+     556
+    ],
+    "loosening": [
+     558
+    ],
+    "reduced": [
+     564
+    ],
+    "cell-to-cell": [
+     565
+    ],
+    "adhesion.": [
+     566
+    ],
+    "citrus,": [
+     568,
+     868
+    ],
+    "porous": [
+     574
+    ],
+    "albedo": [
+     575
+    ],
+    "(the": [
+     576
+    ],
+    "inner": [
+     578
+    ],
+    "layer)": [
+     579
+    ],
+    "intercellular": [
+     582
+    ],
+    "spaces,": [
+     583
+    ],
+    "whereas": [
+     584
+    ],
+    "compact": [
+     590
+    ],
+    "albedo.": [
+     591
+    ],
+    "indicates": [
+     595
+    ],
+    "closely": [
+     599
+    ],
+    "associated": [
+     600,
+     831
+    ],
+    "specific": [
+     602,
+     889
+    ],
+    "changes": [
+     603
+    ],
+    "chemistry": [
+     606
+    ],
+    "distribution,": [
+     608
+    ],
+    "rather": [
+     609
+    ],
+    "than": [
+     610,
+     689
+    ],
+    "extensive": [
+     611
+    ],
+    "degradation.": [
+     614
+    ],
+    "Immunolocalization": [
+     615
+    ],
+    "show": [
+     617
+    ],
+    "difficult-to-peel": [
+     622
+    ],
+    "Hayward": [
+     625
+    ],
+    "rich": [
+     627
+    ],
+    "lowesterified": [
+     629
+    ],
+    "(which": [
+     631
+    ],
+    "forms": [
+     632
+    ],
+    "strong": [
+     633
+    ],
+    "bridges)": [
+     635
+    ],
+    "throughout": [
+     636
+    ],
+    "entire": [
+     638
+    ],
+    "tissue.": [
+     639
+    ],
+    "an": [
+     643
+    ],
+    "hybrid": [
+     645
+    ],
+    "(A.": [
+     646
+    ],
+    "\u00d7": [
+     648
+    ],
+    "eriantha),": [
+     650
+    ],
+    "concentrated": [
+     654
+    ],
+    "only": [
+     655
+    ],
+    "near": [
+     656
+    ],
+    "epidermis.": [
+     658
+    ],
+    "pattern": [
+     660
+    ],
+    "allow": [
+     662
+    ],
+    "stay": [
+     666
+    ],
+    "intact": [
+     667
+    ],
+    "separating": [
+     669
+    ],
+    "cleanly": [
+     670
+    ],
+    "Furthermore,": [
+     674
+    ],
+    "easypeeling": [
+     675
+    ],
+    "exhibit": [
+     679
+    ],
+    "less": [
+     680
+    ],
+    "overall": [
+     681
+    ],
+    "components": [
+     686
+    ],
+    "during": [
+     687,
+     761,
+     796
+    ],
+    "softening": [
+     688
+    ],
+    "deliciosa.": [
+     695
+    ],
+    "At": [
+     696
+    ],
+    "level,": [
+     699
+    ],
+    "existing": [
+     700
+    ],
+    "this": [
+     703,
+     924
+    ],
+    "mechanism": [
+     704,
+     933
+    ],
+    "remains": [
+     705
+    ],
+    "nascent,": [
+     706
+    ],
+    "but": [
+     707
+    ],
+    "yielded": [
+     709
+    ],
+    "revealing": [
+     710
+    ],
+    "insights.": [
+     711
+    ],
+    "Proteomic": [
+     712
+    ],
+    "analysis": [
+     713
+    ],
+    "limited": [
+     715
+    ],
+    "differential": [
+     716
+    ],
+    "protein": [
+     717
+    ],
+    "expression": [
+     718
+    ],
+    "genotypes.": [
+     725,
+     777
+    ],
+    "Notably,": [
+     726
+    ],
+    "PG": [
+     728,
+     742
+    ],
+    "genes": [
+     729,
+     830,
+     842
+    ],
+    "(PGC1,": [
+     730
+    ],
+    "PGC2)": [
+     731
+    ],
+    "were": [
+     732
+    ],
+    "expressed": [
+     733
+    ],
+    "higher": [
+     735,
+     769
+    ],
+    "levels": [
+     736
+    ],
+    "types,": [
+     739
+    ],
+    "corresponding": [
+     741
+    ],
+    "enzyme": [
+     743
+    ],
+    "activity": [
+     744,
+     770
+    ],
+    "was": [
+     745
+    ],
+    "detected.": [
+     746
+    ],
+    "finding": [
+     748,
+     765
+    ],
+    "suggests": [
+     749
+    ],
+    "solubilization": [
+     752
+    ],
+    "limited,": [
+     754
+    ],
+    "help": [
+     757
+    ],
+    "maintain": [
+     758
+    ],
+    "integrity": [
+     760
+    ],
+    "peeling.": [
+     762
+    ],
+    "A": [
+     763,
+     927
+    ],
+    "significantly": [
+     768
+    ],
+    "xyloglucan": [
+     772
+    ],
+    "endotransglucosylase/hydrolase": [
+     773
+    ],
+    "(XTH)": [
+     774
+    ],
+    "XTH": [
+     778
+    ],
+    "remodels": [
+     779
+    ],
+    "hemicellulose": [
+     780,
+     895
+    ],
+    "networks,": [
+     781
+    ],
+    "enhance": [
+     785
+    ],
+    "flexibility": [
+     787
+    ],
+    "elasticity": [
+     789
+    ],
+    "prevent": [
+     794
+    ],
+    "tearing": [
+     795
+    ],
+    "process.": [
+     799
+    ],
+    "Genes": [
+     800
+    ],
+    "encoding": [
+     801
+    ],
+    "(Ad\u03b2gal-1,": [
+     803
+    ],
+    "Ad\u03b2gal-2)": [
+     804
+    ],
+    "implicated": [
+     810
+    ],
+    "More": [
+     814
+    ],
+    "recently,": [
+     815
+    ],
+    "transcriptomic": [
+     817
+    ],
+    "metabolomic": [
+     819,
+     844
+    ],
+    "analyses": [
+     820
+    ],
+    "eriantha\u2018Ganl\u00fc": [
+     823
+    ],
+    "1'during": [
+     824
+    ],
+    "identified": [
+     828
+    ],
+    "candidate": [
+     829
+    ],
+    "process-including": [
+     835
+    ],
+    "AeGAE6,": [
+     836
+    ],
+    "AebHLH35-like,": [
+     837
+    ],
+    "AeBGAL5-and": [
+     839
+    ],
+    "linked": [
+     840
+    ],
+    "shifts": [
+     845
+    ],
+    "sugars": [
+     847
+    ],
+    "sugar": [
+     849
+    ],
+    "acids": [
+     850
+    ],
+    "related": [
+     851
+    ],
+    "metabolism.": [
+     855
+    ],
+    "conclusion,": [
+     857
+    ],
+    "unlike": [
+     858
+    ],
+    "ab": [
+     859
+    ],
+    "scission": [
+     860
+    ],
+    "processes": [
+     861
+    ],
+    "or": [
+     862
+    ],
+    "structured": [
+     864
+    ],
+    "likely": [
+     874
+    ],
+    "arises": [
+     875
+    ],
+    "subtle,": [
+     878
+    ],
+    "chemically": [
+     879
+    ],
+    "weakening": [
+     881
+    ],
+    "junction.": [
+     885
+    ],
+    "process": [
+     887
+    ],
+    "involves": [
+     888
+    ],
+    "modifications": [
+     890
+    ],
+    "esterification": [
+     893
+    ],
+    "remodeling,": [
+     896
+    ],
+    "coordinated": [
+     899
+    ],
+    "hormonal": [
+     901
+    ],
+    "signals.": [
+     902
+    ],
+    "Future": [
+     903
+    ],
+    "should": [
+     905
+    ],
+    "employ": [
+     906
+    ],
+    "multi-omics": [
+     907
+    ],
+    "approaches": [
+     908
+    ],
+    "combined": [
+     909
+    ],
+    "assays": [
+     912
+    ],
+    "fully": [
+     914
+    ],
+    "delineate": [
+     915
+    ],
+    "networks": [
+     918
+    ],
+    "metabolic": [
+     920
+    ],
+    "pathways": [
+     921
+    ],
+    "govern": [
+     923
+    ],
+    "valuable": [
+     925
+    ],
+    "trait.": [
+     926
+    ],
+    "deeper": [
+     928
+    ],
+    "understanding": [
+     929
+    ],
+    "will": [
+     937
+    ],
+    "essential": [
+     939
+    ],
+    "support": [
+     941
+    ],
+    "tools": [
+     944
+    ],
+    "targeted": [
+     947
+    ],
+    "novel,": [
+     950
+    ],
+    "consumer-friendly": [
+     951
+    ],
+    "varieties,": [
+     953
+    ],
+    "thereby": [
+     954
+    ],
+    "competitiveness": [
+     957
+    ],
+    "sustainability": [
+     959
+    ],
+    "industry.": [
+     963
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

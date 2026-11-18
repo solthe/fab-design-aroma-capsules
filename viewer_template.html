@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timed Aroma Prior Art</title>
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --ink: #1d1c1a; --muted: #6b675f; --line: #e4e0d8;
+  --full: #c2410c; --half: #f0a777; --none: #e9e5dd; --accent: #c2410c; --you: #fff1e8;
+  --chip: #f2efe9;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #161513; --surface: #1f1e1b; --ink: #ece9e3; --muted: #a29d93; --line: #34322e;
+  --full: #f97316; --half: #9a4d1f; --none: #2c2a27; --accent: #fb923c; --you: #2d1d12; --chip: #2a2825;
+}}
+:root[data-theme="dark"] {
+  --bg: #161513; --surface: #1f1e1b; --ink: #ece9e3; --muted: #a29d93; --line: #34322e;
+  --full: #f97316; --half: #9a4d1f; --none: #2c2a27; --accent: #fb923c; --you: #2d1d12; --chip: #2a2825;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+nav { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+nav button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--muted);
+  border-bottom: 2px solid transparent; cursor: pointer; }
+nav button.on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+.panel { display: none; } .panel.on { display: block; }
+
+/* matrix */
+.mwrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table.m { border-collapse: collapse; width: 100%; min-width: 760px; }
+table.m th, table.m td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+table.m thead th { font-size: 12px; font-weight: 600; color: var(--muted); vertical-align: bottom;
+  text-align: center; line-height: 1.25; width: 82px; }
+table.m thead th:first-child { text-align: left; width: auto; }
+table.m td.l { font-size: 14px; white-space: nowrap; cursor: pointer; }
+table.m td.l small { color: var(--muted); margin-left: 6px; }
+table.m td.c { text-align: center; }
+.dot { display: inline-block; width: 18px; height: 18px; border-radius: 50%; background: var(--none); vertical-align: middle; }
+.dot.f { background: var(--full); }
+.dot.h { background: linear-gradient(90deg, var(--full) 50%, var(--none) 50%); }
+tr.you td { background: var(--you); font-weight: 700; }
+tr.you td.l { color: var(--accent); }
+tr.sel td { outline: none; background: var(--chip); }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: 13px; margin: 12px 2px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.detail { margin-top: 14px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; min-height: 64px; }
+.detail .k { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; margin-top: 8px; }
+.ctl { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; font-size: 13px; color: var(--muted); }
+.ctl select, .ctl input[type=search] { font: inherit; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+
+/* search */
+.q { width: 100%; font-size: 17px; padding: 12px 14px !important; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.chip { border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 999px;
+  padding: 3px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.count { color: var(--muted); font-size: 13px; margin: 10px 0; }
+.r { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.r a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.r a:hover { color: var(--accent); }
+.r .meta { color: var(--muted); font-size: 13px; }
+.r .ab { font-size: 14px; margin-top: 4px; }
+.r mark { background: none; color: var(--accent); font-weight: 600; }
+.tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--chip);
+  color: var(--muted); margin: 6px 4px 0 0; }
+.tag.core { background: var(--accent); color: #fff; }
+@media (max-width: 600px) { main { padding: 16px 16px 48px; } h1 { font-size: 19px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Timed aroma release: prior art</h1>
+  <p class="sub" id="sub"></p>
+  <nav>
+    <button class="on" data-p="matrix">Coverage matrix</button>
+    <button data-p="search">Search</button>
+  </nav>
+
+  <section class="panel on" id="matrix">
+    <div class="ctl">
+      <label>Rows <select id="rows">
+        <option value="core">Curated core papers</option>
+        <option value="auto">Top auto-tagged (all papers)</option>
+      </select></label>
+      <label>Sort <select id="sort">
+        <option value="sum">Coverage, high to low</option>
+        <option value="cluster">Field</option>
+        <option value="year">Year</option>
+      </select></label>
+    </div>
+    <div class="mwrap"><table class="m" id="mt"></table></div>
+    <div class="legend">
+      <span><i class="dot f"></i> does this</span>
+      <span><i class="dot h"></i> partly</span>
+      <span><i class="dot"></i> does not</span>
+      <span id="srcnote"></span>
+    </div>
+    <div class="detail" id="detail"><span style="color:var(--muted)">Click a paper to see what it does and where it stops.</span></div>
+  </section>
+
+  <section class="panel" id="search">
+    <input class="q" type="search" id="q" placeholder="Search titles, abstracts and notes — e.g. sequential aroma release, rupture, inverse design" autofocus>
+    <div class="chips" id="clusters"></div>
+    <div class="chips" id="ingfilter"></div>
+    <div class="count" id="count"></div>
+    <div id="results"></div>
+  </section>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const ING = DATA.ingredients, P = DATA.papers;
+const byId = Object.fromEntries(P.map(p => [p.id, p]));
+document.getElementById('sub').textContent =
+  `${P.length} papers from OpenAlex plus a curated core of ${P.filter(p => p.core).length}. ` +
+  `Columns are the parts of this project; no existing paper fills every column.`;
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button, .panel').forEach(e => e.classList.remove('on'));
+  b.classList.add('on'); document.getElementById(b.dataset.p).classList.add('on');
+  if (b.dataset.p === 'search') document.getElementById('q').focus();
+});
+
+const esc = s => (s ?? '').toString().replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sum = p => ING.reduce((a, i) => a + (p.cov[i.id] || 0), 0);
+const label = p => p.short_label || `${(p.authors || '').split(';')[0].split(' ').pop()} ${p.year ?? ''} · ${p.title.slice(0, 40)}`;
+const link = p => p.doi ? `https://doi.org/${p.doi}` : (p.oa_url || `https://openalex.org/${p.id}`);
+const dot = v => `<i class="dot ${v >= 1 ? 'f' : v > 0 ? 'h' : ''}"></i>`;
+
+function drawMatrix() {
+  const mode = document.getElementById('rows').value, sort = document.getElementById('sort').value;
+  let rows = mode === 'core' ? P.filter(p => p.core)
+    : [...P].sort((a, b) => sum(b) - sum(a) || (b.cited_by || 0) - (a.cited_by || 0)).slice(0, 25);
+  const cmp = { sum: (a, b) => sum(b) - sum(a) || (b.year || 0) - (a.year || 0),
+                cluster: (a, b) => a.cluster.localeCompare(b.cluster) || sum(b) - sum(a),
+                year: (a, b) => (b.year || 0) - (a.year || 0) };
+  rows.sort(cmp[sort]);
+  document.getElementById('srcnote').textContent = mode === 'core'
+    ? 'Core rows judged by hand from abstracts.' : 'Auto rows tagged by keyword match; expect errors.';
+  const head = `<thead><tr><th>Prior work</th>${ING.map(i => `<th>${esc(i.label)}</th>`).join('')}</tr></thead>`;
+  const body = rows.map(p => `<tr data-id="${esc(p.id)}"><td class="l">${esc(label(p))}<small>${esc(p.cluster)}</small></td>` +
+      ING.map(i => `<td class="c">${dot(p.cov[i.id] || 0)}</td>`).join('') + '</tr>').join('') +
+    `<tr class="you"><td class="l">This project</td>${ING.map(() => `<td class="c">${dot(1)}</td>`).join('')}</tr>`;
+  const t = document.getElementById('mt'); t.innerHTML = head + '<tbody>' + body + '</tbody>';
+  t.querySelectorAll('tr[data-id]').forEach(tr => tr.onclick = () => {
+    t.querySelectorAll('tr.sel').forEach(e => e.classList.remove('sel')); tr.classList.add('sel');
+    const p = byId[tr.dataset.id];
+    const missing = ING.filter(i => !(p.cov[i.id] >= 1)).map(i => i.label.toLowerCase());
+    document.getElementById('detail').innerHTML =
+      `<a href="${esc(link(p))}" target="_blank" rel="noopener" style="color:var(--ink);font-weight:600">${esc(p.title)}</a>
+       <div style="color:var(--muted);font-size:13px">${esc(p.authors)} · ${esc(p.venue)} ${esc(p.year)}</div>
+       ${p.key_claim ? `<div class="k">What it does</div><div>${esc(p.key_claim)}</div>` : ''}
+       ${p.limitation ? `<div class="k">Where it stops</div><div>${esc(p.limitation)}</div>` : ''}
+       <div class="k">Missing for this project</div><div>${esc(missing.join(', ') || 'nothing')}</div>`;
+  });
+}
+document.getElementById('rows').onchange = drawMatrix;
+document.getElementById('sort').onchange = drawMatrix;
+drawMatrix();
+
+/* ---------- search: BM25 over title (x3), notes (x2), abstract, venue+authors (x0.5) ---------- */
+const STOP = new Set('a an and are as at be by for from in into is it of on or that the this to with we our using'.split(' '));
+const tok = s => (s || '').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, ' ').split(/[\s-]+/)
+  .filter(w => w.length > 1 && !STOP.has(w)).map(w => w.replace(/(ies|es|s)$/, m => m === 'ies' ? 'y' : ''));
+const FIELDS = [['title', 3], ['notes', 2], ['abstract', 1], ['meta', 0.5]];
+const docs = P.map(p => {
+  const f = { title: tok(p.title), notes: tok((p.key_claim || '') + ' ' + (p.limitation || '')),
+              abstract: tok(p.abstract), meta: tok((p.venue || '') + ' ' + (p.authors || '')) };
+  const tf = {}; let len = 0;
+  for (const [k, w] of FIELDS) for (const t of f[k]) { tf[t] = (tf[t] || 0) + w; len += w; }
+  return { p, tf, len };
+});
+const avg = docs.reduce((a, d) => a + d.len, 0) / docs.length;
+const df = {}; docs.forEach(d => Object.keys(d.tf).forEach(t => df[t] = (df[t] || 0) + 1));
+const idf = t => Math.log(1 + (docs.length - (df[t] || 0) + 0.5) / ((df[t] || 0) + 0.5));
+
+const state = { clusters: new Set(), ings: new Set() };
+function chips(el, items, set) {
+  el.innerHTML = items.map(([v, l]) => `<button class="chip" data-v="${esc(v)}">${esc(l)}</button>`).join('');
+  el.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+    set.has(c.dataset.v) ? set.delete(c.dataset.v) : set.add(c.dataset.v);
+    c.classList.toggle('on'); runSearch();
+  });
+}
+const clusters = [...new Set(P.map(p => p.cluster))].filter(c => c !== 'seed').sort();
+chips(document.getElementById('clusters'), [['__core', '★ core only'], ...clusters.map(c => [c, c])], state.clusters);
+chips(document.getElementById('ingfilter'), ING.map(i => [i.id, '✓ ' + i.label]), state.ings);
+
+function highlight(text, terms, n) {
+  if (!text) return '';
+  let s = esc(text.length > n ? text.slice(0, n) + '…' : text);
+  for (const t of terms) s = s.replace(new RegExp(`\\b(${t}\\w*)`, 'gi'), '<mark>$1</mark>');
+  return s;
+}
+function runSearch() {
+  const raw = document.getElementById('q').value, terms = [...new Set(tok(raw))];
+  const coreOnly = state.clusters.has('__core');
+  const cl = [...state.clusters].filter(c => c !== '__core');
+  let res = docs.filter(d => (!coreOnly || d.p.core) && (!cl.length || cl.includes(d.p.cluster)) &&
+                             [...state.ings].every(i => (d.p.cov[i] || 0) > 0));
+  res = res.map(d => {
+    let s = 0;
+    for (const t of terms) { const f = d.tf[t] || 0; if (f) s += idf(t) * f * 2.2 / (f + 1.2 * (0.25 + 0.75 * d.len / avg)); }
+    if (d.p.core && s > 0) s *= 1.15;
+    return { d, s };
+  }).filter(r => !terms.length || r.s > 0)
+    .sort((a, b) => b.s - a.s || (b.d.p.core - a.d.p.core) || (b.d.p.cited_by || 0) - (a.d.p.cited_by || 0));
+  document.getElementById('count').textContent = `${res.length} result${res.length === 1 ? '' : 's'}` + (res.length > 60 ? ', showing 60' : '');
+  document.getElementById('results').innerHTML = res.slice(0, 60).map(({ d: { p } }) => {
+    const tags = ING.filter(i => (p.cov[i.id] || 0) > 0).map(i => `<span class="tag">${esc(i.label)}</span>`).join('');
+    return `<div class="r"><a href="${esc(link(p))}" target="_blank" rel="noopener">${highlight(p.title, terms, 400)}</a>
+      <div class="meta">${esc((p.authors || '').split(';').slice(0, 3).join(';'))} · ${esc(p.venue)} ${esc(p.year)} · ${esc(p.cluster)}${p.cited_by != null ? ` · cited ${p.cited_by}` : ''}</div>
+      <div class="ab">${p.key_claim ? highlight(p.key_claim, terms, 400) : highlight(p.abstract, terms, 320)}</div>
+      ${p.core ? '<span class="tag core">core</span>' : ''}${tags}</div>`;
+  }).join('');
+}
+document.getElementById('q').oninput = runSearch;
+runSearch();
+</script>
+</body>
+</html>

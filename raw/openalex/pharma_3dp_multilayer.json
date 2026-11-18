@@ -1,0 +1,9489 @@
+{
+ "query_id": "pharma_3dp_multilayer",
+ "cluster": "pharma",
+ "query": "3D printed multilayer tablet drug release",
+ "results": [
+  {
+   "id": "https://openalex.org/W7204641228",
+   "doi": "https://doi.org/10.5281/zenodo.22157004",
+   "title": "BEYOND THE TABLET: ORAL THIN FILMS AS A PLATFORM FOR PATIENT-CENTRIC, 3D-PRINTED DRUG DELIVERY",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5148605552",
+      "display_name": "Dr. S. Allimalarkodi M. Pharm. PhD1*, S. Narendhra2, K. Arunprasath3, C. Sujan4, S. Navin5, M. Rajesh6",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Dr. S. Allimalarkodi M. Pharm. PhD1*, S. Narendhra2, K. Arunprasath3, C. Sujan4, S. Navin5, M. Rajesh6",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.5281/zenodo.22157004",
+    "doi": "https://doi.org/10.5281/zenodo.22157004",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.5281/zenodo.22157004",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400562",
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I67311998",
+     "host_organization_name": "European Organization for Nuclear Research",
+     "host_organization_lineage": [
+      "https://openalex.org/I67311998"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "JournalArticle"
+   },
+   "abstract_inverted_index": {
+    "Oral": [
+     0
+    ],
+    "thin": [
+     1
+    ],
+    "films": [
+     2,
+     175
+    ],
+    "(OTFs)": [
+     3
+    ],
+    "are": [
+     4,
+     19,
+     95,
+     127,
+     166,
+     218
+    ],
+    "flexible": [
+     5
+    ],
+    "drug": [
+     6,
+     36,
+     164,
+     186,
+     226
+    ],
+    "delivery": [
+     7
+    ],
+    "systems": [
+     8
+    ],
+    "that": [
+     9,
+     181
+    ],
+    "disintegrate": [
+     10
+    ],
+    "or": [
+     11
+    ],
+    "dissolve": [
+     12
+    ],
+    "quickly": [
+     13
+    ],
+    "in": [
+     14,
+     52,
+     171
+    ],
+    "the": [
+     15,
+     24,
+     41,
+     69,
+     116,
+     135,
+     137,
+     146,
+     150,
+     152,
+     155,
+     160
+    ],
+    "oral": [
+     16,
+     63
+    ],
+    "cavity": [
+     17
+    ],
+    "and": [
+     18,
+     32,
+     76,
+     92,
+     109,
+     123,
+     163,
+     176,
+     189,
+     214,
+     224,
+     228,
+     237
+    ],
+    "convenient": [
+     20
+    ],
+    "to": [
+     21,
+     43,
+     49,
+     61,
+     184,
+     233
+    ],
+    "use,": [
+     22
+    ],
+    "without": [
+     23
+    ],
+    "need": [
+     25
+    ],
+    "for": [
+     26,
+     222
+    ],
+    "water.": [
+     27
+    ],
+    "The": [
+     28,
+     97
+    ],
+    "ease": [
+     29
+    ],
+    "of": [
+     30,
+     35,
+     56,
+     79,
+     134,
+     139,
+     149,
+     154,
+     159,
+     201,
+     208
+    ],
+    "administration": [
+     31
+    ],
+    "quick": [
+     33
+    ],
+    "onset": [
+     34
+    ],
+    "release,": [
+     37
+    ],
+    "as": [
+     38,
+     40,
+     59,
+     113,
+     115,
+     204
+    ],
+    "well": [
+     39,
+     114
+    ],
+    "possibility": [
+     42
+    ],
+    "enhance": [
+     44
+    ],
+    "patient": [
+     45
+    ],
+    "adherence,": [
+     46
+    ],
+    "has": [
+     47
+    ],
+    "led": [
+     48
+    ],
+    "growing": [
+     50
+    ],
+    "interest": [
+     51
+    ],
+    "this": [
+     53
+    ],
+    "new": [
+     54,
+     77
+    ],
+    "type": [
+     55
+    ],
+    "dosage": [
+     57,
+     64
+    ],
+    "form": [
+     58
+    ],
+    "alternatives": [
+     60
+    ],
+    "conventional": [
+     62,
+     98
+    ],
+    "forms.": [
+     65
+    ],
+    "This": [
+     66
+    ],
+    "review": [
+     67
+    ],
+    "covers": [
+     68
+    ],
+    "formulation": [
+     70,
+     82
+    ],
+    "composition,": [
+     71
+    ],
+    "production": [
+     72
+    ],
+    "methods,": [
+     73
+    ],
+    "assessment": [
+     74
+    ],
+    "criteria": [
+     75
+    ],
+    "applications": [
+     78
+    ],
+    "OTFs.": [
+     80
+    ],
+    "Key": [
+     81
+    ],
+    "excipients": [
+     83
+    ],
+    "like": [
+     84,
+     101,
+     120,
+     132
+    ],
+    "film-forming": [
+     85
+    ],
+    "polymers,": [
+     86
+    ],
+    "plasticisers,": [
+     87
+    ],
+    "sweeteners,": [
+     88
+    ],
+    "flavouring": [
+     89
+    ],
+    "agents,": [
+     90
+    ],
+    "surfactants": [
+     91
+    ],
+    "permeation": [
+     93
+    ],
+    "enhancers": [
+     94
+    ],
+    "emphasised.": [
+     96
+    ],
+    "manufacturing": [
+     99
+    ],
+    "techniques": [
+     100
+    ],
+    "solvent": [
+     102
+    ],
+    "casting,": [
+     103
+    ],
+    "hot-melt": [
+     104
+    ],
+    "extrusion,": [
+     105
+    ],
+    "rolling,": [
+     106
+    ],
+    "semisolid": [
+     107
+    ],
+    "casting": [
+     108
+    ],
+    "solid": [
+     110
+    ],
+    "dispersion": [
+     111
+    ],
+    "extrusion": [
+     112
+    ],
+    "advanced": [
+     117
+    ],
+    "printing": [
+     118,
+     126
+    ],
+    "technologies": [
+     119
+    ],
+    "inkjet,": [
+     121
+    ],
+    "flexographic": [
+     122
+    ],
+    "three-dimensional": [
+     124
+    ],
+    "(3D)": [
+     125
+    ],
+    "reviewed.": [
+     128
+    ],
+    "Other": [
+     129
+    ],
+    "important": [
+     130
+    ],
+    "qualities": [
+     131
+    ],
+    "thickness": [
+     133
+    ],
+    "film,": [
+     136,
+     161
+    ],
+    "number": [
+     138
+    ],
+    "times": [
+     140
+    ],
+    "a": [
+     141,
+     205
+    ],
+    "film": [
+     142
+    ],
+    "can": [
+     143
+    ],
+    "be": [
+     144
+    ],
+    "folded,": [
+     145
+    ],
+    "pH": [
+     147
+    ],
+    "value": [
+     148
+    ],
+    "surface,": [
+     151
+    ],
+    "uniformity": [
+     153
+    ],
+    "drug,": [
+     156
+    ],
+    "mechanical": [
+     157
+    ],
+    "properties": [
+     158
+    ],
+    "disintegration": [
+     162
+    ],
+    "release": [
+     165
+    ],
+    "also": [
+     167
+    ],
+    "discussed.": [
+     168
+    ],
+    "New": [
+     169
+    ],
+    "developments": [
+     170
+    ],
+    "electrospinning,": [
+     172
+    ],
+    "nanotechnology,": [
+     173
+    ],
+    "multilayer": [
+     174
+    ],
+    "customized": [
+     177
+    ],
+    "OTFs": [
+     178,
+     217
+    ],
+    "illustrate": [
+     179
+    ],
+    "opportunities": [
+     180
+    ],
+    "may": [
+     182
+    ],
+    "lead": [
+     183
+    ],
+    "enhanced": [
+     185
+    ],
+    "loading,": [
+     187
+    ],
+    "dissolution": [
+     188
+    ],
+    "therapeutic": [
+     190
+    ],
+    "precision.": [
+     191
+    ],
+    "These": [
+     192
+    ],
+    "improvements,": [
+     193
+    ],
+    "however,": [
+     194
+    ],
+    "have": [
+     195
+    ],
+    "come": [
+     196
+    ],
+    "with": [
+     197
+    ],
+    "their": [
+     198,
+     235
+    ],
+    "own": [
+     199
+    ],
+    "set": [
+     200
+    ],
+    "issues,": [
+     202
+    ],
+    "such": [
+     203
+    ],
+    "small": [
+     206
+    ],
+    "payload": [
+     207
+    ],
+    "drugs,": [
+     209
+    ],
+    "moisture": [
+     210
+    ],
+    "sensitivity,": [
+     211
+    ],
+    "stability,": [
+     212
+    ],
+    "scale-up": [
+     213,
+     236
+    ],
+    "regulatory": [
+     215
+    ],
+    "standardization.": [
+     216
+    ],
+    "an": [
+     219
+    ],
+    "intriguing": [
+     220
+    ],
+    "platform": [
+     221
+    ],
+    "patient-centred": [
+     223
+    ],
+    "personalized": [
+     225
+    ],
+    "delivery,": [
+     227
+    ],
+    "additional": [
+     229
+    ],
+    "research": [
+     230
+    ],
+    "is": [
+     231
+    ],
+    "needed": [
+     232
+    ],
+    "ensure": [
+     234
+    ],
+    "clinical": [
+     238
+    ],
+    "translation.": [
+     239
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.5281/zenodo.22157004",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4400505234",
+   "doi": "https://doi.org/10.69613/cfeygs05",
+   "title": "A Review on Rotary Tablet Machines and Recent Advancements in Tableting Technologies and Tablet Design",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5100502636",
+      "display_name": "Uday Raj Dokuburra",
+      "orcid": "https://orcid.org/0009-0005-7468-7153",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-7468-7153"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Uday Raj Dokuburra",
+     "raw_affiliation_strings": [
+      "UG Scholar, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "UG Scholar, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5114189540",
+      "display_name": "Bandeswararao Panda",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Bandeswararao Panda",
+     "raw_affiliation_strings": [
+      "UG Scholar, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "UG Scholar, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5099021609",
+      "display_name": "Anil Kumar Vadaga",
+      "orcid": "https://orcid.org/0000-0002-6506-2144",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6506-2144"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Anil Kumar Vadaga",
+     "raw_affiliation_strings": [
+      "Associate Professor, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Associate Professor, Department of Pharmaceutics, GIET School of Pharmacy, Rajahmundry, Kakinada, Andhra Pradesh, India",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.69613/cfeygs05",
+    "doi": "https://doi.org/10.69613/cfeygs05",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.69613/cfeygs05",
+    "pdf_url": "https://jopir.in/index.php/journals/article/download/177/141",
+    "source": {
+     "id": "https://openalex.org/S4404664124",
+     "display_name": "Journal of Pharma Insights and Research.",
+     "issn_l": "3048-5428",
+     "issn": [
+      "3048-5428"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Pharma Insights and Research",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Rotary": [
+     0
+    ],
+    "tablet": [
+     1,
+     38,
+     136
+    ],
+    "machines": [
+     2
+    ],
+    "have": [
+     3,
+     149
+    ],
+    "been": [
+     4
+    ],
+    "instrumental": [
+     5
+    ],
+    "in": [
+     6,
+     47,
+     75,
+     135
+    ],
+    "the": [
+     7,
+     27,
+     76,
+     81,
+     101,
+     130,
+     150
+    ],
+    "manufacturing": [
+     8,
+     33,
+     98
+    ],
+    "of": [
+     9,
+     83,
+     118
+    ],
+    "solid": [
+     10
+    ],
+    "oral": [
+     11
+    ],
+    "dosage": [
+     12
+    ],
+    "forms,": [
+     13
+    ],
+    "enabling": [
+     14
+    ],
+    "accurate": [
+     15
+    ],
+    "dosing,": [
+     16
+    ],
+    "stability": [
+     17
+    ],
+    "during": [
+     18
+    ],
+    "storage,": [
+     19
+    ],
+    "and": [
+     20,
+     32,
+     113,
+     144,
+     159
+    ],
+    "convenient": [
+     21
+    ],
+    "administration.": [
+     22
+    ],
+    "This": [
+     23,
+     91
+    ],
+    "review": [
+     24,
+     131
+    ],
+    "comprehensively": [
+     25
+    ],
+    "discusses": [
+     26
+    ],
+    "fundamental": [
+     28
+    ],
+    "components,": [
+     29
+    ],
+    "operating": [
+     30
+    ],
+    "principles,": [
+     31
+    ],
+    "methods": [
+     34
+    ],
+    "associated": [
+     35
+    ],
+    "with": [
+     36,
+     50
+    ],
+    "rotary": [
+     37
+    ],
+    "machines.": [
+     39
+    ],
+    "Furthermore,": [
+     40
+    ],
+    "it": [
+     41
+    ],
+    "delves": [
+     42
+    ],
+    "into": [
+     43
+    ],
+    "recent": [
+     44,
+     133
+    ],
+    "groundbreaking": [
+     45
+    ],
+    "advancements": [
+     46,
+     148
+    ],
+    "tableting": [
+     48
+    ],
+    "technologies,": [
+     49
+    ],
+    "a": [
+     51,
+     73
+    ],
+    "particular": [
+     52
+    ],
+    "emphasis": [
+     53
+    ],
+    "on": [
+     54
+    ],
+    "three-dimensional": [
+     55
+    ],
+    "(3D)": [
+     56
+    ],
+    "printing": [
+     57
+    ],
+    "technology": [
+     58,
+     92
+    ],
+    "for": [
+     59,
+     80
+    ],
+    "personalized": [
+     60,
+     84
+    ],
+    "drug": [
+     61,
+     106,
+     154
+    ],
+    "manufacturing.": [
+     62
+    ],
+    "3D": [
+     63,
+     128
+    ],
+    "printing,": [
+     64,
+     129
+    ],
+    "also": [
+     65
+    ],
+    "known": [
+     66
+    ],
+    "as": [
+     67,
+     72,
+     139
+    ],
+    "additive": [
+     68
+    ],
+    "manufacturing,": [
+     69
+    ],
+    "has": [
+     70
+    ],
+    "emerged": [
+     71
+    ],
+    "game-changer": [
+     74
+    ],
+    "pharmaceutical": [
+     77
+    ],
+    "industry,": [
+     78
+    ],
+    "allowing": [
+     79
+    ],
+    "production": [
+     82
+    ],
+    "3D-printed": [
+     85
+    ],
+    "drugs": [
+     86,
+     119
+    ],
+    "through": [
+     87
+    ],
+    "computer-aided": [
+     88
+    ],
+    "model": [
+     89
+    ],
+    "design.": [
+     90
+    ],
+    "offers": [
+     93
+    ],
+    "significant": [
+     94
+    ],
+    "advantages": [
+     95
+    ],
+    "over": [
+     96
+    ],
+    "traditional": [
+     97
+    ],
+    "processes,": [
+     99
+    ],
+    "including": [
+     100
+    ],
+    "ability": [
+     102
+    ],
+    "to": [
+     103,
+     121,
+     127,
+     152
+    ],
+    "create": [
+     104
+    ],
+    "complex": [
+     105
+    ],
+    "delivery": [
+     107
+    ],
+    "systems,": [
+     108
+    ],
+    "achieve": [
+     109
+    ],
+    "intricate": [
+     110
+    ],
+    "release": [
+     111
+    ],
+    "profiles,": [
+     112
+    ],
+    "rapidly": [
+     114
+    ],
+    "produce": [
+     115
+    ],
+    "small": [
+     116
+    ],
+    "batches": [
+     117
+    ],
+    "tailored": [
+     120
+    ],
+    "individual": [
+     122
+    ],
+    "patient": [
+     123,
+     157
+    ],
+    "needs.": [
+     124
+    ],
+    "In": [
+     125
+    ],
+    "addition": [
+     126
+    ],
+    "highlights": [
+     132
+    ],
+    "innovations": [
+     134
+    ],
+    "design,": [
+     137
+    ],
+    "such": [
+     138
+    ],
+    "tablet-in-tablet,": [
+     140
+    ],
+    "multilayer": [
+     141
+    ],
+    "tablets,": [
+     142
+    ],
+    "tablet-in-capsule,": [
+     143
+    ],
+    "microchip-embedded": [
+     145
+    ],
+    "tablets.": [
+     146
+    ],
+    "These": [
+     147
+    ],
+    "potential": [
+     151
+    ],
+    "enhance": [
+     153
+    ],
+    "delivery,": [
+     155
+    ],
+    "improve": [
+     156
+    ],
+    "compliance,": [
+     158
+    ],
+    "optimize": [
+     160
+    ],
+    "therapeutic": [
+     161
+    ],
+    "outcomes": [
+     162
+    ]
+   },
+   "cited_by_count": 2,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://jopir.in/index.php/journals/article/download/177/141",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2905665380",
+   "doi": "https://doi.org/10.1016/j.ejpb.2018.12.009",
+   "title": "\u2018Temporary Plasticiser\u2019: A novel solution to fabricate 3D printed patient-centred cardiovascular \u2018Polypill\u2019 architectures",
+   "publication_year": 2018,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5012635181",
+      "display_name": "Beatriz C. Pereira",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Beatriz C. Pereira",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5062048854",
+      "display_name": "Abdullah Isreb",
+      "orcid": "https://orcid.org/0000-0001-9939-6161",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9939-6161"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Abdullah Isreb",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110002529",
+      "display_name": "Robert T. Forbes",
+      "orcid": "https://orcid.org/0000-0003-3521-4386",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3521-4386"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Robert T. Forbes",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032060815",
+      "display_name": "Filipa Dores",
+      "orcid": "https://orcid.org/0009-0001-8350-8576",
+      "observed_orcids": [
+       "https://orcid.org/0009-0001-8350-8576"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Filipa Dores",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5003246082",
+      "display_name": "Rober Habashy",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Rober Habashy",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5017466299",
+      "display_name": "Jean-Baptiste Petit",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jean-Baptiste Petit",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5060213569",
+      "display_name": "Mohamed Albed Alhnan",
+      "orcid": "https://orcid.org/0000-0001-9869-6971",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9869-6971"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183935753",
+       "display_name": "King's College London",
+       "ror": "https://ror.org/0220mzb33",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I183935753"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Mohamed A. Alhnan",
+     "raw_affiliation_strings": [
+      "Institute of Pharmaceutical Sciences, King's College London, London, UK. Electronic address: Alhnan@kcl.ac.uk",
+      "Institute of Pharmaceutical Sciences, King's College London, London, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Pharmaceutical Sciences, King's College London, London, UK. Electronic address: Alhnan@kcl.ac.uk",
+       "institution_ids": [
+        "https://openalex.org/I183935753"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Pharmaceutical Sciences, King's College London, London, UK",
+       "institution_ids": [
+        "https://openalex.org/I183935753"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5056926521",
+      "display_name": "Enoche Florence Oga",
+      "orcid": "https://orcid.org/0000-0002-2661-0574",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2661-0574"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I185852735",
+       "display_name": "University of Lancashire",
+       "ror": "https://ror.org/010jbqd54",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Enoche F. Oga",
+     "raw_affiliation_strings": [
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK. Electronic address: EOga@uclan.ac.uk",
+      "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2661-0574",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK. Electronic address: EOga@uclan.ac.uk",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Pharmacy and Biomedical Sciences, University of Central Lancashire, Preston, Lancashire, UK",
+       "institution_ids": [
+        "https://openalex.org/I185852735"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ejpb.2018.12.009",
+    "doi": "https://doi.org/10.1016/j.ejpb.2018.12.009",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ejpb.2018.12.009",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S122302516",
+     "display_name": "European Journal of Pharmaceutics and Biopharmaceutics",
+     "issn_l": "0939-6411",
+     "issn": [
+      "0939-6411",
+      "1873-3441"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "European Journal of Pharmaceutics and Biopharmaceutics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 189,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W3099151626",
+   "doi": null,
+   "title": "Design, development and biopharmaceutical considerations of modular 3D printed \u2018polypills\u2019 for personalised cardiovascular disease therapy",
+   "publication_year": 2020,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5012635181",
+      "display_name": "Beatriz C. Pereira",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Beatriz C. Pereira",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "mag:3099151626",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://clok.uclan.ac.uk/34875/",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     88,
+     261,
+     520,
+     614
+    ],
+    "use": [
+     1,
+     177
+    ],
+    "of": [
+     2,
+     34,
+     66,
+     76,
+     81,
+     90,
+     101,
+     124,
+     144,
+     164,
+     172,
+     178,
+     223,
+     241,
+     268,
+     318,
+     348,
+     423,
+     483,
+     507,
+     512,
+     515,
+     527,
+     538,
+     570,
+     616,
+     628
+    ],
+    "fixed": [
+     3
+    ],
+    "dose": [
+     4,
+     83
+    ],
+    "combinations": [
+     5
+    ],
+    "(also": [
+     6
+    ],
+    "known": [
+     7
+    ],
+    "as": [
+     8,
+     14,
+     130,
+     181,
+     283,
+     417
+    ],
+    "polypills)": [
+     9
+    ],
+    "in": [
+     10,
+     63,
+     121,
+     446,
+     457,
+     480,
+     489,
+     632,
+     637
+    ],
+    "chronic": [
+     11
+    ],
+    "conditions": [
+     12
+    ],
+    "such": [
+     13,
+     35,
+     574
+    ],
+    "cardiovascular": [
+     15
+    ],
+    "disease": [
+     16
+    ],
+    "(CVD)": [
+     17
+    ],
+    "has": [
+     18
+    ],
+    "been": [
+     19,
+     128,
+     295
+    ],
+    "linked": [
+     20
+    ],
+    "with": [
+     21,
+     135,
+     208,
+     219,
+     230,
+     297,
+     344,
+     353,
+     369,
+     405,
+     459,
+     578,
+     602
+    ],
+    "improved": [
+     22
+    ],
+    "adherence": [
+     23
+    ],
+    "to": [
+     24,
+     41,
+     72,
+     94,
+     142,
+     156,
+     189,
+     195,
+     202,
+     237,
+     265,
+     273,
+     322,
+     493,
+     505,
+     532,
+     582,
+     591,
+     609
+    ],
+    "the": [
+     25,
+     64,
+     99,
+     122,
+     131,
+     162,
+     176,
+     224,
+     239,
+     252,
+     303,
+     306,
+     364,
+     421,
+     432,
+     460,
+     465,
+     481,
+     484,
+     525,
+     539,
+     567,
+     571
+    ],
+    "associated": [
+     26,
+     134,
+     218,
+     296
+    ],
+    "complex": [
+     27,
+     312,
+     514,
+     584
+    ],
+    "therapeutic": [
+     28,
+     585
+    ],
+    "regimens.": [
+     29
+    ],
+    "Despite": [
+     30
+    ],
+    "this": [
+     31,
+     91,
+     96,
+     158,
+     173,
+     211,
+     558
+    ],
+    "merit,": [
+     32
+    ],
+    "customisation": [
+     33
+    ],
+    "drug": [
+     36,
+     82,
+     245,
+     249,
+     259,
+     270,
+     361,
+     378,
+     393,
+     424,
+     534,
+     561,
+     600,
+     606
+    ],
+    "dosage": [
+     37,
+     69
+    ],
+    "forms": [
+     38,
+     70
+    ],
+    "is": [
+     39,
+     93,
+     151,
+     320,
+     414,
+     428,
+     491
+    ],
+    "yet": [
+     40,
+     321
+    ],
+    "be": [
+     42,
+     58,
+     323,
+     494
+    ],
+    "achieved": [
+     43
+    ],
+    "through": [
+     44
+    ],
+    "traditional": [
+     45
+    ],
+    "manufacturing": [
+     46
+    ],
+    "techniques.": [
+     47
+    ],
+    "To": [
+     48
+    ],
+    "address": [
+     49,
+     157
+    ],
+    "this,": [
+     50
+    ],
+    "fused": [
+     51
+    ],
+    "deposition": [
+     52
+    ],
+    "modelling": [
+     53,
+     554
+    ],
+    "(FDM)": [
+     54
+    ],
+    "3D": [
+     55,
+     137,
+     198,
+     253,
+     285,
+     291,
+     407,
+     521,
+     541,
+     618
+    ],
+    "printing": [
+     56,
+     199,
+     522
+    ],
+    "could": [
+     57
+    ],
+    "utilised": [
+     59
+    ],
+    "for": [
+     60,
+     98,
+     167,
+     357,
+     420,
+     449
+    ],
+    "its": [
+     61,
+     73
+    ],
+    "applicability": [
+     62
+    ],
+    "production": [
+     65
+    ],
+    "on-demand": [
+     67,
+     594
+    ],
+    "solid": [
+     68
+    ],
+    "due": [
+     71,
+     504
+    ],
+    "unmatched": [
+     74
+    ],
+    "flexibility": [
+     75
+    ],
+    "design": [
+     77,
+     340
+    ],
+    "and": [
+     78,
+     84,
+     105,
+     117,
+     160,
+     197,
+     232,
+     305,
+     338,
+     359,
+     391,
+     426,
+     452,
+     470,
+     510,
+     517,
+     524,
+     544,
+     563,
+     621
+    ],
+    "consequent": [
+     79
+    ],
+    "ease": [
+     80
+    ],
+    "release": [
+     85,
+     250,
+     271,
+     379,
+     394,
+     562
+    ],
+    "profile": [
+     86,
+     569
+    ],
+    "manipulation.": [
+     87
+    ],
+    "aim": [
+     89
+    ],
+    "work": [
+     92
+    ],
+    "employ": [
+     95
+    ],
+    "technology": [
+     97
+    ],
+    "development": [
+     100
+    ],
+    "patient-specific": [
+     102
+    ],
+    "multidrug": [
+     103,
+     287,
+     328
+    ],
+    "tablets": [
+     104,
+     255,
+     543
+    ],
+    "capsules": [
+     106,
+     293,
+     343,
+     368,
+     388,
+     545
+    ],
+    "comprising": [
+     107,
+     314
+    ],
+    "four": [
+     108,
+     225,
+     485
+    ],
+    "clinically": [
+     109
+    ],
+    "relevant": [
+     110
+    ],
+    "drugs": [
+     111,
+     165,
+     227,
+     282,
+     319
+    ],
+    "(lisinopril": [
+     112
+    ],
+    "dihydrate,": [
+     113
+    ],
+    "amlodipine": [
+     114,
+     468,
+     516
+    ],
+    "besylate,": [
+     115
+    ],
+    "indapamide": [
+     116,
+     453
+    ],
+    "rosuvastatin": [
+     118,
+     471,
+     508
+    ],
+    "calcium)": [
+     119
+    ],
+    "used": [
+     120
+    ],
+    "treatment": [
+     123,
+     595
+    ],
+    "CVD.\r\n\r\nHigh": [
+     125
+    ],
+    "temperatures": [
+     126,
+     205,
+     216
+    ],
+    "have": [
+     127,
+     294
+    ],
+    "recognised": [
+     129,
+     416
+    ],
+    "main": [
+     132
+    ],
+    "drawback": [
+     133
+    ],
+    "FDM": [
+     136
+    ],
+    "printing,": [
+     138
+    ],
+    "which": [
+     139,
+     153
+    ],
+    "can": [
+     140,
+     565
+    ],
+    "lead": [
+     141
+    ],
+    "degradation": [
+     143,
+     221
+    ],
+    "thermolabile": [
+     145
+    ],
+    "drugs.": [
+     146,
+     463,
+     486
+    ],
+    "Therefore,": [
+     147,
+     325
+    ],
+    "a": [
+     148,
+     182,
+     310,
+     315,
+     349,
+     373,
+     398,
+     418,
+     497,
+     513,
+     551,
+     603,
+     626,
+     629
+    ],
+    "new": [
+     149
+    ],
+    "method": [
+     150
+    ],
+    "needed,": [
+     152
+    ],
+    "was": [
+     154,
+     217,
+     256,
+     380,
+     411,
+     546
+    ],
+    "developed": [
+     155,
+     236,
+     290,
+     332,
+     540
+    ],
+    "issue": [
+     159
+    ],
+    "increase": [
+     161
+    ],
+    "number": [
+     163,
+     317
+    ],
+    "suitable": [
+     166
+    ],
+    "additive": [
+     168
+    ],
+    "manufacturing.": [
+     169
+    ],
+    "An": [
+     170
+    ],
+    "aspect": [
+     171
+    ],
+    "study": [
+     174,
+     238,
+     276
+    ],
+    "established": [
+     175
+    ],
+    "distilled": [
+     179
+    ],
+    "water": [
+     180
+    ],
+    "\u2018temporary": [
+     183
+    ],
+    "plasticiser\u2019.": [
+     184
+    ],
+    "This": [
+     185,
+     487
+    ],
+    "novel": [
+     186,
+     399
+    ],
+    "solution": [
+     187,
+     636
+    ],
+    "proved": [
+     188,
+     264
+    ],
+    "successfully": [
+     190
+    ],
+    "reduce": [
+     191
+    ],
+    "extrusion": [
+     192
+    ],
+    "(from": [
+     193,
+     200
+    ],
+    "170": [
+     194
+    ],
+    "90\r\n\u00b0C)": [
+     196
+    ],
+    "210": [
+     201
+    ],
+    "150": [
+     203
+    ],
+    "\u00b0C)": [
+     204
+    ],
+    "when": [
+     206,
+     478
+    ],
+    "compared": [
+     207
+    ],
+    "formulations": [
+     209
+    ],
+    "without": [
+     210
+    ],
+    "plasticiser.": [
+     212
+    ],
+    "Such": [
+     213
+    ],
+    "drop-in": [
+     214
+    ],
+    "processing": [
+     215
+    ],
+    "lower": [
+     220,
+     475
+    ],
+    "levels": [
+     222
+    ],
+    "model": [
+     226,
+     281,
+     462,
+     572
+    ],
+    "used.": [
+     228
+    ],
+    "Polypills": [
+     229
+    ],
+    "unimatrix": [
+     231
+    ],
+    "multilayer": [
+     233,
+     262
+    ],
+    "structures": [
+     234
+    ],
+    "were": [
+     235,
+     331
+    ],
+    "impact": [
+     240
+    ],
+    "tablet": [
+     242
+    ],
+    "architecture": [
+     243
+    ],
+    "on": [
+     244,
+     258,
+     382
+    ],
+    "release.": [
+     246,
+     362
+    ],
+    "In": [
+     247,
+     308,
+     396,
+     437
+    ],
+    "general,": [
+     248
+    ],
+    "from": [
+     251,
+     557
+    ],
+    "printed": [
+     254,
+     286,
+     292,
+     408,
+     542,
+     619
+    ],
+    "dependent": [
+     257,
+     381
+    ],
+    "solubility.": [
+     260
+    ],
+    "approach": [
+     263
+    ],
+    "allow": [
+     266,
+     588
+    ],
+    "variation": [
+     267
+    ],
+    "each": [
+     269,
+     599
+    ],
+    "according": [
+     272
+    ],
+    "layer": [
+     274
+    ],
+    "positioning.\r\n\r\nThis": [
+     275
+    ],
+    "further": [
+     277
+    ],
+    "explored": [
+     278,
+     548
+    ],
+    "formulating": [
+     279
+    ],
+    "these": [
+     280,
+     501
+    ],
+    "single": [
+     284
+    ],
+    "capsules.": [
+     288
+    ],
+    "Previously": [
+     289
+    ],
+    "leakage": [
+     298
+    ],
+    "and/or": [
+     299
+    ],
+    "compatibility": [
+     300
+    ],
+    "issues": [
+     301
+    ],
+    "between": [
+     302,
+     500
+    ],
+    "infill": [
+     304
+    ],
+    "shell.": [
+     307
+    ],
+    "addition,": [
+     309,
+     397
+    ],
+    "more": [
+     311
+    ],
+    "system": [
+     313
+    ],
+    "larger": [
+     316
+    ],
+    "explored.": [
+     324
+    ],
+    "highly": [
+     326,
+     575
+    ],
+    "modular": [
+     327,
+     576
+    ],
+    "capsule": [
+     329,
+     402
+    ],
+    "systems": [
+     330
+    ],
+    "using": [
+     333,
+     549
+    ],
+    "two": [
+     334,
+     502
+    ],
+    "different": [
+     335,
+     339
+    ],
+    "polymeric": [
+     336,
+     409
+    ],
+    "shells": [
+     337,
+     352,
+     410
+    ],
+    "approaches.": [
+     341
+    ],
+    "Multicompartment": [
+     342
+    ],
+    "concentric": [
+     345
+    ],
+    "format": [
+     346,
+     371
+    ],
+    "consisted": [
+     347
+    ],
+    "water-soluble": [
+     350
+    ],
+    "(PVA)": [
+     351
+    ],
+    "varying": [
+     354
+    ],
+    "walls": [
+     355
+    ],
+    "thickness": [
+     356
+    ],
+    "extended": [
+     358,
+     392
+    ],
+    "delayed": [
+     360
+    ],
+    "On": [
+     363,
+     464
+    ],
+    "other": [
+     365,
+     461,
+     466
+    ],
+    "hand,": [
+     366,
+     467
+    ],
+    "multicompartment": [
+     367
+    ],
+    "parallel": [
+     370
+    ],
+    "contained": [
+     372
+    ],
+    "water-insoluble": [
+     374
+    ],
+    "(PLA)": [
+     375
+    ],
+    "shell,": [
+     376
+    ],
+    "where": [
+     377
+    ],
+    "rate-": [
+     383
+    ],
+    "limiting": [
+     384
+    ],
+    "pores": [
+     385
+    ],
+    "size.": [
+     386
+    ],
+    "These": [
+     387
+    ],
+    "yielded": [
+     389
+    ],
+    "immediate": [
+     390
+    ],
+    "profiles.": [
+     395
+    ],
+    "fast": [
+     400
+    ],
+    "dissolving": [
+     401
+    ],
+    "filling": [
+     403
+    ],
+    "compatible": [
+     404
+    ],
+    "both": [
+     406
+    ],
+    "developed.\r\n\r\nIntestinal": [
+     412
+    ],
+    "permeability": [
+     413,
+     434,
+     440,
+     490,
+     564
+    ],
+    "widely": [
+     415
+    ],
+    "determinant": [
+     419
+    ],
+    "extent": [
+     422
+    ],
+    "absorption": [
+     425,
+     568
+    ],
+    "it": [
+     427
+    ],
+    "generally": [
+     429
+    ],
+    "expressed": [
+     430
+    ],
+    "by": [
+     431,
+     496,
+     596
+    ],
+    "apparent": [
+     433
+    ],
+    "coefficient": [
+     435
+    ],
+    "(Papp).": [
+     436
+    ],
+    "vitro": [
+     438
+    ],
+    "Caco-2": [
+     439
+    ],
+    "assays": [
+     441
+    ],
+    "demonstrated": [
+     442,
+     559
+    ],
+    "no": [
+     443
+    ],
+    "significant": [
+     444
+    ],
+    "difference": [
+     445
+    ],
+    "Papp": [
+     447,
+     476
+    ],
+    "values": [
+     448,
+     477
+    ],
+    "lisinopril": [
+     450
+    ],
+    "dihydrate": [
+     451
+    ],
+    "formulated": [
+     454
+    ],
+    "individually": [
+     455
+    ],
+    "or": [
+     456
+    ],
+    "combination": [
+     458,
+     482
+    ],
+    "besylate": [
+     469
+    ],
+    "calcium": [
+     472,
+     509,
+     518
+    ],
+    "had": [
+     473
+    ],
+    "significantly": [
+     474
+    ],
+    "tested": [
+     479
+    ],
+    "change": [
+     488
+    ],
+    "believed": [
+     492
+    ],
+    "caused": [
+     495
+    ],
+    "molecular": [
+     498
+    ],
+    "interaction": [
+     499
+    ],
+    "drugs,": [
+     503
+    ],
+    "ionization": [
+     506
+    ],
+    "formation": [
+     511
+    ],
+    "ion.": [
+     519
+    ],
+    "process": [
+     523
+    ],
+    "presence": [
+     526
+    ],
+    "excipients": [
+     528
+    ],
+    "did": [
+     529
+    ],
+    "not": [
+     530
+    ],
+    "seem": [
+     531
+    ],
+    "influence": [
+     533
+    ],
+    "permeability.": [
+     535
+    ],
+    "Pharmacokinetic": [
+     536
+    ],
+    "simulation": [
+     537,
+     623
+    ],
+    "then": [
+     547
+    ],
+    "GastroPlus\u00ae,": [
+     550
+    ],
+    "physiologically-based": [
+     552
+    ],
+    "pharmacokinetic": [
+     553,
+     622
+    ],
+    "software.": [
+     555
+    ],
+    "Results": [
+     556
+    ],
+    "how": [
+     560
+    ],
+    "affect": [
+     566
+    ],
+    "drugs.\r\n\r\nAdopting": [
+     573
+    ],
+    "approaches": [
+     577
+    ],
+    "minimal": [
+     579
+    ],
+    "starting": [
+     580
+    ],
+    "materials": [
+     581
+    ],
+    "achieve": [
+     583,
+     610
+    ],
+    "regimens": [
+     586
+    ],
+    "will": [
+     587
+    ],
+    "health": [
+     589
+    ],
+    "professionals": [
+     590
+    ],
+    "access": [
+     592
+    ],
+    "an": [
+     593,
+     633
+    ],
+    "conveniently": [
+     597
+    ],
+    "timing": [
+     598
+    ],
+    "administration": [
+     601
+    ],
+    "desired": [
+     604
+    ],
+    "peak": [
+     605
+    ],
+    "plasma": [
+     607
+    ],
+    "concentration": [
+     608
+    ],
+    "optimal": [
+     611
+    ],
+    "clinical": [
+     612
+    ],
+    "outcomes.": [
+     613
+    ],
+    "coordination": [
+     615
+    ],
+    "customised": [
+     617
+    ],
+    "polypills": [
+     620
+    ],
+    "technologies": [
+     624
+    ],
+    "holds": [
+     625
+    ],
+    "promise": [
+     627
+    ],
+    "paradigm": [
+     630
+    ],
+    "shift": [
+     631
+    ],
+    "integrated": [
+     634
+    ],
+    "digital": [
+     635
+    ],
+    "medicines": [
+     638
+    ],
+    "optimisation.": [
+     639
+    ]
+   },
+   "cited_by_count": 1,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7220510013",
+   "doi": null,
+   "title": "Modulation of Drug Release from Modern Oral Hypromellose Matrix System",
+   "publication_year": 2019,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5157557445",
+      "display_name": "E. Ma\u0161kov\u00e1",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I113254221",
+       "display_name": "University of Veterinary Sciences Brno",
+       "ror": "https://ror.org/04rk6w354",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I113254221"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ma\u0161kov\u00e1, E.",
+     "raw_affiliation_strings": [
+      "Odd\u011blen\u00ed farmakologie a imunoterapie, V\u00fdzkumn\u00fd \u00fastav veterin\u00e1rn\u00edho l\u00e9ka\u0159stv\u00ed, v.v.i., Brno | \u00dastav technologie l\u00e9k\u016f, Farmaceutick\u00e1 fakulta, Veterin\u00e1rn\u00ed a farmaceutick\u00e1 univerzita Brno, Brno"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Odd\u011blen\u00ed farmakologie a imunoterapie, V\u00fdzkumn\u00fd \u00fastav veterin\u00e1rn\u00edho l\u00e9ka\u0159stv\u00ed, v.v.i., Brno | \u00dastav technologie l\u00e9k\u016f, Farmaceutick\u00e1 fakulta, Veterin\u00e1rn\u00ed a farmaceutick\u00e1 univerzita Brno, Brno",
+       "institution_ids": [
+        "https://openalex.org/I113254221"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5078333978",
+      "display_name": "Kate\u0159ina Kubov\u00e1",
+      "orcid": "https://orcid.org/0000-0002-4970-2084",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4970-2084"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I113254221",
+       "display_name": "University of Veterinary Sciences Brno",
+       "ror": "https://ror.org/04rk6w354",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I113254221"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Kubov\u00e1, K.",
+     "raw_affiliation_strings": [
+      "\u00dastav technologie l\u00e9k\u016f, Farmaceutick\u00e1 fakulta, Veterin\u00e1rn\u00ed a farmaceutick\u00e1 univerzita Brno, Brno"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u00dastav technologie l\u00e9k\u016f, Farmaceutick\u00e1 fakulta, Veterin\u00e1rn\u00ed a farmaceutick\u00e1 univerzita Brno, Brno",
+       "institution_ids": [
+        "https://openalex.org/I113254221"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5157512133",
+      "display_name": "J. Ma\u0161ek",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Ma\u0161ek, J.",
+     "raw_affiliation_strings": [
+      "Odd\u011blen\u00ed farmakologie a imunoterapie, V\u00fdzkumn\u00fd \u00fastav veterin\u00e1rn\u00edho l\u00e9ka\u0159stv\u00ed, v.v.i., Brno"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Odd\u011blen\u00ed farmakologie a imunoterapie, V\u00fdzkumn\u00fd \u00fastav veterin\u00e1rn\u00edho l\u00e9ka\u0159stv\u00ed, v.v.i., Brno",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:ojs3.chemicke-listy.cz:article/3433",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://www.chemicke-listy.cz/ojs3/index.php/chemicke-listy/article/view/3433",
+    "pdf_url": "https://www.chemicke-listy.cz/ojs3/index.php/chemicke-listy/article/download/3433/3387",
+    "source": {
+     "id": "https://openalex.org/S61272957",
+     "display_name": "Chemick\u00e9 listy",
+     "issn_l": "0009-2770",
+     "issn": [
+      "0009-2770",
+      "1213-7103",
+      "1803-2389"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "dongbi-c",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310314318",
+     "host_organization_name": "Czech Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310314318"
+     ],
+     "host_organization_lineage_names": [
+      "Czech Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "0009-2770",
+    "raw_type": "info:eu-repo/semantics/article"
+   },
+   "abstract_inverted_index": {
+    "Hypromellose,": [
+     0
+    ],
+    "a": [
+     1
+    ],
+    "semi-synthetic": [
+     2
+    ],
+    "derivative": [
+     3
+    ],
+    "of": [
+     4,
+     18,
+     25,
+     33,
+     37,
+     53,
+     61
+    ],
+    "cellulose,": [
+     5
+    ],
+    "is": [
+     6
+    ],
+    "by": [
+     7,
+     31
+    ],
+    "far": [
+     8
+    ],
+    "the": [
+     9,
+     16,
+     59
+    ],
+    "most": [
+     10
+    ],
+    "commonly": [
+     11
+    ],
+    "used": [
+     12,
+     57
+    ],
+    "hydrophilic": [
+     13
+    ],
+    "polymer": [
+     14
+    ],
+    "for": [
+     15
+    ],
+    "development": [
+     17
+    ],
+    "oral": [
+     19
+    ],
+    "controlled": [
+     20
+    ],
+    "release": [
+     21,
+     27
+    ],
+    "dosage": [
+     22,
+     66,
+     78,
+     85
+    ],
+    "forms.": [
+     23
+    ],
+    "Modulation": [
+     24
+    ],
+    "drug": [
+     26,
+     89
+    ],
+    "can": [
+     28
+    ],
+    "be": [
+     29
+    ],
+    "achieved": [
+     30
+    ],
+    "combination": [
+     32,
+     40
+    ],
+    "different": [
+     34
+    ],
+    "viscosity": [
+     35
+    ],
+    "grades": [
+     36
+    ],
+    "hypromellose": [
+     38
+    ],
+    "or": [
+     39,
+     48
+    ],
+    "with": [
+     41
+    ],
+    "other": [
+     42
+    ],
+    "polymers": [
+     43
+    ],
+    "including": [
+     44,
+     68
+    ],
+    "water": [
+     45
+    ],
+    "insoluble,": [
+     46
+    ],
+    "non-ionic": [
+     47
+    ],
+    "ionic": [
+     49
+    ],
+    "polymers.": [
+     50
+    ],
+    "These": [
+     51
+    ],
+    "combinations": [
+     52
+    ],
+    "excipients": [
+     54
+    ],
+    "are": [
+     55
+    ],
+    "widely": [
+     56
+    ],
+    "in": [
+     58
+    ],
+    "formulation": [
+     60
+    ],
+    "standard": [
+     62
+    ],
+    "and": [
+     63,
+     81,
+     87
+    ],
+    "also": [
+     64
+    ],
+    "modern": [
+     65
+    ],
+    "forms": [
+     67
+    ],
+    "matrix": [
+     69
+    ],
+    "tablets,": [
+     70,
+     72
+    ],
+    "multilayer": [
+     71
+    ],
+    "minitablets,": [
+     73
+    ],
+    "floating": [
+     74
+    ],
+    "gastroretentive": [
+     75
+    ],
+    "system,": [
+     76
+    ],
+    "mucoadhesive": [
+     77
+    ],
+    "forms,": [
+     79,
+     86
+    ],
+    "micro-": [
+     80
+    ],
+    "nanoparticles,": [
+     82
+    ],
+    "3D": [
+     83
+    ],
+    "printed": [
+     84
+    ],
+    "nanofiber-based": [
+     88
+    ],
+    "delivery": [
+     90
+    ],
+    "systems.": [
+     91
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://www.chemicke-listy.cz/ojs3/index.php/chemicke-listy/article/download/3433/3387",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7133331936",
+   "doi": "https://doi.org/10.1007/s13346-026-02071-3",
+   "title": "A multi-compartment pulsatile drug delivery system for sequential release: in vitro and in vivo evaluation",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5077769130",
+      "display_name": "Seung-dong Yoo",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I848706",
+       "display_name": "Sungkyunkwan University",
+       "ror": "https://ror.org/04q78tk20",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Seung-Dong Yoo",
+     "raw_affiliation_strings": [
+      "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea",
+       "institution_ids": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5003969107",
+      "display_name": "Yejin An",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I848706",
+       "display_name": "Sungkyunkwan University",
+       "ror": "https://ror.org/04q78tk20",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yejin An",
+     "raw_affiliation_strings": [
+      "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea",
+       "institution_ids": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5127994016",
+      "display_name": "Gayoung Kim",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I77079311",
+       "display_name": "Wonkwang University",
+       "ror": "https://ror.org/006776986",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I77079311"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Gayoung Kim",
+     "raw_affiliation_strings": [
+      "College of Pharmacy, Wonkwang University, 460 Iksandae-Ro, Iksan, Jeonbuk, 54538, Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmacy, Wonkwang University, 460 Iksandae-Ro, Iksan, Jeonbuk, 54538, Korea",
+       "institution_ids": [
+        "https://openalex.org/I77079311"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5123218248",
+      "display_name": "Beom Soo Shin",
+      "orcid": "https://orcid.org/0000-0002-6706-5445",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6706-5445"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I848706",
+       "display_name": "Sungkyunkwan University",
+       "ror": "https://ror.org/04q78tk20",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Beom Soo Shin",
+     "raw_affiliation_strings": [
+      "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea. bsshin@skku.edu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Pharmacy, Sungkyunkwan University, 2066 Seobu-Ro, Jangan-Gu, Suwon, Gyeonggi, 16419, Korea. bsshin@skku.edu",
+       "institution_ids": [
+        "https://openalex.org/I848706"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5012806000",
+      "display_name": "Soyoung Shin",
+      "orcid": "https://orcid.org/0000-0001-8328-1087",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8328-1087"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I67900169",
+       "display_name": "Chung-Ang University",
+       "ror": "https://ror.org/01r024a98",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I67900169"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Soyoung Shin",
+     "raw_affiliation_strings": [
+      "College of Pharmacy, Chung-Ang University, 84 Heukseok-Ro, Dongjak-Gu, Seoul, 06974, Korea. shins@cau.ac.kr"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-8328-1087",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmacy, Chung-Ang University, 84 Heukseok-Ro, Dongjak-Gu, Seoul, 06974, Korea. shins@cau.ac.kr",
+       "institution_ids": [
+        "https://openalex.org/I67900169"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s13346-026-02071-3",
+    "doi": "https://doi.org/10.1007/s13346-026-02071-3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s13346-026-02071-3",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13346-026-02071-3.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764352022",
+     "display_name": "Drug Delivery and Translational Research",
+     "issn_l": "2190-393X",
+     "issn": [
+      "2190-393X",
+      "2190-3948"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Drug Delivery and Translational Research",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "study": [
+     1
+    ],
+    "presents": [
+     2
+    ],
+    "an": [
+     3
+    ],
+    "innovative,": [
+     4
+    ],
+    "structurally": [
+     5,
+     21
+    ],
+    "engineered,": [
+     6
+    ],
+    "pulsatile": [
+     7
+    ],
+    "oral": [
+     8,
+     148
+    ],
+    "drug": [
+     9,
+     16,
+     87,
+     201
+    ],
+    "delivery": [
+     10
+    ],
+    "platform": [
+     11
+    ],
+    "that": [
+     12,
+     188
+    ],
+    "enables": [
+     13
+    ],
+    "programmable,": [
+     14
+    ],
+    "sequential": [
+     15,
+     200
+    ],
+    "release": [
+     17,
+     44,
+     56,
+     70,
+     77,
+     88,
+     120,
+     125
+    ],
+    "by": [
+     18,
+     93
+    ],
+    "integrating": [
+     19
+    ],
+    "a": [
+     20,
+     178
+    ],
+    "engineered": [
+     22
+    ],
+    "three-dimensional": [
+     23
+    ],
+    "(3D)-printed": [
+     24
+    ],
+    "capsular": [
+     25
+    ],
+    "device": [
+     26
+    ],
+    "with": [
+     27,
+     128,
+     177,
+     194
+    ],
+    "conventional": [
+     28,
+     195
+    ],
+    "immediate-release": [
+     29
+    ],
+    "(IR)": [
+     30
+    ],
+    "tablets.": [
+     31
+    ],
+    "Unlike": [
+     32
+    ],
+    "coating-based": [
+     33
+    ],
+    "or": [
+     34
+    ],
+    "multilayer": [
+     35
+    ],
+    "systems,": [
+     36
+    ],
+    "which": [
+     37,
+     108
+    ],
+    "suffer": [
+     38
+    ],
+    "from": [
+     39,
+     71,
+     78
+    ],
+    "complex": [
+     40
+    ],
+    "manufacturing": [
+     41
+    ],
+    "and": [
+     42,
+     51,
+     75,
+     105,
+     123,
+     140,
+     199
+    ],
+    "inconsistent": [
+     43
+    ],
+    "profiles,": [
+     45
+    ],
+    "the": [
+     46,
+     55,
+     72,
+     79,
+     95,
+     168
+    ],
+    "multi-compartment": [
+     47
+    ],
+    "capsule": [
+     48
+    ],
+    "provides": [
+     49,
+     197
+    ],
+    "precise": [
+     50
+    ],
+    "reproducible": [
+     52
+    ],
+    "control": [
+     53
+    ],
+    "over": [
+     54
+    ],
+    "timing": [
+     57
+    ],
+    "through": [
+     58
+    ],
+    "simple": [
+     59
+    ],
+    "structural": [
+     60
+    ],
+    "modifications.": [
+     61
+    ],
+    "Each": [
+     62
+    ],
+    "compartment": [
+     63
+    ],
+    "accommodated": [
+     64
+    ],
+    "intact": [
+     65
+    ],
+    "IR": [
+     66
+    ],
+    "tablets,": [
+     67,
+     196
+    ],
+    "allowing": [
+     68
+    ],
+    "immediate": [
+     69,
+     119,
+     136
+    ],
+    "open-window": [
+     73
+    ],
+    "sections": [
+     74
+    ],
+    "delayed": [
+     76,
+     124,
+     141
+    ],
+    "barrier-enclosed": [
+     80
+    ],
+    "compartments.": [
+     81
+    ],
+    "The": [
+     82,
+     99,
+     114,
+     153
+    ],
+    "lag": [
+     83
+    ],
+    "time": [
+     84,
+     154
+    ],
+    "(Tlag)": [
+     85
+    ],
+    "before": [
+     86
+    ],
+    "can": [
+     89
+    ],
+    "be": [
+     90
+    ],
+    "predictably": [
+     91
+    ],
+    "tuned": [
+     92
+    ],
+    "adjusting": [
+     94
+    ],
+    "barrier": [
+     96
+    ],
+    "wall": [
+     97
+    ],
+    "thickness.": [
+     98
+    ],
+    "system": [
+     100
+    ],
+    "was": [
+     101,
+     162,
+     172
+    ],
+    "optimized": [
+     102
+    ],
+    "for": [
+     103,
+     107
+    ],
+    "esomeprazole": [
+     104,
+     122,
+     139,
+     161
+    ],
+    "naproxen,": [
+     106
+    ],
+    "gastroprotection": [
+     109
+    ],
+    "requires": [
+     110
+    ],
+    "temporally": [
+     111
+    ],
+    "separated": [
+     112
+    ],
+    "exposure.": [
+     113
+    ],
+    "in": [
+     115,
+     150
+    ],
+    "vitro": [
+     116
+    ],
+    "dissolution": [
+     117
+    ],
+    "displayed": [
+     118
+    ],
+    "of": [
+     121,
+     126,
+     130,
+     138,
+     143,
+     160,
+     170,
+     180
+    ],
+    "naproxen": [
+     127,
+     144,
+     171
+    ],
+    "Tlag": [
+     129,
+     179
+    ],
+    "11.33": [
+     131
+    ],
+    "\u00b1": [
+     132,
+     164,
+     174,
+     182
+    ],
+    "1.37": [
+     133
+    ],
+    "h.": [
+     134,
+     184
+    ],
+    "Both": [
+     135
+    ],
+    "absorption": [
+     137,
+     142
+    ],
+    "were": [
+     145
+    ],
+    "observed": [
+     146
+    ],
+    "following": [
+     147
+    ],
+    "administration": [
+     149
+    ],
+    "beagle": [
+     151
+    ],
+    "dogs.": [
+     152
+    ],
+    "to": [
+     155
+    ],
+    "maximum": [
+     156
+    ],
+    "plasma": [
+     157
+    ],
+    "concentration": [
+     158
+    ],
+    "(Tmax)": [
+     159
+    ],
+    "0.67": [
+     163,
+     165
+    ],
+    "h,": [
+     166
+    ],
+    "whereas": [
+     167
+    ],
+    "Tmax": [
+     169
+    ],
+    "9.83": [
+     173
+    ],
+    "2.40": [
+     175
+    ],
+    "h": [
+     176
+    ],
+    "4.75": [
+     181
+    ],
+    "1.17": [
+     183
+    ],
+    "These": [
+     185
+    ],
+    "findings": [
+     186
+    ],
+    "demonstrate": [
+     187
+    ],
+    "this": [
+     189
+    ],
+    "modular": [
+     190
+    ],
+    "3D-printed": [
+     191
+    ],
+    "platform,": [
+     192
+    ],
+    "combined": [
+     193
+    ],
+    "controlled": [
+     198
+    ],
+    "delivery,": [
+     202
+    ],
+    "thereby": [
+     203
+    ],
+    "supporting": [
+     204
+    ],
+    "patient-tailored": [
+     205
+    ],
+    "therapeutic": [
+     206
+    ],
+    "regimens.": [
+     207
+    ]
+   },
+   "cited_by_count": 1,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s13346-026-02071-3.pdf",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W7202356039",
+   "doi": "https://doi.org/10.1186/s13036-026-00749-3",
+   "title": "Pharmaceutical polymer-based hydrogels for 3D bioprinted drug delivery and tissue engineering applications",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5063630135",
+      "display_name": "Hemant Kumar Bankhede",
+      "orcid": "https://orcid.org/0000-0001-7329-5258",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7329-5258"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Hemant Kumar Bankhede",
+     "raw_affiliation_strings": [
+      "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5144782023",
+      "display_name": "Maheswari Sivaravi",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maheswari Sivaravi",
+     "raw_affiliation_strings": [
+      "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5114671107",
+      "display_name": "Antara Poi Raiturker",
+      "orcid": "https://orcid.org/0009-0009-4435-9086",
+      "observed_orcids": [
+       "https://orcid.org/0009-0009-4435-9086"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Antara Poi Raiturker",
+     "raw_affiliation_strings": [
+      "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5074945792",
+      "display_name": "Prajakta Praveen Bhende",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Prajakta Praveen Bhende",
+     "raw_affiliation_strings": [
+      "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5085593214",
+      "display_name": "Sagar B. Kale",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sagar B. Kale",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5147074868",
+      "display_name": "Mamta Keshav Tari",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Mamta Keshav Tari",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5016056834",
+      "display_name": "Asima Shaukat",
+      "orcid": "https://orcid.org/0000-0002-7860-0925",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7860-0925"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Asima Shaukat",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5061622814",
+      "display_name": "Anasuya Ganguly",
+      "orcid": "https://orcid.org/0000-0002-4003-4462",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4003-4462"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210148827",
+       "display_name": "Birla Institute of Technology and Science, Pilani - Goa Campus",
+       "ror": "https://ror.org/046sh6j17",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I74796645",
+       "display_name": "Birla Institute of Technology and Science, Pilani",
+       "ror": "https://ror.org/001p3jz28",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Anasuya Ganguly",
+     "raw_affiliation_strings": [
+      "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India. ganguly@goa.bits-pilani.ac.in"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological Sciences, Birla Institute of Technology & Science (BITS)-Pilani, K.K. Birla Goa Campus, Sancoale, Goa, 403726, India. ganguly@goa.bits-pilani.ac.in",
+       "institution_ids": [
+        "https://openalex.org/I4210148827",
+        "https://openalex.org/I74796645"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1186/s13036-026-00749-3",
+    "doi": "https://doi.org/10.1186/s13036-026-00749-3",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s13036-026-00749-3",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S156566788",
+     "display_name": "Journal of Biological Engineering",
+     "issn_l": "1754-1611",
+     "issn": [
+      "1754-1611"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320256",
+     "host_organization_name": "BioMed Central",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320256",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "BioMed Central",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Biological Engineering",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "INTRODUCTION:": [
+     0
+    ],
+    "3D": [
+     1,
+     67,
+     256
+    ],
+    "bioprinting": [
+     2,
+     68,
+     75,
+     271
+    ],
+    "enables": [
+     3
+    ],
+    "the": [
+     4,
+     84,
+     154,
+     191,
+     264
+    ],
+    "layer-by-layer": [
+     5
+    ],
+    "fabrication": [
+     6,
+     85
+    ],
+    "of": [
+     7,
+     86,
+     123,
+     140,
+     156,
+     234,
+     260,
+     266
+    ],
+    "living": [
+     8
+    ],
+    "tissue": [
+     9,
+     58,
+     199,
+     250
+    ],
+    "constructs": [
+     10
+    ],
+    "and": [
+     11,
+     23,
+     39,
+     45,
+     60,
+     76,
+     96,
+     111,
+     135,
+     152,
+     174,
+     177,
+     252,
+     273
+    ],
+    "supports": [
+     12
+    ],
+    "patient-specific": [
+     13
+    ],
+    "customization.": [
+     14
+    ],
+    "This": [
+     15
+    ],
+    "technology": [
+     16
+    ],
+    "holds": [
+     17
+    ],
+    "strong": [
+     18
+    ],
+    "promises": [
+     19
+    ],
+    "for": [
+     20,
+     197,
+     209,
+     248
+    ],
+    "regenerative": [
+     21
+    ],
+    "medicine": [
+     22
+    ],
+    "drug": [
+     24,
+     62,
+     210,
+     253
+    ],
+    "discovery.": [
+     25
+    ],
+    "However,": [
+     26
+    ],
+    "its": [
+     27
+    ],
+    "broader": [
+     28
+    ],
+    "translation": [
+     29
+    ],
+    "remains": [
+     30
+    ],
+    "limited": [
+     31,
+     127
+    ],
+    "by": [
+     32,
+     181
+    ],
+    "material": [
+     33
+    ],
+    "variability,": [
+     34
+    ],
+    "safety": [
+     35
+    ],
+    "considerations,": [
+     36
+    ],
+    "cost": [
+     37
+    ],
+    "constraints": [
+     38
+    ],
+    "regulatory": [
+     40
+    ],
+    "requirements.": [
+     41
+    ],
+    "BACKGROUND:": [
+     42
+    ],
+    ",": [
+     43
+    ],
+    "maltodextrin": [
+     44
+    ],
+    "sodium": [
+     46
+    ],
+    "alginate.": [
+     47
+    ],
+    "The": [
+     48,
+     143,
+     217,
+     258
+    ],
+    "objective": [
+     49
+    ],
+    "is": [
+     50
+    ],
+    "to": [
+     51,
+     269
+    ],
+    "assess": [
+     52
+    ],
+    "their": [
+     53,
+     195
+    ],
+    "potential": [
+     54,
+     196,
+     265
+    ],
+    "applications": [
+     55
+    ],
+    "in": [
+     56,
+     171
+    ],
+    "skin": [
+     57,
+     198,
+     249
+    ],
+    "engineering": [
+     59,
+     251
+    ],
+    "oral": [
+     61
+    ],
+    "delivery": [
+     63,
+     254
+    ],
+    "through": [
+     64,
+     255
+    ],
+    "semisolid": [
+     65,
+     73
+    ],
+    "extrusion-based": [
+     66
+    ],
+    "techniques.": [
+     69
+    ],
+    "RESULTS:": [
+     70
+    ],
+    "mPa\u00b7s,": [
+     71
+    ],
+    "supporting": [
+     72,
+     194
+    ],
+    "extrusion": [
+     74
+    ],
+    "excellent": [
+     77,
+     220
+    ],
+    "printability": [
+     78
+    ],
+    "under": [
+     79,
+     105
+    ],
+    "ambient": [
+     80
+    ],
+    "conditions.": [
+     81
+    ],
+    "It": [
+     82
+    ],
+    "enabled": [
+     83
+    ],
+    "multilayer": [
+     87
+    ],
+    "scaffolds": [
+     88,
+     131,
+     145
+    ],
+    "with": [
+     89,
+     126,
+     165
+    ],
+    "uniform": [
+     90
+    ],
+    "filaments,": [
+     91
+    ],
+    "well-defined": [
+     92
+    ],
+    "square": [
+     93
+    ],
+    "pore": [
+     94,
+     138
+    ],
+    "geometry": [
+     95
+    ],
+    "good": [
+     97,
+     178
+    ],
+    "shape": [
+     98
+    ],
+    "fidelity.": [
+     99
+    ],
+    "Rheological": [
+     100
+    ],
+    "analysis": [
+     101
+    ],
+    "showed": [
+     102,
+     119,
+     153,
+     187,
+     227
+    ],
+    "shear-thinning": [
+     103
+    ],
+    "behavior": [
+     104,
+     114
+    ],
+    "applied": [
+     106
+    ],
+    "stress,": [
+     107
+    ],
+    "87%": [
+     108
+    ],
+    "thixotropic": [
+     109
+    ],
+    "recovery": [
+     110
+    ],
+    "predominantly": [
+     112
+    ],
+    "solid-like": [
+     113
+    ],
+    "at": [
+     115
+    ],
+    "rest.": [
+     116
+    ],
+    "Cast": [
+     117
+    ],
+    "films": [
+     118
+    ],
+    "a": [
+     120,
+     231
+    ],
+    "tensile": [
+     121
+    ],
+    "strength": [
+     122
+    ],
+    "33.9": [
+     124
+    ],
+    "MPa": [
+     125
+    ],
+    "extensibility,": [
+     128
+    ],
+    "whereas": [
+     129
+    ],
+    "lyophilized": [
+     130
+    ],
+    "exhibited": [
+     132,
+     213
+    ],
+    "high": [
+     133
+    ],
+    "porosity": [
+     134
+    ],
+    "an": [
+     136
+    ],
+    "average": [
+     137
+    ],
+    "size": [
+     139
+    ],
+    "39.2": [
+     141
+    ],
+    "\u03bcm.": [
+     142
+    ],
+    "3D-printed": [
+     144
+    ],
+    "swollen": [
+     146
+    ],
+    "upto": [
+     147
+    ],
+    "72%": [
+     148
+    ],
+    "within": [
+     149
+    ],
+    "24": [
+     150
+    ],
+    "h": [
+     151
+    ],
+    "onset": [
+     155
+    ],
+    "degradation": [
+     157
+    ],
+    "after": [
+     158
+    ],
+    "2": [
+     159
+    ],
+    "weeks.": [
+     160
+    ],
+    "Biological": [
+     161
+    ],
+    "evaluation": [
+     162
+    ],
+    "confirmed": [
+     163
+    ],
+    "non-cytotoxicity,": [
+     164
+    ],
+    "more": [
+     166
+    ],
+    "than": [
+     167
+    ],
+    "70%": [
+     168
+    ],
+    "cell": [
+     169,
+     188
+    ],
+    "viability": [
+     170
+    ],
+    "skin-relevant": [
+     172
+    ],
+    "L929": [
+     173
+    ],
+    "HaCaT": [
+     175
+    ],
+    "cells": [
+     176
+    ],
+    "hemocompatibility,": [
+     179
+    ],
+    "indicated": [
+     180
+    ],
+    "5.0%": [
+     182
+    ],
+    "hemolysis.": [
+     183
+    ],
+    "Confocal": [
+     184
+    ],
+    "microscopy": [
+     185
+    ],
+    "further": [
+     186
+    ],
+    "growth": [
+     189
+    ],
+    "on": [
+     190
+    ],
+    "crosslinked": [
+     192
+    ],
+    "hydrogel,": [
+     193
+    ],
+    "engineering.": [
+     200
+    ],
+    "Glimepiride-loaded": [
+     201
+    ],
+    "bioinks": [
+     202
+    ],
+    "were": [
+     203
+    ],
+    "successfully": [
+     204
+    ],
+    "formulated": [
+     205
+    ],
+    "into": [
+     206
+    ],
+    "chewable": [
+     207
+    ],
+    "tablets": [
+     208,
+     218
+    ],
+    "delivery,": [
+     211
+    ],
+    "which": [
+     212
+    ],
+    "acceptable": [
+     214
+    ],
+    "physical": [
+     215
+    ],
+    "properties.": [
+     216
+    ],
+    "demonstrated": [
+     219
+    ],
+    "content": [
+     221
+    ],
+    "uniformity": [
+     222
+    ],
+    "(100.4%),": [
+     223
+    ],
+    "while": [
+     224
+    ],
+    "dissolution": [
+     225
+    ],
+    "results": [
+     226
+    ],
+    "sustained-release": [
+     228
+    ],
+    "profiles": [
+     229
+    ],
+    "over": [
+     230
+    ],
+    "time": [
+     232
+    ],
+    "period": [
+     233
+    ],
+    "four": [
+     235
+    ],
+    "hours.": [
+     236
+    ],
+    "CONCLUSIONS:": [
+     237
+    ],
+    "Our": [
+     238
+    ],
+    "research": [
+     239
+    ],
+    "indicates": [
+     240
+    ],
+    "that": [
+     241
+    ],
+    "pharmaceutical-grade": [
+     242
+    ],
+    "polymer-based": [
+     243
+    ],
+    "hydrogels": [
+     244
+    ],
+    "are": [
+     245
+    ],
+    "promising": [
+     246
+    ],
+    "candidates": [
+     247
+    ],
+    "bioprinting.": [
+     257
+    ],
+    "findings": [
+     259
+    ],
+    "this": [
+     261
+    ],
+    "study": [
+     262
+    ],
+    "underscore": [
+     263
+    ],
+    "these": [
+     267
+    ],
+    "formulations": [
+     268
+    ],
+    "advance": [
+     270
+    ],
+    "technologies": [
+     272
+    ],
+    "related": [
+     274
+    ],
+    "applications.": [
+     275
+    ]
+   },
+   "cited_by_count": 1,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1186/s13036-026-00749-3",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W2980420163",
+   "doi": "https://doi.org/10.3390/pharmaceutics11100544",
+   "title": "Optimization and Prediction of Ibuprofen Release from 3D DLP Printlets Using Artificial Neural Networks",
+   "publication_year": 2019,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5019821802",
+      "display_name": "Marijana Mad\u017earevi\u0107",
+      "orcid": "https://orcid.org/0000-0001-5288-1709",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5288-1709"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Marijana Madzarevic",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5288-1709",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002606441",
+      "display_name": "Djordje P. Medarevi\u0107",
+      "orcid": "https://orcid.org/0000-0003-4516-2575",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4516-2575"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Djordje Medarevic",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5043642196",
+      "display_name": "Aleksandra Vulovi\u0107",
+      "orcid": "https://orcid.org/0000-0002-6726-3134",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6726-3134"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I14245010",
+       "display_name": "University of Kragujevac",
+       "ror": "https://ror.org/04f7vj627",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Aleksandra Vulovic",
+     "raw_affiliation_strings": [
+      "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+      "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5008564157",
+      "display_name": "Tijana Geroski",
+      "orcid": "https://orcid.org/0000-0003-1417-0521",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1417-0521"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I14245010",
+       "display_name": "University of Kragujevac",
+       "ror": "https://ror.org/04f7vj627",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tijana Sustersic",
+     "raw_affiliation_strings": [
+      "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+      "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5007124950",
+      "display_name": "Jelena Djuri\u0161",
+      "orcid": "https://orcid.org/0000-0002-1833-6704",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1833-6704"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jelena Djuris",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006131395",
+      "display_name": "Nenad Filipovi\u0107",
+      "orcid": "https://orcid.org/0000-0001-9964-5615",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9964-5615",
+       "https://orcid.org/0000-0002-0286-6014"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I14245010",
+       "display_name": "University of Kragujevac",
+       "ror": "https://ror.org/04f7vj627",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Nenad Filipovic",
+     "raw_affiliation_strings": [
+      "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+      "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Bioengineering Research and Development Center (BioIRC), 6 Prvoslava Stojanovica Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department for Applied Mechanics and Automatic Control, Faculty of Engineering, University of Kragujevac, 6, Sestre Janjic Str., 34000 Kragujevac, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I14245010"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5056926693",
+      "display_name": "Svetlana R. Ibric",
+      "orcid": "https://orcid.org/0000-0003-1101-6174",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1101-6174"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Svetlana Ibric",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutical Technology and Cosmetology, Faculty of Pharmacy, University of Belgrade, 450 Vojvode Stepe Str., 11221 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3390/pharmaceutics11100544",
+    "doi": "https://doi.org/10.3390/pharmaceutics11100544",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/pharmaceutics11100544",
+    "pdf_url": "https://www.mdpi.com/1999-4923/11/10/544/pdf?version=1571817251",
+    "source": {
+     "id": "https://openalex.org/S30283931",
+     "display_name": "Pharmaceutics",
+     "issn_l": "1999-4923",
+     "issn": [
+      "1999-4923"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Pharmaceutics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0
+    ],
+    "aim": [
+     1
+    ],
+    "of": [
+     2,
+     9,
+     91,
+     117,
+     122,
+     202
+    ],
+    "this": [
+     3
+    ],
+    "work": [
+     4
+    ],
+    "was": [
+     5,
+     72,
+     82,
+     140
+    ],
+    "to": [
+     6,
+     19,
+     59,
+     151,
+     183,
+     193
+    ],
+    "investigate": [
+     7
+    ],
+    "effects": [
+     8,
+     90
+    ],
+    "the": [
+     10,
+     89,
+     127,
+     134
+    ],
+    "formulation": [
+     11
+    ],
+    "factors": [
+     12
+    ],
+    "on": [
+     13,
+     96
+    ],
+    "tablet": [
+     14
+    ],
+    "printability": [
+     15
+    ],
+    "as": [
+     16,
+     18
+    ],
+    "well": [
+     17
+    ],
+    "optimize": [
+     20
+    ],
+    "and": [
+     21,
+     54,
+     63,
+     67,
+     93,
+     119,
+     145,
+     154,
+     161,
+     174
+    ],
+    "predict": [
+     22
+    ],
+    "extended": [
+     23
+    ],
+    "drug": [
+     24,
+     97
+    ],
+    "release": [
+     25
+    ],
+    "from": [
+     26,
+     46
+    ],
+    "cross-linked": [
+     27
+    ],
+    "polymeric": [
+     28
+    ],
+    "ibuprofen": [
+     29
+    ],
+    "printlets": [
+     30,
+     102
+    ],
+    "using": [
+     31,
+     40,
+     110
+    ],
+    "an": [
+     32,
+     196
+    ],
+    "artificial": [
+     33
+    ],
+    "neural": [
+     34,
+     105,
+     165
+    ],
+    "network": [
+     35,
+     143,
+     148,
+     166
+    ],
+    "(ANN).": [
+     36
+    ],
+    "Printlets": [
+     37
+    ],
+    "were": [
+     38,
+     107
+    ],
+    "printed": [
+     39
+    ],
+    "digital": [
+     41
+    ],
+    "light": [
+     42
+    ],
+    "processing": [
+     43
+    ],
+    "(DLP)": [
+     44
+    ],
+    "technology": [
+     45
+    ],
+    "formulations": [
+     47
+    ],
+    "containing": [
+     48
+    ],
+    "polyethylene": [
+     49,
+     52
+    ],
+    "glycol": [
+     50
+    ],
+    "diacrylate,": [
+     51
+    ],
+    "glycol,": [
+     53
+    ],
+    "water": [
+     55,
+     77
+    ],
+    "in": [
+     56,
+     100,
+     123,
+     199
+    ],
+    "concentrations": [
+     57
+    ],
+    "according": [
+     58
+    ],
+    "D-optimal": [
+     60
+    ],
+    "mixture": [
+     61
+    ],
+    "design": [
+     62
+    ],
+    "0.1%": [
+     64
+    ],
+    "w/w": [
+     65,
+     69
+    ],
+    "riboflavin": [
+     66
+    ],
+    "5%": [
+     68
+    ],
+    "ibuprofen.": [
+     70
+    ],
+    "It": [
+     71
+    ],
+    "observed": [
+     73
+    ],
+    "that": [
+     74,
+     188
+    ],
+    "with": [
+     75,
+     109,
+     168
+    ],
+    "higher": [
+     76
+    ],
+    "content": [
+     78
+    ],
+    "longer": [
+     79
+    ],
+    "exposure": [
+     80
+    ],
+    "time": [
+     81,
+     129
+    ],
+    "required": [
+     83
+    ],
+    "for": [
+     84,
+     131
+    ],
+    "successful": [
+     85
+    ],
+    "printing.": [
+     86
+    ],
+    "For": [
+     87
+    ],
+    "understanding": [
+     88
+    ],
+    "excipients": [
+     92
+    ],
+    "printing": [
+     94,
+     201
+    ],
+    "parameters": [
+     95
+    ],
+    "dissolution": [
+     98,
+     125,
+     181
+    ],
+    "rate": [
+     99
+    ],
+    "DLP": [
+     101,
+     200
+    ],
+    "two": [
+     103,
+     111
+    ],
+    "different": [
+     104
+    ],
+    "networks": [
+     106
+    ],
+    "developed": [
+     108
+    ],
+    "commercially": [
+     112
+    ],
+    "available": [
+     113
+    ],
+    "softwares.": [
+     114
+    ],
+    "After": [
+     115
+    ],
+    "comparison": [
+     116
+    ],
+    "experimental": [
+     118,
+     136,
+     185
+    ],
+    "predicted": [
+     120,
+     138
+    ],
+    "values": [
+     121
+    ],
+    "vitro": [
+     124
+    ],
+    "at": [
+     126
+    ],
+    "corresponding": [
+     128
+    ],
+    "points": [
+     130
+    ],
+    "optimized": [
+     132
+    ],
+    "formulation,": [
+     133
+    ],
+    "R2": [
+     135
+    ],
+    "vs.": [
+     137
+    ],
+    "value": [
+     139
+    ],
+    "0.9811": [
+     141
+    ],
+    "(neural": [
+     142,
+     147
+    ],
+    "1)": [
+     144
+    ],
+    "0.9960": [
+     146
+    ],
+    "2).": [
+     149
+    ],
+    "According": [
+     150
+    ],
+    "difference": [
+     152
+    ],
+    "f1": [
+     153
+    ],
+    "similarity": [
+     155
+    ],
+    "factor": [
+     156
+    ],
+    "f2": [
+     157,
+     162
+    ],
+    "(f1": [
+     158
+    ],
+    "=": [
+     159,
+     163
+    ],
+    "14.30": [
+     160
+    ],
+    "52.15)": [
+     164
+    ],
+    "1": [
+     167
+    ],
+    "supervised": [
+     169
+    ],
+    "multilayer": [
+     170
+    ],
+    "perceptron,": [
+     171
+    ],
+    "backpropagation": [
+     172
+    ],
+    "algorithm,": [
+     173
+    ],
+    "linear": [
+     175
+    ],
+    "activation": [
+     176
+    ],
+    "function": [
+     177
+    ],
+    "gave": [
+     178
+    ],
+    "a": [
+     179
+    ],
+    "similar": [
+     180
+    ],
+    "profile": [
+     182
+    ],
+    "obtained": [
+     184
+    ],
+    "results,": [
+     186
+    ],
+    "indicating": [
+     187
+    ],
+    "adequate": [
+     189
+    ],
+    "ANN": [
+     190
+    ],
+    "is": [
+     191
+    ],
+    "able": [
+     192
+    ],
+    "set": [
+     194
+    ],
+    "out": [
+     195
+    ],
+    "input\u2013output": [
+     197
+    ],
+    "relationship": [
+     198
+    ],
+    "pharmaceutics.": [
+     203
+    ]
+   },
+   "cited_by_count": 82,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1999-4923/11/10/544/pdf?version=1571817251",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W3110042671",
+   "doi": "https://doi.org/10.1016/j.ijpharm.2020.120127",
+   "title": "Oral preparations with tunable dissolution behavior based on selective laser sintering technique",
+   "publication_year": 2020,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5002318044",
+      "display_name": "Yan Yang",
+      "orcid": "https://orcid.org/0000-0001-8876-4985",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8876-4985"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yan Yang",
+     "raw_affiliation_strings": [
+      "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5004551049",
+      "display_name": "Yingying Xu",
+      "orcid": "https://orcid.org/0000-0001-8488-0399",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8488-0399"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yingying Xu",
+     "raw_affiliation_strings": [
+      "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011745395",
+      "display_name": "Sainan Wei",
+      "orcid": "https://orcid.org/0000-0002-3120-7835",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3120-7835"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sainan Wei",
+     "raw_affiliation_strings": [
+      "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5087036656",
+      "display_name": "Wei\u2010Guang Shan",
+      "orcid": "https://orcid.org/0000-0003-2593-2958",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2593-2958"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Weiguang Shan",
+     "raw_affiliation_strings": [
+      "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China. Electronic address: tianranyaowu@zjut.edu.cn",
+      "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China. Electronic address: tianranyaowu@zjut.edu.cn",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      },
+      {
+       "raw_affiliation_string": "College of Pharmaceutical Science, Zhejiang University of Technology, Hangzhou, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ijpharm.2020.120127",
+    "doi": "https://doi.org/10.1016/j.ijpharm.2020.120127",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ijpharm.2020.120127",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S131016564",
+     "display_name": "International Journal of Pharmaceutics",
+     "issn_l": "0378-5173",
+     "issn": [
+      "0378-5173",
+      "1873-3476"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "doyens",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Pharmaceutics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 63,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4412415065",
+   "doi": "https://doi.org/10.35629/4494-100319591967",
+   "title": "Fixed-Dose Combinations: Innovations, Formulation Strategies, and Regulatory Challenges",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5039169503",
+      "display_name": "Ghanshyam Girnar",
+      "orcid": "https://orcid.org/0000-0002-2778-4461",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2778-4461"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "G. A. Girnar G. A. Girnar",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5118143553",
+      "display_name": "Nilima Raysing Nilima Raysing",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Nilima Raysing",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": null,
+      "display_name": "Pooja Sonawane Pooja Sonawane",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Pooja Sonawane Pooja Sonawane",
+     "raw_affiliation_strings": [
+      "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmaceutics , R. C. Patel Institute of Pharmacy , karvand naka , Shirpur , District Dhule pin code ( 425405 )",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.35629/4494-100319591967",
+    "doi": "https://doi.org/10.35629/4494-100319591967",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.35629/4494-100319591967",
+    "pdf_url": "https://doi.org/10.35629/4494-100319591967",
+    "source": {
+     "id": "https://openalex.org/S5407000610",
+     "display_name": "International Journal of Pharmaceutical Research and Applications",
+     "issn_l": "2456-4494",
+     "issn": [
+      "2456-4494"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Pharmaceutical Research and Applications",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "FDCs": [
+     0
+    ],
+    "(fixed-dose": [
+     1
+    ],
+    "combinations)": [
+     2
+    ],
+    "are": [
+     3,
+     90
+    ],
+    "used": [
+     4,
+     91
+    ],
+    "in": [
+     5,
+     77,
+     132
+    ],
+    "medicine": [
+     6
+    ],
+    "formulations": [
+     7,
+     36,
+     116
+    ],
+    "comprising": [
+     8
+    ],
+    "a": [
+     9
+    ],
+    "single": [
+     10
+    ],
+    "dosage": [
+     11
+    ],
+    "form": [
+     12
+    ],
+    "with": [
+     13,
+     86
+    ],
+    "two": [
+     14
+    ],
+    "or": [
+     15
+    ],
+    "more": [
+     16
+    ],
+    "active": [
+     17,
+     160
+    ],
+    "components,": [
+     18
+    ],
+    "offering": [
+     19
+    ],
+    "benefits": [
+     20
+    ],
+    "such": [
+     21,
+     52
+    ],
+    "as": [
+     22,
+     53
+    ],
+    "improved": [
+     23
+    ],
+    "patient": [
+     24,
+     74,
+     124
+    ],
+    "adherence,": [
+     25,
+     125
+    ],
+    "reduced": [
+     26
+    ],
+    "pill": [
+     27
+    ],
+    "burden,": [
+     28
+    ],
+    "and": [
+     29,
+     47,
+     57,
+     63,
+     69,
+     102,
+     123,
+     148,
+     169,
+     178
+    ],
+    "modified": [
+     30,
+     103
+    ],
+    "drug": [
+     31,
+     61,
+     71,
+     104,
+     120,
+     171
+    ],
+    "profiles.Key": [
+     32
+    ],
+    "types": [
+     33
+    ],
+    "of": [
+     34,
+     129,
+     136
+    ],
+    "FDC": [
+     35,
+     115
+    ],
+    "include": [
+     37
+    ],
+    "hard": [
+     38
+    ],
+    "capsules,": [
+     39,
+     51
+    ],
+    "bilayer": [
+     40
+    ],
+    "tablets,": [
+     41,
+     43,
+     85
+    ],
+    "multilayer": [
+     42
+    ],
+    "hot-melt": [
+     44
+    ],
+    "extrusion": [
+     45
+    ],
+    "(HME),": [
+     46
+    ],
+    "3D-printed": [
+     48
+    ],
+    "tablets.": [
+     49
+    ],
+    "Hard": [
+     50
+    ],
+    "those": [
+     54
+    ],
+    "containing": [
+     55
+    ],
+    "tamsulosin": [
+     56
+    ],
+    "dutasteride,": [
+     58
+    ],
+    "offer": [
+     59
+    ],
+    "quick": [
+     60
+    ],
+    "release": [
+     62,
+     88
+    ],
+    "stability.": [
+     64
+    ],
+    "Bilayer": [
+     65
+    ],
+    "tablets": [
+     66,
+     108
+    ],
+    "combine": [
+     67
+    ],
+    "immediate": [
+     68
+    ],
+    "sustained": [
+     70
+    ],
+    "release,": [
+     72,
+     172
+    ],
+    "improving": [
+     73
+    ],
+    "convenience,": [
+     75
+    ],
+    "especially": [
+     76,
+     173
+    ],
+    "chronic": [
+     78
+    ],
+    "conditions": [
+     79,
+     94
+    ],
+    "like": [
+     80,
+     143,
+     176
+    ],
+    "type": [
+     81
+    ],
+    "2": [
+     82
+    ],
+    "diabetes.": [
+     83
+    ],
+    "Multilayer": [
+     84
+    ],
+    "controlled": [
+     87
+    ],
+    "patterns,": [
+     89
+    ],
+    "for": [
+     92,
+     174
+    ],
+    "treating": [
+     93
+    ],
+    "requiring": [
+     95
+    ],
+    "multiple": [
+     96
+    ],
+    "dosing": [
+     97
+    ],
+    "schedules.": [
+     98
+    ],
+    "HME": [
+     99
+    ],
+    "enables": [
+     100
+    ],
+    "targeted": [
+     101
+    ],
+    "delivery,": [
+     105
+    ],
+    "while": [
+     106
+    ],
+    "3Dprinted": [
+     107
+    ],
+    "allow": [
+     109
+    ],
+    "precise,": [
+     110
+    ],
+    "customized": [
+     111
+    ],
+    "dosing.": [
+     112
+    ],
+    "These": [
+     113
+    ],
+    "innovative": [
+     114
+    ],
+    "contribute": [
+     117
+    ],
+    "to": [
+     118
+    ],
+    "enhanced": [
+     119
+    ],
+    "efficacy,": [
+     121,
+     168
+    ],
+    "safety,": [
+     122,
+     167
+    ],
+    "highlighting": [
+     126
+    ],
+    "the": [
+     127,
+     159
+    ],
+    "importance": [
+     128
+    ],
+    "advanced": [
+     130
+    ],
+    "technologies": [
+     131
+    ],
+    "modern": [
+     133
+    ],
+    "pharmaceutical": [
+     134
+    ],
+    "development.Approval": [
+     135
+    ],
+    "Fixed-Dose": [
+     137
+    ],
+    "Combinations": [
+     138
+    ],
+    "(FDCs)": [
+     139
+    ],
+    "requires": [
+     140
+    ],
+    "essential": [
+     141
+    ],
+    "documents": [
+     142
+    ],
+    "chemical": [
+     144
+    ],
+    "data,": [
+     145
+    ],
+    "therapeutic": [
+     146,
+     182
+    ],
+    "rationale,": [
+     147
+    ],
+    "drugdrug": [
+     149
+    ],
+    "interaction": [
+     150
+    ],
+    "lists.": [
+     151
+    ],
+    "In": [
+     152
+    ],
+    "India,": [
+     153
+    ],
+    "Treasury": [
+     154
+    ],
+    "challan": [
+     155
+    ],
+    "fees": [
+     156
+    ],
+    "depend": [
+     157
+    ],
+    "on": [
+     158
+    ],
+    "substances'": [
+     161
+    ],
+    "approval": [
+     162
+    ],
+    "duration.": [
+     163
+    ],
+    "Regulatory": [
+     164
+    ],
+    "bodies": [
+     165
+    ],
+    "emphasize": [
+     166
+    ],
+    "consistent": [
+     170
+    ],
+    "diseases": [
+     175
+    ],
+    "malaria": [
+     177
+    ],
+    "HIV/AIDS,": [
+     179
+    ],
+    "avoiding": [
+     180
+    ],
+    "narrow": [
+     181
+    ],
+    "index": [
+     183
+    ],
+    "ingredients.": [
+     184
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.35629/4494-100319591967",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7130513771",
+   "doi": "https://doi.org/10.4103/ijaim.ijaim_26_25",
+   "title": "Integrating Fixed-dose Combination Technologies with Classical Ayurvedic Dosage Forms: A Comparative and Transformational Outlook",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5113278315",
+      "display_name": "Neha Yadav",
+      "orcid": "https://orcid.org/0009-0005-9601-5446",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-9601-5446"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405252805",
+       "display_name": "All India Institute of Ayurveda, New Delhi",
+       "ror": "https://ror.org/00003ef66",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Neha Yadav",
+     "raw_affiliation_strings": [
+      "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India",
+       "institution_ids": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5007626926",
+      "display_name": "Vijay Kumar Pathak",
+      "orcid": "https://orcid.org/0000-0002-8591-800X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8591-800X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2801491316",
+       "display_name": "Government of Uttar Pradesh",
+       "ror": "https://ror.org/00hx1yw75",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2801491316"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Vijay Kumar Pathak",
+     "raw_affiliation_strings": [
+      "Medical Officer (Ayurveda), State Ayurveda Dispensary Kalena, Bulandshahr, Government of Uttar Pradesh, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical Officer (Ayurveda), State Ayurveda Dispensary Kalena, Bulandshahr, Government of Uttar Pradesh, India",
+       "institution_ids": [
+        "https://openalex.org/I2801491316"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5146757156",
+      "display_name": "Mahapatra Arun Kumar",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405252805",
+       "display_name": "All India Institute of Ayurveda, New Delhi",
+       "ror": "https://ror.org/00003ef66",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Mahapatra Arun Kumar",
+     "raw_affiliation_strings": [
+      "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India",
+       "institution_ids": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5109230285",
+      "display_name": "S Rajagopala",
+      "orcid": "https://orcid.org/0000-0002-7508-841X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7508-841X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405252805",
+       "display_name": "All India Institute of Ayurveda, New Delhi",
+       "ror": "https://ror.org/00003ef66",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "S Rajagopala",
+     "raw_affiliation_strings": [
+      "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Kaumarabhritya (Ayurvedic Pediatrics), All India Institute of Ayurveda, New Delhi, India",
+       "institution_ids": [
+        "https://openalex.org/I4405252805"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.4103/ijaim.ijaim_26_25",
+    "doi": "https://doi.org/10.4103/ijaim.ijaim_26_25",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.4103/ijaim.ijaim_26_25",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4387281151",
+     "display_name": "INDIAN JOURNAL OF AYURVEDA & INTEGRATIVE MEDICINE KLEU",
+     "issn_l": "2772-6010",
+     "issn": [
+      "2772-6010",
+      "2772-6029"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "listed_in": [
+      "doaj"
+     ],
+     "host_organization": "https://openalex.org/P4310320448",
+     "host_organization_name": "Medknow",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320448",
+      "https://openalex.org/P4310318547"
+     ],
+     "host_organization_lineage_names": [
+      "Medknow",
+      "Wolters Kluwer"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Indian Journal of Ayurveda and Integrative Medicine KLEU",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     41,
+     306
+    ],
+    "strength": [
+     1
+    ],
+    "of": [
+     2,
+     9,
+     104,
+     112,
+     169,
+     177,
+     218,
+     224,
+     254,
+     309,
+     338,
+     390,
+     513,
+     604,
+     623,
+     685,
+     726,
+     805,
+     828,
+     835,
+     869,
+     875,
+     887,
+     930,
+     978,
+     989,
+     1035,
+     1075,
+     1081
+    ],
+    "Ayurveda": [
+     3,
+     21,
+     609,
+     861,
+     1056
+    ],
+    "lies": [
+     4
+    ],
+    "in": [
+     5,
+     17,
+     83,
+     102,
+     129,
+     143,
+     290,
+     346,
+     472,
+     490,
+     563,
+     592,
+     661,
+     741,
+     755,
+     761,
+     791,
+     984,
+     1006
+    ],
+    "its": [
+     6,
+     28,
+     431,
+     1059
+    ],
+    "deep": [
+     7
+    ],
+    "understanding": [
+     8
+    ],
+    "polyherbal": [
+     10
+    ],
+    "formulations": [
+     11,
+     542,
+     664
+    ],
+    "and": [
+     12,
+     38,
+     56,
+     75,
+     107,
+     124,
+     150,
+     159,
+     200,
+     235,
+     259,
+     520,
+     561,
+     574,
+     614,
+     626,
+     667,
+     678,
+     687,
+     735,
+     759,
+     773,
+     793,
+     799,
+     814,
+     844,
+     851,
+     881,
+     884,
+     897,
+     903,
+     912,
+     922,
+     947,
+     964,
+     970,
+     987,
+     991,
+     1000,
+     1013,
+     1048,
+     1066,
+     1071
+    ],
+    "individualized": [
+     13,
+     727
+    ],
+    "healing.": [
+     14
+    ],
+    "With": [
+     15
+    ],
+    "advances": [
+     16
+    ],
+    "drug": [
+     18,
+     145,
+     428
+    ],
+    "delivery": [
+     19,
+     146
+    ],
+    "technologies,": [
+     20
+    ],
+    "now": [
+     22,
+     780,
+     801,
+     840
+    ],
+    "has": [
+     23
+    ],
+    "the": [
+     24,
+     130,
+     136,
+     166,
+     175,
+     275,
+     387,
+     419,
+     446,
+     473,
+     491,
+     602,
+     683,
+     723,
+     756,
+     762,
+     803,
+     812,
+     826,
+     833,
+     848,
+     867,
+     976
+    ],
+    "opportunity": [
+     25,
+     695
+    ],
+    "to": [
+     26,
+     58,
+     108,
+     152,
+     183,
+     227,
+     269,
+     287,
+     301,
+     317,
+     402,
+     408,
+     418,
+     429,
+     453,
+     526,
+     577,
+     611,
+     650,
+     696,
+     890,
+     910,
+     953
+    ],
+    "align": [
+     27
+    ],
+    "classical": [
+     29,
+     307,
+     662,
+     724,
+     1036
+    ],
+    "dosage": [
+     30,
+     77,
+     172,
+     1037
+    ],
+    "principles": [
+     31,
+     173
+    ],
+    "with": [
+     32,
+     87,
+     230,
+     312,
+     320,
+     323,
+     438,
+     531,
+     545,
+     768,
+     841
+    ],
+    "modern": [
+     33,
+     105,
+     178,
+     296,
+     569,
+     961,
+     1027
+    ],
+    "tools,": [
+     34
+    ],
+    "enhancing": [
+     35,
+     629,
+     1043
+    ],
+    "efficacy,": [
+     36
+    ],
+    "precision,": [
+     37
+    ],
+    "patient": [
+     39,
+     125,
+     1046
+    ],
+    "acceptability.": [
+     40
+    ],
+    "evolution": [
+     42
+    ],
+    "from": [
+     43,
+     147,
+     673,
+     973
+    ],
+    "traditional": [
+     44,
+     170,
+     965
+    ],
+    "forms[1,2]": [
+     45
+    ],
+    "like": [
+     46,
+     464,
+     486,
+     497,
+     537,
+     556,
+     594,
+     617,
+     770,
+     878,
+     975
+    ],
+    "Kalka": [
+     47
+    ],
+    "(herbal": [
+     48,
+     534
+    ],
+    "paste),": [
+     49
+    ],
+    "Churna": [
+     50,
+     151,
+     649,
+     657
+    ],
+    "(powder),": [
+     51
+    ],
+    "Kwatha": [
+     52
+    ],
+    "(decoction),": [
+     53
+    ],
+    "Vati": [
+     54,
+     149,
+     182,
+     190
+    ],
+    "(tablet),": [
+     55
+    ],
+    "Avaleha": [
+     57,
+     525,
+     533
+    ],
+    "fixed-dose": [
+     59
+    ],
+    "combination": [
+     60
+    ],
+    "(FDC)": [
+     61
+    ],
+    "formats[3]": [
+     62
+    ],
+    "such": [
+     63,
+     115,
+     894
+    ],
+    "as": [
+     64,
+     116,
+     895
+    ],
+    "bilayer": [
+     65,
+     214,
+     252,
+     292
+    ],
+    "tablets,": [
+     66,
+     154
+    ],
+    "multilayer": [
+     67
+    ],
+    "systems,": [
+     68
+    ],
+    "active": [
+     69,
+     439,
+     509,
+     815
+    ],
+    "film": [
+     70,
+     440,
+     480
+    ],
+    "coatings,": [
+     71
+    ],
+    "hot-melt": [
+     72,
+     882
+    ],
+    "extrusion": [
+     73
+    ],
+    "(HME),": [
+     74
+    ],
+    "3D-printed": [
+     76,
+     651,
+     748
+    ],
+    "can": [
+     78,
+     482,
+     704,
+     779,
+     1004,
+     1057
+    ],
+    "mark": [
+     79
+    ],
+    "a": [
+     80,
+     140,
+     251,
+     295,
+     329,
+     353,
+     427,
+     568,
+     582,
+     693,
+     709,
+     731,
+     742,
+     747,
+     836,
+     885,
+     1020
+    ],
+    "significant": [
+     81
+    ],
+    "milestone": [
+     82
+    ],
+    "harmonizing": [
+     84
+    ],
+    "ancient": [
+     85,
+     97,
+     388,
+     499
+    ],
+    "wisdom": [
+     86,
+     98
+    ],
+    "current": [
+     88
+    ],
+    "pharmaceutical": [
+     89,
+     110,
+     297,
+     434,
+     932,
+     1064
+    ],
+    "technologies.": [
+     90,
+     180
+    ],
+    "These": [
+     91,
+     865,
+     1026
+    ],
+    "novel": [
+     92,
+     330
+    ],
+    "systems": [
+     93
+    ],
+    "do": [
+     94
+    ],
+    "not": [
+     95,
+     443,
+     1030
+    ],
+    "replace": [
+     96
+    ],
+    "but": [
+     99,
+     448,
+     1032
+    ],
+    "reinterpret": [
+     100
+    ],
+    "it": [
+     101
+    ],
+    "terms": [
+     103
+    ],
+    "needs": [
+     106
+    ],
+    "combat": [
+     109
+    ],
+    "limitations": [
+     111,
+     642
+    ],
+    "Ayurvedic": [
+     113,
+     144,
+     171,
+     655,
+     663,
+     905,
+     931,
+     942,
+     985,
+     1024
+    ],
+    "combinations": [
+     114
+    ],
+    "poor": [
+     117,
+     674
+    ],
+    "palatability,": [
+     118,
+     675
+    ],
+    "imprecise": [
+     119
+    ],
+    "dosing,": [
+     120
+    ],
+    "short": [
+     121,
+     679
+    ],
+    "shelf": [
+     122,
+     680
+    ],
+    "life,": [
+     123
+    ],
+    "noncompliance.": [
+     126
+    ],
+    "As": [
+     127
+    ],
+    "highlighted": [
+     128
+    ],
+    "article": [
+     131
+    ],
+    "by": [
+     132,
+     272
+    ],
+    "Badyal": [
+     133
+    ],
+    "et": [
+     134
+    ],
+    "al.,": [
+     135
+    ],
+    "industry": [
+     137
+    ],
+    "is": [
+     138,
+     165,
+     925,
+     940
+    ],
+    "witnessing": [
+     139
+    ],
+    "major": [
+     141
+    ],
+    "transformation": [
+     142
+    ],
+    "conventional": [
+     148
+    ],
+    "effervescent": [
+     153
+    ],
+    "fast-dissolving": [
+     155
+    ],
+    "films": [
+     156
+    ],
+    "(ODFs),": [
+     157
+    ],
+    "gummies,": [
+     158
+    ],
+    "capsules.[4]": [
+     160
+    ],
+    "However,": [
+     161,
+     202,
+     670
+    ],
+    "what": [
+     162
+    ],
+    "remains": [
+     163
+    ],
+    "underexplored": [
+     164
+    ],
+    "comparative": [
+     167
+    ],
+    "reinterpretation": [
+     168
+    ],
+    "through": [
+     174,
+     400,
+     918
+    ],
+    "lens": [
+     176
+    ],
+    "FDC": [
+     179,
+     749,
+     797,
+     858,
+     1017
+    ],
+    "From": [
+     181,
+     299,
+     406,
+     524,
+     648
+    ],
+    "Bilayer": [
+     184
+    ],
+    "Tablets:": [
+     185,
+     303
+    ],
+    "Enhancing": [
+     186
+    ],
+    "Sequential": [
+     187
+    ],
+    "Action": [
+     188,
+     852
+    ],
+    "Traditional": [
+     189
+    ],
+    "(tablets)": [
+     191
+    ],
+    "were": [
+     192,
+     397
+    ],
+    "simple": [
+     193
+    ],
+    "herbal": [
+     194,
+     225,
+     313,
+     324,
+     395,
+     579,
+     702,
+     892
+    ],
+    "compresses,": [
+     195
+    ],
+    "often": [
+     196,
+     907
+    ],
+    "used": [
+     197,
+     283,
+     316,
+     425,
+     501,
+     610
+    ],
+    "for": [
+     198,
+     241,
+     244,
+     332,
+     365,
+     374,
+     382,
+     493,
+     643,
+     715,
+     764,
+     927,
+     956,
+     982,
+     1023
+    ],
+    "convenience": [
+     199
+    ],
+    "portability.": [
+     201
+    ],
+    "they": [
+     203,
+     553,
+     671
+    ],
+    "lacked": [
+     204
+    ],
+    "control": [
+     205
+    ],
+    "over": [
+     206
+    ],
+    "release": [
+     207,
+     470,
+     483
+    ],
+    "profiles": [
+     208
+    ],
+    "or": [
+     209,
+     238,
+     345,
+     466,
+     488,
+     515,
+     547,
+     597,
+     645,
+     718
+    ],
+    "compatibility": [
+     210
+    ],
+    "management.": [
+     211
+    ],
+    "In": [
+     212,
+     414,
+     433,
+     682
+    ],
+    "contrast,": [
+     213
+    ],
+    "tablets": [
+     215,
+     293,
+     327
+    ],
+    "(a": [
+     216
+    ],
+    "form": [
+     217
+    ],
+    "FDC)": [
+     219
+    ],
+    "allow": [
+     220
+    ],
+    "two": [
+     221
+    ],
+    "distinct": [
+     222
+    ],
+    "layers": [
+     223,
+     337
+    ],
+    "actives": [
+     226,
+     580
+    ],
+    "be": [
+     228,
+     705,
+     781
+    ],
+    "delivered": [
+     229
+    ],
+    "customized": [
+     231
+    ],
+    "timing": [
+     232
+    ],
+    "(e.g.,": [
+     233,
+     363,
+     372,
+     380
+    ],
+    "immediate": [
+     234
+    ],
+    "sustained": [
+     236,
+     719
+    ],
+    "release)": [
+     237
+    ],
+    "physical": [
+     239
+    ],
+    "separation": [
+     240
+    ],
+    "stability[5]": [
+     242
+    ],
+    "ideal": [
+     243
+    ],
+    "conditions": [
+     245
+    ],
+    "needing": [
+     246
+    ],
+    "staged": [
+     247
+    ],
+    "therapy.": [
+     248
+    ],
+    "For": [
+     249,
+     351,
+     745
+    ],
+    "instance,": [
+     250,
+     746
+    ],
+    "formulation": [
+     253,
+     944
+    ],
+    "Ashwagandha": [
+     255
+    ],
+    "(for": [
+     256,
+     261
+    ],
+    "adaptogenic": [
+     257
+    ],
+    "activity)": [
+     258
+    ],
+    "Shallaki": [
+     260
+    ],
+    "anti-inflammatory": [
+     262,
+     753
+    ],
+    "effects)": [
+     263
+    ],
+    "could": [
+     264,
+     751,
+     994
+    ],
+    "replicate": [
+     265,
+     802
+    ],
+    "Ayurveda\u2019s": [
+     266
+    ],
+    "sequential": [
+     267
+    ],
+    "approach": [
+     268,
+     600
+    ],
+    "disease": [
+     270
+    ],
+    "management": [
+     271
+    ],
+    "first": [
+     273
+    ],
+    "calming": [
+     274
+    ],
+    "nervous": [
+     276
+    ],
+    "system,": [
+     277
+    ],
+    "then": [
+     278
+    ],
+    "reducing": [
+     279
+    ],
+    "inflammation.": [
+     280
+    ],
+    "Ancient": [
+     281
+    ],
+    "physicians": [
+     282
+    ],
+    "Yukti": [
+     284
+    ],
+    "(rational": [
+     285
+    ],
+    "planning)": [
+     286
+    ],
+    "administer": [
+     288
+    ],
+    "drugs": [
+     289,
+     319
+    ],
+    "steps;": [
+     291
+    ],
+    "provide": [
+     294
+    ],
+    "equivalent.": [
+     298,
+     570
+    ],
+    "Bhavana": [
+     300,
+     310
+    ],
+    "Multilayer": [
+     302,
+     326
+    ],
+    "Structuring": [
+     304
+    ],
+    "Synergy": [
+     305
+    ],
+    "method": [
+     308
+    ],
+    "(levigation": [
+     311
+    ],
+    "liquids)": [
+     314
+    ],
+    "was": [
+     315,
+     832
+    ],
+    "potentiate": [
+     318,
+     615
+    ],
+    "multiple": [
+     321,
+     336
+    ],
+    "triturations": [
+     322
+    ],
+    "liquids.": [
+     325
+    ],
+    "offer": [
+     328
+    ],
+    "platform": [
+     331
+    ],
+    "this": [
+     333,
+     436,
+     996
+    ],
+    "philosophy,": [
+     334
+    ],
+    "delivering": [
+     335
+    ],
+    "herbs": [
+     339,
+     463,
+     485,
+     505,
+     616,
+     754
+    ],
+    "that": [
+     340,
+     442,
+     787,
+     958
+    ],
+    "dissolve": [
+     341
+    ],
+    "at": [
+     342
+    ],
+    "varying": [
+     343
+    ],
+    "times": [
+     344
+    ],
+    "specific": [
+     347,
+     454
+    ],
+    "gastrointestinal": [
+     348
+    ],
+    "(GI)": [
+     349
+    ],
+    "segments.": [
+     350
+    ],
+    "example,": [
+     352
+    ],
+    "three-layered": [
+     354
+    ],
+    "Rasayana": [
+     355
+    ],
+    "tablet": [
+     356,
+     447,
+     750
+    ],
+    "might": [
+     357
+    ],
+    "deliver:": [
+     358
+    ],
+    "Layer": [
+     359,
+     368,
+     377
+    ],
+    "1:": [
+     360
+    ],
+    "Digestive": [
+     361
+    ],
+    "stimulants": [
+     362
+    ],
+    "Pippali)": [
+     364
+    ],
+    "initial": [
+     366
+    ],
+    "action": [
+     367
+    ],
+    "2:": [
+     369
+    ],
+    "Immune": [
+     370
+    ],
+    "modulators": [
+     371
+    ],
+    "Guduchi)": [
+     373
+    ],
+    "systemic": [
+     375
+    ],
+    "support": [
+     376,
+     1070
+    ],
+    "3:": [
+     378
+    ],
+    "Rejuvenators": [
+     379
+    ],
+    "Ashwagandha)": [
+     381
+    ],
+    "long-term": [
+     383,
+     765
+    ],
+    "effect.": [
+     384
+    ],
+    "This": [
+     385,
+     599,
+     721,
+     821
+    ],
+    "matches": [
+     386
+    ],
+    "idea": [
+     389
+    ],
+    "Samskara": [
+     391,
+     603
+    ],
+    "(transformative": [
+     392
+    ],
+    "processing),": [
+     393,
+     607
+    ],
+    "wherein": [
+     394
+    ],
+    "properties": [
+     396
+    ],
+    "intentionally": [
+     398
+    ],
+    "modified": [
+     399
+    ],
+    "stages": [
+     401
+    ],
+    "enhance": [
+     403
+    ],
+    "therapeutic": [
+     404,
+     551,
+     966,
+     1049
+    ],
+    "outcomes.[6]": [
+     405
+    ],
+    "Anupana": [
+     407,
+     416
+    ],
+    "Active": [
+     409
+    ],
+    "Film": [
+     410
+    ],
+    "Coatings:": [
+     411
+    ],
+    "Site-specific": [
+     412
+    ],
+    "Precision": [
+     413
+    ],
+    "Ayurveda,": [
+     415
+    ],
+    "refers": [
+     417
+    ],
+    "vehicle": [
+     420
+    ],
+    "(milk,": [
+     421
+    ],
+    "honey,": [
+     422
+    ],
+    "ghee,": [
+     423
+    ],
+    "etc.)": [
+     424
+    ],
+    "alongside": [
+     426
+    ],
+    "guide": [
+     430
+    ],
+    "action.": [
+     432
+    ],
+    "terms,": [
+     435
+    ],
+    "correlates": [
+     437
+    ],
+    "coatings": [
+     441,
+     481,
+     510
+    ],
+    "only": [
+     444,
+     471,
+     839
+    ],
+    "protect": [
+     445
+    ],
+    "also": [
+     449,
+     620,
+     636
+    ],
+    "deliver": [
+     450
+    ],
+    "targeted": [
+     451,
+     971
+    ],
+    "ingredients": [
+     452,
+     703
+    ],
+    "GI": [
+     455
+    ],
+    "locations.": [
+     456
+    ],
+    "An": [
+     457
+    ],
+    "enteric-coated": [
+     458
+    ],
+    "layer": [
+     459
+    ],
+    "containing": [
+     460
+    ],
+    "bitter": [
+     461
+    ],
+    "alkaloid-rich": [
+     462
+    ],
+    "Vatsanabha": [
+     465
+    ],
+    "Kutki": [
+     467
+    ],
+    "ensures": [
+     468
+    ],
+    "their": [
+     469,
+     550,
+     855,
+     1040
+    ],
+    "intestines,": [
+     474
+    ],
+    "minimizing": [
+     475
+    ],
+    "gastric": [
+     476
+    ],
+    "irritation.": [
+     477
+    ],
+    "Similarly,": [
+     478,
+     796
+    ],
+    "orodispersible": [
+     479
+    ],
+    "aromatic": [
+     484
+    ],
+    "Ela": [
+     487
+    ],
+    "Lavanga": [
+     489
+    ],
+    "mouth": [
+     492
+    ],
+    "quick": [
+     494
+    ],
+    "action,": [
+     495
+    ],
+    "much": [
+     496
+    ],
+    "how": [
+     498
+    ],
+    "practitioners": [
+     500
+    ],
+    "Mukha-suddhi": [
+     502
+    ],
+    "(oral": [
+     503
+    ],
+    "cleansing)": [
+     504
+    ],
+    "before": [
+     506
+    ],
+    "digestion.[7]": [
+     507
+    ],
+    "Moreover,": [
+     508,
+     901
+    ],
+    "enable": [
+     511
+    ],
+    "microdosing": [
+     512
+    ],
+    "volatile": [
+     514
+    ],
+    "potent": [
+     516
+    ],
+    "actives,": [
+     517
+    ],
+    "allowing": [
+     518
+    ],
+    "safer": [
+     519
+    ],
+    "more": [
+     521
+    ],
+    "efficient": [
+     522
+    ],
+    "delivery.": [
+     523
+    ],
+    "Hot-Melt": [
+     527
+    ],
+    "Extrusion:": [
+     528
+    ],
+    "Replacing": [
+     529
+    ],
+    "Sugar": [
+     530
+    ],
+    "Science": [
+     532
+    ],
+    "semisolid": [
+     535,
+     583
+    ],
+    "preparations": [
+     536
+    ],
+    "Chyawanprash)": [
+     538
+    ],
+    "are": [
+     539,
+     1029,
+     1078
+    ],
+    "palatable,": [
+     540
+    ],
+    "nutrient-rich": [
+     541
+    ],
+    "traditionally": [
+     543
+    ],
+    "prepared": [
+     544
+    ],
+    "jaggery": [
+     546
+    ],
+    "sugar.": [
+     548
+    ],
+    "Despite": [
+     549,
+     854
+    ],
+    "importance,": [
+     552
+    ],
+    "have": [
+     554
+    ],
+    "drawbacks": [
+     555
+    ],
+    "variable": [
+     557
+    ],
+    "consistency,": [
+     558
+    ],
+    "microbial": [
+     559
+    ],
+    "risk,": [
+     560
+    ],
+    "difficulty": [
+     562
+    ],
+    "precise": [
+     564
+    ],
+    "dosing.": [
+     565,
+     820
+    ],
+    "HME": [
+     566
+    ],
+    "provides": [
+     567
+    ],
+    "It": [
+     571,
+     619,
+     635
+    ],
+    "uses": [
+     572
+    ],
+    "heat": [
+     573
+    ],
+    "mechanical": [
+     575
+    ],
+    "force": [
+     576
+    ],
+    "disperse": [
+     578
+    ],
+    "into": [
+     581,
+     783,
+     860
+    ],
+    "polymer": [
+     584
+    ],
+    "matrix,": [
+     585
+    ],
+    "yielding": [
+     586
+    ],
+    "sugar-free,": [
+     587
+    ],
+    "shelf-stable,": [
+     588
+    ],
+    "accurately": [
+     589
+    ],
+    "dosed": [
+     590
+    ],
+    "extrudates": [
+     591
+    ],
+    "formats": [
+     593,
+     786
+    ],
+    "granules,": [
+     595
+    ],
+    "chewables,": [
+     596
+    ],
+    "sticks.": [
+     598
+    ],
+    "mirrors": [
+     601,
+     722
+    ],
+    "Agni": [
+     605
+    ],
+    "(heat": [
+     606
+    ],
+    "which": [
+     608,
+     640,
+     831
+    ],
+    "purify,": [
+     612
+    ],
+    "detoxify,": [
+     613
+    ],
+    "Guggulu.": [
+     618
+    ],
+    "allows": [
+     621
+    ],
+    "customization": [
+     622
+    ],
+    "flavor,": [
+     624
+    ],
+    "texture,": [
+     625
+    ],
+    "dissolution": [
+     627
+    ],
+    "time,": [
+     628
+    ],
+    "consumer": [
+     630
+    ],
+    "acceptance": [
+     631
+    ],
+    "without": [
+     632
+    ],
+    "compromising": [
+     633
+    ],
+    "tradition.": [
+     634
+    ],
+    "replaces": [
+     637
+    ],
+    "sugar-laden": [
+     638
+    ],
+    "Avaleha,": [
+     639
+    ],
+    "poses": [
+     641
+    ],
+    "diabetic": [
+     644
+    ],
+    "calorie-conscious": [
+     646
+    ],
+    "populations.": [
+     647
+    ],
+    "Dosage": [
+     652
+    ],
+    "Forms:": [
+     653
+    ],
+    "Personalized": [
+     654
+    ],
+    "Prescriptions": [
+     656
+    ],
+    "(fine": [
+     658
+    ],
+    "powders)": [
+     659
+    ],
+    "mentioned": [
+     660
+    ],
+    "offers": [
+     665
+    ],
+    "flexibility": [
+     666
+    ],
+    "rapid": [
+     668
+    ],
+    "absorption.": [
+     669
+    ],
+    "suffer": [
+     672
+    ],
+    "dose": [
+     676
+    ],
+    "variability,": [
+     677
+    ],
+    "life.": [
+     681
+    ],
+    "domain": [
+     684
+    ],
+    "personalized": [
+     686
+    ],
+    "programmable": [
+     688
+    ],
+    "delivery,": [
+     689
+    ],
+    "3D": [
+     690,
+     771,
+     879
+    ],
+    "printing": [
+     691,
+     772
+    ],
+    "presents": [
+     692
+    ],
+    "radical": [
+     694
+    ],
+    "modernize": [
+     697
+    ],
+    "Ayurveda.": [
+     698
+    ],
+    "Using": [
+     699
+    ],
+    "layer-by-layer": [
+     700
+    ],
+    "deposition,": [
+     701
+    ],
+    "spatially": [
+     706
+    ],
+    "organized": [
+     707
+    ],
+    "within": [
+     708
+    ],
+    "single": [
+     710,
+     743
+    ],
+    "tablet,": [
+     711
+    ],
+    "each": [
+     712
+    ],
+    "zone": [
+     713
+    ],
+    "programmed": [
+     714
+    ],
+    "immediate,": [
+     716
+    ],
+    "delayed,": [
+     717
+    ],
+    "release.": [
+     720
+    ],
+    "practice": [
+     725,
+     827
+    ],
+    "prescriptions": [
+     728
+    ],
+    "based": [
+     729
+    ],
+    "on": [
+     730
+    ],
+    "patient\u2019s": [
+     732
+    ],
+    "Prakriti": [
+     733
+    ],
+    "(constitution)": [
+     734
+    ],
+    "Vikriti": [
+     736
+    ],
+    "(imbalance),": [
+     737
+    ],
+    "providing": [
+     738
+    ],
+    "multitargeted": [
+     739
+    ],
+    "care": [
+     740
+    ],
+    "administration.[8]": [
+     744
+    ],
+    "integrate": [
+     752
+    ],
+    "outer": [
+     757
+    ],
+    "shell": [
+     758
+    ],
+    "adaptogens": [
+     760
+    ],
+    "core": [
+     763
+    ],
+    "support.": [
+     766
+    ],
+    "Therefore,": [
+     767
+    ],
+    "technologies": [
+     769,
+     859,
+     1018
+    ],
+    "oral": [
+     774
+    ],
+    "dissolving": [
+     775
+    ],
+    "films,": [
+     776
+    ],
+    "these": [
+     777,
+     916,
+     936,
+     1053
+    ],
+    "powders": [
+     778
+    ],
+    "reformulated": [
+     782
+    ],
+    "attractive,": [
+     784
+    ],
+    "stable": [
+     785
+    ],
+    "improve": [
+     788
+    ],
+    "compliance,": [
+     789,
+     1047
+    ],
+    "especially": [
+     790
+    ],
+    "pediatric": [
+     792
+    ],
+    "geriatric": [
+     794
+    ],
+    "groups.[9]": [
+     795
+    ],
+    "lozenges": [
+     798
+    ],
+    "gummies": [
+     800
+    ],
+    "effects": [
+     804
+    ],
+    "Mukhya": [
+     806
+    ],
+    "Aushadhis": [
+     807
+    ],
+    "(buccal": [
+     808
+    ],
+    "acting": [
+     809
+    ],
+    "drugs),": [
+     810
+    ],
+    "preserving": [
+     811,
+     1039
+    ],
+    "taste": [
+     813
+    ],
+    "compounds": [
+     816
+    ],
+    "when": [
+     817,
+     1042,
+     1062
+    ],
+    "ensuring": [
+     818
+    ],
+    "accurate": [
+     819
+    ],
+    "revolutionary": [
+     822
+    ],
+    "tool": [
+     823
+    ],
+    "essentially": [
+     824
+    ],
+    "revives": [
+     825
+    ],
+    "tailor-made": [
+     829
+    ],
+    "prescriptions,": [
+     830
+    ],
+    "hallmark": [
+     834
+    ],
+    "good": [
+     837
+    ],
+    "Vaidya,": [
+     838
+    ],
+    "machine": [
+     842
+    ],
+    "precision": [
+     843
+    ],
+    "regulatory": [
+     845,
+     871,
+     919,
+     948
+    ],
+    "reproducibility.": [
+     846
+    ],
+    "Realizing": [
+     847
+    ],
+    "Promise:": [
+     849
+    ],
+    "Challenges": [
+     850
+    ],
+    "Points": [
+     853
+    ],
+    "potential,": [
+     856
+    ],
+    "integrating": [
+     857
+    ],
+    "faces": [
+     862
+    ],
+    "key": [
+     863
+    ],
+    "challenges.": [
+     864
+    ],
+    "include": [
+     866
+    ],
+    "absence": [
+     868
+    ],
+    "clear": [
+     870
+    ],
+    "frameworks,": [
+     872
+    ],
+    "high": [
+     873
+    ],
+    "costs": [
+     874
+    ],
+    "advanced": [
+     876
+    ],
+    "equipment": [
+     877
+    ],
+    "printers": [
+     880
+    ],
+    "extruders,": [
+     883
+    ],
+    "lack": [
+     886,
+     908
+    ],
+    "validated": [
+     888
+    ],
+    "protocols": [
+     889
+    ],
+    "preserve": [
+     891
+    ],
+    "energetics": [
+     893
+    ],
+    "Veerya": [
+     896
+    ],
+    "Vipaka": [
+     898
+    ],
+    "during": [
+     899
+    ],
+    "processing.": [
+     900
+    ],
+    "small": [
+     902
+    ],
+    "medium": [
+     904
+    ],
+    "manufacturers": [
+     906
+    ],
+    "access": [
+     909
+    ],
+    "R": [
+     911
+    ],
+    "D": [
+     913
+    ],
+    "infrastructure.": [
+     914
+    ],
+    "Addressing": [
+     915
+    ],
+    "gaps": [
+     917
+    ],
+    "support,": [
+     920
+    ],
+    "funding,": [
+     921
+    ],
+    "interdisciplinary": [
+     923,
+     938
+    ],
+    "collaboration": [
+     924,
+     939
+    ],
+    "essential": [
+     926
+    ],
+    "successful": [
+     928
+    ],
+    "modernization": [
+     929
+    ],
+    "practices.": [
+     933
+    ],
+    "To": [
+     934
+    ],
+    "address": [
+     935
+    ],
+    "barriers,": [
+     937
+    ],
+    "essential.": [
+     941
+    ],
+    "Vaidyas,": [
+     943
+    ],
+    "scientists,": [
+     945
+    ],
+    "pharmacologists,": [
+     946
+    ],
+    "authorities": [
+     949
+    ],
+    "must": [
+     950
+    ],
+    "work": [
+     951
+    ],
+    "together": [
+     952
+    ],
+    "define": [
+     954
+    ],
+    "standards": [
+     955
+    ],
+    "FDCs": [
+     957
+    ],
+    "respect": [
+     959
+    ],
+    "both": [
+     960
+    ],
+    "scientific": [
+     962
+    ],
+    "rigor": [
+     963
+    ],
+    "logic.": [
+     967
+    ],
+    "Public\u2013private": [
+     968
+    ],
+    "partnerships": [
+     969
+    ],
+    "funding": [
+     972
+    ],
+    "bodies": [
+     974
+    ],
+    "Ministry": [
+     977
+    ],
+    "AYUSH,": [
+     979
+    ],
+    "Central": [
+     980
+    ],
+    "Council": [
+     981,
+     988
+    ],
+    "Research": [
+     983,
+     993
+    ],
+    "Sciences,": [
+     986
+    ],
+    "Scientific": [
+     990
+    ],
+    "Industrial": [
+     992
+    ],
+    "catalyze": [
+     995
+    ],
+    "integration.": [
+     997
+    ],
+    "Pilot": [
+     998
+    ],
+    "projects": [
+     999
+    ],
+    "centralized": [
+     1001
+    ],
+    "research": [
+     1002
+    ],
+    "hubs": [
+     1003
+    ],
+    "assist": [
+     1005
+    ],
+    "developing": [
+     1007
+    ],
+    "standard": [
+     1008
+    ],
+    "operating": [
+     1009
+    ],
+    "procedures,": [
+     1010
+    ],
+    "bioavailability": [
+     1011
+    ],
+    "studies,": [
+     1012
+    ],
+    "clinical": [
+     1014
+    ],
+    "validations.": [
+     1015
+    ],
+    "Conclusion": [
+     1016
+    ],
+    "represent": [
+     1019
+    ],
+    "promising": [
+     1021
+    ],
+    "frontier": [
+     1022
+    ],
+    "pharmaceutics.": [
+     1025
+    ],
+    "platforms": [
+     1028
+    ],
+    "replacements": [
+     1031
+    ],
+    "evolutionary": [
+     1033
+    ],
+    "extensions": [
+     1034
+    ],
+    "forms,": [
+     1038
+    ],
+    "essence": [
+     1041
+    ],
+    "stability,": [
+     1044
+    ],
+    "safety,": [
+     1045
+    ],
+    "reach.": [
+     1050
+    ],
+    "By": [
+     1051
+    ],
+    "leveraging": [
+     1052
+    ],
+    "tools": [
+     1054
+    ],
+    "wisely,": [
+     1055
+    ],
+    "maintain": [
+     1058
+    ],
+    "philosophical": [
+     1060
+    ],
+    "integrity": [
+     1061
+    ],
+    "achieving": [
+     1063
+    ],
+    "excellence": [
+     1065
+    ],
+    "global": [
+     1067
+    ],
+    "competitiveness.": [
+     1068
+    ],
+    "Financial": [
+     1069
+    ],
+    "sponsorship": [
+     1072
+    ],
+    "Nil.": [
+     1073
+    ],
+    "Conflicts": [
+     1074
+    ],
+    "interest": [
+     1076
+    ],
+    "There": [
+     1077
+    ],
+    "no": [
+     1079
+    ],
+    "conflicts": [
+     1080
+    ],
+    "interest.": [
+     1082
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "diamond",
+    "oa_url": "https://doi.org/10.4103/ijaim.ijaim_26_25",
+    "any_repository_has_fulltext": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Python environments and caches: large, and rebuilt from sim/requirements.txt
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

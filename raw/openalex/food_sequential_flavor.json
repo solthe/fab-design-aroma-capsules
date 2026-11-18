@@ -1,0 +1,4726 @@
+{
+ "query_id": "food_sequential_flavor",
+ "cluster": "food-science",
+ "query": "sequential flavor release encapsulation",
+ "results": [
+  {
+   "id": "https://openalex.org/W7161301766",
+   "doi": "https://doi.org/10.1016/j.ijgfs.2026.101539",
+   "title": "A sequential encapsulation-release-transformation mechanism for moisture-driven flavor changes in Lyophyllum decastes",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5039179959",
+      "display_name": "Yang Liu",
+      "orcid": "https://orcid.org/0009-0008-3625-4973",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-3625-4973",
+       "https://orcid.org/0009-0008-9425-762X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79223203",
+       "display_name": "Guangdong Ocean University",
+       "ror": "https://ror.org/0462wa640",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79223203"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I88372448",
+       "display_name": "Dalian Polytechnic University",
+       "ror": "https://ror.org/00c7x4a95",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I88372448"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ya Liu",
+     "raw_affiliation_strings": [
+      "Collaborative Innovation Center of Seafood Deep Processing, Dalian Polytechnic University,Dalian 116034, China",
+      "College of Food Science and Technology, Guangdong Ocean University, Guangdong Provincial Key Laboratory of Aquatic Product Processing and Safety, Guangdong Province Engineering Laboratory for Marine Biological Products, Guangdong Provincial Engineering Technology Research Center of Seafood, Guangdong Provincial Engineering Technology Research Center of Prefabricated Seafood Processing and Quality Control, Zhanjiang 524088, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Collaborative Innovation Center of Seafood Deep Processing, Dalian Polytechnic University,Dalian 116034, China",
+       "institution_ids": [
+        "https://openalex.org/I88372448"
+       ]
+      },
+      {
+       "raw_affiliation_string": "College of Food Science and Technology, Guangdong Ocean University, Guangdong Provincial Key Laboratory of Aquatic Product Processing and Safety, Guangdong Province Engineering Laboratory for Marine Biological Products, Guangdong Provincial Engineering Technology Research Center of Seafood, Guangdong Provincial Engineering Technology Research Center of Prefabricated Seafood Processing and Quality Control, Zhanjiang 524088, China",
+       "institution_ids": [
+        "https://openalex.org/I79223203"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5075184328",
+      "display_name": "Zhaohua Chen",
+      "orcid": "https://orcid.org/0000-0002-7608-9588",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7608-9588"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161346416",
+       "display_name": "Jimei University",
+       "ror": "https://ror.org/03hknyb50",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zhaohua Chen",
+     "raw_affiliation_strings": [
+      "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China",
+       "institution_ids": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5048630522",
+      "display_name": "Yanwen Ma",
+      "orcid": "https://orcid.org/0000-0002-0043-1156",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0043-1156"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161346416",
+       "display_name": "Jimei University",
+       "ror": "https://ror.org/03hknyb50",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yanwen Ma",
+     "raw_affiliation_strings": [
+      "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China",
+       "institution_ids": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5070639176",
+      "display_name": "Gengxin Hao",
+      "orcid": "https://orcid.org/0000-0002-5014-2686",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5014-2686"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161346416",
+       "display_name": "Jimei University",
+       "ror": "https://ror.org/03hknyb50",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Gengxin Hao",
+     "raw_affiliation_strings": [
+      "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-5014-2686",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China",
+       "institution_ids": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5011984931",
+      "display_name": "Xujian Qiu",
+      "orcid": "https://orcid.org/0000-0003-4582-2780",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4582-2780"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161346416",
+       "display_name": "Jimei University",
+       "ror": "https://ror.org/03hknyb50",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Xujian Qiu",
+     "raw_affiliation_strings": [
+      "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Ocean Food and Biological Engineering, Jimei University, Xiamen, 361021, China",
+       "institution_ids": [
+        "https://openalex.org/I161346416"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ijgfs.2026.101539",
+    "doi": "https://doi.org/10.1016/j.ijgfs.2026.101539",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ijgfs.2026.101539",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2898331414",
+     "display_name": "International Journal of Gastronomy and Food Science",
+     "issn_l": "1878-450X",
+     "issn": [
+      "1878-450X",
+      "1878-4518"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Gastronomy and Food Science",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2937259223",
+   "doi": "https://doi.org/10.1016/j.foodres.2019.04.038",
+   "title": "Dynamic flavor perception of encapsulated flavors in a soft chewable matrix",
+   "publication_year": 2019,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5077680685",
+      "display_name": "Esther H.\u2010J. Kim",
+      "orcid": "https://orcid.org/0000-0001-5870-2230",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5870-2230"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Esther H.-J. Kim",
+     "raw_affiliation_strings": [
+      "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand. Electronic address: esther.kim@plantandfood.co.nz",
+      "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-5870-2230",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand. Electronic address: esther.kim@plantandfood.co.nz",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113861361",
+      "display_name": "Dulce Paredes",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I7118282",
+       "display_name": "Takasago (United States)",
+       "ror": "https://ror.org/02jtr7413",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210091817",
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Dulce Paredes",
+     "raw_affiliation_strings": [
+      "Takasago International Corporation (USA), Rockleigh, NJ, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Takasago International Corporation (USA), Rockleigh, NJ, USA",
+       "institution_ids": [
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5013548540",
+      "display_name": "Lidia Motoi",
+      "orcid": "https://orcid.org/0000-0002-3351-4206",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3351-4206"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Lidia Motoi",
+     "raw_affiliation_strings": [
+      "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Markus Eckert",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I7118282",
+       "display_name": "Takasago (United States)",
+       "ror": "https://ror.org/02jtr7413",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210091817",
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Markus Eckert",
+     "raw_affiliation_strings": [
+      "Takasago International Corporation (USA), Rockleigh, NJ, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Takasago International Corporation (USA), Rockleigh, NJ, USA",
+       "institution_ids": [
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5066379883",
+      "display_name": "Yukiko Wadamori",
+      "orcid": "https://orcid.org/0000-0003-4154-8147",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4154-8147"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Yukiko Wadamori",
+     "raw_affiliation_strings": [
+      "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5026236145",
+      "display_name": "Jennifer Tartaglia",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I7118282",
+       "display_name": "Takasago (United States)",
+       "ror": "https://ror.org/02jtr7413",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210091817",
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jennifer Tartaglia",
+     "raw_affiliation_strings": [
+      "Takasago International Corporation (USA), Rockleigh, NJ, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Takasago International Corporation (USA), Rockleigh, NJ, USA",
+       "institution_ids": [
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5044068616",
+      "display_name": "Carter Green",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I7118282",
+       "display_name": "Takasago (United States)",
+       "ror": "https://ror.org/02jtr7413",
+       "country_code": "US",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210091817",
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Carter Green",
+     "raw_affiliation_strings": [
+      "Takasago International Corporation (USA), Rockleigh, NJ, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Takasago International Corporation (USA), Rockleigh, NJ, USA",
+       "institution_ids": [
+        "https://openalex.org/I7118282"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5016549201",
+      "display_name": "DUNCAN I. HEDDERLEY",
+      "orcid": "https://orcid.org/0000-0001-7522-2212",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7522-2212"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Duncan I. Hedderley",
+     "raw_affiliation_strings": [
+      "The New Zealand Institute for Plant and Food Research Limited, Palmerston North, New Zealand"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Palmerston North, New Zealand",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5048071770",
+      "display_name": "Marco P. Morgenstern",
+      "orcid": "https://orcid.org/0000-0002-6262-0294",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6262-0294"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Marco P. Morgenstern",
+     "raw_affiliation_strings": [
+      "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "The New Zealand Institute for Plant and Food Research Limited, Lincoln, New Zealand",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodres.2019.04.038",
+    "doi": "https://doi.org/10.1016/j.foodres.2019.04.038",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodres.2019.04.038",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S38919146",
+     "display_name": "Food Research International",
+     "issn_l": "0963-9969",
+     "issn": [
+      "0963-9969",
+      "1873-7145"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Research International",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 25,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2490366309",
+   "doi": "https://doi.org/10.1021/bk-2000-0763.ch003",
+   "title": "Real-Time Flavor Release from Foods during Eating",
+   "publication_year": 2000,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5002388483",
+      "display_name": "B. A. Harvey",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2801043613",
+       "display_name": "Firmenich (Switzerland)",
+       "ror": "https://ror.org/04d9v0a44",
+       "country_code": "CH",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I2801043613",
+        "https://openalex.org/I4405267139"
+       ]
+      }
+     ],
+     "countries": [
+      "CH"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "B. A. Harvey",
+     "raw_affiliation_strings": [
+      "Corporate R&D Division, Firmenich S. A., 1 route des Jeunes, 1211 Geneva 8, Switzerland"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Corporate R&D Division, Firmenich S. A., 1 route des Jeunes, 1211 Geneva 8, Switzerland",
+       "institution_ids": [
+        "https://openalex.org/I2801043613"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5045525341",
+      "display_name": "Michael S. Brauss",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "M. S. Brauss",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5034163727",
+      "display_name": "Robert Linforth",
+      "orcid": "https://orcid.org/0000-0003-1946-6540",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1946-6540"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Rob S. T. Linforth",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100633180",
+      "display_name": "Andrew J. Taylor",
+      "orcid": "https://orcid.org/0000-0003-0336-7484",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0336-7484"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Andrew J. Taylor",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/bk-2000-0763.ch003",
+    "doi": "https://doi.org/10.1021/bk-2000-0763.ch003",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/bk-2000-0763.ch003",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Flavor Release",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "Measurement": [
+     1
+    ],
+    "of": [
+     2,
+     32,
+     35,
+     59,
+     62,
+     71,
+     89,
+     91,
+     102,
+     119,
+     134
+    ],
+    "flavor": [
+     3,
+     100
+    ],
+    "release": [
+     4,
+     60,
+     101,
+     115,
+     131
+    ],
+    "from": [
+     5,
+     64,
+     117,
+     138
+    ],
+    "foods": [
+     6,
+     65
+    ],
+    "as": [
+     7,
+     79,
+     141
+    ],
+    "they": [
+     8
+    ],
+    "are": [
+     9
+    ],
+    "eaten": [
+     10
+    ],
+    "on": [
+     11,
+     99
+    ],
+    "a": [
+     12,
+     92
+    ],
+    "breath-by-breath": [
+     13
+    ],
+    "basis": [
+     14
+    ],
+    "(nosespace)": [
+     15
+    ],
+    "has": [
+     16
+    ],
+    "been": [
+     17
+    ],
+    "made": [
+     18
+    ],
+    "possible": [
+     19
+    ],
+    "using": [
+     20
+    ],
+    "Atmospheric": [
+     21
+    ],
+    "Pressure": [
+     22
+    ],
+    "Chemical": [
+     23
+    ],
+    "Ionization": [
+     24
+    ],
+    "(APCI)": [
+     25
+    ],
+    "Mass": [
+     26
+    ],
+    "Spectrometry.": [
+     27
+    ],
+    "An": [
+     28
+    ],
+    "overview": [
+     29
+    ],
+    "is": [
+     30,
+     39,
+     77,
+     95,
+     126
+    ],
+    "given": [
+     31,
+     127
+    ],
+    "some": [
+     33
+    ],
+    "applications": [
+     34
+    ],
+    "the": [
+     36,
+     57,
+     129
+    ],
+    "technique,": [
+     37
+    ],
+    "which": [
+     38
+    ],
+    "rapid,": [
+     40
+    ],
+    "sensitive": [
+     41
+    ],
+    "and": [
+     42,
+     114
+    ],
+    "quantitative.": [
+     43
+    ],
+    "In": [
+     44
+    ],
+    "conjunction": [
+     45
+    ],
+    "with": [
+     46,
+     66
+    ],
+    "simultaneous": [
+     47
+    ],
+    "sensory": [
+     48
+    ],
+    "evaluation": [
+     49
+    ],
+    "it": [
+     50
+    ],
+    "may": [
+     51
+    ],
+    "be": [
+     52,
+     107
+    ],
+    "used": [
+     53,
+     78
+    ],
+    "to": [
+     54,
+     74
+    ],
+    "assist": [
+     55
+    ],
+    "in": [
+     56,
+     83
+    ],
+    "design": [
+     58
+    ],
+    "profiles": [
+     61
+    ],
+    "flavors": [
+     63,
+     72
+    ],
+    "desired": [
+     67
+    ],
+    "perceptual": [
+     68
+    ],
+    "characteristics;": [
+     69
+    ],
+    "encapsulation": [
+     70
+    ],
+    "added": [
+     73
+    ],
+    "chewing": [
+     75
+    ],
+    "gum": [
+     76
+    ],
+    "an": [
+     80
+    ],
+    "example.": [
+     81
+    ],
+    "Change": [
+     82
+    ],
+    "nosespace": [
+     84
+    ],
+    "volatile": [
+     85
+    ],
+    "concentrations": [
+     86
+    ],
+    "following": [
+     87
+    ],
+    "homogenization": [
+     88
+    ],
+    "components": [
+     90
+    ],
+    "composite": [
+     93
+    ],
+    "food": [
+     94,
+     103
+    ],
+    "demonstrated.": [
+     96
+    ],
+    "The": [
+     97
+    ],
+    "effects": [
+     98
+    ],
+    "formulation": [
+     104
+    ],
+    "variables": [
+     105
+    ],
+    "can": [
+     106
+    ],
+    "rapidly": [
+     108
+    ],
+    "determined,": [
+     109
+    ],
+    "illustrated": [
+     110
+    ],
+    "by": [
+     111
+    ],
+    "differential": [
+     112
+    ],
+    "intensities": [
+     113
+    ],
+    "rates": [
+     116
+    ],
+    "yogurts": [
+     118
+    ],
+    "varying": [
+     120
+    ],
+    "fat": [
+     121
+    ],
+    "content.": [
+     122
+    ],
+    "A": [
+     123
+    ],
+    "further": [
+     124
+    ],
+    "example": [
+     125
+    ],
+    "showing": [
+     128
+    ],
+    "sequential": [
+     130
+    ],
+    "during": [
+     132
+    ],
+    "eating": [
+     133
+    ],
+    "enzymatically": [
+     135
+    ],
+    "generated": [
+     136
+    ],
+    "volatiles": [
+     137
+    ],
+    "fruit": [
+     139
+    ],
+    "such": [
+     140
+    ],
+    "tomatoes.": [
+     142
+    ]
+   },
+   "cited_by_count": 6,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2534356548",
+   "doi": "https://doi.org/10.1140/epjst/e2016-60149-6",
+   "title": "Directing the phase behavior of polyelectrolyte complexes using chiral patterned peptides",
+   "publication_year": 2016,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5046347116",
+      "display_name": "Naomi M. Pacalin",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I40347166",
+       "display_name": "University of Chicago",
+       "ror": "https://ror.org/024mw5h28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Naomi M. Pacalin",
+     "raw_affiliation_strings": [
+      "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5083895015",
+      "display_name": "Lorraine Leon",
+      "orcid": "https://orcid.org/0000-0002-8957-9148",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8957-9148"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1282105669",
+       "display_name": "Argonne National Laboratory",
+       "ror": "https://ror.org/05gvnxz63",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1282105669",
+        "https://openalex.org/I1330989302",
+        "https://openalex.org/I39565521",
+        "https://openalex.org/I40347166"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I40347166",
+       "display_name": "University of Chicago",
+       "ror": "https://ror.org/024mw5h28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Lorraine Leon",
+     "raw_affiliation_strings": [
+      "Argonne National Laboratory, Argonne, Illinois, 60439, USA",
+      "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Argonne National Laboratory, Argonne, Illinois, 60439, USA",
+       "institution_ids": [
+        "https://openalex.org/I1282105669"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5006465118",
+      "display_name": "Matthew Tirrell",
+      "orcid": "https://orcid.org/0000-0001-6185-119X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6185-119X",
+       "https://orcid.org/0000-0003-1585-2866"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1282105669",
+       "display_name": "Argonne National Laboratory",
+       "ror": "https://ror.org/05gvnxz63",
+       "country_code": "US",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I1282105669",
+        "https://openalex.org/I1330989302",
+        "https://openalex.org/I39565521",
+        "https://openalex.org/I40347166"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I40347166",
+       "display_name": "University of Chicago",
+       "ror": "https://ror.org/024mw5h28",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Matthew Tirrell",
+     "raw_affiliation_strings": [
+      "Argonne National Laboratory, Argonne, Illinois, 60439, USA",
+      "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Argonne National Laboratory, Argonne, Illinois, 60439, USA",
+       "institution_ids": [
+        "https://openalex.org/I1282105669"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute for Molecular Engineering, University of Chicago, Chicago, Illinois, 60637, USA",
+       "institution_ids": [
+        "https://openalex.org/I40347166"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1140/epjst/e2016-60149-6",
+    "doi": "https://doi.org/10.1140/epjst/e2016-60149-6",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1140/epjst/e2016-60149-6",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S138062970",
+     "display_name": "The European Physical Journal Special Topics",
+     "issn_l": "1951-6355",
+     "issn": [
+      "1951-6355",
+      "1951-6401"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The European Physical Journal Special Topics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 48,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4214933361",
+   "doi": "https://doi.org/10.1111/jfpp.16519",
+   "title": "Rheological, techno\u2010functional, and physicochemical characterization ofProsopis cineraria(Sangri) seed gum: A potential food and pharmaceutical excipient",
+   "publication_year": 2022,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5097526357",
+      "display_name": "Logesh Vadapalani Nallasivam",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I167751958",
+       "display_name": "Institute of Chemical Technology",
+       "ror": "https://ror.org/00ykac431",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I167751958"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Logesh Vadapalani Nallasivam",
+     "raw_affiliation_strings": [
+      "Department of Food Engineering and Technology Institute of Chemical Technology Mumbai India",
+      "Department of Food Engineering and Technology, Institute of Chemical Technology, Mumbai, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Engineering and Technology Institute of Chemical Technology Mumbai India",
+       "institution_ids": [
+        "https://openalex.org/I167751958"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Engineering and Technology, Institute of Chemical Technology, Mumbai, India",
+       "institution_ids": [
+        "https://openalex.org/I167751958"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5034748349",
+      "display_name": "Jyoti Sagar Gokhale",
+      "orcid": "https://orcid.org/0000-0003-0384-8253",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0384-8253"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I167751958",
+       "display_name": "Institute of Chemical Technology",
+       "ror": "https://ror.org/00ykac431",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I167751958"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Jyoti S. Gokhale",
+     "raw_affiliation_strings": [
+      "Department of Food Engineering and Technology Institute of Chemical Technology Mumbai India",
+      "Department of Food Engineering and Technology, Institute of Chemical Technology, Mumbai, India"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0384-8253",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Engineering and Technology Institute of Chemical Technology Mumbai India",
+       "institution_ids": [
+        "https://openalex.org/I167751958"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Engineering and Technology, Institute of Chemical Technology, Mumbai, India",
+       "institution_ids": [
+        "https://openalex.org/I167751958"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1111/jfpp.16519",
+    "doi": "https://doi.org/10.1111/jfpp.16519",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/jfpp.16519",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S188241495",
+     "display_name": "Journal of Food Processing and Preservation",
+     "issn_l": "0145-8892",
+     "issn": [
+      "0145-8892",
+      "1745-4549"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Food Processing and Preservation",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Prosopis": [
+     0,
+     173
+    ],
+    "cineraria": [
+     1,
+     174
+    ],
+    "is": [
+     2,
+     23,
+     158,
+     187
+    ],
+    "an": [
+     3,
+     126
+    ],
+    "underutilized": [
+     4
+    ],
+    "legume": [
+     5
+    ],
+    "native": [
+     6
+    ],
+    "to": [
+     7,
+     25,
+     80,
+     138
+    ],
+    "the": [
+     8,
+     27,
+     92,
+     159,
+     215
+    ],
+    "western": [
+     9
+    ],
+    "part": [
+     10
+    ],
+    "of": [
+     11,
+     30,
+     62,
+     66,
+     84,
+     88,
+     106,
+     112,
+     120,
+     151,
+     162,
+     164
+    ],
+    "India": [
+     12
+    ],
+    "and": [
+     13,
+     32,
+     64,
+     72,
+     86,
+     115,
+     133,
+     141,
+     169,
+     186,
+     202
+    ],
+    "their": [
+     14
+    ],
+    "pods": [
+     15
+    ],
+    "are": [
+     16
+    ],
+    "known": [
+     17
+    ],
+    "as": [
+     18,
+     136,
+     194
+    ],
+    "Sangri.": [
+     19
+    ],
+    "The": [
+     20,
+     44,
+     75,
+     96
+    ],
+    "present": [
+     21
+    ],
+    "investigation": [
+     22
+    ],
+    "intended": [
+     24,
+     205
+    ],
+    "optimize": [
+     26
+    ],
+    "alkaline": [
+     28
+    ],
+    "co-extraction": [
+     29,
+     163
+    ],
+    "gum": [
+     31,
+     68,
+     90,
+     98,
+     140,
+     144,
+     167
+    ],
+    "protein": [
+     33,
+     63,
+     85,
+     171
+    ],
+    "from": [
+     34,
+     172
+    ],
+    "Sangri": [
+     35,
+     67,
+     89,
+     97,
+     165
+    ],
+    "at": [
+     36,
+     55,
+     145
+    ],
+    "different": [
+     37
+    ],
+    "process": [
+     38
+    ],
+    "conditions": [
+     39,
+     46
+    ],
+    "using": [
+     40
+    ],
+    "response": [
+     41
+    ],
+    "surface": [
+     42
+    ],
+    "methodology.": [
+     43
+    ],
+    "optimized": [
+     45
+    ],
+    "thus": [
+     47
+    ],
+    "obtained": [
+     48
+    ],
+    "were": [
+     49
+    ],
+    "pH": [
+     50
+    ],
+    "10": [
+     51
+    ],
+    "for": [
+     52,
+     102,
+     206
+    ],
+    "90": [
+     53
+    ],
+    "min": [
+     54
+    ],
+    "70\u00b0C": [
+     56
+    ],
+    "which": [
+     57
+    ],
+    "yielded": [
+     58
+    ],
+    "232.7": [
+     59
+    ],
+    "g": [
+     60,
+     82
+    ],
+    "kg\u22121": [
+     61,
+     83
+    ],
+    "9.34%": [
+     65
+    ],
+    "upon": [
+     69
+    ],
+    "isoelectric": [
+     70
+    ],
+    "precipitation": [
+     71
+    ],
+    "isopropanol": [
+     73
+    ],
+    "flocculation.": [
+     74
+    ],
+    "yield": [
+     76
+    ],
+    "was": [
+     77,
+     99
+    ],
+    "further": [
+     78,
+     100
+    ],
+    "increased": [
+     79
+    ],
+    "331.33": [
+     81
+    ],
+    "12.6%": [
+     87
+    ],
+    "by": [
+     91
+    ],
+    "sequential": [
+     93
+    ],
+    "triple": [
+     94
+    ],
+    "co-extraction.": [
+     95
+    ],
+    "characterized": [
+     101
+    ],
+    "a": [
+     103,
+     109,
+     116,
+     195
+    ],
+    "zeta": [
+     104
+    ],
+    "potential": [
+     105
+    ],
+    "\u221229.7": [
+     107
+    ],
+    "mV,": [
+     108
+    ],
+    "particle": [
+     110
+    ],
+    "size": [
+     111
+    ],
+    "12.15": [
+     113
+    ],
+    "nm,": [
+     114
+    ],
+    "molecular": [
+     117
+    ],
+    "weight": [
+     118
+    ],
+    "(MW)": [
+     119
+    ],
+    "4.66": [
+     121
+    ],
+    "\u00d7": [
+     122
+    ],
+    "104": [
+     123
+    ],
+    "Da": [
+     124
+    ],
+    "with": [
+     125,
+     148
+    ],
+    "amorphous": [
+     127
+    ],
+    "nature.": [
+     128
+    ],
+    "It": [
+     129
+    ],
+    "showed": [
+     130,
+     177
+    ],
+    "higher": [
+     131
+    ],
+    "emulsification": [
+     132,
+     182
+    ],
+    "foaming": [
+     134
+    ],
+    "capacity": [
+     135
+    ],
+    "compared": [
+     137
+    ],
+    "guar": [
+     139
+    ],
+    "locust": [
+     142
+    ],
+    "bean": [
+     143
+    ],
+    "lower": [
+     146
+    ],
+    "concentrations": [
+     147
+    ],
+    "low": [
+     149
+    ],
+    "levels": [
+     150
+    ],
+    "anti-nutritional": [
+     152
+    ],
+    "factors.": [
+     153
+    ],
+    "Novelty": [
+     154
+    ],
+    "impact": [
+     155
+    ],
+    "statement": [
+     156
+    ],
+    "This": [
+     157
+    ],
+    "first": [
+     160
+    ],
+    "report": [
+     161
+    ],
+    "seed": [
+     166
+    ],
+    "(SG)": [
+     168
+    ],
+    "soluble": [
+     170
+    ],
+    "seeds.": [
+     175
+    ],
+    "SG": [
+     176,
+     190
+    ],
+    "good": [
+     178
+    ],
+    "oil": [
+     179
+    ],
+    "holding": [
+     180
+    ],
+    "capacity,": [
+     181
+    ],
+    "index,": [
+     183
+    ],
+    "rheological": [
+     184
+    ],
+    "properties,": [
+     185
+    ],
+    "thermally": [
+     188
+    ],
+    "stable.": [
+     189
+    ],
+    "can": [
+     191
+    ],
+    "be": [
+     192
+    ],
+    "used": [
+     193
+    ],
+    "food": [
+     196
+    ],
+    "or": [
+     197,
+     210
+    ],
+    "pharmaceutical": [
+     198
+    ],
+    "micro-encapsulating": [
+     199
+    ],
+    "agent,": [
+     200
+    ],
+    "binder,": [
+     201
+    ],
+    "matrix": [
+     203
+    ],
+    "material": [
+     204
+    ],
+    "controlled": [
+     207
+    ],
+    "drug,": [
+     208
+    ],
+    "flavor,": [
+     209
+    ],
+    "nutrient": [
+     211
+    ],
+    "release": [
+     212
+    ],
+    "especially": [
+     213
+    ],
+    "in": [
+     214
+    ],
+    "acidic": [
+     216
+    ],
+    "pH.": [
+     217
+    ]
+   },
+   "cited_by_count": 5,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1587842110",
+   "doi": "https://doi.org/10.18174/151433",
+   "title": "Colloidal-scale self-assembly of microcapsules for food",
+   "publication_year": 2010,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5038625697",
+      "display_name": "F.J. Rossier Miranda",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210104197",
+       "display_name": "Food Process Engineering and Microbiology",
+       "ror": "https://ror.org/01ky8b097",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I22248866",
+        "https://openalex.org/I277688954",
+        "https://openalex.org/I4210088668",
+        "https://openalex.org/I4210104197",
+        "https://openalex.org/I4210136388",
+        "https://openalex.org/I4210142426"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I913481162",
+       "display_name": "Wageningen University & Research",
+       "ror": "https://ror.org/04qw24q55",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I913481162"
+       ]
+      }
+     ],
+     "countries": [
+      "FR",
+      "NL"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "F.J. Rossier Miranda",
+     "raw_affiliation_strings": [
+      "Wageningen University & Research",
+      "Food Process Engineering"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Wageningen University & Research",
+       "institution_ids": [
+        "https://openalex.org/I913481162"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Food Process Engineering",
+       "institution_ids": [
+        "https://openalex.org/I4210104197"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.18174/151433",
+    "doi": "https://doi.org/10.18174/151433",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.18174/151433",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Wageningen University",
+    "raw_type": "dissertation"
+   },
+   "abstract_inverted_index": {
+    "Microencapsulation": [
+     0,
+     87
+    ],
+    "is": [
+     1,
+     88,
+     105,
+     313,
+     346,
+     487,
+     502,
+     556,
+     847,
+     863,
+     880,
+     916,
+     1113,
+     1172,
+     1240
+    ],
+    "the": [
+     2,
+     43,
+     51,
+     73,
+     77,
+     100,
+     108,
+     113,
+     117,
+     122,
+     134,
+     139,
+     209,
+     212,
+     218,
+     221,
+     224,
+     231,
+     253,
+     281,
+     305,
+     308,
+     327,
+     338,
+     341,
+     367,
+     375,
+     383,
+     442,
+     445,
+     451,
+     472,
+     482,
+     485,
+     490,
+     495,
+     506,
+     520,
+     528,
+     531,
+     540,
+     546,
+     563,
+     569,
+     575,
+     578,
+     582,
+     588,
+     593,
+     598,
+     610,
+     632,
+     634,
+     653,
+     656,
+     663,
+     727,
+     750,
+     763,
+     766,
+     779,
+     784,
+     791,
+     807,
+     815,
+     851,
+     860,
+     876,
+     927,
+     930,
+     934,
+     963,
+     976,
+     980,
+     1011,
+     1049,
+     1058,
+     1089,
+     1095,
+     1107,
+     1129,
+     1170,
+     1187,
+     1191,
+     1198,
+     1203,
+     1206,
+     1209,
+     1218,
+     1224,
+     1227,
+     1267,
+     1306,
+     1315,
+     1332,
+     1335,
+     1342
+    ],
+    "technique": [
+     3
+    ],
+    "of": [
+     4,
+     20,
+     40,
+     58,
+     93,
+     102,
+     110,
+     141,
+     211,
+     220,
+     233,
+     307,
+     315,
+     351,
+     365,
+     377,
+     484,
+     497,
+     514,
+     519,
+     545,
+     577,
+     612,
+     631,
+     675,
+     681,
+     737,
+     768,
+     771,
+     781,
+     799,
+     801,
+     817,
+     859,
+     922,
+     933,
+     965,
+     1013,
+     1031,
+     1040,
+     1051,
+     1097,
+     1100,
+     1106,
+     1154,
+     1159,
+     1169,
+     1190,
+     1194,
+     1197,
+     1205,
+     1217,
+     1226,
+     1251,
+     1255,
+     1287,
+     1292,
+     1317,
+     1331,
+     1337,
+     1344
+    ],
+    "enclosing": [
+     5
+    ],
+    "valuable": [
+     6
+    ],
+    "or": [
+     7,
+     69,
+     154,
+     189,
+     466,
+     626,
+     837,
+     869,
+     912,
+     940,
+     951,
+     991
+    ],
+    "delicate": [
+     8,
+     613
+    ],
+    "materials": [
+     9,
+     79,
+     156,
+     254,
+     614,
+     1009,
+     1131,
+     1207,
+     1272
+    ],
+    "in": [
+     10,
+     80,
+     90,
+     116,
+     198,
+     278,
+     286,
+     318,
+     374,
+     426,
+     431,
+     434,
+     471,
+     509,
+     684,
+     689,
+     739,
+     783,
+     850,
+     979,
+     1001,
+     1025,
+     1120,
+     1142,
+     1164,
+     1262,
+     1334,
+     1341
+    ],
+    "small": [
+     11,
+     446
+    ],
+    "containers": [
+     12,
+     17
+    ],
+    "for": [
+     13,
+     50,
+     107,
+     251,
+     288,
+     562,
+     609,
+     618,
+     919,
+     929,
+     1208,
+     1220,
+     1269,
+     1289,
+     1305,
+     1314
+    ],
+    "targeted": [
+     14
+    ],
+    "delivery.": [
+     15
+    ],
+    "These": [
+     16,
+     409
+    ],
+    "may": [
+     18,
+     144
+    ],
+    "consist": [
+     19
+    ],
+    "a": [
+     21,
+     24,
+     32,
+     36,
+     56,
+     62,
+     83,
+     91,
+     201,
+     241,
+     331,
+     358,
+     362,
+     429,
+     572,
+     607,
+     735,
+     744,
+     787,
+     843,
+     944,
+     1014,
+     1067,
+     1074,
+     1139,
+     1146,
+     1234,
+     1279,
+     1302,
+     1328
+    ],
+    "core": [
+     22
+    ],
+    "and": [
+     23,
+     46,
+     72,
+     97,
+     120,
+     151,
+     160,
+     215,
+     217,
+     247,
+     260,
+     324,
+     403,
+     422,
+     478,
+     517,
+     530,
+     542,
+     566,
+     655,
+     686,
+     691,
+     803,
+     819,
+     833,
+     996,
+     1043,
+     1102,
+     1122,
+     1162,
+     1174,
+     1223,
+     1281,
+     1284,
+     1323
+    ],
+    "thin": [
+     25,
+     363
+    ],
+    "shell": [
+     26,
+     333,
+     594,
+     751,
+     785
+    ],
+    "surrounding": [
+     27
+    ],
+    "it.": [
+     28
+    ],
+    "The": [
+     29,
+     53,
+     191,
+     310,
+     343,
+     512,
+     548,
+     641,
+     695,
+     758,
+     890,
+     914,
+     1005,
+     1104,
+     1167,
+     1249
+    ],
+    "core,": [
+     30
+    ],
+    "with": [
+     31,
+     55,
+     173,
+     334,
+     372,
+     395,
+     678,
+     715,
+     938,
+     949,
+     962,
+     984,
+     989,
+     1266,
+     1327
+    ],
+    "size": [
+     33,
+     214,
+     306,
+     483
+    ],
+    "ranging": [
+     34
+    ],
+    "from": [
+     35,
+     179,
+     297,
+     419,
+     463,
+     749
+    ],
+    "few": [
+     37,
+     63,
+     378
+    ],
+    "to": [
+     38,
+     75,
+     82,
+     129,
+     132,
+     243,
+     391,
+     413,
+     428,
+     454,
+     475,
+     523,
+     526,
+     533,
+     553,
+     586,
+     591,
+     600,
+     647,
+     708,
+     796,
+     842,
+     875,
+     897,
+     975,
+     1117,
+     1126,
+     1149,
+     1156,
+     1201,
+     1229,
+     1277,
+     1297
+    ],
+    "hundreds": [
+     39
+    ],
+    "micrometers,": [
+     41
+    ],
+    "contains": [
+     42
+    ],
+    "active": [
+     44,
+     78,
+     621
+    ],
+    "material,": [
+     45
+    ],
+    "serves": [
+     47
+    ],
+    "as": [
+     48,
+     171,
+     301,
+     493,
+     606,
+     616,
+     719,
+     730,
+     886,
+     924,
+     982
+    ],
+    "template": [
+     49,
+     302,
+     494
+    ],
+    "microcapsule.": [
+     52,
+     309
+    ],
+    "shell,": [
+     54,
+     222,
+     529,
+     1283
+    ],
+    "thickness": [
+     57,
+     219,
+     368,
+     752
+    ],
+    "no": [
+     59
+    ],
+    "more": [
+     60,
+     183,
+     882,
+     952,
+     992
+    ],
+    "than": [
+     61,
+     743,
+     883
+    ],
+    "hundred": [
+     64
+    ],
+    "nanometers,": [
+     65
+    ],
+    "lends": [
+     66
+    ],
+    "mechanical,": [
+     67
+    ],
+    "physical,": [
+     68
+    ],
+    "chemical": [
+     70
+    ],
+    "protection,": [
+     71
+    ],
+    "means": [
+     74,
+     532
+    ],
+    "release": [
+     76,
+     543
+    ],
+    "response": [
+     81,
+     427,
+     915
+    ],
+    "well": [
+     84
+    ],
+    "defined": [
+     85,
+     336,
+     397,
+     488
+    ],
+    "trigger.": [
+     86
+    ],
+    "used": [
+     89,
+     196,
+     492,
+     525,
+     1119
+    ],
+    "number": [
+     92,
+     921,
+     1050
+    ],
+    "industries,": [
+     94
+    ],
+    "e.g.": [
+     95
+    ],
+    "pharmaceutics": [
+     96
+    ],
+    "food.": [
+     98
+    ],
+    "In": [
+     99,
+     138,
+     162,
+     262,
+     448,
+     660,
+     854,
+     1071
+    ],
+    "case": [
+     101,
+     140,
+     928
+    ],
+    "medicines,": [
+     103
+    ],
+    "microencapsulation": [
+     104,
+     143,
+     164,
+     192,
+     289,
+     649,
+     1109
+    ],
+    "important": [
+     106,
+     1242
+    ],
+    "delivery": [
+     109,
+     440
+    ],
+    "drugs": [
+     111
+    ],
+    "at": [
+     112,
+     121,
+     326,
+     568,
+     701,
+     762,
+     811,
+     904,
+     909,
+     1021
+    ],
+    "correct": [
+     114
+    ],
+    "location,": [
+     115
+    ],
+    "right": [
+     118,
+     123,
+     1188
+    ],
+    "dose,": [
+     119
+    ],
+    "moment,": [
+     124
+    ],
+    "which": [
+     125,
+     303,
+     319,
+     366,
+     469,
+     619,
+     705,
+     879,
+     999,
+     1256
+    ],
+    "otherwise": [
+     126
+    ],
+    "would": [
+     127,
+     148,
+     438,
+     829,
+     1065
+    ],
+    "have": [
+     128,
+     381,
+     560,
+     638
+    ],
+    "be": [
+     130,
+     237,
+     257,
+     370,
+     461,
+     524,
+     554,
+     775,
+     1018,
+     1082,
+     1092,
+     1118,
+     1260
+    ],
+    "overdosed": [
+     131
+    ],
+    "reach": [
+     133
+    ],
+    "desired": [
+     135
+    ],
+    "therapeutic": [
+     136
+    ],
+    "effects.": [
+     137
+    ],
+    "food,": [
+     142,
+     252
+    ],
+    "mask": [
+     145
+    ],
+    "ingredients": [
+     146,
+     234
+    ],
+    "that": [
+     147,
+     194,
+     235,
+     314,
+     437,
+     550,
+     557,
+     651,
+     726,
+     778,
+     826,
+     956,
+     968,
+     1080,
+     1114,
+     1238,
+     1273
+    ],
+    "cause": [
+     149
+    ],
+    "off-taste": [
+     150
+    ],
+    "protect": [
+     152,
+     414
+    ],
+    "sensitive": [
+     153,
+     625
+    ],
+    "volatile": [
+     155
+    ],
+    "like": [
+     157,
+     1214
+    ],
+    "flavors,": [
+     158
+    ],
+    "aromas,": [
+     159
+    ],
+    "antioxidants.": [
+     161
+    ],
+    "addition,": [
+     163
+    ],
+    "will": [
+     165
+    ],
+    "enable": [
+     166
+    ],
+    "new": [
+     167,
+     174,
+     648,
+     1270
+    ],
+    "product": [
+     168
+    ],
+    "concepts,": [
+     169
+    ],
+    "such": [
+     170,
+     615
+    ],
+    "products": [
+     172,
+     178
+    ],
+    "sensory": [
+     175
+    ],
+    "experiences": [
+     176
+    ],
+    "(fizzy": [
+     177
+    ],
+    "encapsulated": [
+     180,
+     417
+    ],
+    "CO2)": [
+     181
+    ],
+    "and,": [
+     182
+    ],
+    "importantly,": [
+     184
+    ],
+    "healthier": [
+     185
+    ],
+    "foods": [
+     186
+    ],
+    "including": [
+     187
+    ],
+    "nutraceuticals": [
+     188
+    ],
+    "probiotics.": [
+     190
+    ],
+    "methods": [
+     193,
+     246,
+     385,
+     583
+    ],
+    "are": [
+     195,
+     268,
+     354,
+     411,
+     457,
+     623,
+     644,
+     666,
+     969,
+     1232,
+     1295
+    ],
+    "nowadays": [
+     197
+    ],
+    "industry": [
+     199
+    ],
+    "on": [
+     200,
+     230,
+     357,
+     405,
+     574,
+     668,
+     734,
+     790,
+     1037,
+     1186,
+     1253
+    ],
+    "fairly": [
+     202
+    ],
+    "large": [
+     203
+    ],
+    "scale": [
+     204
+    ],
+    "allow": [
+     205
+    ],
+    "limited": [
+     206
+    ],
+    "control": [
+     207,
+     538,
+     1202,
+     1291
+    ],
+    "over": [
+     208,
+     539
+    ],
+    "uniformity": [
+     210
+    ],
+    "microcapsule": [
+     213,
+     599,
+     1247,
+     1299
+    ],
+    "geometry,": [
+     216,
+     516
+    ],
+    "while": [
+     223
+    ],
+    "harsh": [
+     225
+    ],
+    "operation": [
+     226
+    ],
+    "conditions": [
+     227,
+     421
+    ],
+    "pose": [
+     228
+    ],
+    "restrictions": [
+     229
+    ],
+    "type": [
+     232
+    ],
+    "can": [
+     236,
+     369,
+     460,
+     1091,
+     1259,
+     1274
+    ],
+    "used.": [
+     238
+    ],
+    "This": [
+     239,
+     746,
+     846,
+     972
+    ],
+    "poses": [
+     240
+    ],
+    "challenge": [
+     242
+    ],
+    "improve": [
+     244
+    ],
+    "production": [
+     245,
+     1316
+    ],
+    "materials.": [
+     248,
+     408,
+     480,
+     580
+    ],
+    "Besides,": [
+     249
+    ],
+    "specifically": [
+     250
+    ],
+    "should": [
+     255,
+     559
+    ],
+    "additionally": [
+     256
+    ],
+    "food": [
+     258,
+     406,
+     1007,
+     1307
+    ],
+    "grade": [
+     259,
+     407,
+     1008
+    ],
+    "inexpensive.": [
+     261
+    ],
+    "this": [
+     263,
+     1072,
+     1136,
+     1239,
+     1263,
+     1293,
+     1325
+    ],
+    "thesis,": [
+     264,
+     1264
+    ],
+    "microcapsules": [
+     265,
+     410,
+     486,
+     501,
+     669,
+     797,
+     808,
+     862,
+     891,
+     937,
+     948,
+     967,
+     1320
+    ],
+    "(1-20": [
+     266
+    ],
+    "micron)": [
+     267
+    ],
+    "constructed": [
+     269
+    ],
+    "via": [
+     270
+    ],
+    "self-assembly;": [
+     271
+    ],
+    "i.e.": [
+     272
+    ],
+    "using": [
+     273,
+     283,
+     387,
+     399,
+     1145,
+     1321
+    ],
+    "driving": [
+     274
+    ],
+    "forces": [
+     275
+    ],
+    "already": [
+     276
+    ],
+    "available": [
+     277,
+     452,
+     1006
+    ],
+    "nature.": [
+     279
+    ],
+    "From": [
+     280
+    ],
+    "routes": [
+     282
+    ],
+    "self-assembly": [
+     284
+    ],
+    "proposed": [
+     285
+    ],
+    "literature": [
+     287
+    ],
+    "two": [
+     290,
+     384,
+     1108
+    ],
+    "called": [
+     291
+    ],
+    "our": [
+     292
+    ],
+    "special": [
+     293
+    ],
+    "attention,": [
+     294
+    ],
+    "both": [
+     295,
+     564
+    ],
+    "starting": [
+     296
+    ],
+    "an": [
+     298,
+     415,
+     731,
+     1241
+    ],
+    "oil": [
+     299,
+     565,
+     712
+    ],
+    "droplet": [
+     300,
+     491
+    ],
+    "determines": [
+     304
+    ],
+    "first": [
+     311,
+     664
+    ],
+    "route": [
+     312,
+     345
+    ],
+    "colloidosome": [
+     316,
+     654,
+     1069
+    ],
+    "preparation,": [
+     317
+    ],
+    "colloidal": [
+     320,
+     521,
+     589
+    ],
+    "particles": [
+     321,
+     522,
+     558,
+     590,
+     602,
+     633,
+     1034,
+     1062
+    ],
+    "adsorb": [
+     322
+    ],
+    "irreversibly": [
+     323
+    ],
+    "organize": [
+     325
+    ],
+    "oil-water": [
+     328
+    ],
+    "interface,": [
+     329,
+     570
+    ],
+    "creating": [
+     330,
+     361
+    ],
+    "sturdy": [
+     332
+    ],
+    "pores": [
+     335,
+     1090
+    ],
+    "by": [
+     337,
+     386,
+     489,
+     671,
+     754,
+     888
+    ],
+    "interstices": [
+     339
+    ],
+    "between": [
+     340
+    ],
+    "particles.": [
+     342
+    ],
+    "second": [
+     344,
+     1015
+    ],
+    "electrostatic": [
+     347,
+     673,
+     822
+    ],
+    "layer-by-layer": [
+     348,
+     657,
+     1152,
+     1319
+    ],
+    "adsorption:": [
+     349
+    ],
+    "polyelectrolytes": [
+     350,
+     1115
+    ],
+    "opposite": [
+     352
+    ],
+    "charge": [
+     353
+    ],
+    "sequentially": [
+     355
+    ],
+    "adsorbed": [
+     356,
+     729,
+     1036,
+     1059
+    ],
+    "charged": [
+     359,
+     711,
+     1032
+    ],
+    "template,": [
+     360
+    ],
+    "film": [
+     364
+    ],
+    "controlled": [
+     371,
+     1246
+    ],
+    "precision": [
+     373
+    ],
+    "order": [
+     376
+    ],
+    "nanometers.": [
+     379
+    ],
+    "We": [
+     380
+    ],
+    "combined": [
+     382,
+     1265
+    ],
+    "larger": [
+     388,
+     742
+    ],
+    "building": [
+     389
+    ],
+    "blocks": [
+     390
+    ],
+    "construct": [
+     392
+    ],
+    "stronger": [
+     393
+    ],
+    "shells": [
+     394,
+     981
+    ],
+    "better": [
+     396,
+     1285
+    ],
+    "characteristics,": [
+     398
+    ],
+    "less": [
+     400,
+     941
+    ],
+    "adsorption": [
+     401,
+     658,
+     674,
+     767,
+     1052,
+     1096,
+     1153
+    ],
+    "cycles": [
+     402
+    ],
+    "based": [
+     404
+    ],
+    "designed": [
+     412
+    ],
+    "eventual": [
+     416
+    ],
+    "material": [
+     418
+    ],
+    "low-pH": [
+     420
+    ],
+    "deliver": [
+     423
+    ],
+    "their": [
+     424,
+     835,
+     893
+    ],
+    "contents": [
+     425
+    ],
+    "change": [
+     430
+    ],
+    "pH,": [
+     432,
+     813,
+     832
+    ],
+    "having": [
+     433
+    ],
+    "mind": [
+     435
+    ],
+    "applications": [
+     436
+    ],
+    "require": [
+     439,
+     1177
+    ],
+    "through": [
+     441,
+     1094
+    ],
+    "stomach": [
+     443
+    ],
+    "into": [
+     444,
+     1301
+    ],
+    "intestine.": [
+     447
+    ],
+    "Chapter": [
+     449,
+     661,
+     855,
+     1026,
+     1143,
+     1309
+    ],
+    "2,": [
+     450
+    ],
+    "techniques": [
+     453,
+     650
+    ],
+    "produce": [
+     455
+    ],
+    "colloidosomes": [
+     456
+    ],
+    "reviewed.": [
+     458
+    ],
+    "Microcapsules": [
+     459
+    ],
+    "assembled": [
+     462,
+     810,
+     1019
+    ],
+    "both,": [
+     464
+    ],
+    "oil-in-water": [
+     465
+    ],
+    "water-in-oil": [
+     467
+    ],
+    "emulsions,": [
+     468
+    ],
+    "translates": [
+     470
+    ],
+    "potential": [
+     473
+    ],
+    "ability": [
+     474
+    ],
+    "encapsulate": [
+     476
+    ],
+    "hydrophilic": [
+     477,
+     1060
+    ],
+    "hydrophobic": [
+     479
+    ],
+    "Since": [
+     481,
+     806
+    ],
+    "construction": [
+     496
+    ],
+    "almost": [
+     498
+    ],
+    "perfectly": [
+     499
+    ],
+    "monodisperse": [
+     500
+    ],
+    "within": [
+     503
+    ],
+    "reach,": [
+     504
+    ],
+    "given": [
+     505
+    ],
+    "current": [
+     507
+    ],
+    "developments": [
+     508,
+     1340
+    ],
+    "emulsification": [
+     510
+    ],
+    "technology.": [
+     511
+    ],
+    "choice": [
+     513,
+     576
+    ],
+    "size,": [
+     515
+    ],
+    "origin": [
+     518
+    ],
+    "assemble": [
+     527,
+     1278
+    ],
+    "lock": [
+     534,
+     587
+    ],
+    "them": [
+     535
+    ],
+    "together,": [
+     536
+    ],
+    "gives": [
+     537
+    ],
+    "targeting": [
+     541
+    ],
+    "behavior": [
+     544
+    ],
+    "colloidosomes.": [
+     547
+    ],
+    "requirement": [
+     549
+    ],
+    "always": [
+     551
+    ],
+    "needs": [
+     552
+    ],
+    "met": [
+     555
+    ],
+    "affinity": [
+     561
+    ],
+    "water": [
+     567
+    ],
+    "imposing": [
+     571
+    ],
+    "restriction": [
+     573
+    ],
+    "to-be-used": [
+     579
+    ],
+    "Further,": [
+     581
+    ],
+    "usually": [
+     584
+    ],
+    "applied": [
+     585
+    ],
+    "form": [
+     592
+    ],
+    "(e.g.": [
+     595
+    ],
+    "heat": [
+     596,
+     624
+    ],
+    "up": [
+     597,
+     1155
+    ],
+    "sinter": [
+     601
+    ],
+    "together)": [
+     603
+    ],
+    "were": [
+     604,
+     809,
+     1132
+    ],
+    "seen": [
+     605
+    ],
+    "drawback": [
+     608,
+     1105
+    ],
+    "encapsulation": [
+     611,
+     696
+    ],
+    "foods,": [
+     617
+    ],
+    "many": [
+     620
+    ],
+    "components": [
+     622
+    ],
+    "volatile.": [
+     627
+    ],
+    "Without": [
+     628
+    ],
+    "significant": [
+     629
+    ],
+    "sintering": [
+     630
+    ],
+    "capsule": [
+     635
+    ],
+    "does": [
+     636,
+     1175
+    ],
+    "not": [
+     637,
+     1176
+    ],
+    "protective": [
+     639
+    ],
+    "properties.": [
+     640
+    ],
+    "next": [
+     642,
+     852
+    ],
+    "chapters": [
+     643
+    ],
+    "therefore": [
+     645
+    ],
+    "devoted": [
+     646
+    ],
+    "complement": [
+     652
+    ],
+    "routes.": [
+     659
+    ],
+    "3,": [
+     662
+    ],
+    "results": [
+     665
+    ],
+    "presented": [
+     667,
+     1024
+    ],
+    "prepared": [
+     670
+    ],
+    "sequential": [
+     672,
+     1038
+    ],
+    "protein": [
+     676,
+     717,
+     802,
+     1042,
+     1101,
+     1160
+    ],
+    "fibrils,": [
+     677
+    ],
+    "approximate": [
+     679
+    ],
+    "dimensions": [
+     680
+    ],
+    "1": [
+     682
+    ],
+    "\u00b5m": [
+     683
+    ],
+    "length": [
+     685
+    ],
+    "4": [
+     687,
+     856
+    ],
+    "nm": [
+     688,
+     874
+    ],
+    "width,": [
+     690
+    ],
+    "high": [
+     692,
+     1002,
+     1044
+    ],
+    "methoxyl": [
+     693,
+     1045
+    ],
+    "pectin.": [
+     694,
+     772,
+     1103
+    ],
+    "procedure": [
+     697
+    ],
+    "was": [
+     698,
+     747,
+     926,
+     973,
+     1035,
+     1085
+    ],
+    "carried": [
+     699
+    ],
+    "out": [
+     700,
+     1128,
+     1151
+    ],
+    "low": [
+     702,
+     812,
+     831,
+     1022
+    ],
+    "pH": [
+     703,
+     898,
+     905,
+     910,
+     1003
+    ],
+    "(3.5),": [
+     704
+    ],
+    "allowed": [
+     706,
+     1010
+    ],
+    "us": [
+     707
+    ],
+    "use": [
+     709
+    ],
+    "positively": [
+     710
+    ],
+    "droplets": [
+     713
+    ],
+    "stabilized": [
+     714,
+     1057
+    ],
+    "whey": [
+     716,
+     1041
+    ],
+    "isolate": [
+     718
+    ],
+    "templates.": [
+     720
+    ],
+    "Confocal": [
+     721
+    ],
+    "scanning": [
+     722,
+     755,
+     985
+    ],
+    "laser": [
+     723
+    ],
+    "microscopy": [
+     724
+    ],
+    "showed": [
+     725
+    ],
+    "fibrils": [
+     728,
+     759,
+     782,
+     868,
+     1161
+    ],
+    "open": [
+     732
+    ],
+    "structure": [
+     733,
+     1079
+    ],
+    "layer": [
+     736,
+     770,
+     866,
+     1030
+    ],
+    "pectin": [
+     738,
+     804,
+     1163
+    ],
+    "quantities": [
+     740
+    ],
+    "much": [
+     741
+    ],
+    "monolayer.": [
+     745
+    ],
+    "confirmed": [
+     748
+    ],
+    "determined": [
+     753
+    ],
+    "electron": [
+     756,
+     986
+    ],
+    "microscopy.": [
+     757
+    ],
+    "remained": [
+     760
+    ],
+    "trapped": [
+     761
+    ],
+    "surface": [
+     764,
+     1215
+    ],
+    "after": [
+     765
+    ],
+    "another": [
+     769
+    ],
+    "It": [
+     773
+    ],
+    "could": [
+     774,
+     1081
+    ],
+    "shown": [
+     776
+    ],
+    "indirectly": [
+     777
+    ],
+    "inclusion": [
+     780
+    ],
+    "had": [
+     786,
+     943,
+     954,
+     994
+    ],
+    "tremendous": [
+     788
+    ],
+    "impact": [
+     789
+    ],
+    "mechanical": [
+     792,
+     931
+    ],
+    "strength": [
+     793,
+     932,
+     964
+    ],
+    "when": [
+     794,
+     840,
+     895
+    ],
+    "compared": [
+     795
+    ],
+    "made": [
+     798
+    ],
+    "layers": [
+     800,
+     942,
+     953,
+     993,
+     1039,
+     1056,
+     1099,
+     1158
+    ],
+    "only.": [
+     805
+    ],
+    "under": [
+     814
+    ],
+    "action": [
+     816
+    ],
+    "pH-": [
+     818
+    ],
+    "ionic": [
+     820
+    ],
+    "strength-dependent": [
+     821
+    ],
+    "interactions,": [
+     823
+    ],
+    "we": [
+     824,
+     1137,
+     1236
+    ],
+    "envision": [
+     825
+    ],
+    "these": [
+     827
+    ],
+    "capsules": [
+     828,
+     988
+    ],
+    "survive": [
+     830
+    ],
+    "increase": [
+     834
+    ],
+    "permeability,": [
+     836
+    ],
+    "totally": [
+     838
+    ],
+    "disorganize,": [
+     839
+    ],
+    "exposed": [
+     841,
+     896
+    ],
+    "neutral": [
+     844
+    ],
+    "pH.": [
+     845
+    ],
+    "further": [
+     848,
+     1312
+    ],
+    "elucidated": [
+     849
+    ],
+    "chapter.": [
+     853
+    ],
+    "extensive": [
+     857
+    ],
+    "characterization": [
+     858
+    ],
+    "fibril-reinforced": [
+     861
+    ],
+    "reported.": [
+     864
+    ],
+    "Each": [
+     865
+    ],
+    "(of": [
+     867
+    ],
+    "pectin)": [
+     870
+    ],
+    "added": [
+     871
+    ],
+    "approximately": [
+     872
+    ],
+    "30": [
+     873
+    ],
+    "total": [
+     877
+    ],
+    "thickness,": [
+     878
+    ],
+    "considerably": [
+     881
+    ],
+    "monolayer": [
+     884
+    ],
+    "coverage,": [
+     885
+    ],
+    "measured": [
+     887
+    ],
+    "reflectometry.": [
+     889
+    ],
+    "keep": [
+     892
+    ],
+    "integrity": [
+     894
+    ],
+    "below": [
+     899
+    ],
+    "5.2": [
+     900
+    ],
+    "(showing": [
+     901
+    ],
+    "slow": [
+     902
+    ],
+    "dissolution": [
+     903
+    ],
+    "2),": [
+     906
+    ],
+    "but": [
+     907,
+     1077
+    ],
+    "disintegrate": [
+     908
+    ],
+    "7": [
+     911,
+     939,
+     1310
+    ],
+    "higher.": [
+     913
+    ],
+    "non": [
+     917
+    ],
+    "linear": [
+     918
+    ],
+    "increasing": [
+     920
+    ],
+    "layers,": [
+     923
+    ],
+    "it": [
+     925,
+     1183
+    ],
+    "microcapsules.": [
+     935
+    ],
+    "While": [
+     936
+    ],
+    "similar": [
+     945
+    ],
+    "Young": [
+     946
+    ],
+    "modulus,": [
+     947
+    ],
+    "8": [
+     950,
+     990
+    ],
+    "twice": [
+     955
+    ],
+    "strength,": [
+     957
+    ],
+    "around": [
+     958,
+     1180
+    ],
+    "0.6": [
+     959
+    ],
+    "GPa,": [
+     960
+    ],
+    "comparable": [
+     961
+    ],
+    "polymeric": [
+     966
+    ],
+    "chemically": [
+     970
+    ],
+    "cross-linked.": [
+     971
+    ],
+    "related": [
+     974
+    ],
+    "defects": [
+     977
+    ],
+    "present": [
+     978
+    ],
+    "observed": [
+     983
+    ],
+    "microscope:": [
+     987
+    ],
+    "smooth": [
+     995
+    ],
+    "defect-free": [
+     997
+    ],
+    "shells,": [
+     998
+    ],
+    "resulted": [
+     1000
+    ],
+    "stability.": [
+     1004
+    ],
+    "definition": [
+     1012
+    ],
+    "system": [
+     1016
+    ],
+    "(to": [
+     1017
+    ],
+    "also": [
+     1020
+    ],
+    "pH)": [
+     1023
+    ],
+    "5.": [
+     1027
+    ],
+    "A": [
+     1028
+    ],
+    "single": [
+     1029
+    ],
+    "silica": [
+     1033,
+     1061
+    ],
+    "pectin,": [
+     1046
+    ],
+    "therewith": [
+     1047
+    ],
+    "reducing": [
+     1048
+    ],
+    "steps.": [
+     1053
+    ],
+    "Those": [
+     1054
+    ],
+    "pre-adsorbed": [
+     1055
+    ],
+    "that,": [
+     1063
+    ],
+    "otherwise,": [
+     1064
+    ],
+    "make": [
+     1066
+    ],
+    "poor": [
+     1068
+    ],
+    "structure.": [
+     1070
+    ],
+    "way": [
+     1073
+    ],
+    "highly": [
+     1075
+    ],
+    "porous": [
+     1076
+    ],
+    "strong": [
+     1078
+    ],
+    "easily": [
+     1083
+    ],
+    "loaded": [
+     1084
+    ],
+    "obtained.": [
+     1086
+    ],
+    "After": [
+     1087
+    ],
+    "loading": [
+     1088
+    ],
+    "closed": [
+     1093
+    ],
+    "additional": [
+     1098
+    ],
+    "systems": [
+     1110
+    ],
+    "described": [
+     1111
+    ],
+    "above": [
+     1112
+    ],
+    "needed": [
+     1116
+    ],
+    "excess,": [
+     1121
+    ],
+    "intermediate": [
+     1123
+    ],
+    "washing": [
+     1124
+    ],
+    "steps": [
+     1125
+    ],
+    "rinse": [
+     1127
+    ],
+    "non-adsorbed": [
+     1130
+    ],
+    "essential.": [
+     1133
+    ],
+    "To": [
+     1134
+    ],
+    "overcome": [
+     1135
+    ],
+    "went": [
+     1138
+    ],
+    "step": [
+     1140,
+     1243
+    ],
+    "ahead": [
+     1141
+    ],
+    "6": [
+     1144
+    ],
+    "microfluidic": [
+     1147,
+     1199
+    ],
+    "device": [
+     1148
+    ],
+    "carry": [
+     1150
+    ],
+    "ten": [
+     1157
+    ],
+    "continuous": [
+     1165
+    ],
+    "mode.": [
+     1166
+    ],
+    "design": [
+     1168,
+     1286
+    ],
+    "chip": [
+     1171,
+     1219
+    ],
+    "simple": [
+     1173
+    ],
+    "complex": [
+     1178
+    ],
+    "infrastructure": [
+     1179
+    ],
+    "it,": [
+     1181
+    ],
+    "since": [
+     1182
+    ],
+    "relies": [
+     1184
+    ],
+    "only": [
+     1185
+    ],
+    "balance": [
+     1189
+    ],
+    "hydraulic": [
+     1192
+    ],
+    "resistances": [
+     1193
+    ],
+    "different": [
+     1195
+    ],
+    "sections": [
+     1196
+    ],
+    "circuit": [
+     1200
+    ],
+    "dose": [
+     1204
+    ],
+    "microcapsules\u2019": [
+     1210
+    ],
+    "assembly.": [
+     1211
+    ],
+    "Although": [
+     1212
+    ],
+    "issues": [
+     1213
+    ],
+    "modification": [
+     1216
+    ],
+    "long-run": [
+     1221
+    ],
+    "operation,": [
+     1222
+    ],
+    "scale-up": [
+     1225
+    ],
+    "process": [
+     1228,
+     1294
+    ],
+    "industrially-interesting": [
+     1230
+    ],
+    "volumes": [
+     1231
+    ],
+    "still": [
+     1233
+    ],
+    "challenge,": [
+     1235
+    ],
+    "feel": [
+     1237
+    ],
+    "forward": [
+     1244
+    ],
+    "toward": [
+     1245
+    ],
+    "formation.": [
+     1248
+    ],
+    "integration": [
+     1250
+    ],
+    "knowledge": [
+     1252
+    ],
+    "self-assembly,": [
+     1254
+    ],
+    "some": [
+     1257
+    ],
+    "examples": [
+     1258
+    ],
+    "found": [
+     1261
+    ],
+    "search": [
+     1268
+    ],
+    "food-grade": [
+     1271
+    ],
+    "act": [
+     1275
+    ],
+    "synergistically": [
+     1276
+    ],
+    "smarter": [
+     1280
+    ],
+    "multifunctional": [
+     1282
+    ],
+    "microfluidics": [
+     1288
+    ],
+    "tight": [
+     1290
+    ],
+    "key": [
+     1296
+    ],
+    "mature": [
+     1298
+    ],
+    "formation": [
+     1300
+    ],
+    "real": [
+     1303
+    ],
+    "tool": [
+     1304
+    ],
+    "industry.": [
+     1308
+    ],
+    "discusses": [
+     1311
+    ],
+    "requirements": [
+     1313
+    ],
+    "reinforced": [
+     1318
+    ],
+    "microfluidics,": [
+     1322
+    ],
+    "closes": [
+     1324
+    ],
+    "thesis": [
+     1326
+    ],
+    "general": [
+     1329
+    ],
+    "discussion": [
+     1330
+    ],
+    "results,": [
+     1333
+    ],
+    "light": [
+     1336
+    ],
+    "possible": [
+     1338
+    ],
+    "future": [
+     1339
+    ],
+    "area": [
+     1343
+    ],
+    "microencapsulation.": [
+     1345
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://research.wur.nl/en/publications/colloidal-scale-self-assembly-of-microcapsules-for-food",
+    "any_repository_has_fulltext": true
+   }
+  }
+ ]
+}

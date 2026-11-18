@@ -1,0 +1,45 @@
+seed 0 it   0 beta 1.0 loss 0.5202  (3s)
+seed 0 it  25 beta 1.4 loss 0.0408  (27s)
+seed 0 it  50 beta 2.0 loss 0.0117  (38s)
+seed 0 it  75 beta 2.8 loss 0.0068  (48s)
+seed 0 it 100 beta 4.0 loss 0.0060  (57s)
+seed 0 it 125 beta 5.7 loss 0.0058  (66s)
+seed 0 it 149 beta 8.0 loss 0.0059  (74s)
+seed 0 hard-binary loss 0.0271
+seed 1 it   0 beta 1.0 loss 0.6311  (0s)
+seed 1 it  25 beta 1.4 loss 0.0354  (11s)
+seed 1 it  50 beta 2.0 loss 0.0086  (19s)
+seed 1 it  75 beta 2.8 loss 0.0062  (24s)
+seed 1 it 100 beta 4.0 loss 0.0056  (29s)
+seed 1 it 125 beta 5.7 loss 0.0055  (35s)
+seed 1 it 149 beta 8.0 loss 0.0055  (43s)
+seed 1 hard-binary loss 0.0111
+{
+ "loss": 0.011071773245930672,
+ "seed": 1,
+ "onset_target_s": [
+  1.0,
+  9.0
+ ],
+ "onset_design_s": [
+  1.0,
+  9.0
+ ],
+ "overlap": 0.44609951972961426
+}
+ beta 5.7 loss 0.0055  (39s)
+seed 1 it 149 beta 8.0 loss 0.0055  (44s)
+seed 1 hard-binary loss 0.0111
+{
+ "loss": 0.011071773245930672,
+ "seed": 1,
+ "onset_target_s": [
+  1.0,
+  9.0
+ ],
+ "onset_design_s": [
+  1.0,
+  9.0
+ ],
+ "overlap": 0.44609951972961426
+}

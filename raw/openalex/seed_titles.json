@@ -1,0 +1,2379 @@
+{
+ "query_id": "seed_titles",
+ "cluster": "seed",
+ "query": "verified sweep titles",
+ "results": [
+  {
+   "id": "https://openalex.org/W2318507018",
+   "doi": "https://doi.org/10.1021/am401871u",
+   "title": "Layer-by-Layer Assembled Multilayer Shells for Encapsulation and Release of Fragrance",
+   "publication_year": 2013,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5090250590",
+      "display_name": "Anton Sadovoy",
+      "orcid": "https://orcid.org/0000-0002-1996-1106",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1996-1106"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Anton V. Sadovoy",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5069549009",
+      "display_name": "Maria V. Lomova",
+      "orcid": "https://orcid.org/0000-0002-7464-1754",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7464-1754"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I125219893",
+       "display_name": "Saratov State University",
+       "ror": "https://ror.org/05jcsqx24",
+       "country_code": "RU",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I125219893"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I166337079",
+       "display_name": "Queen Mary University of London",
+       "ror": "https://ror.org/026zzn846",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ],
+     "countries": [
+      "GB",
+      "RU"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maria V. Lomova",
+     "raw_affiliation_strings": [
+      "Saratov State University, 83 Astrakhanskaya Street, Saratov, 410012, Russia",
+      "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Saratov State University, 83 Astrakhanskaya Street, Saratov, 410012, Russia",
+       "institution_ids": [
+        "https://openalex.org/I125219893"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071460952",
+      "display_name": "Maria N. Antipina",
+      "orcid": "https://orcid.org/0000-0001-8535-5772",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8535-5772"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maria N. Antipina",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5083852657",
+      "display_name": "Norbert A. Braun",
+      "orcid": "https://orcid.org/0000-0002-6134-8882",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6134-8882"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Norbert A. Braun",
+     "raw_affiliation_strings": [
+      "Symrise Asia Pacific Pte. Ltd., Scent & Care, Innovation, 226 Pandan Loop, Singapore 128412, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Symrise Asia Pacific Pte. Ltd., Scent & Care, Innovation, 226 Pandan Loop, Singapore 128412, Singapore",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5063248406",
+      "display_name": "Gleb B. Sukhorukov",
+      "orcid": "https://orcid.org/0000-0001-6213-0562",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6213-0562"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I166337079",
+       "display_name": "Queen Mary University of London",
+       "ror": "https://ror.org/026zzn846",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Gleb B. Sukhorukov",
+     "raw_affiliation_strings": [
+      "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5000031890",
+      "display_name": "Maxim V. Kiryukhin",
+      "orcid": "https://orcid.org/0000-0001-8960-5089",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8960-5089"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Maxim V. Kiryukhin",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/am401871u",
+    "doi": "https://doi.org/10.1021/am401871u",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/am401871u",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S164001016",
+     "display_name": "ACS Applied Materials & Interfaces",
+     "issn_l": "1944-8244",
+     "issn": [
+      "1944-8244",
+      "1944-8252"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACS Applied Materials &amp; Interfaces",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Layer-by-layer": [
+     0
+    ],
+    "assembled": [
+     1
+    ],
+    "shells": [
+     2
+    ],
+    "are": [
+     3
+    ],
+    "prospective": [
+     4
+    ],
+    "candidates": [
+     5
+    ],
+    "for": [
+     6
+    ],
+    "encapsulation,": [
+     7
+    ],
+    "stabilization,": [
+     8
+    ],
+    "storage,": [
+     9
+    ],
+    "and": [
+     10,
+     23,
+     62,
+     89,
+     142
+    ],
+    "release": [
+     11,
+     164
+    ],
+    "of": [
+     12,
+     20,
+     33,
+     46,
+     52,
+     78,
+     103,
+     106,
+     122,
+     128,
+     168,
+     175,
+     184
+    ],
+    "fragrances.": [
+     13
+    ],
+    "A": [
+     14
+    ],
+    "shell": [
+     15,
+     145
+    ],
+    "comprising": [
+     16
+    ],
+    "four": [
+     17
+    ],
+    "alternative": [
+     18
+    ],
+    "layers": [
+     19
+    ],
+    "a": [
+     21,
+     24,
+     34,
+     50
+    ],
+    "protein": [
+     22
+    ],
+    "polyphenol": [
+     25
+    ],
+    "is": [
+     26,
+     73,
+     124
+    ],
+    "employed": [
+     27,
+     54
+    ],
+    "to": [
+     28,
+     199
+    ],
+    "encapsulate": [
+     29
+    ],
+    "the": [
+     30,
+     68,
+     100,
+     112,
+     115,
+     120,
+     143,
+     157
+    ],
+    "dispersed": [
+     31
+    ],
+    "phase": [
+     32
+    ],
+    "fragrance-containing": [
+     35
+    ],
+    "oil-in-water": [
+     36
+    ],
+    "emulsion.": [
+     37
+    ],
+    "The": [
+     38,
+     70,
+     126,
+     151,
+     173
+    ],
+    "model": [
+     39
+    ],
+    "fragrance": [
+     40,
+     108,
+     130,
+     154,
+     177
+    ],
+    "used": [
+     41
+    ],
+    "in": [
+     42,
+     59
+    ],
+    "this": [
+     43
+    ],
+    "work": [
+     44
+    ],
+    "consists": [
+     45
+    ],
+    "10": [
+     47,
+     107
+    ],
+    "ingredients,": [
+     48
+    ],
+    "covering": [
+     49
+    ],
+    "range": [
+     51
+    ],
+    "typically": [
+     53
+    ],
+    "aroma": [
+     55
+    ],
+    "molecules,": [
+     56
+    ],
+    "all": [
+     57
+    ],
+    "premixed": [
+     58
+    ],
+    "equal": [
+     60
+    ],
+    "mass": [
+     61
+    ],
+    "with": [
+     63,
+     192
+    ],
+    "sunflower": [
+     64
+    ],
+    "oil": [
+     65
+    ],
+    "acting": [
+     66
+    ],
+    "as": [
+     67,
+     83
+    ],
+    "base.": [
+     69
+    ],
+    "encapsulated": [
+     71,
+     133
+    ],
+    "emulsion": [
+     72,
+     137
+    ],
+    "stable": [
+     74
+    ],
+    "after": [
+     75
+    ],
+    "2": [
+     76
+    ],
+    "months": [
+     77
+    ],
+    "storage": [
+     79
+    ],
+    "at": [
+     80,
+     139,
+     170
+    ],
+    "4": [
+     81
+    ],
+    "\u00b0C": [
+     82,
+     141
+    ],
+    "revealed": [
+     84
+    ],
+    "by": [
+     85
+    ],
+    "static": [
+     86
+    ],
+    "light": [
+     87
+    ],
+    "scattering": [
+     88
+    ],
+    "confocal": [
+     90
+    ],
+    "laser": [
+     91
+    ],
+    "scanning": [
+     92
+    ],
+    "microscopy.": [
+     93
+    ],
+    "Gas": [
+     94
+    ],
+    "chromatography/mass": [
+     95
+    ],
+    "spectrometry": [
+     96
+    ],
+    "data": [
+     97
+    ],
+    "show": [
+     98
+    ],
+    "that": [
+     99
+    ],
+    "encapsulation": [
+     101
+    ],
+    "efficiency": [
+     102
+    ],
+    "8": [
+     104
+    ],
+    "out": [
+     105
+    ],
+    "ingredients": [
+     109,
+     131,
+     155,
+     195
+    ],
+    "depends": [
+     110
+    ],
+    "on": [
+     111
+    ],
+    "water": [
+     113
+    ],
+    "solubility:": [
+     114
+    ],
+    "less": [
+     116
+    ],
+    "water-soluble": [
+     117
+    ],
+    "an": [
+     118
+    ],
+    "ingredient,": [
+     119
+    ],
+    "more": [
+     121
+    ],
+    "it": [
+     123,
+     189
+    ],
+    "encapsulated.": [
+     125
+    ],
+    "amount": [
+     127
+    ],
+    "these": [
+     129,
+     193
+    ],
+    "remaining": [
+     132
+    ],
+    "decreases": [
+     134
+    ],
+    "linearly": [
+     135
+    ],
+    "upon": [
+     136,
+     186
+    ],
+    "incubation": [
+     138,
+     169,
+     188
+    ],
+    "40": [
+     140,
+     171
+    ],
+    "multilayer": [
+     144
+    ],
+    "does": [
+     146
+    ],
+    "not": [
+     147
+    ],
+    "hinder": [
+     148
+    ],
+    "their": [
+     149
+    ],
+    "release.": [
+     150
+    ],
+    "other": [
+     152
+    ],
+    "two": [
+     153,
+     194
+    ],
+    "having": [
+     156
+    ],
+    "lowest": [
+     158
+    ],
+    "saturation": [
+     159
+    ],
+    "vapor": [
+     160
+    ],
+    "pressure": [
+     161
+    ],
+    "demonstrate": [
+     162
+    ],
+    "sustained": [
+     163
+    ],
+    "over": [
+     165,
+     181
+    ],
+    "5": [
+     166
+    ],
+    "days": [
+     167,
+     183
+    ],
+    "\u00b0C.": [
+     172
+    ],
+    "composition": [
+     174
+    ],
+    "released": [
+     176
+    ],
+    "remains": [
+     178
+    ],
+    "almost": [
+     179
+    ],
+    "constant": [
+     180
+    ],
+    "3": [
+     182
+    ],
+    "incubation,": [
+     185
+    ],
+    "further": [
+     187
+    ],
+    "becomes": [
+     190
+    ],
+    "enriched": [
+     191
+    ],
+    "when": [
+     196
+    ],
+    "others": [
+     197
+    ],
+    "start": [
+     198
+    ],
+    "be": [
+     200
+    ],
+    "depleted.": [
+     201
+    ]
+   },
+   "cited_by_count": 84,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417289395",
+   "doi": "https://doi.org/10.1016/j.cad.2026.104136",
+   "title": "PILL-CoDe: Inverse design of polypills via automatic differentiation for prescribed drug-release kinetics",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5071750843",
+      "display_name": "Rahul Kumar Padhy",
+      "orcid": "https://orcid.org/0009-0000-0500-4308",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-0500-4308"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I135310074",
+       "display_name": "University of Wisconsin\u2013Madison",
+       "ror": "https://ror.org/01y2jtd41",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I135310074"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Rahul Kumar Padhy",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, University of Wisconsin-Madison, Madison, WI, USA",
+       "institution_ids": [
+        "https://openalex.org/I135310074"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5087134720",
+      "display_name": "Aaditya Chandrasekhar",
+      "orcid": "https://orcid.org/0000-0002-3124-6631",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3124-6631"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111979921",
+       "display_name": "Northwestern University",
+       "ror": "https://ror.org/000e0be47",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111979921"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Aaditya Chandrasekhar",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering, Northwestern University, Evanston, IL, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, Northwestern University, Evanston, IL, USA",
+       "institution_ids": [
+        "https://openalex.org/I111979921"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5006261007",
+      "display_name": "Amir M. Mirzendehdel",
+      "orcid": "https://orcid.org/0000-0002-4407-1877",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4407-1877"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I146416000",
+       "display_name": "University of Kansas",
+       "ror": "https://ror.org/001tmjg57",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I146416000"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Amir M. Mirzendehdel",
+     "raw_affiliation_strings": [
+      "Department of Aerospace Engineering, University of Kansas, Lawrence, KS, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Aerospace Engineering, University of Kansas, Lawrence, KS, USA",
+       "institution_ids": [
+        "https://openalex.org/I146416000"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.cad.2026.104136",
+    "doi": "https://doi.org/10.1016/j.cad.2026.104136",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.cad.2026.104136",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0010448526001065/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210171473",
+     "display_name": "Computer-Aided Design",
+     "issn_l": "0010-4485",
+     "issn": [
+      "0010-4485",
+      "1879-2685"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "ccf-b",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computer-Aided Design",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Polypills": [
+     0
+    ],
+    "are": [
+     1,
+     61
+    ],
+    "single": [
+     2
+    ],
+    "oral": [
+     3
+    ],
+    "dosage": [
+     4
+    ],
+    "forms": [
+     5
+    ],
+    "that": [
+     6,
+     84
+    ],
+    "combine": [
+     7
+    ],
+    "multiple": [
+     8
+    ],
+    "active": [
+     9
+    ],
+    "pharmaceutical": [
+     10
+    ],
+    "ingredients": [
+     11
+    ],
+    "and": [
+     12,
+     21,
+     74,
+     89,
+     117,
+     127,
+     151,
+     162,
+     172
+    ],
+    "excipients,": [
+     13,
+     39
+    ],
+    "enabling": [
+     14
+    ],
+    "fixed-dose": [
+     15
+    ],
+    "combination": [
+     16
+    ],
+    "therapies,": [
+     17
+    ],
+    "coordinated": [
+     18
+    ],
+    "multi-phase": [
+     19
+    ],
+    "release,": [
+     20
+    ],
+    "precise": [
+     22
+    ],
+    "customization": [
+     23,
+     42
+    ],
+    "of": [
+     24,
+     37,
+     43,
+     67,
+     71,
+     103,
+     113,
+     124,
+     149,
+     169
+    ],
+    "patient-specific": [
+     25
+    ],
+    "treatment": [
+     26
+    ],
+    "protocols.": [
+     27
+    ],
+    "Recent": [
+     28
+    ],
+    "advances": [
+     29
+    ],
+    "in": [
+     30,
+     132
+    ],
+    "additive": [
+     31
+    ],
+    "manufacturing": [
+     32
+    ],
+    "facilitate": [
+     33
+    ],
+    "the": [
+     34,
+     64,
+     68,
+     104,
+     114,
+     134,
+     158
+    ],
+    "physical": [
+     35
+    ],
+    "realization": [
+     36
+    ],
+    "multi-material": [
+     38
+    ],
+    "offering": [
+     40
+    ],
+    "superior": [
+     41
+    ],
+    "target": [
+     44,
+     174
+    ],
+    "release": [
+     45,
+     75,
+     175
+    ],
+    "profiles.": [
+     46,
+     176
+    ],
+    "However,": [
+     47
+    ],
+    "polypill": [
+     48,
+     81
+    ],
+    "formulations": [
+     49
+    ],
+    "remain": [
+     50
+    ],
+    "tuned": [
+     51
+    ],
+    "by": [
+     52
+    ],
+    "ad": [
+     53
+    ],
+    "hoc": [
+     54
+    ],
+    "parameter": [
+     55
+    ],
+    "sweeps.": [
+     56
+    ],
+    "The": [
+     57,
+     97
+    ],
+    "current": [
+     58
+    ],
+    "design": [
+     59
+    ],
+    "workflows": [
+     60
+    ],
+    "ill-suited": [
+     62
+    ],
+    "for": [
+     63,
+     146
+    ],
+    "systematic": [
+     65
+    ],
+    "exploration": [
+     66
+    ],
+    "high-dimensional": [
+     69
+    ],
+    "space": [
+     70
+    ],
+    "shapes,": [
+     72
+    ],
+    "compositions,": [
+     73
+    ],
+    "behaviors.": [
+     76
+    ],
+    "We": [
+     77,
+     156
+    ],
+    "present": [
+     78
+    ],
+    "PILL-CoDe,": [
+     79
+    ],
+    "a": [
+     80,
+     100,
+     108,
+     121
+    ],
+    "co-design": [
+     82
+    ],
+    "framework": [
+     83,
+     98
+    ],
+    "simultaneously": [
+     85
+    ],
+    "optimizes": [
+     86
+    ],
+    "tablet": [
+     87
+    ],
+    "geometry": [
+     88,
+     106
+    ],
+    "excipient": [
+     90,
+     115
+    ],
+    "distribution": [
+     91
+    ],
+    "to": [
+     92
+    ],
+    "match": [
+     93
+    ],
+    "prescribed": [
+     94
+    ],
+    "drug-release": [
+     95
+    ],
+    "kinetics.": [
+     96
+    ],
+    "couples": [
+     99
+    ],
+    "supershape": [
+     101
+    ],
+    "parametrization": [
+     102
+    ],
+    "pill": [
+     105
+    ],
+    "with": [
+     107,
+     140
+    ],
+    "coordinate-based": [
+     109
+    ],
+    "neural": [
+     110
+    ],
+    "network": [
+     111
+    ],
+    "representation": [
+     112
+    ],
+    "distribution,": [
+     116
+    ],
+    "governs": [
+     118
+    ],
+    "dissolution": [
+     119
+    ],
+    "through": [
+     120,
+     160
+    ],
+    "coupled": [
+     122
+    ],
+    "system": [
+     123
+    ],
+    "modified": [
+     125
+    ],
+    "Allen-Cahn": [
+     126
+    ],
+    "Fickian": [
+     128
+    ],
+    "diffusion": [
+     129
+    ],
+    "equations.": [
+     130
+    ],
+    "Implemented": [
+     131
+    ],
+    "JAX,": [
+     133
+    ],
+    "entire": [
+     135
+    ],
+    "pipeline": [
+     136
+    ],
+    "is": [
+     137
+    ],
+    "end-to-end": [
+     138
+    ],
+    "differentiable,": [
+     139
+    ],
+    "automatic": [
+     141
+    ],
+    "differentiation": [
+     142
+    ],
+    "providing": [
+     143
+    ],
+    "exact": [
+     144
+    ],
+    "sensitivities": [
+     145
+    ],
+    "gradient-based": [
+     147
+    ],
+    "co-optimization": [
+     148
+    ],
+    "shape": [
+     150
+    ],
+    "composition": [
+     152
+    ],
+    "under": [
+     153
+    ],
+    "manufacturability": [
+     154
+    ],
+    "constraints.": [
+     155
+    ],
+    "demonstrate": [
+     157
+    ],
+    "method": [
+     159
+    ],
+    "single-phase": [
+     161
+    ],
+    "multi-excipient": [
+     163
+    ],
+    "case": [
+     164
+    ],
+    "studies,": [
+     165
+    ],
+    "showing": [
+     166
+    ],
+    "accurate": [
+     167
+    ],
+    "matching": [
+     168
+    ],
+    "both": [
+     170
+    ],
+    "monotonic": [
+     171
+    ],
+    "non-monotonic": [
+     173
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0010448526001065/pdf",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W2794121384",
+   "doi": "https://doi.org/10.1002/admt.201800006",
+   "title": "Microfluidic Production of Capsules\u2010in\u2010Capsules for Programed Release of Multiple Ingredients",
+   "publication_year": 2018,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5100319588",
+      "display_name": "Sangmin Lee",
+      "orcid": "https://orcid.org/0000-0001-5070-0820",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5070-0820"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157485424",
+       "display_name": "Korea Advanced Institute of Science and Technology",
+       "ror": "https://ror.org/05apxxy63",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sangmin Lee",
+     "raw_affiliation_strings": [
+      "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+      "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5081581544",
+      "display_name": "Tae Yong Lee",
+      "orcid": "https://orcid.org/0000-0003-2544-4938",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2544-4938"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157485424",
+       "display_name": "Korea Advanced Institute of Science and Technology",
+       "ror": "https://ror.org/05apxxy63",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tae Yong Lee",
+     "raw_affiliation_strings": [
+      "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+      "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5044825289",
+      "display_name": "Esther Amstad",
+      "orcid": "https://orcid.org/0000-0002-9491-1010",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9491-1010"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I5124864",
+       "display_name": "\u00c9cole Polytechnique F\u00e9d\u00e9rale de Lausanne",
+       "ror": "https://ror.org/02s376052",
+       "country_code": "CH",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I2799323385",
+        "https://openalex.org/I5124864"
+       ]
+      }
+     ],
+     "countries": [
+      "CH"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Esther Amstad",
+     "raw_affiliation_strings": [
+      "Soft Materials Laboratory Institute of Materials Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne  Lausanne Switzerland"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Soft Materials Laboratory Institute of Materials Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne  Lausanne Switzerland",
+       "institution_ids": [
+        "https://openalex.org/I5124864"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5006522923",
+      "display_name": "Shin\u2010Hyun Kim",
+      "orcid": "https://orcid.org/0000-0003-4095-5779",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4095-5779"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I157485424",
+       "display_name": "Korea Advanced Institute of Science and Technology",
+       "ror": "https://ror.org/05apxxy63",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Shin\u2010Hyun Kim",
+     "raw_affiliation_strings": [
+      "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+      "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-4095-5779",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering Korea Advanced Institute of Science and Technology (KAIST)  Daejeon 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, 34141 Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I157485424"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1002/admt.201800006",
+    "doi": "https://doi.org/10.1002/admt.201800006",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/admt.201800006",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2765038284",
+     "display_name": "Advanced Materials Technologies",
+     "issn_l": "2365-709X",
+     "issn": [
+      "2365-709X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advanced Materials Technologies",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "Capsules": [
+     1,
+     23
+    ],
+    "with": [
+     2,
+     99,
+     141
+    ],
+    "thin": [
+     3,
+     100
+    ],
+    "shells": [
+     4
+    ],
+    "have": [
+     5
+    ],
+    "a": [
+     6,
+     68
+    ],
+    "high\u2010loading": [
+     7
+    ],
+    "capacity": [
+     8
+    ],
+    "and": [
+     9,
+     52,
+     123,
+     189
+    ],
+    "are": [
+     10,
+     87,
+     146
+    ],
+    "thus": [
+     11
+    ],
+    "well\u2010suited": [
+     12
+    ],
+    "containers": [
+     13
+    ],
+    "for": [
+     14,
+     62,
+     186
+    ],
+    "reagents": [
+     15,
+     36
+    ],
+    "that": [
+     16,
+     75,
+     116,
+     152,
+     192
+    ],
+    "must": [
+     17
+    ],
+    "be": [
+     18,
+     94,
+     127,
+     168
+    ],
+    "stored": [
+     19
+    ],
+    "in": [
+     20,
+     25,
+     49
+    ],
+    "confined": [
+     21,
+     50
+    ],
+    "volumes.": [
+     22,
+     41
+    ],
+    "contained": [
+     24
+    ],
+    "larger": [
+     26
+    ],
+    "capsules,": [
+     27,
+     30
+    ],
+    "so\u2010called": [
+     28
+    ],
+    "double": [
+     29,
+     97,
+     181
+    ],
+    "allow": [
+     31
+    ],
+    "the": [
+     32,
+     60,
+     77,
+     117,
+     121,
+     149,
+     162,
+     165
+    ],
+    "encapsulation": [
+     33
+    ],
+    "of": [
+     34,
+     79,
+     106,
+     111,
+     120,
+     134,
+     156,
+     164,
+     180,
+     196
+    ],
+    "distinct": [
+     35,
+     55,
+     135
+    ],
+    "within": [
+     37
+    ],
+    "small,": [
+     38
+    ],
+    "defined,": [
+     39
+    ],
+    "well\u2010separated": [
+     40
+    ],
+    "Therefore,": [
+     42
+    ],
+    "they": [
+     43
+    ],
+    "offer": [
+     44
+    ],
+    "possibilities": [
+     45
+    ],
+    "to": [
+     46,
+     53,
+     130
+    ],
+    "initiate": [
+     47
+    ],
+    "reactions": [
+     48
+    ],
+    "volumes": [
+     51
+    ],
+    "release": [
+     54,
+     133,
+     155,
+     163,
+     195
+    ],
+    "bioactives": [
+     56
+    ],
+    "sequentially": [
+     57
+    ],
+    "while": [
+     58
+    ],
+    "minimizing": [
+     59
+    ],
+    "risk": [
+     61
+    ],
+    "cross": [
+     63
+    ],
+    "contaminations.": [
+     64
+    ],
+    "In": [
+     65,
+     160
+    ],
+    "this": [
+     66
+    ],
+    "study,": [
+     67
+    ],
+    "new": [
+     69,
+     178,
+     184
+    ],
+    "microfluidic": [
+     70
+    ],
+    "capillary": [
+     71
+    ],
+    "device": [
+     72
+    ],
+    "is": [
+     73,
+     114
+    ],
+    "presented": [
+     74
+    ],
+    "enables": [
+     76
+    ],
+    "assembly": [
+     78
+    ],
+    "water\u2010oil\u2010water\u2010oil\u2010water": [
+     80
+    ],
+    "(W/O/W/O/W)": [
+     81
+    ],
+    "quadruple\u2010emulsion": [
+     82
+    ],
+    "drops": [
+     83
+    ],
+    "whose": [
+     84
+    ],
+    "oil": [
+     85
+    ],
+    "layers": [
+     86
+    ],
+    "ultra": [
+     88
+    ],
+    "thin.": [
+     89
+    ],
+    "These": [
+     90
+    ],
+    "quadruple": [
+     91
+    ],
+    "emulsions": [
+     92
+    ],
+    "can": [
+     93,
+     126,
+     167
+    ],
+    "converted": [
+     95
+    ],
+    "into": [
+     96
+    ],
+    "capsules": [
+     98,
+     125,
+     182
+    ],
+    "membranes": [
+     101
+    ],
+    "through": [
+     102
+    ],
+    "either": [
+     103
+    ],
+    "evaporation\u2010induced": [
+     104
+    ],
+    "consolidation": [
+     105
+    ],
+    "biodegradable": [
+     107,
+     139
+    ],
+    "polymers": [
+     108,
+     140
+    ],
+    "or": [
+     109
+    ],
+    "photopolymerization": [
+     110
+    ],
+    "monomers.": [
+     112
+    ],
+    "It": [
+     113
+    ],
+    "demonstrated": [
+     115
+    ],
+    "membrane": [
+     118,
+     150
+    ],
+    "composition": [
+     119
+    ],
+    "inner": [
+     122
+    ],
+    "outer": [
+     124
+    ],
+    "independently": [
+     128
+    ],
+    "selected": [
+     129
+    ],
+    "enable": [
+     131,
+     153
+    ],
+    "programed": [
+     132
+    ],
+    "encapsulants.": [
+     136,
+     159
+    ],
+    "For": [
+     137
+    ],
+    "example,": [
+     138
+    ],
+    "two": [
+     142,
+     157
+    ],
+    "different": [
+     143,
+     158
+    ],
+    "degradation": [
+     144
+    ],
+    "rates": [
+     145
+    ],
+    "employed": [
+     147
+    ],
+    "as": [
+     148,
+     174
+    ],
+    "materials": [
+     151
+    ],
+    "sequential": [
+     154,
+     194
+    ],
+    "addition,": [
+     161
+    ],
+    "encapsulants": [
+     166
+    ],
+    "triggered": [
+     169
+    ],
+    "by": [
+     170
+    ],
+    "external": [
+     171
+    ],
+    "stimuli": [
+     172
+    ],
+    "such": [
+     173
+    ],
+    "osmotic": [
+     175
+    ],
+    "pressure.": [
+     176
+    ],
+    "This": [
+     177
+    ],
+    "class": [
+     179
+    ],
+    "provides": [
+     183
+    ],
+    "opportunities": [
+     185
+    ],
+    "drug": [
+     187
+    ],
+    "delivery": [
+     188
+    ],
+    "screening": [
+     190
+    ],
+    "assays": [
+     191
+    ],
+    "require": [
+     193
+    ],
+    "multiple": [
+     197
+    ],
+    "water\u2010soluble": [
+     198
+    ],
+    "ingredients.": [
+     199
+    ]
+   },
+   "cited_by_count": 35,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://infoscience.epfl.ch/record/256164",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4409720810",
+   "doi": "https://doi.org/10.1145/3706599.3720047",
+   "title": "BubblEat: Designing a Bubble-Based Olfactory Delivery for Retronasal Smell in Every Spoonful",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5006651696",
+      "display_name": "Daiki Mayumi",
+      "orcid": "https://orcid.org/0000-0002-6816-2132",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6816-2132"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I75917431",
+       "display_name": "Nara Institute of Science and Technology",
+       "ror": "https://ror.org/05bhada84",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I75917431"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Daiki Mayumi",
+     "raw_affiliation_strings": [
+      "Nara Institute of Science and Technology, Nara, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-6816-2132",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Nara Institute of Science and Technology, Nara, Japan",
+       "institution_ids": [
+        "https://openalex.org/I75917431"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5017062920",
+      "display_name": "Yugo Nakamura",
+      "orcid": "https://orcid.org/0000-0002-8834-5323",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8834-5323"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I135598925",
+       "display_name": "Kyushu University",
+       "ror": "https://ror.org/00p4k0j84",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I135598925"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yugo Nakamura",
+     "raw_affiliation_strings": [
+      "Graduate School and Faculty of Information Science and Electrical Engineering, Kyushu University, Fukuoka, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-8834-5323",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate School and Faculty of Information Science and Electrical Engineering, Kyushu University, Fukuoka, Japan",
+       "institution_ids": [
+        "https://openalex.org/I135598925"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011128904",
+      "display_name": "Yuki Matsuda",
+      "orcid": "https://orcid.org/0000-0002-3135-4915",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3135-4915"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I163770644",
+       "display_name": "Okayama University",
+       "ror": "https://ror.org/02pc6pc55",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I163770644"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yuki Matsuda",
+     "raw_affiliation_strings": [
+      "Faculty of Environmental, Life, Natural Science and Technology, Okayama University, Okayama, Okayama, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-3135-4915",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Environmental, Life, Natural Science and Technology, Okayama University, Okayama, Okayama, Japan",
+       "institution_ids": [
+        "https://openalex.org/I163770644"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5019740585",
+      "display_name": "Keiichi Yasumoto",
+      "orcid": "https://orcid.org/0000-0003-1579-3237",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1579-3237"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I75917431",
+       "display_name": "Nara Institute of Science and Technology",
+       "ror": "https://ror.org/05bhada84",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I75917431"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Keiichi Yasumoto",
+     "raw_affiliation_strings": [
+      "Graduate School of Science and Technology, Nara Institute of Science and Technology, Ikoma, Nara, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1579-3237",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate School of Science and Technology, Nara Institute of Science and Technology, Ikoma, Nara, Japan",
+       "institution_ids": [
+        "https://openalex.org/I75917431"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3706599.3720047",
+    "doi": "https://doi.org/10.1145/3706599.3720047",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3706599.3720047",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407087610",
+     "display_name": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 1,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

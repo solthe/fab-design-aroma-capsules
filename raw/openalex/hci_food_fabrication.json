@@ -1,0 +1,4942 @@
+{
+ "query_id": "hci_food_fabrication",
+ "cluster": "hci",
+ "query": "computational food fabrication texture",
+ "results": [
+  {
+   "id": "https://openalex.org/W7165777838",
+   "doi": "https://doi.org/10.35483/acsa.am.114.18",
+   "title": "Eggregate: Architectural Resilience by Material-informed Design and Fabrication of Food Waste Bio-composites",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5139234348",
+      "display_name": "Yasaman Amirzehni",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79576946",
+       "display_name": "University of Pennsylvania",
+       "ror": "https://ror.org/00b30xv10",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yasaman Amirzehni",
+     "raw_affiliation_strings": [
+      "University of Pennsylvania"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Pennsylvania",
+       "institution_ids": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5139221690",
+      "display_name": "Bhavana Priya Balasubramanian",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79576946",
+       "display_name": "University of Pennsylvania",
+       "ror": "https://ror.org/00b30xv10",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bhavana Priya Balasubramanian",
+     "raw_affiliation_strings": [
+      "University of Pennsylvania"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Pennsylvania",
+       "institution_ids": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5085809289",
+      "display_name": "Abigail Weinstein",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79576946",
+       "display_name": "University of Pennsylvania",
+       "ror": "https://ror.org/00b30xv10",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Abigail Weinstein",
+     "raw_affiliation_strings": [
+      "University of Pennsylvania"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Pennsylvania",
+       "institution_ids": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5114045461",
+      "display_name": "Laia Mogas\u2010Soldevila",
+      "orcid": "https://orcid.org/0000-0001-6296-2617",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6296-2617"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79576946",
+       "display_name": "University of Pennsylvania",
+       "ror": "https://ror.org/00b30xv10",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Laia Mogas-Soldevila",
+     "raw_affiliation_strings": [
+      "University of Pennsylvania"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Pennsylvania",
+       "institution_ids": [
+        "https://openalex.org/I79576946"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.35483/acsa.am.114.18",
+    "doi": "https://doi.org/10.35483/acsa.am.114.18",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.35483/acsa.am.114.18",
+    "pdf_url": "https://www.acsa-arch.org/proceedings/Annual Meeting Proceedings/ACSA.AM.114/ACSA.AM.114.18.pdf",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Convergence / Divergence: Designing Futures in Architecture and Education",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "Eggregate": [
+     0,
+     30,
+     110
+    ],
+    "introduces": [
+     1
+    ],
+    "a": [
+     2,
+     58
+    ],
+    "bio-based": [
+     3
+    ],
+    "composite": [
+     4
+    ],
+    "derived": [
+     5
+    ],
+    "from": [
+     6
+    ],
+    "unavoidable": [
+     7
+    ],
+    "food": [
+     8
+    ],
+    "waste,": [
+     9
+    ],
+    "including": [
+     10
+    ],
+    "eggshells,": [
+     11
+    ],
+    "fruit": [
+     12
+    ],
+    "peels,": [
+     13
+    ],
+    "and": [
+     14,
+     20,
+     43,
+     53,
+     63,
+     87,
+     94,
+     118
+    ],
+    "agricultural": [
+     15
+    ],
+    "byproducts,": [
+     16
+    ],
+    "processed": [
+     17
+    ],
+    "into": [
+     18
+    ],
+    "castable": [
+     19
+    ],
+    "extrudable": [
+     21
+    ],
+    "blends.": [
+     22
+    ],
+    "Unlike": [
+     23
+    ],
+    "conventional": [
+     24
+    ],
+    "clay,": [
+     25
+    ],
+    "which": [
+     26
+    ],
+    "requires": [
+     27
+    ],
+    "energy-intensive": [
+     28,
+     135
+    ],
+    "firing,": [
+     29
+    ],
+    "cures": [
+     31
+    ],
+    "under": [
+     32
+    ],
+    "ambient": [
+     33
+    ],
+    "conditions,": [
+     34
+    ],
+    "reducing": [
+     35
+    ],
+    "environmental": [
+     36,
+     64
+    ],
+    "impact": [
+     37
+    ],
+    "while": [
+     38
+    ],
+    "achieving": [
+     39
+    ],
+    "structural": [
+     40
+    ],
+    "integrity,": [
+     41
+    ],
+    "biodegradability,": [
+     42
+    ],
+    "functional": [
+     44
+    ],
+    "performance.": [
+     45
+    ],
+    "The": [
+     46
+    ],
+    "project": [
+     47
+    ],
+    "integrates": [
+     48
+    ],
+    "material": [
+     49
+    ],
+    "science,": [
+     50
+    ],
+    "computational": [
+     51
+    ],
+    "geometry,": [
+     52
+    ],
+    "additive": [
+     54
+    ],
+    "manufacturing": [
+     55
+    ],
+    "to": [
+     56,
+     134
+    ],
+    "fabricate": [
+     57
+    ],
+    "cladding": [
+     59
+    ],
+    "system": [
+     60
+    ],
+    "prototype.": [
+     61
+    ],
+    "Mechanical": [
+     62
+    ],
+    "assessments": [
+     65
+    ],
+    "verified": [
+     66
+    ],
+    "the": [
+     67,
+     125
+    ],
+    "composite\u2019s": [
+     68
+    ],
+    "multifunctionality,": [
+     69
+    ],
+    "demonstrating": [
+     70
+    ],
+    "fire": [
+     71
+    ],
+    "resistance": [
+     72
+    ],
+    "through": [
+     73,
+     85
+    ],
+    "controlled": [
+     74
+    ],
+    "surface": [
+     75
+    ],
+    "charring,": [
+     76
+    ],
+    "thermal": [
+     77
+    ],
+    "insulation": [
+     78
+    ],
+    "via": [
+     79
+    ],
+    "heat": [
+     80
+    ],
+    "transmittance": [
+     81
+    ],
+    "testing,": [
+     82
+    ],
+    "UV": [
+     83
+    ],
+    "sensing": [
+     84
+    ],
+    "geometry": [
+     86
+    ],
+    "micro-texture": [
+     88
+    ],
+    "optimization,": [
+     89
+    ],
+    "bio-receptivity": [
+     90
+    ],
+    "for": [
+     91
+    ],
+    "ecological": [
+     92
+    ],
+    "integration,": [
+     93
+    ],
+    "pH-responsive": [
+     95
+    ],
+    "soil": [
+     96
+    ],
+    "toxicity": [
+     97
+    ],
+    "detection": [
+     98
+    ],
+    "using": [
+     99
+    ],
+    "natural": [
+     100
+    ],
+    "colorimetric": [
+     101
+    ],
+    "indicators.": [
+     102
+    ],
+    "By": [
+     103
+    ],
+    "coupling": [
+     104
+    ],
+    "waste": [
+     105
+    ],
+    "valorization": [
+     106
+    ],
+    "with": [
+     107
+    ],
+    "multifunctional": [
+     108
+    ],
+    "design,": [
+     109
+    ],
+    "advances": [
+     111
+    ],
+    "research": [
+     112
+    ],
+    "in": [
+     113,
+     137
+    ],
+    "sustainable": [
+     114
+    ],
+    "bio-composites,": [
+     115
+    ],
+    "distributed": [
+     116
+    ],
+    "sensing,": [
+     117
+    ],
+    "adaptive": [
+     119
+    ],
+    "building": [
+     120
+    ],
+    "envelopes.": [
+     121
+    ],
+    "This": [
+     122
+    ],
+    "work": [
+     123
+    ],
+    "highlights": [
+     124
+    ],
+    "potential": [
+     126
+    ],
+    "of": [
+     127
+    ],
+    "ambient-cured,": [
+     128
+    ],
+    "waste-derived": [
+     129
+    ],
+    "composites": [
+     130
+    ],
+    "as": [
+     131
+    ],
+    "scalable": [
+     132
+    ],
+    "alternatives": [
+     133
+    ],
+    "ceramics": [
+     136
+    ],
+    "architectural": [
+     138
+    ],
+    "applications.": [
+     139
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.acsa-arch.org/proceedings/Annual Meeting Proceedings/ACSA.AM.114/ACSA.AM.114.18.pdf",
+    "any_repository_has_fulltext": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W2396809812",
+   "doi": null,
+   "title": "[Intermediate moisture foods and water activity determination].",
+   "publication_year": 1978,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5046891667",
+      "display_name": "J. L. Multon",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "J L Multon",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5073787494",
+      "display_name": "Herv\u00e9 Bizot",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "H Bizot",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmid:707937",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/707937",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Annales de la nutrition et de l'alimentation",
+    "raw_type": "English Abstract"
+   },
+   "abstract_inverted_index": {
+    "In": [
+     0
+    ],
+    "order": [
+     1
+    ],
+    "to": [
+     2,
+     68,
+     120,
+     167,
+     179
+    ],
+    "define": [
+     3
+    ],
+    "the": [
+     4,
+     14,
+     58,
+     123,
+     142,
+     149,
+     170
+    ],
+    "concept": [
+     5
+    ],
+    "of": [
+     6,
+     27,
+     31,
+     78,
+     105,
+     125,
+     136,
+     141,
+     161,
+     196
+    ],
+    "Intermediate": [
+     7
+    ],
+    "Moisture": [
+     8
+    ],
+    "Foods": [
+     9
+    ],
+    "(IMF)": [
+     10
+    ],
+    "some": [
+     11
+    ],
+    "ideas": [
+     12
+    ],
+    "concerning": [
+     13
+    ],
+    "water": [
+     15,
+     22,
+     32,
+     172
+    ],
+    "bonding": [
+     16
+    ],
+    "state": [
+     17
+    ],
+    "in": [
+     18,
+     189
+    ],
+    "foods": [
+     19
+    ],
+    "are": [
+     20,
+     60,
+     83,
+     89,
+     127,
+     138,
+     187
+    ],
+    "reminded:": [
+     21
+    ],
+    "molecules": [
+     23
+    ],
+    "properties,": [
+     24
+    ],
+    "polar": [
+     25
+    ],
+    "groups": [
+     26
+    ],
+    "hydrophilic": [
+     28
+    ],
+    "macromolecules,": [
+     29
+    ],
+    "activity": [
+     30
+    ],
+    "(aw);": [
+     33
+    ],
+    "sorption": [
+     34
+    ],
+    "and": [
+     35,
+     45,
+     70,
+     80,
+     113,
+     194
+    ],
+    "desorption": [
+     36
+    ],
+    "isothermal": [
+     37
+    ],
+    "curves.": [
+     38
+    ],
+    "Between": [
+     39
+    ],
+    "dried": [
+     40
+    ],
+    "products": [
+     41,
+     51
+    ],
+    "(solids": [
+     42
+    ],
+    "with": [
+     43,
+     131,
+     191
+    ],
+    "friable": [
+     44
+    ],
+    "breakable": [
+     46
+    ],
+    "texture)": [
+     47
+    ],
+    "anv": [
+     48
+    ],
+    "very": [
+     49
+    ],
+    "hydrated": [
+     50
+    ],
+    "(meat": [
+     52
+    ],
+    "or": [
+     53,
+     94,
+     99
+    ],
+    "fresh": [
+     54
+    ],
+    "fruits": [
+     55
+    ],
+    "for": [
+     56,
+     146,
+     159
+    ],
+    "example),": [
+     57
+    ],
+    "IMF": [
+     59,
+     82,
+     87,
+     116
+    ],
+    "characterized": [
+     61
+    ],
+    "by": [
+     62,
+     91,
+     109
+    ],
+    "their": [
+     63,
+     71,
+     192
+    ],
+    "high": [
+     64
+    ],
+    "aw": [
+     65,
+     124,
+     132,
+     137,
+     162
+    ],
+    "(from": [
+     66
+    ],
+    "0.65": [
+     67
+    ],
+    "0.90)": [
+     69
+    ],
+    "generally": [
+     72,
+     119,
+     153
+    ],
+    "soft": [
+     73
+    ],
+    "texture.": [
+     74
+    ],
+    "Some": [
+     75,
+     184
+    ],
+    "typical": [
+     76
+    ],
+    "examples": [
+     77
+    ],
+    "traditional": [
+     79
+    ],
+    "new": [
+     81
+    ],
+    "then": [
+     84,
+     139
+    ],
+    "given.": [
+     85
+    ],
+    "The": [
+     86
+    ],
+    "alterations": [
+     88
+    ],
+    "induced": [
+     90
+    ],
+    "chemical": [
+     92
+    ],
+    "(oxydation)": [
+     93
+    ],
+    "biochemical": [
+     95
+    ],
+    "(enzyme),": [
+     96
+    ],
+    "biological": [
+     97
+    ],
+    "(micro-organisms)": [
+     98
+    ],
+    "biophysical": [
+     100
+    ],
+    "(water": [
+     101
+    ],
+    "migration)": [
+     102
+    ],
+    "causes,": [
+     103
+    ],
+    "each": [
+     104
+    ],
+    "them": [
+     106
+    ],
+    "being": [
+     107,
+     152
+    ],
+    "controlled": [
+     108
+    ],
+    "aw,": [
+     110
+    ],
+    "temperature,": [
+     111
+    ],
+    "pH,": [
+     112
+    ],
+    "other": [
+     114
+    ],
+    "parameters.": [
+     115
+    ],
+    "technology": [
+     117
+    ],
+    "consists": [
+     118,
+     166
+    ],
+    "formulate": [
+     121
+    ],
+    "products,": [
+     122
+    ],
+    "which": [
+     126
+    ],
+    "less": [
+     128
+    ],
+    "than": [
+     129
+    ],
+    "0.9,": [
+     130
+    ],
+    "depressors.": [
+     133
+    ],
+    "Precise": [
+     134
+    ],
+    "measurements": [
+     135
+    ],
+    "one": [
+     140
+    ],
+    "most": [
+     143
+    ],
+    "important": [
+     144
+    ],
+    "mean": [
+     145
+    ],
+    "controlling": [
+     147
+    ],
+    "fabrication,": [
+     148
+    ],
+    "direct": [
+     150
+    ],
+    "computation": [
+     151
+    ],
+    "impossible.": [
+     154
+    ],
+    "A": [
+     155
+    ],
+    "manometric": [
+     156
+    ],
+    "reference": [
+     157
+    ],
+    "method": [
+     158,
+     176
+    ],
+    "determination": [
+     160
+    ],
+    "is": [
+     163,
+     177
+    ],
+    "described;": [
+     164
+    ],
+    "it": [
+     165
+    ],
+    "measure": [
+     168
+    ],
+    "directly": [
+     169
+    ],
+    "equilibrium": [
+     171
+    ],
+    "vapor": [
+     173
+    ],
+    "pressure.": [
+     174
+    ],
+    "This": [
+     175
+    ],
+    "preferable": [
+     178
+    ],
+    "a": [
+     180
+    ],
+    "dew": [
+     181
+    ],
+    "point": [
+     182
+    ],
+    "determination.": [
+     183
+    ],
+    "practical": [
+     185
+    ],
+    "methods": [
+     186
+    ],
+    "reported,": [
+     188
+    ],
+    "connection": [
+     190
+    ],
+    "accuracy": [
+     193
+    ],
+    "facilities": [
+     195
+    ],
+    "use.": [
+     197
+    ]
+   },
+   "cited_by_count": 4,
+   "type": "other",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W3165022631",
+   "doi": null,
+   "title": "DESIGN, SIMULATION AND FABRICATION OF A COOLER AND CONTROLLER FACILITATING STUDY OF MAGNETIC FIELD EFFECTS ON NUCLEATION IN SUPER COOLED BULK WATER",
+   "publication_year": 2020,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Sean L. Francis",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Sean L. Francis",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:scholarspace.manoa.hawaii.edu:10125/68951",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://hdl.handle.net/10125/68951",
+    "pdf_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/a53104c6-4805-41a3-bd89-c26e5cba0363/download",
+    "source": {
+     "id": "https://openalex.org/S4306401722",
+     "display_name": "ScholarSpace (University of Hawaii at Manoa)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I117965899",
+     "host_organization_name": "University of Hawai\u02bbi at M\u0101noa",
+     "host_organization_lineage": [
+      "https://openalex.org/I117965899"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Thesis"
+   },
+   "abstract_inverted_index": {
+    "In": [
+     0,
+     438
+    ],
+    "this": [
+     1,
+     126,
+     188,
+     360
+    ],
+    "paper": [
+     2
+    ],
+    "the": [
+     3,
+     37,
+     85,
+     106,
+     168,
+     180,
+     185,
+     203,
+     225,
+     261,
+     302,
+     356,
+     382,
+     385,
+     388,
+     399,
+     439,
+     442,
+     446,
+     457,
+     482,
+     549,
+     555,
+     560,
+     565,
+     575,
+     580
+    ],
+    "effects": [
+     4
+    ],
+    "of": [
+     5,
+     184,
+     441,
+     456,
+     467,
+     579
+    ],
+    "magnetic": [
+     6,
+     23,
+     77,
+     86,
+     95,
+     107,
+     117,
+     146,
+     276,
+     327,
+     513
+    ],
+    "fields": [
+     7,
+     78,
+     118,
+     277,
+     431
+    ],
+    "on": [
+     8,
+     47,
+     167,
+     422
+    ],
+    "supercooled": [
+     9,
+     34,
+     48,
+     142
+    ],
+    "water": [
+     10,
+     49,
+     90,
+     111
+    ],
+    "were": [
+     11,
+     29,
+     138,
+     151,
+     173,
+     199,
+     299,
+     331,
+     353,
+     376,
+     478,
+     529,
+     547
+    ],
+    "investigated": [
+     12,
+     402
+    ],
+    "for": [
+     13,
+     256,
+     387,
+     403,
+     499
+    ],
+    "application": [
+     14
+    ],
+    "to": [
+     15,
+     33,
+     140,
+     153,
+     212,
+     242,
+     301,
+     453,
+     480,
+     531,
+     536,
+     574
+    ],
+    "a": [
+     16,
+     69,
+     74,
+     93,
+     114,
+     129,
+     131,
+     159,
+     208,
+     239,
+     285,
+     363,
+     465,
+     538
+    ],
+    "food": [
+     17,
+     44
+    ],
+    "supercooling": [
+     18,
+     311,
+     322,
+     338
+    ],
+    "storage": [
+     19,
+     27,
+     40
+    ],
+    "technology": [
+     20
+    ],
+    "that": [
+     21,
+     105,
+     398
+    ],
+    "uses": [
+     22
+    ],
+    "fields.": [
+     24,
+     147,
+     526
+    ],
+    "Current": [
+     25
+    ],
+    "cold": [
+     26
+    ],
+    "technologies": [
+     28
+    ],
+    "reviewed": [
+     30
+    ],
+    "and": [
+     31,
+     55,
+     79,
+     113,
+     136,
+     182,
+     194,
+     205,
+     233,
+     266,
+     281,
+     293,
+     310,
+     321,
+     329,
+     334,
+     347,
+     355,
+     393,
+     416,
+     432,
+     472,
+     486,
+     497,
+     502,
+     516
+    ],
+    "compared": [
+     32,
+     573
+    ],
+    "storage,": [
+     35
+    ],
+    "highlighting": [
+     36
+    ],
+    "latter\u2019s": [
+     38
+    ],
+    "longer": [
+     39
+    ],
+    "periods": [
+     41
+    ],
+    "without": [
+     42
+    ],
+    "changing": [
+     43
+    ],
+    "texture.": [
+     45
+    ],
+    "Literature": [
+     46
+    ],
+    "was": [
+     50,
+     82,
+     103,
+     228,
+     315,
+     340,
+     391,
+     451,
+     464,
+     491,
+     559
+    ],
+    "also": [
+     51
+    ],
+    "reviewed,": [
+     52
+    ],
+    "featuring": [
+     53
+    ],
+    "crossover": [
+     54
+    ],
+    "relaxation": [
+     56
+    ],
+    "phenomena": [
+     57
+    ],
+    "definitions": [
+     58
+    ],
+    "used": [
+     59,
+     152
+    ],
+    "in": [
+     60,
+     92,
+     562
+    ],
+    "waters": [
+     61,
+     80,
+     143
+    ],
+    "possible": [
+     62
+    ],
+    "\u201cliquid-liquid\u201d": [
+     63
+    ],
+    "critical": [
+     64,
+     413
+    ],
+    "point.": [
+     65
+    ],
+    "Using": [
+     66
+    ],
+    "equations": [
+     67
+    ],
+    "from": [
+     68,
+     179,
+     202,
+     278,
+     381
+    ],
+    "previous": [
+     70
+    ],
+    "Monte": [
+     71
+    ],
+    "Carlo": [
+     72
+    ],
+    "study,": [
+     73
+    ],
+    "correlation": [
+     75,
+     306,
+     314,
+     336
+    ],
+    "between": [
+     76,
+     88,
+     110,
+     307,
+     317,
+     551
+    ],
+    "temperature": [
+     81,
+     263,
+     289,
+     459,
+     545
+    ],
+    "proposed,": [
+     83
+    ],
+    "showing": [
+     84,
+     304
+    ],
+    "moment": [
+     87,
+     108
+    ],
+    "two": [
+     89,
+     469,
+     473
+    ],
+    "molecules": [
+     91,
+     112
+    ],
+    "given": [
+     94
+    ],
+    "field": [
+     96,
+     319,
+     514
+    ],
+    "will": [
+     97
+    ],
+    "decrease": [
+     98
+    ],
+    "with": [
+     99,
+     145,
+     207,
+     251,
+     274,
+     290,
+     337,
+     366,
+     426,
+     435,
+     493,
+     521
+    ],
+    "temperature.": [
+     100
+    ],
+    "Furthermore,": [
+     101,
+     351
+    ],
+    "it": [
+     102,
+     395
+    ],
+    "shown": [
+     104,
+     316,
+     492
+    ],
+    "interaction": [
+     109,
+     144
+    ],
+    "0.6": [
+     115
+    ],
+    "T": [
+     116
+    ],
+    "imparted": [
+     119
+    ],
+    "~-2.3*\u301610\u3017^(-5)": [
+     120
+    ],
+    "J/mol": [
+     121
+    ],
+    "energies": [
+     122
+    ],
+    "at": [
+     123,
+     369
+    ],
+    "-10\u00b0C.": [
+     124
+    ],
+    "With": [
+     125
+    ],
+    "model": [
+     127,
+     169,
+     241
+    ],
+    "as": [
+     128
+    ],
+    "guideline,": [
+     130
+    ],
+    "cooling": [
+     132,
+     244,
+     460,
+     484,
+     504
+    ],
+    "device": [
+     133
+    ],
+    "(Supercooler": [
+     134
+    ],
+    "2)": [
+     135
+    ],
+    "controller": [
+     137
+    ],
+    "created": [
+     139
+    ],
+    "investigate": [
+     141
+    ],
+    "Energy": [
+     148
+    ],
+    "balance": [
+     149
+    ],
+    "calculations": [
+     150
+    ],
+    "define": [
+     154
+    ],
+    "hardware": [
+     155
+    ],
+    "specifications": [
+     156
+    ],
+    "before": [
+     157
+    ],
+    "creating": [
+     158
+    ],
+    "CAD": [
+     160,
+     204
+    ],
+    "model.": [
+     161
+    ],
+    "Computational": [
+     162
+    ],
+    "fluid": [
+     163
+    ],
+    "dynamic": [
+     164
+    ],
+    "(CFD)": [
+     165
+    ],
+    "analysis": [
+     166,
+     237
+    ],
+    "showed": [
+     170,
+     224
+    ],
+    "thermal": [
+     171
+    ],
+    "gradients": [
+     172
+    ],
+    "minimized": [
+     174
+    ],
+    "when": [
+     175,
+     230
+    ],
+    "simultaneously": [
+     176,
+     333
+    ],
+    "drawing": [
+     177
+    ],
+    "heat": [
+     178
+    ],
+    "top": [
+     181
+    ],
+    "bottom": [
+     183
+    ],
+    "sample,": [
+     186
+    ],
+    "validating": [
+     187
+    ],
+    "design": [
+     189
+    ],
+    "feature.": [
+     190
+    ],
+    "The": [
+     191,
+     218,
+     324,
+     406,
+     462,
+     544
+    ],
+    "main": [
+     192
+    ],
+    "chassis": [
+     193
+    ],
+    "custom": [
+     195
+    ],
+    "designed": [
+     196
+    ],
+    "integral": [
+     197
+    ],
+    "components": [
+     198
+    ],
+    "3D": [
+     200
+    ],
+    "printed": [
+     201
+    ],
+    "assembled": [
+     206
+    ],
+    "GMW": [
+     209
+    ],
+    "3470": [
+     210
+    ],
+    "electromagnet": [
+     211
+    ],
+    "create": [
+     213
+    ],
+    "Supercooler": [
+     214,
+     219
+    ],
+    "2": [
+     215,
+     220
+    ],
+    "(Appendix": [
+     216
+    ],
+    "F).": [
+     217
+    ],
+    "performance": [
+     221
+    ],
+    "validation": [
+     222
+    ],
+    "testing": [
+     223
+    ],
+    "sample": [
+     226,
+     243,
+     458
+    ],
+    "gradient": [
+     227
+    ],
+    "0.6\u00b0C": [
+     229
+    ],
+    "cooled": [
+     231
+    ],
+    "bi-directionally": [
+     232
+    ],
+    "1.19\u00b0C": [
+     234
+    ],
+    "unidirectionally.": [
+     235
+    ],
+    "Further": [
+     236
+    ],
+    "fitted": [
+     238
+    ],
+    "linear": [
+     240,
+     262,
+     503
+    ],
+    "rates": [
+     245,
+     485
+    ],
+    "where": [
+     246
+    ],
+    "R^2=0.995": [
+     247
+    ],
+    "could": [
+     248
+    ],
+    "be": [
+     249,
+     401
+    ],
+    "obtained": [
+     250
+    ],
+    "95%": [
+     252,
+     494
+    ],
+    "prediction": [
+     253,
+     495
+    ],
+    "interval=\u00b10.33": [
+     254
+    ],
+    "\u00b0C": [
+     255
+    ],
+    "5": [
+     257
+    ],
+    "repeated": [
+     258
+    ],
+    "replicates,": [
+     259
+    ],
+    "demonstrating": [
+     260
+    ],
+    "control": [
+     264,
+     576
+    ],
+    "accuracy": [
+     265
+    ],
+    "precision.": [
+     267
+    ],
+    "A": [
+     268
+    ],
+    "preliminary": [
+     269
+    ],
+    "study": [
+     270,
+     361,
+     420
+    ],
+    "using": [
+     271
+    ],
+    "20": [
+     272,
+     370
+    ],
+    "samples": [
+     273
+    ],
+    "pulsed": [
+     275
+    ],
+    "1-100": [
+     279
+    ],
+    "Hz": [
+     280,
+     430,
+     525,
+     584
+    ],
+    "10-600": [
+     282
+    ],
+    "mT": [
+     283,
+     368,
+     428,
+     523,
+     582
+    ],
+    "had": [
+     284,
+     568
+    ],
+    "normally": [
+     286
+    ],
+    "distributed": [
+     287
+    ],
+    "nucleation": [
+     288,
+     374,
+     539,
+     571
+    ],
+    "mean=": [
+     291
+    ],
+    "-7.39": [
+     292
+    ],
+    "standard": [
+     294,
+     378
+    ],
+    "deviation=0.307\u00b0C.": [
+     295
+    ],
+    "Linear": [
+     296
+    ],
+    "regression": [
+     297
+    ],
+    "models": [
+     298
+    ],
+    "fit": [
+     300
+    ],
+    "results,": [
+     303
+    ],
+    "positive": [
+     305
+    ],
+    "increasing": [
+     308,
+     318
+    ],
+    "frequencies": [
+     309
+    ],
+    "magnitude.": [
+     312,
+     323
+    ],
+    "Negative": [
+     313
+    ],
+    "strength": [
+     320
+    ],
+    "independent": [
+     325
+    ],
+    "variables,": [
+     326
+    ],
+    "frequency": [
+     328
+    ],
+    "magnitude,": [
+     330
+    ],
+    "changed": [
+     332,
+     452
+    ],
+    "thus": [
+     335
+    ],
+    "magnitude": [
+     339
+    ],
+    "ambiguous.": [
+     341
+    ],
+    "This": [
+     342,
+     372,
+     419,
+     490,
+     507
+    ],
+    "experimental": [
+     343,
+     414,
+     423
+    ],
+    "method": [
+     344
+    ],
+    "saved": [
+     345
+    ],
+    "time": [
+     346
+    ],
+    "provided": [
+     348,
+     358
+    ],
+    "background": [
+     349
+    ],
+    "data.": [
+     350
+    ],
+    "outliers": [
+     352
+    ],
+    "discovered": [
+     354
+    ],
+    "data": [
+     357
+    ],
+    "by": [
+     359
+    ],
+    "highlighted": [
+     362
+    ],
+    "group": [
+     364,
+     400,
+     577
+    ],
+    "treated": [
+     365,
+     425,
+     520
+    ],
+    "70": [
+     367
+    ],
+    "Hz.": [
+     371
+    ],
+    "group\u2019s": [
+     373
+    ],
+    "temperatures": [
+     375
+    ],
+    "2.11": [
+     377
+    ],
+    "deviations": [
+     379
+    ],
+    "away": [
+     380
+    ],
+    "mean,": [
+     383
+    ],
+    "while": [
+     384
+    ],
+    "average": [
+     386
+    ],
+    "remaining": [
+     389,
+     557
+    ],
+    "dataset": [
+     390
+    ],
+    "0.739,": [
+     392
+    ],
+    "therefore,": [
+     394,
+     554
+    ],
+    "is": [
+     396
+    ],
+    "suggested": [
+     397
+    ],
+    "future": [
+     404
+    ],
+    "studies.": [
+     405
+    ],
+    "subsequent": [
+     407
+    ],
+    "High": [
+     408,
+     443
+    ],
+    "Field": [
+     409,
+     444
+    ],
+    "Study": [
+     410
+    ],
+    "improved": [
+     411
+    ],
+    "upon": [
+     412
+    ],
+    "methods": [
+     415
+    ],
+    "process": [
+     417,
+     448
+    ],
+    "controls.": [
+     418
+    ],
+    "focused": [
+     421
+    ],
+    "groups": [
+     424,
+     434,
+     471,
+     477,
+     511,
+     519,
+     528,
+     567
+    ],
+    "600": [
+     427,
+     522,
+     581
+    ],
+    "1": [
+     429,
+     524,
+     583
+    ],
+    "Control": [
+     433,
+     470,
+     510,
+     542
+    ],
+    "no": [
+     436
+    ],
+    "treatment.": [
+     437,
+     563,
+     585
+    ],
+    "midst": [
+     440
+    ],
+    "Study,": [
+     445
+    ],
+    "PID": [
+     447
+    ],
+    "variable": [
+     449,
+     558
+    ],
+    "location": [
+     450
+    ],
+    "improve": [
+     454
+    ],
+    "smoothness": [
+     455
+    ],
+    "profile.": [
+     461
+    ],
+    "result": [
+     463
+    ],
+    "separation": [
+     466
+    ],
+    "groups;": [
+     468
+    ],
+    "Experimental": [
+     474,
+     518,
+     527,
+     566
+    ],
+    "groups.": [
+     475,
+     543
+    ],
+    "All": [
+     476
+    ],
+    "found": [
+     479
+    ],
+    "have": [
+     481,
+     537
+    ],
+    "same": [
+     483,
+     550
+    ],
+    "steady": [
+     487,
+     500
+    ],
+    "state": [
+     488,
+     501
+    ],
+    "temperatures.": [
+     489
+    ],
+    "intervals=\u00b10.68\u00b0C": [
+     496
+    ],
+    "\u00b10.82\u00b0C": [
+     498
+    ],
+    "regimes,": [
+     505
+    ],
+    "respectively.": [
+     506
+    ],
+    "included": [
+     508
+    ],
+    "16": [
+     509
+    ],
+    "(no": [
+     512
+    ],
+    "treatment)": [
+     515
+    ],
+    "13": [
+     517
+    ],
+    "1.5": [
+     530
+    ],
+    "2.9": [
+     532
+    ],
+    "times": [
+     533
+    ],
+    "more": [
+     534
+    ],
+    "likely": [
+     535
+    ],
+    "event": [
+     540
+    ],
+    "than": [
+     541
+    ],
+    "profiles": [
+     546
+    ],
+    "statistically": [
+     548
+    ],
+    "all": [
+     552
+    ],
+    "groups,": [
+     553
+    ],
+    "only": [
+     556
+    ],
+    "difference": [
+     561
+    ],
+    "Therefore,": [
+     564
+    ],
+    "an": [
+     569
+    ],
+    "increased": [
+     570
+    ],
+    "probability": [
+     572
+    ],
+    "because": [
+     578
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/a53104c6-4805-41a3-bd89-c26e5cba0363/download",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416221304",
+   "doi": "https://doi.org/10.1002/9781394305285.index",
+   "title": "Index",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "C. Anandharamakrishnan",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I146682468",
+       "display_name": "National Institute for Interdisciplinary Science and Technology",
+       "ror": "https://ror.org/05bkc5375",
+       "country_code": "IN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I146682468",
+        "https://openalex.org/I2799351866",
+        "https://openalex.org/I4210134808",
+        "https://openalex.org/I66760702"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "C. Anandharamakrishnan",
+     "raw_affiliation_strings": [
+      "CSIR - National Institute for Interdisciplinary Science and Technology (NIIST), Thiruvananthapuram, Kerela, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "CSIR - National Institute for Interdisciplinary Science and Technology (NIIST), Thiruvananthapuram, Kerela, India",
+       "institution_ids": [
+        "https://openalex.org/I146682468"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Jeyan A. Moses",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116132077",
+       "display_name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+       "ror": "https://ror.org/00ytqcj07",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jeyan A. Moses",
+     "raw_affiliation_strings": [
+      "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur (NIFTEM - T), Thanjavur, Tamil Nadu, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur (NIFTEM - T), Thanjavur, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I116132077"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": null,
+      "display_name": "P. Santhoshkumar",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I106296451",
+       "display_name": "University of Foggia",
+       "ror": "https://ror.org/01xtv3204",
+       "country_code": "IT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I106296451"
+       ]
+      }
+     ],
+     "countries": [
+      "IT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "P. Santhoshkumar",
+     "raw_affiliation_strings": [
+      "University of Foggia, Foggia, Italy"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Foggia, Foggia, Italy",
+       "institution_ids": [
+        "https://openalex.org/I106296451"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1002/9781394305285.index",
+    "doi": "https://doi.org/10.1002/9781394305285.index",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/9781394305285.index",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394305285.index",
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "4D Printing of Foods",
+    "raw_type": "other"
+   },
+   "abstract_inverted_index": {
+    "IndexCheesecake": [
+     0
+    ],
+    "prints": [
+     1
+    ],
+    "54": [
+     2
+    ],
+    "Chemical": [
+     3
+    ],
+    "stimuli": [
+     4
+    ],
+    "155,[195][196][197][198]": [
+     5
+    ],
+    "Chocolate": [
+     6
+    ],
+    "printing": [
+     7,
+     18,
+     105,
+     123,
+     133,
+     254,
+     261,
+     268
+    ],
+    "50": [
+     8,
+     24
+    ],
+    "Circular": [
+     9
+    ],
+    "economy": [
+     10
+    ],
+    "39": [
+     11,
+     117
+    ],
+    "Cloud": [
+     12
+    ],
+    "computing": [
+     13
+    ],
+    "technologies": [
+     14
+    ],
+    "298-299": [
+     15
+    ],
+    "Coaxial": [
+     16
+    ],
+    "nozzle": [
+     17
+    ],
+    "31-33": [
+     19
+    ],
+    "Cold": [
+     20
+    ],
+    "extrusion": [
+     21
+    ],
+    "12,": [
+     22
+    ],
+    "13,": [
+     23
+    ],
+    "Color": [
+     25
+    ],
+    "163-166": [
+     26,
+     278
+    ],
+    "assessment": [
+     27,
+     247
+    ],
+    "55": [
+     28
+    ],
+    "Commercialization": [
+     29
+    ],
+    "status": [
+     30
+    ],
+    "274-276": [
+     31
+    ],
+    "Composite": [
+     32
+    ],
+    "materials": [
+     33,
+     205
+    ],
+    "93": [
+     34
+    ],
+    "Compound": [
+     35
+    ],
+    "annual": [
+     36
+    ],
+    "growth": [
+     37
+    ],
+    "rate": [
+     38
+    ],
+    "(CAGR)": [
+     39
+    ],
+    "273": [
+     40
+    ],
+    "Computational": [
+     41
+    ],
+    "fluid": [
+     42
+    ],
+    "dynamics": [
+     43
+    ],
+    "(CFD)": [
+     44
+    ],
+    "59": [
+     45
+    ],
+    "Computer-aided": [
+     46
+    ],
+    "design": [
+     47
+    ],
+    "(CAD)": [
+     48
+    ],
+    "model": [
+     49
+    ],
+    "5,": [
+     50
+    ],
+    "222": [
+     51
+    ],
+    "Computer-assisted": [
+     52
+    ],
+    "quality": [
+     53
+    ],
+    "evaluation": [
+     54
+    ],
+    "59-61": [
+     55
+    ],
+    "Computer-based": [
+     56
+    ],
+    "techniques": [
+     57,
+     156
+    ],
+    "64": [
+     58
+    ],
+    "Computer": [
+     59
+    ],
+    "vision": [
+     60
+    ],
+    "(CV)": [
+     61
+    ],
+    "systems": [
+     62,
+     215
+    ],
+    "296": [
+     63,
+     165
+    ],
+    "Conductive": [
+     64
+    ],
+    "agents": [
+     65
+    ],
+    "14": [
+     66,
+     124,
+     255
+    ],
+    "Confocal": [
+     67
+    ],
+    "laser": [
+     68
+    ],
+    "scanning": [
+     69,
+     228
+    ],
+    "microscopy": [
+     70
+    ],
+    "(CLSM)": [
+     71
+    ],
+    "61,": [
+     72
+    ],
+    "63": [
+     73
+    ],
+    "Construction": [
+     74
+    ],
+    "113": [
+     75
+    ],
+    "Consumer": [
+     76,
+     79,
+     82,
+     112
+    ],
+    "acceptability": [
+     77
+    ],
+    "276": [
+     78
+    ],
+    "adoption": [
+     80
+    ],
+    "246": [
+     81
+    ],
+    "perception": [
+     83
+    ],
+    "233-250": [
+     84
+    ],
+    "behavior": [
+     85
+    ],
+    "and": [
+     86,
+     91,
+     102,
+     188
+    ],
+    "food": [
+     87,
+     104,
+     108,
+     142,
+     193,
+     200
+    ],
+    "choices": [
+     88
+    ],
+    "246-249": [
+     89
+    ],
+    "factors": [
+     90
+    ],
+    "sensory": [
+     92
+    ],
+    "attributes": [
+     93
+    ],
+    "235": [
+     94
+    ],
+    "printed": [
+     95
+    ],
+    "foods": [
+     96,
+     190,
+     294
+    ],
+    "234-244": [
+     97
+    ],
+    "technology": [
+     98
+    ],
+    "unfamiliarity": [
+     99
+    ],
+    "249": [
+     100
+    ],
+    "3D": [
+     101,
+     132,
+     219
+    ],
+    "4D": [
+     103
+    ],
+    "244-245": [
+     106
+    ],
+    "3D-printed": [
+     107
+    ],
+    "products": [
+     109,
+     201
+    ],
+    "by": [
+     110
+    ],
+    "236-238": [
+     111
+    ],
+    "requirements": [
+     113
+    ],
+    "38-39": [
+     114,
+     126
+    ],
+    "Consumers": [
+     115
+    ],
+    "demand": [
+     116
+    ],
+    "Contiguous": [
+     118
+    ],
+    "voxels": [
+     119
+    ],
+    "100": [
+     120,
+     245
+    ],
+    "Continuous": [
+     121
+    ],
+    "jet": [
+     122
+    ],
+    "Convenience": [
+     125
+    ],
+    "Conventional": [
+     127,
+     131,
+     137,
+     141,
+     146,
+     150,
+     154,
+     158
+    ],
+    "cooking": [
+     128
+    ],
+    "methods": [
+     129,
+     134,
+     139,
+     144
+    ],
+    "52": [
+     130
+    ],
+    "17,": [
+     135
+    ],
+    "138": [
+     136
+    ],
+    "fabrication": [
+     138
+    ],
+    "122": [
+     140
+    ],
+    "preparation": [
+     143
+    ],
+    "29": [
+     145
+    ],
+    "implantable": [
+     147
+    ],
+    "devices": [
+     148
+    ],
+    "121": [
+     149
+    ],
+    "meat": [
+     151,
+     182
+    ],
+    "production": [
+     152,
+     194
+    ],
+    "163": [
+     153,
+     265
+    ],
+    "processing": [
+     155
+    ],
+    "141": [
+     157
+    ],
+    "robotics": [
+     159
+    ],
+    "123": [
+     160
+    ],
+    "Convolutional": [
+     161
+    ],
+    "neural": [
+     162
+    ],
+    "networks": [
+     163
+    ],
+    "(CNNs)": [
+     164
+    ],
+    "Counterfeiting": [
+     166
+    ],
+    "277-278": [
+     167
+    ],
+    "Creep": [
+     168
+    ],
+    "recovery": [
+     169
+    ],
+    "tests": [
+     170
+    ],
+    "51": [
+     171,
+     231
+    ],
+    "Cross-cultural": [
+     172
+    ],
+    "research": [
+     173
+    ],
+    "244": [
+     174,
+     183
+    ],
+    "Culinary": [
+     175,
+     178
+    ],
+    "domain": [
+     176
+    ],
+    "185": [
+     177
+    ],
+    "industry": [
+     179
+    ],
+    "65": [
+     180
+    ],
+    "Cultured": [
+     181
+    ],
+    "Curcumin": [
+     184
+    ],
+    "163,": [
+     185
+    ],
+    "195": [
+     186
+    ],
+    "Customized": [
+     187,
+     192,
+     196
+    ],
+    "tailor-made": [
+     189
+    ],
+    "286": [
+     191,
+     198
+    ],
+    "284": [
+     195,
+     223
+    ],
+    "nutrition": [
+     197
+    ],
+    "Customizing": [
+     199
+    ],
+    "2": [
+     202
+    ],
+    "Cutting-edge": [
+     203
+    ],
+    "stimuli-responsive": [
+     204
+    ],
+    "112": [
+     206
+    ],
+    "Cybersecurity": [
+     207
+    ],
+    "issue": [
+     208
+    ],
+    "278": [
+     209
+    ],
+    "d": [
+     210
+    ],
+    "Data-driven": [
+     211
+    ],
+    "methodologies": [
+     212
+    ],
+    "174": [
+     213
+    ],
+    "Delivery": [
+     214
+    ],
+    "286-287": [
+     216
+    ],
+    "Delta": [
+     217
+    ],
+    "type": [
+     218
+    ],
+    "printer": [
+     220,
+     264
+    ],
+    "12": [
+     221
+    ],
+    "Desirability": [
+     222
+    ],
+    "Diabetes": [
+     224
+    ],
+    "therapy": [
+     225
+    ],
+    "200": [
+     226
+    ],
+    "Differential": [
+     227
+    ],
+    "calorimetry": [
+     229
+    ],
+    "(DSC)": [
+     230
+    ],
+    "Digital": [
+     232,
+     235,
+     243
+    ],
+    "environment": [
+     233
+    ],
+    "283": [
+     234
+    ],
+    "gastronomy": [
+     236
+    ],
+    "288": [
+     237
+    ],
+    "Digitalization": [
+     238
+    ],
+    "283-302": [
+     239
+    ],
+    "Digitalized": [
+     240
+    ],
+    "diet": [
+     241
+    ],
+    "20": [
+     242
+    ],
+    "material": [
+     244
+    ],
+    "Dimensional": [
+     246
+    ],
+    "55-56": [
+     248
+    ],
+    "Direct-ink": [
+     249
+    ],
+    "writing": [
+     250
+    ],
+    "29,": [
+     251
+    ],
+    "290": [
+     252
+    ],
+    "Drop-on-demand": [
+     253
+    ],
+    "Drug": [
+     256
+    ],
+    "delivery": [
+     257
+    ],
+    "115-118": [
+     258
+    ],
+    "Dual": [
+     259
+    ],
+    "axial": [
+     260,
+     267
+    ],
+    "29-31": [
+     262,
+     269
+    ],
+    "Dual-extrusion": [
+     263
+    ],
+    "Dual/multinozzle": [
+     266
+    ],
+    "Dynamic/intelligent": [
+     270
+    ],
+    "structure": [
+     271
+    ],
+    "changes": [
+     272
+    ],
+    "162-172": [
+     273
+    ],
+    "application": [
+     274
+    ],
+    "range": [
+     275
+    ],
+    "172-173": [
+     276
+    ],
+    "color": [
+     277
+    ],
+    "flavor/aroma": [
+     279
+    ],
+    "170-171": [
+     280
+    ],
+    "live": [
+     281
+    ],
+    "cell": [
+     282
+    ],
+    "cultures": [
+     283
+    ],
+    "171-172": [
+     284
+    ],
+    "nutrients": [
+     285
+    ],
+    "167-168": [
+     286
+    ],
+    "shape": [
+     287
+    ],
+    "162-163": [
+     288
+    ],
+    "taste": [
+     289
+    ],
+    "169-170": [
+     290
+    ],
+    "texture": [
+     291
+    ],
+    "168-169": [
+     292
+    ],
+    "Dysphagia": [
+     293
+    ],
+    "33": [
+     295
+    ],
+    "10.": [
+     296
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "paratext",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394305285.index",
+    "any_repository_has_fulltext": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W3029565093",
+   "doi": null,
+   "title": "Testurizzazione laser: una nuova strada verso la realizzazione di superfici antibatteriche",
+   "publication_year": 2020,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5033433625",
+      "display_name": "Gianmarco Lazzini",
+      "orcid": "https://orcid.org/0000-0001-5539-6717",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5539-6717"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Lazzini, Gianmarco",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:dspace-unipr.cineca.it:1889/4075",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://hdl.handle.net/1889/4075",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4377196249",
+     "display_name": "DSpasce-unipr",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Doctoral thesis"
+   },
+   "abstract_inverted_index": {
+    "Bacterial": [
+     0
+    ],
+    "surface": [
+     1,
+     95,
+     108,
+     493,
+     597
+    ],
+    "retention": [
+     2
+    ],
+    "is": [
+     3,
+     350,
+     375
+    ],
+    "a": [
+     4,
+     10,
+     38,
+     53,
+     99,
+     113,
+     133,
+     278,
+     353,
+     366,
+     409,
+     441,
+     454,
+     505,
+     512,
+     526,
+     540,
+     566,
+     569,
+     579,
+     621,
+     687
+    ],
+    "common": [
+     5,
+     570,
+     692
+    ],
+    "and": [
+     6,
+     31,
+     41,
+     120,
+     145,
+     166,
+     182,
+     246,
+     249,
+     257,
+     262,
+     336,
+     362,
+     401,
+     414,
+     459,
+     488,
+     551
+    ],
+    "interesting": [
+     7
+    ],
+    "problem,": [
+     8
+    ],
+    "involving": [
+     9,
+     217
+    ],
+    "wide": [
+     11
+    ],
+    "variety": [
+     12
+    ],
+    "of": [
+     13,
+     16,
+     23,
+     48,
+     52,
+     69,
+     73,
+     132,
+     139,
+     158,
+     186,
+     197,
+     204,
+     215,
+     227,
+     289,
+     322,
+     372,
+     388,
+     403,
+     408,
+     432,
+     446,
+     451,
+     456,
+     518,
+     528,
+     554,
+     578,
+     596,
+     616,
+     632,
+     643,
+     650,
+     653,
+     672,
+     690,
+     702,
+     710
+    ],
+    "technological": [
+     14
+    ],
+    "fields": [
+     15
+    ],
+    "application,": [
+     17
+    ],
+    "including": [
+     18
+    ],
+    "agrifood,": [
+     19
+    ],
+    "biomedical": [
+     20
+    ],
+    "devices,": [
+     21
+    ],
+    "treatment": [
+     22
+    ],
+    "water,": [
+     24
+    ],
+    "marine": [
+     25
+    ],
+    "technologies,": [
+     26
+    ],
+    "etc..": [
+     27
+    ],
+    "Despite": [
+     28
+    ],
+    "its": [
+     29
+    ],
+    "relevance": [
+     30
+    ],
+    "diffusion,": [
+     32
+    ],
+    "the": [
+     33,
+     46,
+     49,
+     57,
+     67,
+     77,
+     80,
+     93,
+     137,
+     146,
+     152,
+     155,
+     171,
+     195,
+     198,
+     213,
+     281,
+     287,
+     291,
+     304,
+     308,
+     320,
+     323,
+     334,
+     343,
+     347,
+     357,
+     363,
+     370,
+     426,
+     430,
+     444,
+     467,
+     484,
+     489,
+     500,
+     516,
+     533,
+     537,
+     549,
+     552,
+     559,
+     594,
+     603,
+     609,
+     613,
+     617,
+     641,
+     644,
+     651,
+     670,
+     678,
+     683,
+     691,
+     700,
+     707
+    ],
+    "problem": [
+     34
+    ],
+    "has": [
+     35,
+     110,
+     190,
+     313,
+     463
+    ],
+    "never": [
+     36
+    ],
+    "found": [
+     37
+    ],
+    "simple,": [
+     39
+    ],
+    "straightforward,": [
+     40
+    ],
+    "unified": [
+     42
+    ],
+    "picture,": [
+     43
+    ],
+    "owing": [
+     44
+    ],
+    "to": [
+     45,
+     66,
+     79,
+     87,
+     91,
+     116,
+     126,
+     142,
+     151,
+     297,
+     306,
+     360,
+     377,
+     398,
+     466,
+     472,
+     546,
+     588,
+     659,
+     676,
+     695
+    ],
+    "complexity": [
+     47
+    ],
+    "basic": [
+     50,
+     697
+    ],
+    "processes,": [
+     51
+    ],
+    "nature": [
+     54
+    ],
+    "inherently": [
+     55
+    ],
+    "at": [
+     56,
+     163,
+     333,
+     423,
+     524
+    ],
+    "border": [
+     58
+    ],
+    "between": [
+     59
+    ],
+    "different": [
+     60,
+     70,
+     492
+    ],
+    "disciplines": [
+     61
+    ],
+    "(physics,": [
+     62
+    ],
+    "chemistry,": [
+     63
+    ],
+    "biology,": [
+     64
+    ],
+    "etc.),\\nand": [
+     65
+    ],
+    "occurrence": [
+     68
+    ],
+    "length": [
+     71
+    ],
+    "scales": [
+     72
+    ],
+    "interest,": [
+     74
+    ],
+    "ranging": [
+     75
+    ],
+    "from": [
+     76,
+     295
+    ],
+    "nanoscopic": [
+     78
+    ],
+    "macroscopic": [
+     81
+    ],
+    "one.": [
+     82
+    ],
+    "Nonetheless,": [
+     83
+    ],
+    "scientists": [
+     84
+    ],
+    "have": [
+     85,
+     178
+    ],
+    "tried": [
+     86
+    ],
+    "find": [
+     88
+    ],
+    "practical": [
+     89
+    ],
+    "solutions": [
+     90
+    ],
+    "tune": [
+     92,
+     677
+    ],
+    "amount\\nof": [
+     94
+    ],
+    "bacterial": [
+     96,
+     105,
+     269,
+     328,
+     348,
+     404,
+     556,
+     607,
+     618
+    ],
+    "biofilm.": [
+     97
+    ],
+    "Recently": [
+     98
+    ],
+    "novel": [
+     100
+    ],
+    "strategy,": [
+     101
+    ],
+    "based": [
+     102,
+     271
+    ],
+    "on": [
+     103,
+     272,
+     330,
+     602
+    ],
+    "contrasting": [
+     104,
+     606
+    ],
+    "adhesion": [
+     106,
+     358,
+     382
+    ],
+    "using": [
+     107
+    ],
+    "roughness,": [
+     109
+    ],
+    "emerged": [
+     111
+    ],
+    "as": [
+     112,
+     311,
+     342
+    ],
+    "promising": [
+     114
+    ],
+    "approach": [
+     115,
+     585
+    ],
+    "realize": [
+     117
+    ],
+    "an": [
+     118,
+     218,
+     509
+    ],
+    "effective": [
+     119
+    ],
+    "long-lasting": [
+     121,
+     143
+    ],
+    "treatment.": [
+     122
+    ],
+    "Advantages": [
+     123
+    ],
+    "with": [
+     124,
+     221,
+     264,
+     280,
+     443,
+     669,
+     704
+    ],
+    "respect": [
+     125
+    ],
+    "conventional": [
+     127
+    ],
+    "chemistry-based": [
+     128
+    ],
+    "methods,": [
+     129
+    ],
+    "entailing": [
+     130
+    ],
+    "deposition": [
+     131
+    ],
+    "biocide": [
+     134
+    ],
+    "layer,": [
+     135
+    ],
+    "are": [
+     136,
+     417
+    ],
+    "absence": [
+     138
+    ],
+    "chemicals,": [
+     140
+    ],
+    "leading": [
+     141,
+     356
+    ],
+    "properties,": [
+     144
+    ],
+    "scale-up\\npossibilities,": [
+     147
+    ],
+    "well": [
+     148
+    ],
+    "feasible": [
+     149
+    ],
+    "thanks": [
+     150
+    ],
+    "availability": [
+     153
+    ],
+    "in": [
+     154,
+     184,
+     277,
+     303,
+     319,
+     406,
+     425,
+     470,
+     508,
+     515,
+     558,
+     565,
+     572,
+     576,
+     599,
+     605,
+     665,
+     699
+    ],
+    "industrial": [
+     156,
+     510
+    ],
+    "framework": [
+     157,
+     517,
+     642
+    ],
+    "ultrafast": [
+     159
+    ],
+    "laser": [
+     160,
+     180,
+     292,
+     485
+    ],
+    "sources": [
+     161
+    ],
+    "operating": [
+     162
+    ],
+    "high": [
+     164
+    ],
+    "fluence": [
+     165
+    ],
+    "large": [
+     167
+    ],
+    "repetition": [
+     168
+    ],
+    "rates.": [
+     169
+    ],
+    "In": [
+     170,
+     392,
+     681
+    ],
+    "present": [
+     172,
+     317,
+     420
+    ],
+    "thesis": [
+     173
+    ],
+    "work,": [
+     174
+    ],
+    "AISI": [
+     175
+    ],
+    "316L": [
+     176
+    ],
+    "surfaces": [
+     177,
+     331,
+     469
+    ],
+    "been": [
+     179,
+     191,
+     314,
+     464
+    ],
+    "textured": [
+     181,
+     332,
+     667
+    ],
+    "assessed": [
+     183
+    ],
+    "terms": [
+     185
+    ],
+    "antibactericity.": [
+     187
+    ],
+    "This": [
+     188
+    ],
+    "work": [
+     189,
+     421
+    ],
+    "carried": [
+     192,
+     275,
+     638
+    ],
+    "out": [
+     193,
+     276,
+     639
+    ],
+    "within": [
+     194,
+     440,
+     640
+    ],
+    "frame": [
+     196
+    ],
+    "TresClean": [
+     199
+    ],
+    "(\u201cHigh": [
+     200
+    ],
+    "ThRoughput": [
+     201
+    ],
+    "lasEr": [
+     202
+    ],
+    "texturing": [
+     203
+    ],
+    "SelfCLEANing\\nand": [
+     205
+    ],
+    "antibacterial": [
+     206,
+     265,
+     679
+    ],
+    "surfaces\u201d)": [
+     207
+    ],
+    "European": [
+     208
+    ],
+    "Project": [
+     209
+    ],
+    "(ICT-H2020),": [
+     210
+    ],
+    "coordinated": [
+     211
+    ],
+    "by": [
+     212,
+     300,
+     482
+    ],
+    "University": [
+     214,
+     226,
+     450,
+     652
+    ],
+    "Parma,": [
+     216
+    ],
+    "international": [
+     219
+    ],
+    "collaboration": [
+     220,
+     279,
+     442
+    ],
+    "ECOR": [
+     222
+    ],
+    "Research": [
+     223,
+     248
+    ],
+    "(Schio,": [
+     224
+    ],
+    "Italy),": [
+     225
+    ],
+    "Stuttgart": [
+     228
+    ],
+    "(Stuttgart,": [
+     229
+    ],
+    "Germany),": [
+     230,
+     240
+    ],
+    "AlphaNov-Centre": [
+     231
+    ],
+    "Technologique": [
+     232
+    ],
+    "Optique": [
+     233
+    ],
+    "&": [
+     234
+    ],
+    "Lasers": [
+     235
+    ],
+    "(Bordeaux,": [
+     236
+    ],
+    "France),": [
+     237
+    ],
+    "Raylase": [
+     238
+    ],
+    "(Munich,": [
+     239
+    ],
+    "BSH": [
+     241
+    ],
+    "Electrodom\u00e9sticos": [
+     242
+    ],
+    "Espa\u00f1a": [
+     243
+    ],
+    "(Zaragoza,": [
+     244
+    ],
+    "Spain)": [
+     245
+    ],
+    "Modus,": [
+     247
+    ],
+    "Innovation": [
+     250
+    ],
+    "(Dundee,": [
+     251
+    ],
+    "United": [
+     252
+    ],
+    "Kingdom).": [
+     253
+    ],
+    "Various": [
+     254
+    ],
+    "processing": [
+     255
+    ],
+    "parameters": [
+     256,
+     487,
+     529
+    ],
+    "fabrication": [
+     258
+    ],
+    "strategies": [
+     259
+    ],
+    "were": [
+     260,
+     637
+    ],
+    "explored": [
+     261
+    ],
+    "correlation": [
+     263
+    ],
+    "properties": [
+     266,
+     310
+    ],
+    "searched": [
+     267
+    ],
+    "via": [
+     268
+    ],
+    "assays": [
+     270
+    ],
+    "ISO": [
+     273,
+     519
+    ],
+    "standards,": [
+     274
+    ],
+    "center": [
+     282
+    ],
+    "ARTEST": [
+     283
+    ],
+    "(Modena,": [
+     284
+    ],
+    "Italy).": [
+     285
+    ],
+    "Furthermore,": [
+     286
+    ],
+    "possibility": [
+     288
+    ],
+    "replicating": [
+     290
+    ],
+    "induced": [
+     293
+    ],
+    "texture": [
+     294
+    ],
+    "metallic": [
+     296
+    ],
+    "polymeric": [
+     298
+    ],
+    "substrates": [
+     299,
+     705
+    ],
+    "injection": [
+     301
+    ],
+    "molding,": [
+     302
+    ],
+    "attempt": [
+     305
+    ],
+    "replicate": [
+     307
+    ],
+    "functional": [
+     309
+    ],
+    "well,": [
+     312
+    ],
+    "investigated.": [
+     315
+    ],
+    "The": [
+     316,
+     477,
+     635,
+     655
+    ],
+    "state-of-the-art": [
+     318
+    ],
+    "knowledge": [
+     321,
+     385,
+     428
+    ],
+    "processes": [
+     324
+    ],
+    "enhancing": [
+     325,
+     600
+    ],
+    "or": [
+     326
+    ],
+    "inhibiting": [
+     327
+    ],
+    "growth": [
+     329
+    ],
+    "micro-": [
+     335,
+     413
+    ],
+    "nanoscale": [
+     337
+    ],
+    "includes": [
+     338
+    ],
+    "several": [
+     339
+    ],
+    "pictures,": [
+     340
+    ],
+    "such": [
+     341
+    ],
+    "sheltering": [
+     344
+    ],
+    "effect,": [
+     345,
+     365
+    ],
+    "where": [
+     346,
+     369
+    ],
+    "cell": [
+     349
+    ],
+    "trapped": [
+     351
+    ],
+    "inside": [
+     352
+    ],
+    "microstructured": [
+     354
+    ],
+    "pattern,": [
+     355
+    ],
+    "probability": [
+     359
+    ],
+    "increase,": [
+     361
+    ],
+    "fakir": [
+     364
+    ],
+    "biomimetic-inspired": [
+     367
+    ],
+    "mechanism": [
+     368
+    ],
+    "presence": [
+     371
+    ],
+    "sharp": [
+     373
+    ],
+    "nanostructures": [
+     374
+    ],
+    "expected": [
+     376
+    ],
+    "reduce": [
+     378
+    ],
+    "contact": [
+     379
+    ],
+    "area,": [
+     380
+    ],
+    "hence": [
+     381
+    ],
+    "probability.": [
+     383
+    ],
+    "Such": [
+     384
+    ],
+    "is,": [
+     386
+    ],
+    "however,": [
+     387
+    ],
+    "mostly": [
+     389
+    ],
+    "qualitative": [
+     390
+    ],
+    "nature.": [
+     391
+    ],
+    "particular,": [
+     393
+    ],
+    "detailed": [
+     394
+    ],
+    "microscopic": [
+     395
+    ],
+    "models": [
+     396
+    ],
+    "able": [
+     397
+    ],
+    "describe": [
+     399
+    ],
+    "dynamics": [
+     400,
+     550
+    ],
+    "interaction.": [
+     402
+    ],
+    "cells": [
+     405,
+     557
+    ],
+    "proximity": [
+     407,
+     577
+    ],
+    "rough": [
+     410,
+     580
+    ],
+    "surface,": [
+     411
+    ],
+    "showing": [
+     412
+    ],
+    "nanometric": [
+     415
+    ],
+    "asperities,": [
+     416
+    ],
+    "not": [
+     418
+    ],
+    "available.\\nThe": [
+     419
+    ],
+    "aims": [
+     422
+    ],
+    "progressing": [
+     424
+    ],
+    "related": [
+     427
+    ],
+    "through": [
+     429,
+     629
+    ],
+    "development": [
+     431
+    ],
+    "two": [
+     433
+    ],
+    "essential": [
+     434
+    ],
+    "pillars.": [
+     435
+    ],
+    "On": [
+     436,
+     536
+    ],
+    "one": [
+     437
+    ],
+    "hand,": [
+     438,
+     539
+    ],
+    "also": [
+     439
+    ],
+    "Department": [
+     445
+    ],
+    "Physics": [
+     447
+    ],
+    "\u201cEnrico": [
+     448
+    ],
+    "Fermi\u201d,": [
+     449
+    ],
+    "Pisa,": [
+     452
+    ],
+    "Italy,": [
+     453
+    ],
+    "range": [
+     455
+    ],
+    "robust,": [
+     457
+    ],
+    "sensitive,": [
+     458
+    ],
+    "spatially": [
+     460
+    ],
+    "resolved": [
+     461
+    ],
+    "diagnostics": [
+     462
+    ],
+    "applied": [
+     465
+    ],
+    "processed": [
+     468
+    ],
+    "order": [
+     471
+    ],
+    "reconstruct": [
+     473
+    ],
+    "their": [
+     474,
+     674
+    ],
+    "local": [
+     475
+    ],
+    "morphology.": [
+     476
+    ],
+    "morphological": [
+     478
+    ],
+    "analysis": [
+     479,
+     514
+    ],
+    "revealed": [
+     480
+    ],
+    "that,": [
+     481
+    ],
+    "varying": [
+     483
+    ],
+    "process": [
+     486
+    ],
+    "target": [
+     490
+    ],
+    "crystallinity,": [
+     491
+    ],
+    "features": [
+     494
+    ],
+    "can": [
+     495,
+     685
+    ],
+    "be": [
+     496,
+     663
+    ],
+    "obtained.": [
+     497
+    ],
+    "To": [
+     498
+    ],
+    "make": [
+     499
+    ],
+    "description": [
+     501
+    ],
+    "more": [
+     502
+    ],
+    "suitable": [
+     503,
+     530,
+     630
+    ],
+    "for": [
+     504,
+     531
+    ],
+    "straightforward": [
+     506
+    ],
+    "implementation": [
+     507
+    ],
+    "context,": [
+     511
+    ],
+    "metrological": [
+     513
+    ],
+    "standards": [
+     520
+    ],
+    "was": [
+     521,
+     544,
+     586,
+     624
+    ],
+    "made": [
+     522
+    ],
+    "aimed": [
+     523
+    ],
+    "identifying": [
+     525
+    ],
+    "set": [
+     527
+    ],
+    "classifying": [
+     532
+    ],
+    "obtained": [
+     534
+    ],
+    "surfaces.": [
+     535
+    ],
+    "other": [
+     538
+    ],
+    "comprehensive": [
+     541
+    ],
+    "computational": [
+     542,
+     656
+    ],
+    "effort": [
+     543
+    ],
+    "devoted": [
+     545
+    ],
+    "numerically": [
+     547
+    ],
+    "simulate": [
+     548
+    ],
+    "behaviour": [
+     553
+    ],
+    "single": [
+     555
+    ],
+    "planktonic": [
+     560
+    ],
+    "state": [
+     561
+    ],
+    "(i.": [
+     562
+    ],
+    "e.": [
+     563
+    ],
+    "immersed": [
+     564
+    ],
+    "fluid": [
+     567
+    ],
+    "flow,": [
+     568
+    ],
+    "situation": [
+     571
+    ],
+    "food": [
+     573
+    ],
+    "handling)": [
+     574
+    ],
+    "placed": [
+     575
+    ],
+    "surface.": [
+     581
+    ],
+    "An": [
+     582
+    ],
+    "original": [
+     583
+    ],
+    "simulation": [
+     584,
+     610
+    ],
+    "developed": [
+     587
+    ],
+    "this": [
+     589
+    ],
+    "aim,": [
+     590
+    ],
+    "that": [
+     591,
+     661
+    ],
+    "enabled": [
+     592
+    ],
+    "highlighting": [
+     593
+    ],
+    "role": [
+     595
+    ],
+    "structures": [
+     598
+    ],
+    "or,": [
+     601
+    ],
+    "contrary,": [
+     604
+    ],
+    "adhesion.\\nBeing": [
+     608
+    ],
+    "focused": [
+     611
+    ],
+    "onto": [
+     612
+    ],
+    "early": [
+     614,
+     708
+    ],
+    "stage": [
+     615,
+     709
+    ],
+    "contamination": [
+     619
+    ],
+    "process,": [
+     620
+    ],
+    "physical": [
+     622
+    ],
+    "model": [
+     623
+    ],
+    "used": [
+     625
+    ],
+    "treating": [
+     626
+    ],
+    "cell/surface": [
+     627
+    ],
+    "interactions": [
+     628,
+     701
+    ],
+    "expressions": [
+     631
+    ],
+    "interaction": [
+     633
+    ],
+    "potentials.": [
+     634
+    ],
+    "simulations": [
+     636,
+     684
+    ],
+    "High": [
+     645
+    ],
+    "Performance": [
+     646
+    ],
+    "Computing": [
+     647
+    ],
+    "(HPC)": [
+     648
+    ],
+    "facility": [
+     649
+    ],
+    "Parma.": [
+     654
+    ],
+    "results": [
+     657
+    ],
+    "led": [
+     658
+    ],
+    "predictions": [
+     660
+    ],
+    "will": [
+     662
+    ],
+    "useful": [
+     664
+    ],
+    "designing": [
+     666
+    ],
+    "surfaces,": [
+     668
+    ],
+    "aim": [
+     671
+    ],
+    "employing": [
+     673
+    ],
+    "roughness": [
+     675
+    ],
+    "behaviour.": [
+     680
+    ],
+    "addition,": [
+     682
+    ],
+    "represent": [
+     686
+    ],
+    "valid": [
+     688
+    ],
+    "ally": [
+     689
+    ],
+    "experimental": [
+     693
+    ],
+    "procedures": [
+     694
+    ],
+    "understand": [
+     696
+    ],
+    "mechanisms": [
+     698
+    ],
+    "bacteria": [
+     703
+    ],
+    "during": [
+     706
+    ],
+    "biofilm": [
+     711
+    ],
+    "formation.": [
+     712
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://hdl.handle.net/1889/4075",
+    "any_repository_has_fulltext": true
+   }
+  }
+ ]
+}

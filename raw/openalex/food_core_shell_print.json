@@ -1,0 +1,5567 @@
+{
+ "query_id": "food_core_shell_print",
+ "cluster": "food-science",
+ "query": "core-shell 3D food printing encapsulation",
+ "results": [
+  {
+   "id": "https://openalex.org/W4411092202",
+   "doi": "https://doi.org/10.1038/s41538-025-00439-2",
+   "title": "Enhancing lutein and anthocyanins stability and bioaccessibility through simultaneous encapsulation using coaxial 3D food printing",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5041313128",
+      "display_name": "Safoura Ahmadzadeh",
+      "orcid": "https://orcid.org/0000-0003-3931-0260",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3931-0260"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Safoura Ahmadzadeh",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5043231275",
+      "display_name": "Sorour Barekat",
+      "orcid": "https://orcid.org/0000-0003-4869-5684",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4869-5684"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sorour Barekat",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA. uali@uark.edu",
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA. uali@uark.edu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA. uali@uark.edu",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA. uali@uark.edu",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1038/s41538-025-00439-2",
+    "doi": "https://doi.org/10.1038/s41538-025-00439-2",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1038/s41538-025-00439-2",
+    "pdf_url": "https://www.nature.com/articles/s41538-025-00439-2.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210241007",
+     "display_name": "npj Science of Food",
+     "issn_l": "2396-8370",
+     "issn": [
+      "2396-8370"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-2",
+      "ki-jl-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319908",
+     "host_organization_name": "Nature Portfolio",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319908",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Nature Portfolio",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "npj Science of Food",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0,
+     157
+    ],
+    "study": [
+     1
+    ],
+    "investigated": [
+     2
+    ],
+    "the": [
+     3,
+     13,
+     33,
+     42,
+     72,
+     86,
+     113,
+     125,
+     136,
+     165
+    ],
+    "use": [
+     4
+    ],
+    "of": [
+     5,
+     15,
+     54,
+     71,
+     85,
+     107,
+     138,
+     170
+    ],
+    "3D": [
+     6,
+     21,
+     126,
+     159
+    ],
+    "printing": [
+     7,
+     22,
+     49,
+     59,
+     127,
+     160
+    ],
+    "to": [
+     8,
+     65,
+     130,
+     149
+    ],
+    "co-encapsulate,": [
+     9
+    ],
+    "protect,": [
+     10
+    ],
+    "and": [
+     11,
+     17,
+     36,
+     56,
+     58,
+     83,
+     142,
+     154,
+     168
+    ],
+    "enhance": [
+     12
+    ],
+    "bioaccessibility": [
+     14,
+     84,
+     169
+    ],
+    "lutein": [
+     16,
+     92,
+     109,
+     140
+    ],
+    "anthocyanins.": [
+     18,
+     134
+    ],
+    "Coaxial": [
+     19
+    ],
+    "extrusion": [
+     20
+    ],
+    "in": [
+     23
+    ],
+    "a": [
+     24,
+     95,
+     176
+    ],
+    "spiral-cube": [
+     25
+    ],
+    "geometry": [
+     26
+    ],
+    "was": [
+     27,
+     89,
+     110
+    ],
+    "utilized": [
+     28
+    ],
+    "with": [
+     29
+    ],
+    "lutein-loaded": [
+     30
+    ],
+    "zein": [
+     31
+    ],
+    "as": [
+     32,
+     41,
+     76
+    ],
+    "core": [
+     34
+    ],
+    "material": [
+     35
+    ],
+    "anthocyanins-loaded": [
+     37
+    ],
+    "corn": [
+     38
+    ],
+    "starch": [
+     39,
+     52
+    ],
+    "paste": [
+     40
+    ],
+    "shell": [
+     43
+    ],
+    "material.": [
+     44
+    ],
+    "The": [
+     45
+    ],
+    "research": [
+     46
+    ],
+    "examined": [
+     47
+    ],
+    "various": [
+     48
+    ],
+    "conditions,": [
+     50
+    ],
+    "including": [
+     51
+    ],
+    "concentrations": [
+     53
+    ],
+    "10%": [
+     55
+    ],
+    "11%,": [
+     57
+    ],
+    "temperatures": [
+     60
+    ],
+    "ranging": [
+     61
+    ],
+    "from": [
+     62
+    ],
+    "45": [
+     63
+    ],
+    "\u00b0C": [
+     64
+    ],
+    "85": [
+     66
+    ],
+    "\u00b0C.": [
+     67
+    ],
+    "A": [
+     68
+    ],
+    "comprehensive": [
+     69
+    ],
+    "analysis": [
+     70
+    ],
+    "inks'": [
+     73
+    ],
+    "properties,": [
+     74
+    ],
+    "such": [
+     75
+    ],
+    "printability,": [
+     77
+    ],
+    "viscosity,": [
+     78
+    ],
+    "microstructural": [
+     79
+    ],
+    "characteristics,": [
+     80
+    ],
+    "storage": [
+     81
+    ],
+    "stability,": [
+     82
+    ],
+    "encapsulated": [
+     87,
+     117,
+     139
+    ],
+    "compounds,": [
+     88,
+     174
+    ],
+    "conducted.": [
+     90
+    ],
+    "Encapsulated": [
+     91
+    ],
+    "showed": [
+     93
+    ],
+    "only": [
+     94
+    ],
+    "29-55%": [
+     96
+    ],
+    "degradation": [
+     97,
+     121
+    ],
+    "rate": [
+     98
+    ],
+    "after": [
+     99
+    ],
+    "21": [
+     100
+    ],
+    "days": [
+     101
+    ],
+    "at": [
+     102
+    ],
+    "25": [
+     103
+    ],
+    "\u00b0C,": [
+     104
+    ],
+    "while": [
+     105
+    ],
+    "97%": [
+     106
+    ],
+    "crude": [
+     108,
+     133,
+     151
+    ],
+    "degraded": [
+     111
+    ],
+    "under": [
+     112
+    ],
+    "same": [
+     114
+    ],
+    "conditions.": [
+     115
+    ],
+    "Similarly,": [
+     116
+    ],
+    "anthocyanins": [
+     118,
+     143
+    ],
+    "had": [
+     119
+    ],
+    "42-55%": [
+     120
+    ],
+    "rates": [
+     122
+    ],
+    "depending": [
+     123
+    ],
+    "on": [
+     124
+    ],
+    "conditions": [
+     128
+    ],
+    "compared": [
+     129,
+     148
+    ],
+    "70%": [
+     131
+    ],
+    "for": [
+     132,
+     179
+    ],
+    "Furthermore,": [
+     135
+    ],
+    "bioaccessibilities": [
+     137
+    ],
+    "(9.8%)": [
+     141
+    ],
+    "(37.5%)": [
+     144
+    ],
+    "were": [
+     145
+    ],
+    "significantly": [
+     146
+    ],
+    "higher": [
+     147
+    ],
+    "their": [
+     150,
+     180
+    ],
+    "counterparts": [
+     152
+    ],
+    "(1.5%": [
+     153
+    ],
+    "20.3%,": [
+     155
+    ],
+    "respectively).": [
+     156
+    ],
+    "innovative": [
+     158
+    ],
+    "encapsulation": [
+     161
+    ],
+    "system": [
+     162
+    ],
+    "effectively": [
+     163
+    ],
+    "enhances": [
+     164
+    ],
+    "chemical": [
+     166
+    ],
+    "stability": [
+     167
+    ],
+    "these": [
+     171
+    ],
+    "model": [
+     172
+    ],
+    "bioactive": [
+     173
+    ],
+    "presenting": [
+     175
+    ],
+    "promising": [
+     177
+    ],
+    "method": [
+     178
+    ],
+    "integration": [
+     181
+    ],
+    "into": [
+     182
+    ],
+    "food": [
+     183
+    ],
+    "products.": [
+     184
+    ]
+   },
+   "cited_by_count": 19,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.nature.com/articles/s41538-025-00439-2.pdf",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W3200239058",
+   "doi": "https://doi.org/10.1016/j.foodhyd.2021.107200",
+   "title": "Co-delivery of curcumin and resveratrol through electrosprayed core-shell nanoparticles in 3D printed hydrogel",
+   "publication_year": 2021,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5088143552",
+      "display_name": "M. Maria Leena",
+      "orcid": "https://orcid.org/0000-0002-4296-6319",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4296-6319"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116132077",
+       "display_name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+       "ror": "https://ror.org/00ytqcj07",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4076070",
+       "display_name": "Bharathidasan University",
+       "ror": "https://ror.org/02w7vnb60",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4076070"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210160388",
+       "display_name": "Ministry of Food Processing Industries",
+       "ror": "https://ror.org/04tqpcm97",
+       "country_code": "IN",
+       "type": "funder",
+       "lineage": [
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "M. Maria Leena",
+     "raw_affiliation_strings": [
+      "Bharathidasan Univeristy, Tiruchirappalli, 620024, Tamil Nadu, India",
+      "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Bharathidasan Univeristy, Tiruchirappalli, 620024, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I4076070"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5062818348",
+      "display_name": "Thangarasu Anukiruthika",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116132077",
+       "display_name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+       "ror": "https://ror.org/00ytqcj07",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210160388",
+       "display_name": "Ministry of Food Processing Industries",
+       "ror": "https://ror.org/04tqpcm97",
+       "country_code": "IN",
+       "type": "funder",
+       "lineage": [
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I46247651",
+       "display_name": "University of Manitoba",
+       "ror": "https://ror.org/02gfys938",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I46247651"
+       ]
+      }
+     ],
+     "countries": [
+      "CA",
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "T. Anukiruthika",
+     "raw_affiliation_strings": [
+      "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India",
+      "Department of Biosystems Engineering, University of Manitoba, Winnipeg, Manitoba, R3T 5V6, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Biosystems Engineering, University of Manitoba, Winnipeg, Manitoba, R3T 5V6, Canada",
+       "institution_ids": [
+        "https://openalex.org/I46247651"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011025838",
+      "display_name": "Jeyan Arthur Moses",
+      "orcid": "https://orcid.org/0000-0002-5546-4481",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5546-4481"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116132077",
+       "display_name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+       "ror": "https://ror.org/00ytqcj07",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210160388",
+       "display_name": "Ministry of Food Processing Industries",
+       "ror": "https://ror.org/04tqpcm97",
+       "country_code": "IN",
+       "type": "funder",
+       "lineage": [
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.A. Moses",
+     "raw_affiliation_strings": [
+      "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5050906878",
+      "display_name": "C. Anandharamakrishnan",
+      "orcid": "https://orcid.org/0000-0002-9599-5594",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9599-5594"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116132077",
+       "display_name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+       "ror": "https://ror.org/00ytqcj07",
+       "country_code": "IN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210160388",
+       "display_name": "Ministry of Food Processing Industries",
+       "ror": "https://ror.org/04tqpcm97",
+       "country_code": "IN",
+       "type": "funder",
+       "lineage": [
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "C. Anandharamakrishnan",
+     "raw_affiliation_strings": [
+      "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-9599-5594",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computational Modeling and Nanoscale Processing Unit, Indian Institute of Food Processing Technology (IIFPT), Ministry of Food Processing Industries, Govt. of India, Thanjavur, 613 005, Tamil Nadu, India",
+       "institution_ids": [
+        "https://openalex.org/I116132077",
+        "https://openalex.org/I4210160388"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodhyd.2021.107200",
+    "doi": "https://doi.org/10.1016/j.foodhyd.2021.107200",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodhyd.2021.107200",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168584722",
+     "display_name": "Food Hydrocolloids",
+     "issn_l": "0268-005X",
+     "issn": [
+      "0268-005X",
+      "1873-7137"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Hydrocolloids",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 129,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4411149481",
+   "doi": "https://doi.org/10.1016/j.ijbiomac.2025.145134",
+   "title": "Encapsulation of Bifidobacterium bifidum into a pH-sensitive alginate-pectin gel system using 3D food printing: Enhanced viability and targeted release",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5117934352",
+      "display_name": "Que-Anh Truong-Le",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Que-Anh Truong-Le",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5031060425",
+      "display_name": "Sun\u2010Ok Lee",
+      "orcid": "https://orcid.org/0000-0002-4854-1346",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4854-1346"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sun-Ok Lee",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA; Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA. Electronic address: uali@uark.edu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA; Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA. Electronic address: uali@uark.edu",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ijbiomac.2025.145134",
+    "doi": "https://doi.org/10.1016/j.ijbiomac.2025.145134",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ijbiomac.2025.145134",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S83853393",
+     "display_name": "International Journal of Biological Macromolecules",
+     "issn_l": "0141-8130",
+     "issn": [
+      "0141-8130",
+      "1879-0003"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "medline",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Biological Macromolecules",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "study": [
+     1
+    ],
+    "developed": [
+     2
+    ],
+    "a": [
+     3,
+     24,
+     32,
+     85
+    ],
+    "novel": [
+     4
+    ],
+    "pH-sensitive": [
+     5
+    ],
+    "delivery": [
+     6,
+     178
+    ],
+    "system": [
+     7,
+     167
+    ],
+    "based": [
+     8
+    ],
+    "on": [
+     9
+    ],
+    "starch": [
+     10,
+     33
+    ],
+    "and": [
+     11,
+     63,
+     73,
+     145,
+     155,
+     175
+    ],
+    "an": [
+     12
+    ],
+    "alginate/pectin": [
+     13,
+     40
+    ],
+    "matrix": [
+     14
+    ],
+    "to": [
+     15,
+     57,
+     179
+    ],
+    "encapsulate": [
+     16
+    ],
+    "Bifidobacterium": [
+     17
+    ],
+    "bifidum": [
+     18
+    ],
+    "using": [
+     19
+    ],
+    "3D": [
+     20,
+     51,
+     94,
+     123
+    ],
+    "food": [
+     21,
+     68
+    ],
+    "printing": [
+     22,
+     95,
+     124
+    ],
+    "with": [
+     23,
+     97
+    ],
+    "coaxial": [
+     25,
+     50
+    ],
+    "nozzle": [
+     26
+    ],
+    "design.": [
+     27
+    ],
+    "Probiotics": [
+     28
+    ],
+    "were": [
+     29,
+     55,
+     80,
+     135
+    ],
+    "encapsulated": [
+     30,
+     120,
+     146
+    ],
+    "into": [
+     31
+    ],
+    "gel": [
+     34,
+     41
+    ],
+    "as": [
+     35,
+     44
+    ],
+    "the": [
+     36,
+     45,
+     59,
+     67,
+     77,
+     93,
+     107,
+     119,
+     132,
+     180
+    ],
+    "core": [
+     37
+    ],
+    "material,": [
+     38
+    ],
+    "while": [
+     39
+    ],
+    "was": [
+     42
+    ],
+    "used": [
+     43
+    ],
+    "outer": [
+     46
+    ],
+    "(shell)": [
+     47
+    ],
+    "material": [
+     48
+    ],
+    "during": [
+     49
+    ],
+    "printing.": [
+     52
+    ],
+    "Rheological": [
+     53
+    ],
+    "analyses": [
+     54
+    ],
+    "conducted": [
+     56
+    ],
+    "assess": [
+     58
+    ],
+    "viscosity,": [
+     60
+    ],
+    "viscoelastic": [
+     61
+    ],
+    "properties,": [
+     62
+    ],
+    "recovery": [
+     64
+    ],
+    "behavior": [
+     65
+    ],
+    "of": [
+     66,
+     76,
+     89,
+     118,
+     152
+    ],
+    "inks.": [
+     69
+    ],
+    "The": [
+     70,
+     82
+    ],
+    "morphology,": [
+     71
+    ],
+    "crystallinity,": [
+     72
+    ],
+    "chemical": [
+     74
+    ],
+    "structure": [
+     75
+    ],
+    "3D-printed": [
+     78,
+     108
+    ],
+    "samples": [
+     79
+    ],
+    "characterized.": [
+     81
+    ],
+    "probiotics": [
+     83
+    ],
+    "exhibited": [
+     84
+    ],
+    "high": [
+     86,
+     149
+    ],
+    "survival": [
+     87,
+     150
+    ],
+    "rate": [
+     88
+    ],
+    "96": [
+     90
+    ],
+    "%": [
+     91,
+     117,
+     154
+    ],
+    "following": [
+     92
+    ],
+    "process,": [
+     96
+    ],
+    "cell": [
+     98
+    ],
+    "counts": [
+     99
+    ],
+    "exceeding": [
+     100
+    ],
+    "10": [
+     101
+    ],
+    "9": [
+     102
+    ],
+    "CFU/g": [
+     103
+    ],
+    "after": [
+     104,
+     127
+    ],
+    "freeze-drying": [
+     105
+    ],
+    "in": [
+     106,
+     172
+    ],
+    "samples.": [
+     109
+    ],
+    "In": [
+     110,
+     137
+    ],
+    "simulated": [
+     111,
+     138
+    ],
+    "gastric": [
+     112
+    ],
+    "fluid": [
+     113,
+     140
+    ],
+    "(pH": [
+     114,
+     141
+    ],
+    "1.2),": [
+     115
+    ],
+    "83.1": [
+     116
+    ],
+    "bacteria": [
+     121,
+     134,
+     147
+    ],
+    "via": [
+     122
+    ],
+    "remained": [
+     125
+    ],
+    "viable": [
+     126
+    ],
+    "2": [
+     128
+    ],
+    "h,": [
+     129
+    ],
+    "whereas": [
+     130
+    ],
+    "all": [
+     131
+    ],
+    "unencapsulated": [
+     133,
+     144
+    ],
+    "eliminated.": [
+     136
+    ],
+    "intestinal": [
+     139
+    ],
+    "6.8),": [
+     142
+    ],
+    "both": [
+     143
+    ],
+    "demonstrated": [
+     148
+    ],
+    "rates": [
+     151
+    ],
+    "93.2": [
+     153
+    ],
+    "92.0": [
+     156
+    ],
+    "%,": [
+     157
+    ],
+    "respectively.": [
+     158
+    ],
+    "These": [
+     159
+    ],
+    "findings": [
+     160
+    ],
+    "provide": [
+     161
+    ],
+    "strong": [
+     162
+    ],
+    "evidence": [
+     163
+    ],
+    "that": [
+     164
+    ],
+    "this": [
+     165
+    ],
+    "protective": [
+     166
+    ],
+    "effectively": [
+     168
+    ],
+    "preserves": [
+     169
+    ],
+    "bacterial": [
+     170
+    ],
+    "viability": [
+     171
+    ],
+    "acidic": [
+     173
+    ],
+    "conditions,": [
+     174
+    ],
+    "facilitates": [
+     176
+    ],
+    "targeted": [
+     177
+    ],
+    "colon.": [
+     181
+    ]
+   },
+   "cited_by_count": 17,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1016/j.ijbiomac.2025.145134",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4412804138",
+   "doi": "https://doi.org/10.1016/j.ifset.2025.104132",
+   "title": "Enhancing the stability of quercetin by loading into dual-layered hydrogel-emulsion gel using coaxial 3D food printing",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5078936529",
+      "display_name": "Min Feng",
+      "orcid": "https://orcid.org/0000-0002-9062-8074",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9062-8074"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Min Feng",
+     "raw_affiliation_strings": [
+      "International Joint Laboratory on Food Safety, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "International Joint Laboratory on Food Safety, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100402851",
+      "display_name": "Min Zhang",
+      "orcid": "https://orcid.org/0000-0001-8107-5212",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8107-5212"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Min Zhang",
+     "raw_affiliation_strings": [
+      "Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5013998879",
+      "display_name": "ARUN SADASHIV MUJUMDAR",
+      "orcid": "https://orcid.org/0000-0001-8564-948X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8564-948X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405261831",
+       "display_name": "Coll\u00e8ge MacDonald",
+       "ror": "https://ror.org/05xga6t39",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I5023651",
+       "display_name": "McGill University",
+       "ror": "https://ror.org/01pxwe438",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Arun S. Mujumdar",
+     "raw_affiliation_strings": [
+      "Department of Bioresource Engineering, Macdonald Campus, McGill University, Quebec, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Bioresource Engineering, Macdonald Campus, McGill University, Quebec, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100669921",
+      "display_name": "Chunli Li",
+      "orcid": "https://orcid.org/0000-0003-1495-5740",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1495-5740"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chunli Li",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5082977105",
+      "display_name": "Jiacong Lin",
+      "orcid": "https://orcid.org/0009-0003-0123-8408",
+      "observed_orcids": [
+       "https://orcid.org/0009-0003-0123-8408"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Jiacong Lin",
+     "raw_affiliation_strings": [
+      "Jiangsu New Herun Shijia Food Company Limited, 212000 Zhenjiang, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Jiangsu New Herun Shijia Food Company Limited, 212000 Zhenjiang, Jiangsu, China",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ifset.2025.104132",
+    "doi": "https://doi.org/10.1016/j.ifset.2025.104132",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ifset.2025.104132",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S130676932",
+     "display_name": "Innovative Food Science & Emerging Technologies",
+     "issn_l": "1466-8564",
+     "issn": [
+      "1466-8564",
+      "1878-5522"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Innovative Food Science &amp; Emerging Technologies",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 16,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4364381828",
+   "doi": "https://doi.org/10.1016/j.addma.2023.103549",
+   "title": "Enhancing the Stability of Lutein by Loading into Dual-Layered Starch-Ethyl Cellulose Gels Using 3d Food Printing",
+   "publication_year": 2022,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5041313128",
+      "display_name": "Safoura Ahmadzadeh",
+      "orcid": "https://orcid.org/0000-0003-3931-0260",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3931-0260"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Safoura Ahmadzadeh",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA",
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1636-9681",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.addma.2023.103549",
+    "doi": "https://doi.org/10.1016/j.addma.2023.103549",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.addma.2023.103549",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764842179",
+     "display_name": "Additive manufacturing",
+     "issn_l": "2214-7810",
+     "issn": [
+      "2214-7810",
+      "2214-8604"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "Additive Manufacturing",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 54,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.1016/j.addma.2023.103549",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4392637589",
+   "doi": "https://doi.org/10.1016/j.foodhyd.2024.109989",
+   "title": "Development of a pH-responsive system based on starch and alginate-pectin hydrogels using coaxial 3D food printing",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5093127064",
+      "display_name": "Matthias D.R. Lenie",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32597200",
+       "display_name": "Ghent University",
+       "ror": "https://ror.org/00cv9y106",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32597200"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "BE",
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Matthias D.R. Lenie",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+      "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000, Ghent, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000, Ghent, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I32597200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5041313128",
+      "display_name": "Safoura Ahmadzadeh",
+      "orcid": "https://orcid.org/0000-0003-3931-0260",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3931-0260"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Safoura Ahmadzadeh",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5014036811",
+      "display_name": "Filip Van Bockstaele",
+      "orcid": "https://orcid.org/0000-0001-6878-249X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6878-249X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32597200",
+       "display_name": "Ghent University",
+       "ror": "https://ror.org/00cv9y106",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32597200"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Filip Van Bockstaele",
+     "raw_affiliation_strings": [
+      "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000, Ghent, Belgium"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-6878-249X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000, Ghent, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I32597200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA",
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1636-9681",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodhyd.2024.109989",
+    "doi": "https://doi.org/10.1016/j.foodhyd.2024.109989",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.foodhyd.2024.109989",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168584722",
+     "display_name": "Food Hydrocolloids",
+     "issn_l": "0268-005X",
+     "issn": [
+      "0268-005X",
+      "1873-7137"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "Food Hydrocolloids",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 50,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://doi.org/10.1016/j.foodhyd.2024.109989",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4413210003",
+   "doi": "https://doi.org/10.1016/j.ifset.2025.104152",
+   "title": "Generation of pH-responsive starch and alginate-pectin hydrogels using coaxial 3D food printing: The release of methylene blue",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5117934352",
+      "display_name": "Que-Anh Truong-Le",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Que-Anh Truong-Le",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5093127064",
+      "display_name": "Matthias D.R. Lenie",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32597200",
+       "display_name": "Ghent University",
+       "ror": "https://ror.org/00cv9y106",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32597200"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "BE",
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Matthias D.R. Lenie",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+      "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000 Ghent, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Technology, Safety and Health, Faculty of Bioscience Engineering, Ghent University, 9000 Ghent, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I32597200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA",
+      "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR 72701, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ifset.2025.104152",
+    "doi": "https://doi.org/10.1016/j.ifset.2025.104152",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ifset.2025.104152",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S130676932",
+     "display_name": "Innovative Food Science & Emerging Technologies",
+     "issn_l": "1466-8564",
+     "issn": [
+      "1466-8564",
+      "1878-5522"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Innovative Food Science &amp; Emerging Technologies",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "article": [
+     1
+    ],
+    "presents": [
+     2
+    ],
+    "the": [
+     3,
+     57,
+     71,
+     97,
+     108,
+     124,
+     134,
+     190,
+     210,
+     218,
+     223
+    ],
+    "development": [
+     4
+    ],
+    "of": [
+     5,
+     76,
+     123,
+     131,
+     154,
+     213,
+     235
+    ],
+    "a": [
+     6,
+     13,
+     18,
+     35,
+     39,
+     232
+    ],
+    "3D": [
+     7,
+     47,
+     87,
+     99,
+     226
+    ],
+    "food": [
+     8,
+     109
+    ],
+    "printing": [
+     9,
+     48,
+     74,
+     227
+    ],
+    "(3DFOODP)": [
+     10
+    ],
+    "system": [
+     11
+    ],
+    "incorporating": [
+     12
+    ],
+    "core-shell": [
+     14
+    ],
+    "structure": [
+     15,
+     122
+    ],
+    "to": [
+     16,
+     30,
+     106
+    ],
+    "encapsulate": [
+     17
+    ],
+    "model": [
+     19
+    ],
+    "compound,": [
+     20
+    ],
+    "methylene": [
+     21
+    ],
+    "blue": [
+     22
+    ],
+    "(MB).": [
+     23
+    ],
+    "A": [
+     24
+    ],
+    "coaxial": [
+     25
+    ],
+    "nozzle": [
+     26
+    ],
+    "configuration": [
+     27
+    ],
+    "was": [
+     28,
+     92,
+     137,
+     157
+    ],
+    "employed": [
+     29
+    ],
+    "fabricate": [
+     31
+    ],
+    "3D-printed": [
+     32,
+     135,
+     219
+    ],
+    "samples,": [
+     33
+    ],
+    "featuring": [
+     34
+    ],
+    "starch": [
+     36,
+     55
+    ],
+    "core": [
+     37,
+     58
+    ],
+    "and": [
+     38,
+     79,
+     114,
+     120,
+     144,
+     151,
+     178,
+     199
+    ],
+    "pH-responsive": [
+     40
+    ],
+    "alginate-pectin": [
+     41
+    ],
+    "(Al": [
+     42
+    ],
+    "P)": [
+     43
+    ],
+    "shell.": [
+     44
+    ],
+    "The": [
+     45,
+     85,
+     101,
+     117,
+     129,
+     186
+    ],
+    "optimal": [
+     46
+    ],
+    "conditions": [
+     49
+    ],
+    "were": [
+     50,
+     104,
+     126
+    ],
+    "determined": [
+     51,
+     138
+    ],
+    "as": [
+     52,
+     56,
+     70
+    ],
+    "11": [
+     53
+    ],
+    "wt%": [
+     54,
+     62
+    ],
+    "along": [
+     59
+    ],
+    "with": [
+     60,
+     65
+    ],
+    "2": [
+     61,
+     69
+    ],
+    "Al": [
+     63
+    ],
+    "P": [
+     64
+    ],
+    "0.02": [
+     66
+    ],
+    "M": [
+     67
+    ],
+    "CaCl": [
+     68
+    ],
+    "shell": [
+     72
+    ],
+    "at": [
+     73,
+     89,
+     162
+    ],
+    "temperatures": [
+     75
+    ],
+    "95": [
+     77
+    ],
+    "\u00b0C": [
+     78
+    ],
+    "ambient": [
+     80
+    ],
+    "temperature": [
+     81
+    ],
+    "(23": [
+     82
+    ],
+    "\u00b0C),": [
+     83
+    ],
+    "respectively.": [
+     84,
+     165
+    ],
+    "overall": [
+     86
+    ],
+    "printability": [
+     88
+    ],
+    "this": [
+     90
+    ],
+    "condition": [
+     91
+    ],
+    "98": [
+     93
+    ],
+    "%,": [
+     94
+    ],
+    "closely": [
+     95
+    ],
+    "matching": [
+     96
+    ],
+    "digital": [
+     98
+    ],
+    "design.": [
+     100
+    ],
+    "rheological": [
+     102
+    ],
+    "experiments": [
+     103
+    ],
+    "performed": [
+     105
+    ],
+    "evaluate": [
+     107
+    ],
+    "inks'": [
+     110
+    ],
+    "viscosity,": [
+     111
+    ],
+    "viscoelastic": [
+     112
+    ],
+    "properties,": [
+     113
+    ],
+    "recovery": [
+     115
+    ],
+    "behavior.": [
+     116
+    ],
+    "morphology,": [
+     118
+    ],
+    "crystallinity,": [
+     119
+    ],
+    "chemical": [
+     121
+    ],
+    "samples": [
+     125
+    ],
+    "also": [
+     127,
+     208
+    ],
+    "investigated.": [
+     128
+    ],
+    "release": [
+     130,
+     191,
+     212,
+     234
+    ],
+    "MB": [
+     132,
+     156,
+     168,
+     198,
+     214
+    ],
+    "from": [
+     133
+    ],
+    "matrix": [
+     136
+    ],
+    "in": [
+     139,
+     173,
+     189,
+     204,
+     217
+    ],
+    "simulated": [
+     140,
+     174,
+     205
+    ],
+    "gastric": [
+     141,
+     175,
+     206
+    ],
+    "(pH": [
+     142,
+     146
+    ],
+    "1.2)": [
+     143
+    ],
+    "intestinal": [
+     145,
+     179
+    ],
+    "6.8)": [
+     147
+    ],
+    "fluids,": [
+     148
+    ],
+    "where": [
+     149
+    ],
+    "25": [
+     150
+    ],
+    "55": [
+     152
+    ],
+    "%": [
+     153
+    ],
+    "encapsulated": [
+     155,
+     197
+    ],
+    "released": [
+     158
+    ],
+    "after": [
+     159,
+     183
+    ],
+    "1": [
+     160,
+     184
+    ],
+    "h": [
+     161
+    ],
+    "these": [
+     163
+    ],
+    "conditions,": [
+     164
+    ],
+    "However,": [
+     166
+    ],
+    "crude": [
+     167,
+     202
+    ],
+    "showed": [
+     169
+    ],
+    "significantly": [
+     170
+    ],
+    "higher": [
+     171
+    ],
+    "releases": [
+     172
+    ],
+    "(89": [
+     176
+    ],
+    "%)": [
+     177,
+     181
+    ],
+    "(78": [
+     180
+    ],
+    "fluids": [
+     182,
+     207
+    ],
+    "h.": [
+     185
+    ],
+    "significant": [
+     187
+    ],
+    "difference": [
+     188
+    ],
+    "rate": [
+     192
+    ],
+    "constants": [
+     193
+    ],
+    "(i.e.,": [
+     194
+    ],
+    "0.0077": [
+     195
+    ],
+    "for": [
+     196,
+     201
+    ],
+    "0.4752": [
+     200
+    ],
+    "MB)": [
+     203
+    ],
+    "supported": [
+     209
+    ],
+    "controlled": [
+     211
+    ],
+    "once": [
+     215
+    ],
+    "loaded": [
+     216
+    ],
+    "gel": [
+     220
+    ],
+    "matrix.": [
+     221
+    ],
+    "Therefore,": [
+     222
+    ],
+    "developed": [
+     224
+    ],
+    "innovative": [
+     225
+    ],
+    "encapsulation": [
+     228
+    ],
+    "approach": [
+     229
+    ],
+    "can": [
+     230
+    ],
+    "provide": [
+     231
+    ],
+    "pH-sensitive": [
+     233
+    ],
+    "potential": [
+     236
+    ],
+    "bioactive": [
+     237
+    ],
+    "compounds": [
+     238
+    ],
+    "(BCs).": [
+     239
+    ]
+   },
+   "cited_by_count": 8,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1016/j.ifset.2025.104152",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W7163750549",
+   "doi": "https://doi.org/10.2139/ssrn.6889393",
+   "title": "Encapsulation of probiotics in W1/O/W2 emulsion for coaxial 3D printing probiotic-riched cheese products",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5037696063",
+      "display_name": "Yupeng Qi",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Yupeng Qi",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021449312",
+      "display_name": "Y Wang",
+      "orcid": "https://orcid.org/0000-0001-9834-8854",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9834-8854"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yuhe Wang",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5109517159",
+      "display_name": "Jiali Hu",
+      "orcid": "https://orcid.org/0009-0007-2469-5520",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-2469-5520"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jiali Hu",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5138042236",
+      "display_name": "Bo Song",
+      "orcid": "https://orcid.org/0009-0006-6451-5785",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-6451-5785"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bo Song",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-6451-5785",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100425653",
+      "display_name": "Li Zhang",
+      "orcid": "https://orcid.org/0000-0001-8142-403X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8142-403X",
+       "https://orcid.org/0000-0002-3252-0751",
+       "https://orcid.org/0000-0002-9713-1458",
+       "https://orcid.org/0000-0002-1508-9066",
+       "https://orcid.org/0000-0003-3169-6314",
+       "https://orcid.org/0009-0002-1376-2605",
+       "https://orcid.org/0000-0001-5559-6292",
+       "https://orcid.org/0000-0001-7242-5292",
+       "https://orcid.org/0000-0001-7374-456X",
+       "https://orcid.org/0000-0001-8733-9741",
+       "https://orcid.org/0000-0001-9004-9390",
+       "https://orcid.org/0000-0001-9007-5281",
+       "https://orcid.org/0000-0001-9448-7718",
+       "https://orcid.org/0000-0001-9829-2918",
+       "https://orcid.org/0000-0002-0423-5494",
+       "https://orcid.org/0000-0002-1163-9382",
+       "https://orcid.org/0000-0002-1532-680X",
+       "https://orcid.org/0000-0002-1695-7363",
+       "https://orcid.org/0000-0002-2559-2036",
+       "https://orcid.org/0000-0002-2593-2571",
+       "https://orcid.org/0000-0002-3446-3172",
+       "https://orcid.org/0000-0002-3919-3247",
+       "https://orcid.org/0000-0002-5269-9728",
+       "https://orcid.org/0000-0002-5745-8317",
+       "https://orcid.org/0000-0002-7419-9628",
+       "https://orcid.org/0000-0002-7492-6047",
+       "https://orcid.org/0000-0002-7973-735X",
+       "https://orcid.org/0000-0002-8343-2719",
+       "https://orcid.org/0000-0003-0282-2094",
+       "https://orcid.org/0000-0003-1014-7543",
+       "https://orcid.org/0000-0003-1125-1991",
+       "https://orcid.org/0000-0003-1555-1086",
+       "https://orcid.org/0000-0003-2543-1547",
+       "https://orcid.org/0000-0003-3011-3834",
+       "https://orcid.org/0000-0003-4648-4437",
+       "https://orcid.org/0009-0000-1986-2178",
+       "https://orcid.org/0009-0000-2681-3171",
+       "https://orcid.org/0009-0000-4618-6208",
+       "https://orcid.org/0009-0000-7650-6727",
+       "https://orcid.org/0009-0001-4967-7982",
+       "https://orcid.org/0009-0002-2747-8402",
+       "https://orcid.org/0009-0002-2813-9170",
+       "https://orcid.org/0009-0002-3457-6756",
+       "https://orcid.org/0009-0002-5028-2328",
+       "https://orcid.org/0009-0002-6762-6262",
+       "https://orcid.org/0009-0003-0274-9859",
+       "https://orcid.org/0009-0003-5079-2958",
+       "https://orcid.org/0009-0003-9086-0492",
+       "https://orcid.org/0009-0004-0272-0236",
+       "https://orcid.org/0009-0004-0358-7211",
+       "https://orcid.org/0009-0004-2502-3417",
+       "https://orcid.org/0009-0004-9891-697X",
+       "https://orcid.org/0009-0005-0024-2127",
+       "https://orcid.org/0009-0005-0508-3444",
+       "https://orcid.org/0009-0005-4894-2552",
+       "https://orcid.org/0009-0005-6305-0712",
+       "https://orcid.org/0009-0006-1135-1123",
+       "https://orcid.org/0009-0006-4323-3164",
+       "https://orcid.org/0009-0006-6008-8157",
+       "https://orcid.org/0009-0007-2573-3541",
+       "https://orcid.org/0009-0007-2916-2002",
+       "https://orcid.org/0009-0007-3894-775X",
+       "https://orcid.org/0009-0007-5661-246X",
+       "https://orcid.org/0009-0008-5024-4747",
+       "https://orcid.org/0009-0008-6978-8234",
+       "https://orcid.org/0009-0009-4236-5693",
+       "https://orcid.org/0009-0009-5714-7744",
+       "https://orcid.org/0009-0009-6073-2303",
+       "https://orcid.org/0000-0002-8565-6513"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Lei Zhang",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-2916-2002",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100654043",
+      "display_name": "Chunhong Liu",
+      "orcid": "https://orcid.org/0000-0002-3278-5880",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3278-5880"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chunhong Liu",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5057942792",
+      "display_name": "Jing Xu",
+      "orcid": "https://orcid.org/0000-0002-5200-1166",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5200-1166"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169572211",
+       "display_name": "Northeast Agricultural University",
+       "ror": "https://ror.org/0515nd386",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jing Xu",
+     "raw_affiliation_strings": [
+      "Northeast Agricultural University",
+      "Northeast Agricultural University, Harbin, 150038, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Northeast Agricultural University",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Northeast Agricultural University, Harbin, 150038, China",
+       "institution_ids": [
+        "https://openalex.org/I169572211"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.2139/ssrn.6889393",
+    "doi": "https://doi.org/10.2139/ssrn.6889393",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2139/ssrn.6889393",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 0,
+   "type": "preprint",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://doi.org/10.2139/ssrn.6889393",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W7166338590",
+   "doi": "https://doi.org/10.1186/s13036-026-00722-0",
+   "title": "Optimizing 3D-printed core-shell hydrogel system for probiotic protection: stability under in vitro digestion conditions and during storage",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5117934352",
+      "display_name": "Que-Anh Truong-Le",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Que-Anh Truong-Le",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5135117008",
+      "display_name": "Sun-Ok Lee",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sun-Ok Lee",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5045737640",
+      "display_name": "Ali Ubeyitogullari",
+      "orcid": "https://orcid.org/0000-0003-1636-9681",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1636-9681"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I78715868",
+       "display_name": "University of Arkansas at Fayetteville",
+       "ror": "https://ror.org/05jbt9m15",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Ali Ubeyitogullari",
+     "raw_affiliation_strings": [
+      "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA. uali@uark.edu",
+      "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA. uali@uark.edu"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1636-9681",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Biological and Agricultural Engineering, University of Arkansas, Fayetteville, AR, 72701, USA. uali@uark.edu",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Arkansas, Fayetteville, AR, 72704, USA. uali@uark.edu",
+       "institution_ids": [
+        "https://openalex.org/I78715868"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1186/s13036-026-00722-0",
+    "doi": "https://doi.org/10.1186/s13036-026-00722-0",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1186/s13036-026-00722-0",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S156566788",
+     "display_name": "Journal of Biological Engineering",
+     "issn_l": "1754-1611",
+     "issn": [
+      "1754-1611"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-d",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320256",
+     "host_organization_name": "BioMed Central",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320256",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "BioMed Central",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Biological Engineering",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "study": [
+     1,
+     71
+    ],
+    "aimed": [
+     2
+    ],
+    "to": [
+     3,
+     11
+    ],
+    "develop": [
+     4
+    ],
+    "a": [
+     5,
+     30,
+     45,
+     67,
+     75,
+     99
+    ],
+    "novel": [
+     6
+    ],
+    "pH-sensitive": [
+     7
+    ],
+    "core-shell": [
+     8,
+     190
+    ],
+    "delivery": [
+     9
+    ],
+    "system": [
+     10
+    ],
+    "improve": [
+     12
+    ],
+    "probiotics'": [
+     13
+    ],
+    "viability": [
+     14
+    ],
+    "during": [
+     15
+    ],
+    "simulated": [
+     16,
+     146
+    ],
+    "digestion": [
+     17
+    ],
+    "and": [
+     18,
+     25,
+     81,
+     84,
+     125,
+     133,
+     163,
+     175,
+     198
+    ],
+    "storage.": [
+     19
+    ],
+    "A": [
+     20
+    ],
+    "10-strain": [
+     21
+    ],
+    "premix": [
+     22
+    ],
+    "of": [
+     23,
+     102,
+     140,
+     150,
+     188
+    ],
+    "Lactobacillus": [
+     24
+    ],
+    "Bifidobacterium": [
+     26
+    ],
+    "was": [
+     27,
+     39,
+     72,
+     95,
+     153
+    ],
+    "encapsulated": [
+     28,
+     151
+    ],
+    "within": [
+     29
+    ],
+    "pregelatinized": [
+     31
+    ],
+    "starch-based": [
+     32
+    ],
+    "gel": [
+     33,
+     38,
+     191
+    ],
+    "core,": [
+     34
+    ],
+    "while": [
+     35
+    ],
+    "alginate/pectin": [
+     36
+    ],
+    "(Al/P)": [
+     37
+    ],
+    "employed": [
+     40
+    ],
+    "as": [
+     41
+    ],
+    "the": [
+     42,
+     56,
+     138,
+     141,
+     148,
+     156,
+     166,
+     185,
+     189,
+     195
+    ],
+    "shell": [
+     43
+    ],
+    "using": [
+     44
+    ],
+    "3D": [
+     46
+    ],
+    "food": [
+     47
+    ],
+    "printing": [
+     48
+    ],
+    "(3DFOODP)": [
+     49
+    ],
+    "process.": [
+     50
+    ],
+    "The": [
+     51
+    ],
+    "survival": [
+     52,
+     100,
+     136
+    ],
+    "rates": [
+     53
+    ],
+    "indicated": [
+     54
+    ],
+    "that": [
+     55
+    ],
+    "3DFOODP": [
+     57
+    ],
+    "process": [
+     58
+    ],
+    "did": [
+     59
+    ],
+    "not": [
+     60
+    ],
+    "compromise": [
+     61
+    ],
+    "probiotic": [
+     62
+    ],
+    "viability.": [
+     63
+    ],
+    "To": [
+     64
+    ],
+    "evaluate": [
+     65
+    ],
+    "efficacy,": [
+     66
+    ],
+    "long-term": [
+     68
+    ],
+    "storage": [
+     69,
+     143
+    ],
+    "stability": [
+     70
+    ],
+    "conducted": [
+     73
+    ],
+    "over": [
+     74
+    ],
+    "33-day": [
+     76,
+     142
+    ],
+    "period": [
+     77
+    ],
+    "under": [
+     78,
+     160
+    ],
+    "4": [
+     79,
+     93,
+     122
+    ],
+    "\u00b0C": [
+     80,
+     87,
+     94,
+     123,
+     131
+    ],
+    "23": [
+     82,
+     130
+    ],
+    "\u00b0C,": [
+     83
+    ],
+    "at": [
+     85,
+     92,
+     121,
+     129
+    ],
+    "50": [
+     86
+    ],
+    "for": [
+     88
+    ],
+    "2": [
+     89
+    ],
+    "h.": [
+     90
+    ],
+    "Storage": [
+     91
+    ],
+    "most": [
+     96
+    ],
+    "favorable,": [
+     97
+    ],
+    "maintaining": [
+     98
+    ],
+    "rate": [
+     101
+    ],
+    "64.37%": [
+     103
+    ],
+    "after": [
+     104
+    ],
+    "33": [
+     105
+    ],
+    "days.": [
+     106
+    ],
+    "In": [
+     107
+    ],
+    "contrast,": [
+     108
+    ],
+    "unencapsulated": [
+     109,
+     170
+    ],
+    "probiotics": [
+     110,
+     152,
+     171
+    ],
+    "exhibited": [
+     111
+    ],
+    "significantly": [
+     112
+    ],
+    "reduced": [
+     113
+    ],
+    "viability,": [
+     114
+    ],
+    "falling": [
+     115
+    ],
+    "below": [
+     116
+    ],
+    "5%": [
+     117
+    ],
+    "by": [
+     118,
+     126,
+     137
+    ],
+    "day": [
+     119,
+     127
+    ],
+    "18": [
+     120
+    ],
+    "(3.55%)": [
+     124
+    ],
+    "15": [
+     128
+    ],
+    "(2.75%),": [
+     132
+    ],
+    "reaching": [
+     134
+    ],
+    "negligible": [
+     135
+    ],
+    "end": [
+     139
+    ],
+    "period.": [
+     144
+    ],
+    "Under": [
+     145
+    ],
+    "digestion,": [
+     147
+    ],
+    "retention": [
+     149
+    ],
+    "97.22%": [
+     154
+    ],
+    "in": [
+     155,
+     165
+    ],
+    "oral": [
+     157
+    ],
+    "phase,": [
+     158
+    ],
+    "83.33%": [
+     159
+    ],
+    "gastric": [
+     161
+    ],
+    "conditions,": [
+     162
+    ],
+    "82.70%": [
+     164
+    ],
+    "intestinal": [
+     167
+    ],
+    "phase.": [
+     168
+    ],
+    "Conversely,": [
+     169
+    ],
+    "showed": [
+     172
+    ],
+    "93.62%,": [
+     173
+    ],
+    "10.92%,": [
+     174
+    ],
+    "6.30%": [
+     176
+    ],
+    "retention,": [
+     177
+    ],
+    "respectively.": [
+     178
+    ],
+    "These": [
+     179
+    ],
+    "findings": [
+     180
+    ],
+    "provided": [
+     181
+    ],
+    "strong": [
+     182
+    ],
+    "evidence": [
+     183
+    ],
+    "supporting": [
+     184
+    ],
+    "protective": [
+     186
+    ],
+    "function": [
+     187
+    ],
+    "system,": [
+     192
+    ],
+    "thereby": [
+     193
+    ],
+    "facilitating": [
+     194
+    ],
+    "targeted": [
+     196
+    ],
+    "functionality": [
+     197
+    ],
+    "colonization.": [
+     199
+    ]
+   },
+   "cited_by_count": 1,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1186/s13036-026-00722-0",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4411532970",
+   "doi": "https://doi.org/10.1016/j.ifset.2025.104087",
+   "title": "Novel coaxial 3D printing for future foods: Multi-material structuring for functional and sustainable resource innovation",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5080058197",
+      "display_name": "Demei Kong",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Demei Kong",
+     "raw_affiliation_strings": [
+      "Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+      "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100402851",
+      "display_name": "Min Zhang",
+      "orcid": "https://orcid.org/0000-0001-8107-5212",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8107-5212"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Min Zhang",
+     "raw_affiliation_strings": [
+      "China General Chamber of Commerce Key Laboratory on Fresh Food Processing & Preservation, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+      "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "China General Chamber of Commerce Key Laboratory on Fresh Food Processing & Preservation, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5013998879",
+      "display_name": "ARUN SADASHIV MUJUMDAR",
+      "orcid": "https://orcid.org/0000-0001-8564-948X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8564-948X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405261831",
+       "display_name": "Coll\u00e8ge MacDonald",
+       "ror": "https://ror.org/05xga6t39",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I5023651",
+       "display_name": "McGill University",
+       "ror": "https://ror.org/01pxwe438",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Arun S. Mujumdar",
+     "raw_affiliation_strings": [
+      "Department of Bioresource Engineering, Macdonald Campus, McGill University, Montreal, Quebec, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Bioresource Engineering, Macdonald Campus, McGill University, Montreal, Quebec, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5112119668",
+      "display_name": "Dongcui Fan",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Dongcui Fan",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100669921",
+      "display_name": "Chunli Li",
+      "orcid": "https://orcid.org/0000-0003-1495-5740",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1495-5740"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chunli Li",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Resources, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ifset.2025.104087",
+    "doi": "https://doi.org/10.1016/j.ifset.2025.104087",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ifset.2025.104087",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S130676932",
+     "display_name": "Innovative Food Science & Emerging Technologies",
+     "issn_l": "1466-8564",
+     "issn": [
+      "1466-8564",
+      "1878-5522"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Innovative Food Science &amp; Emerging Technologies",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 12,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4415641817",
+   "doi": "https://doi.org/10.1016/j.foodres.2025.117701",
+   "title": "Colloidal design and interfacial engineering in coaxial 3D printed functional foods: from material assembly to personalized nutrition delivery",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5100572011",
+      "display_name": "Jinjin Huang",
+      "orcid": "https://orcid.org/0009-0000-1188-3222",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-1188-3222",
+       "https://orcid.org/0000-0002-8697-8522"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jinjin Huang",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; International Joint Laboratory on Food Safety, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; International Joint Laboratory on Food Safety, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100402851",
+      "display_name": "Min Zhang",
+      "orcid": "https://orcid.org/0000-0001-8107-5212",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8107-5212"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Min Zhang",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China. Electronic address: min@jiangnan.edu.cn"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China. Electronic address: min@jiangnan.edu.cn",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5013998879",
+      "display_name": "ARUN SADASHIV MUJUMDAR",
+      "orcid": "https://orcid.org/0000-0001-8564-948X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8564-948X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405261831",
+       "display_name": "Coll\u00e8ge MacDonald",
+       "ror": "https://ror.org/05xga6t39",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I5023651",
+       "display_name": "McGill University",
+       "ror": "https://ror.org/01pxwe438",
+       "country_code": "CA",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ],
+     "countries": [
+      "CA"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Arun S. Mujumdar",
+     "raw_affiliation_strings": [
+      "Department of Bioresource Engineering, Macdonald Campus, McGill University, Quebec, Canada"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Bioresource Engineering, Macdonald Campus, McGill University, Quebec, Canada",
+       "institution_ids": [
+        "https://openalex.org/I4405261831",
+        "https://openalex.org/I5023651"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100669921",
+      "display_name": "Chunli Li",
+      "orcid": "https://orcid.org/0000-0003-1495-5740",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1495-5740"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111599522",
+       "display_name": "Jiangnan University",
+       "ror": "https://ror.org/04mkzax54",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111599522"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210152154",
+       "display_name": "State Key Laboratory of Food Science and Technology",
+       "ror": "https://ror.org/04zgj7914",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I141649914",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chunli Li",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Food Science and Technology, Jiangnan University, 214122 Wuxi, Jiangsu, China; Jiangsu Province International Joint Laboratory on Fresh Food Smart Processing and Quality Monitoring, Jiangnan University, 214122 Wuxi, Jiangsu, China",
+       "institution_ids": [
+        "https://openalex.org/I111599522",
+        "https://openalex.org/I4210152154"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodres.2025.117701",
+    "doi": "https://doi.org/10.1016/j.foodres.2025.117701",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodres.2025.117701",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S38919146",
+     "display_name": "Food Research International",
+     "issn_l": "0963-9969",
+     "issn": [
+      "0963-9969",
+      "1873-7145"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Research International",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 4,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2037107491",
+   "doi": "https://doi.org/10.1063/1.4902929",
+   "title": "Three-dimensional printing-based electro-millifluidic devices for fabricating multi-compartment particles",
+   "publication_year": 2014,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5038984658",
+      "display_name": "Qiu Lan Chen",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I889458895",
+       "display_name": "University of Hong Kong",
+       "ror": "https://ror.org/02zhqgq86",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ],
+     "countries": [
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Qiu Lan Chen",
+     "raw_affiliation_strings": [
+      "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong",
+       "institution_ids": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100712556",
+      "display_name": "Zhou Liu",
+      "orcid": "https://orcid.org/0009-0008-1471-4369",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-1471-4369"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I889458895",
+       "display_name": "University of Hong Kong",
+       "ror": "https://ror.org/02zhqgq86",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ],
+     "countries": [
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zhou Liu",
+     "raw_affiliation_strings": [
+      "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong",
+       "institution_ids": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5111752434",
+      "display_name": "Ho Cheung Shum",
+      "orcid": "https://orcid.org/0000-0002-6365-8825",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6365-8825",
+       "https://orcid.org/0000-0003-2855-9837"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I889458895",
+       "display_name": "University of Hong Kong",
+       "ror": "https://ror.org/02zhqgq86",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ],
+     "countries": [
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ho Cheung Shum",
+     "raw_affiliation_strings": [
+      "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "HKU-Shenzhen Institute of Research and Innovation (HKU-SIRI), Shenzhen, Guangdong 51800, China and Department of Mechanical Engineering, The University of Hong Kong , Haking Wong Building, Pokfulam, Hong Kong",
+       "institution_ids": [
+        "https://openalex.org/I889458895"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1063/1.4902929",
+    "doi": "https://doi.org/10.1063/1.4902929",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1063/1.4902929",
+    "pdf_url": "https://aip.scitation.org/doi/pdf/10.1063/1.4902929",
+    "source": {
+     "id": "https://openalex.org/S173107507",
+     "display_name": "Biomicrofluidics",
+     "issn_l": "1932-1058",
+     "issn": [
+      "1932-1058"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320257",
+     "host_organization_name": "American Institute of Physics",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320257"
+     ],
+     "host_organization_lineage_names": [
+      "American Institute of Physics"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Biomicrofluidics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "In": [
+     0
+    ],
+    "this": [
+     1,
+     35,
+     56
+    ],
+    "work,": [
+     2
+    ],
+    "we": [
+     3,
+     122
+    ],
+    "demonstrate": [
+     4
+    ],
+    "the": [
+     5,
+     25,
+     32,
+     71,
+     74,
+     91,
+     103,
+     141,
+     153,
+     184,
+     210
+    ],
+    "use": [
+     6
+    ],
+    "of": [
+     7,
+     70,
+     129,
+     152,
+     212,
+     214
+    ],
+    "stereolithographic": [
+     8
+    ],
+    "3D": [
+     9,
+     26,
+     38,
+     198
+    ],
+    "printing": [
+     10
+    ],
+    "to": [
+     11,
+     18,
+     31,
+     44,
+     58,
+     62,
+     113,
+     208
+    ],
+    "fabricate": [
+     12,
+     123
+    ],
+    "millifluidic": [
+     13,
+     60
+    ],
+    "devices,": [
+     14
+    ],
+    "which": [
+     15
+    ],
+    "are": [
+     16,
+     42,
+     99,
+     156,
+     181
+    ],
+    "used": [
+     17
+    ],
+    "engineer": [
+     19
+    ],
+    "particles": [
+     20,
+     114,
+     126,
+     147,
+     161
+    ],
+    "with": [
+     21,
+     81,
+     96,
+     127
+    ],
+    "multiple": [
+     22,
+     64,
+     132
+    ],
+    "compartments.": [
+     23
+    ],
+    "As": [
+     24,
+     119
+    ],
+    "design": [
+     27
+    ],
+    "is": [
+     28
+    ],
+    "directly": [
+     29
+    ],
+    "transferred": [
+     30
+    ],
+    "actual": [
+     33
+    ],
+    "prototype,": [
+     34
+    ],
+    "method": [
+     36,
+     207
+    ],
+    "accommodates": [
+     37
+    ],
+    "millimeter-scaled": [
+     39
+    ],
+    "features": [
+     40
+    ],
+    "that": [
+     41
+    ],
+    "difficult": [
+     43
+    ],
+    "achieve": [
+     45
+    ],
+    "by": [
+     46,
+     101
+    ],
+    "either": [
+     47
+    ],
+    "lithographic-based": [
+     48
+    ],
+    "microfabrication": [
+     49
+    ],
+    "or": [
+     50,
+     150
+    ],
+    "traditional": [
+     51
+    ],
+    "macrofabrication": [
+     52
+    ],
+    "techniques.": [
+     53
+    ],
+    "We": [
+     54
+    ],
+    "exploit": [
+     55
+    ],
+    "approach": [
+     57,
+     201
+    ],
+    "produce": [
+     59
+    ],
+    "networks": [
+     61
+    ],
+    "deliver": [
+     63
+    ],
+    "fluidic": [
+     65,
+     75
+    ],
+    "components.": [
+     66
+    ],
+    "By": [
+     67
+    ],
+    "taking": [
+     68
+    ],
+    "advantage": [
+     69
+    ],
+    "laminar": [
+     72
+    ],
+    "flow,": [
+     73
+    ],
+    "components": [
+     76
+    ],
+    "can": [
+     77
+    ],
+    "form": [
+     78
+    ],
+    "liquid": [
+     79,
+     92,
+     104
+    ],
+    "jets": [
+     80
+    ],
+    "distinct": [
+     82,
+     145
+    ],
+    "patterns,": [
+     83
+    ],
+    "and": [
+     84,
+     110,
+     137,
+     166,
+     178,
+     195,
+     205
+    ],
+    "each": [
+     85
+    ],
+    "pattern": [
+     86
+    ],
+    "has": [
+     87
+    ],
+    "clear": [
+     88
+    ],
+    "boundaries": [
+     89
+    ],
+    "between": [
+     90
+    ],
+    "phases.": [
+     93
+    ],
+    "Afterwards,": [
+     94
+    ],
+    "droplets": [
+     95
+    ],
+    "controlled": [
+     97
+    ],
+    "size": [
+     98
+    ],
+    "fabricated": [
+     100
+    ],
+    "spraying": [
+     102
+    ],
+    "jet": [
+     105
+    ],
+    "in": [
+     106,
+     183
+    ],
+    "an": [
+     107
+    ],
+    "electric": [
+     108
+    ],
+    "field,": [
+     109
+    ],
+    "subsequently": [
+     111
+    ],
+    "converted": [
+     112
+    ],
+    "after": [
+     115
+    ],
+    "a": [
+     116,
+     120,
+     203
+    ],
+    "solidification": [
+     117
+    ],
+    "step.": [
+     118
+    ],
+    "demonstration,": [
+     121
+    ],
+    "calcium": [
+     124
+    ],
+    "alginate": [
+     125
+    ],
+    "structures": [
+     128,
+     155,
+     213
+    ],
+    "(1)": [
+     130
+    ],
+    "slice-by-slice": [
+     131
+    ],
+    "lamellae,": [
+     133
+    ],
+    "(2)": [
+     134
+    ],
+    "concentric": [
+     135
+    ],
+    "core-shells,": [
+     136
+    ],
+    "(3)": [
+     138
+    ],
+    "petals": [
+     139
+    ],
+    "surrounding": [
+     140
+    ],
+    "particle": [
+     142
+    ],
+    "centers.": [
+     143
+    ],
+    "Furthermore,": [
+     144
+    ],
+    "hybrid": [
+     146
+    ],
+    "combining": [
+     148
+    ],
+    "two": [
+     149
+    ],
+    "more": [
+     151
+    ],
+    "above": [
+     154
+    ],
+    "also": [
+     157
+    ],
+    "obtained.": [
+     158
+    ],
+    "These": [
+     159
+    ],
+    "compartmentalized": [
+     160
+    ],
+    "impart": [
+     162
+    ],
+    "spatially": [
+     163
+    ],
+    "dependent": [
+     164
+    ],
+    "functionalities": [
+     165
+    ],
+    "properties.": [
+     167
+    ],
+    "To": [
+     168
+    ],
+    "show": [
+     169
+    ],
+    "their": [
+     170
+    ],
+    "applicability,": [
+     171
+    ],
+    "various": [
+     172
+    ],
+    "ingredients,": [
+     173
+    ],
+    "including": [
+     174,
+     191
+    ],
+    "fruit": [
+     175
+    ],
+    "juices,": [
+     176
+    ],
+    "drugs,": [
+     177
+    ],
+    "magnetic": [
+     179
+    ],
+    "nanoparticles": [
+     180
+    ],
+    "encapsulated": [
+     182
+    ],
+    "different": [
+     185
+    ],
+    "compartments": [
+     186
+    ],
+    "as": [
+     187
+    ],
+    "proof-of-concepts": [
+     188
+    ],
+    "for": [
+     189
+    ],
+    "applications,": [
+     190
+    ],
+    "food,": [
+     192
+    ],
+    "drug": [
+     193
+    ],
+    "delivery,": [
+     194
+    ],
+    "bioassays.": [
+     196
+    ],
+    "Our": [
+     197
+    ],
+    "printed": [
+     199
+    ],
+    "electro-millifluidic": [
+     200
+    ],
+    "represents": [
+     202
+    ],
+    "convenient": [
+     204
+    ],
+    "robust": [
+     206
+    ],
+    "extend": [
+     209
+    ],
+    "range": [
+     211
+    ],
+    "functional": [
+     215
+    ],
+    "particles.": [
+     216
+    ]
+   },
+   "cited_by_count": 26,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://aip.scitation.org/doi/pdf/10.1063/1.4902929",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W7221112656",
+   "doi": "https://doi.org/10.1016/j.fbio.2026.110220",
+   "title": "Crosslinking and Network Engineering of Polysaccharide-Based Probiotic Delivery Systems: Structure\u2013Function Relationships, Encapsulation Architectures and Gastrointestinal Release",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5103235936",
+      "display_name": "Aarti Bains",
+      "orcid": "https://orcid.org/0000-0002-9398-2714",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9398-2714"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I5847235",
+       "display_name": "University of Petroleum and Energy Studies",
+       "ror": "https://ror.org/04q2jes40",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5847235"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Aarti Bains",
+     "raw_affiliation_strings": [
+      "School of Health Sciences and Technology, University of Petroleum and Energy Studies, Dehradun 248007, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Health Sciences and Technology, University of Petroleum and Energy Studies, Dehradun 248007, India",
+       "institution_ids": [
+        "https://openalex.org/I5847235"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5016220620",
+      "display_name": "Sandeep Janghu",
+      "orcid": "https://orcid.org/0000-0002-8422-8429",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8422-8429"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210102005",
+       "display_name": "Rajiv Gandhi University",
+       "ror": "https://ror.org/017wgkd42",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210102005"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sandeep Janghu",
+     "raw_affiliation_strings": [
+      "Department of Food Technology, Rajiv Gandhi University (A Central University), Rono Hills, Arunachal Pradesh, Doimukh, 79112, India"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Technology, Rajiv Gandhi University (A Central University), Rono Hills, Arunachal Pradesh, Doimukh, 79112, India",
+       "institution_ids": [
+        "https://openalex.org/I4210102005"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5053347393",
+      "display_name": "Prince Chawla",
+      "orcid": "https://orcid.org/0000-0002-2383-7925",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2383-7925"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I5847235",
+       "display_name": "University of Petroleum and Energy Studies",
+       "ror": "https://ror.org/04q2jes40",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I5847235"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Prince Chawla",
+     "raw_affiliation_strings": [
+      "School of Health Sciences and Technology, University of Petroleum and Energy Studies, Dehradun 248007, India"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2383-7925",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Health Sciences and Technology, University of Petroleum and Energy Studies, Dehradun 248007, India",
+       "institution_ids": [
+        "https://openalex.org/I5847235"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.fbio.2026.110220",
+    "doi": "https://doi.org/10.1016/j.fbio.2026.110220",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.fbio.2026.110220",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764726840",
+     "display_name": "Food Bioscience",
+     "issn_l": "2212-4292",
+     "issn": [
+      "2212-4292",
+      "2212-4306"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Bioscience",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

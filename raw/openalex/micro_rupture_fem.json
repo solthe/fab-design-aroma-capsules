@@ -1,0 +1,3065 @@
+{
+ "query_id": "micro_rupture_fem",
+ "cluster": "mechanics",
+ "query": "microcapsule rupture compression finite element",
+ "results": [
+  {
+   "id": "https://openalex.org/W2172216700",
+   "doi": "https://doi.org/10.1002/aic.12804",
+   "title": "Failure of elastic\u2010plastic core\u2013shell microcapsules under compression",
+   "publication_year": 2011,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5066054977",
+      "display_name": "Ruben Mercad\u00e9\u2010Prieto",
+      "orcid": "https://orcid.org/0000-0003-0487-7400",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0487-7400"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ruben Mercad\u00e9\u2010Prieto",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110254590",
+      "display_name": "Rachael Allen",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Rachael Allen",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5008995033",
+      "display_name": "Zhibing Zhang",
+      "orcid": "https://orcid.org/0000-0003-2797-9098",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2797-9098"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Zhibing Zhang",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Birmingham B15 2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064308414",
+      "display_name": "David W. York",
+      "orcid": "https://orcid.org/0000-0003-4778-3607",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4778-3607"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210115918",
+       "display_name": "Procter & Gamble (United Kingdom)",
+       "ror": "https://ror.org/02a8cv967",
+       "country_code": "GB",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210115918",
+        "https://openalex.org/I74680897"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "David York",
+     "raw_affiliation_strings": [
+      "Procter and Gamble Technical Centre, Newcastle upon Tyne NE27 0QW, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Procter and Gamble Technical Centre, Newcastle upon Tyne NE27 0QW, U.K",
+       "institution_ids": [
+        "https://openalex.org/I4210115918"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5059404790",
+      "display_name": "Jon A. Preece",
+      "orcid": "https://orcid.org/0000-0003-3255-2566",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3255-2566"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jon A. Preece",
+     "raw_affiliation_strings": [
+      "School of Chemistry, University of Birmingham, Birmingham B15 2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemistry, University of Birmingham, Birmingham B15 2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5083059558",
+      "display_name": "Ted E. Goodwin",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Ted E. Goodwin",
+     "raw_affiliation_strings": [
+      "ENCAPSYS \u00ae , Appleton, P. O. Box 359, Appleton, WI 54912",
+      "ENCAPSYS\u00ae, Appleton, P. O. Box 359, Appleton, WI 54912"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "ENCAPSYS \u00ae , Appleton, P. O. Box 359, Appleton, WI 54912",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "ENCAPSYS\u00ae, Appleton, P. O. Box 359, Appleton, WI 54912",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1002/aic.12804",
+    "doi": "https://doi.org/10.1002/aic.12804",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/aic.12804",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S147177414",
+     "display_name": "AIChE Journal",
+     "issn_l": "0001-1541",
+     "issn": [
+      "0001-1541",
+      "1547-5905"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "AIChE Journal",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "Characterization": [
+     1
+    ],
+    "of": [
+     2,
+     6,
+     15,
+     26,
+     51,
+     96,
+     123,
+     130,
+     153
+    ],
+    "the": [
+     3,
+     13,
+     62,
+     66,
+     82,
+     87,
+     118,
+     137,
+     145
+    ],
+    "failure": [
+     4,
+     32,
+     50,
+     119
+    ],
+    "behavior": [
+     5
+    ],
+    "microcapsules": [
+     7,
+     30,
+     53,
+     147
+    ],
+    "is": [
+     8,
+     57
+    ],
+    "extremely": [
+     9
+    ],
+    "important": [
+     10
+    ],
+    "to": [
+     11,
+     59,
+     80,
+     116
+    ],
+    "control": [
+     12
+    ],
+    "release": [
+     14
+    ],
+    "their": [
+     16,
+     74
+    ],
+    "core": [
+     17
+    ],
+    "actives": [
+     18
+    ],
+    "by": [
+     19
+    ],
+    "mechanical": [
+     20
+    ],
+    "forces.": [
+     21
+    ],
+    "The": [
+     22,
+     48,
+     111
+    ],
+    "strain": [
+     23,
+     64,
+     106,
+     120
+    ],
+    "and": [
+     24,
+     44,
+     102,
+     121,
+     132
+    ],
+    "stress": [
+     25,
+     122
+    ],
+    "elastic\u2010plastic": [
+     27,
+     138
+    ],
+    "uninflated": [
+     28
+    ],
+    "core\u2013shell": [
+     29,
+     146
+    ],
+    "at": [
+     31,
+     54,
+     90,
+     108
+    ],
+    "(rupture": [
+     33
+    ],
+    "or": [
+     34
+    ],
+    "bursting)": [
+     35
+    ],
+    "has": [
+     36,
+     77,
+     141
+    ],
+    "been": [
+     37,
+     78,
+     142
+    ],
+    "determined": [
+     38,
+     143
+    ],
+    "using": [
+     39
+    ],
+    "finite": [
+     40
+    ],
+    "element": [
+     41
+    ],
+    "modeling": [
+     42
+    ],
+    "(FEM)": [
+     43
+    ],
+    "micromanipulation": [
+     45
+    ],
+    "compression": [
+     46
+    ],
+    "experiments.": [
+     47
+    ],
+    "ductile": [
+     49
+    ],
+    "polymeric": [
+     52
+    ],
+    "high": [
+     55
+    ],
+    "deformations": [
+     56,
+     92
+    ],
+    "considered": [
+     58
+    ],
+    "occur": [
+     60
+    ],
+    "when": [
+     61
+    ],
+    "maximum": [
+     63,
+     83
+    ],
+    "in": [
+     65,
+     73,
+     86
+    ],
+    "shell": [
+     67,
+     97
+    ],
+    "exceeds": [
+     68
+    ],
+    "a": [
+     69
+    ],
+    "critical": [
+     70
+    ],
+    "strain,": [
+     71
+    ],
+    "resulting": [
+     72
+    ],
+    "rupture.": [
+     75
+    ],
+    "FEM": [
+     76
+    ],
+    "used": [
+     79,
+     115
+    ],
+    "determine": [
+     81,
+     117
+    ],
+    "strains": [
+     84
+    ],
+    "present": [
+     85
+    ],
+    "capsule": [
+     88
+    ],
+    "wall": [
+     89
+    ],
+    "different": [
+     91
+    ],
+    "for": [
+     93,
+     144
+    ],
+    "three": [
+     94
+    ],
+    "types": [
+     95
+    ],
+    "material:": [
+     98
+    ],
+    "elastic,": [
+     99
+    ],
+    "elastic\u2014perfectly": [
+     100,
+     103
+    ],
+    "plastic": [
+     101,
+     104
+    ],
+    "with": [
+     105,
+     126
+    ],
+    "hardening": [
+     107
+    ],
+    "large": [
+     109
+    ],
+    "strains.": [
+     110
+    ],
+    "results": [
+     112
+    ],
+    "obtained": [
+     113
+    ],
+    "were": [
+     114
+    ],
+    "melamine\u2010formaldehyde": [
+     124
+    ],
+    "microcapsules,": [
+     125
+    ],
+    "average": [
+     127
+    ],
+    "population": [
+     128
+    ],
+    "values": [
+     129
+    ],
+    "\u223c0.48": [
+     131
+    ],
+    "\u223c350": [
+     133
+    ],
+    "MPa,": [
+     134
+    ],
+    "respectively.": [
+     135
+    ],
+    "Thus,": [
+     136
+    ],
+    "stress\u2013strain": [
+     139
+    ],
+    "relationship": [
+     140
+    ],
+    "tested.": [
+     148
+    ],
+    "\u00a9": [
+     149
+    ],
+    "2011": [
+     150
+    ],
+    "American": [
+     151
+    ],
+    "Institute": [
+     152
+    ],
+    "Chemical": [
+     154
+    ],
+    "Engineers": [
+     155
+    ],
+    "AIChE": [
+     156
+    ],
+    "J,": [
+     157
+    ],
+    "2012": [
+     158
+    ]
+   },
+   "cited_by_count": 41,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2150085993",
+   "doi": "https://doi.org/10.1007/s11340-012-9605-5",
+   "title": "Determination of the Failure Stresses for Fluid-filled Microcapsules that Rupture Near the Elastic Regime",
+   "publication_year": 2012,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5066054977",
+      "display_name": "Ruben Mercad\u00e9\u2010Prieto",
+      "orcid": "https://orcid.org/0000-0003-0487-7400",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0487-7400"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "R. Mercad\u00e9-Prieto",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110254590",
+      "display_name": "Rachael Allen",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "R. Allen",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064308414",
+      "display_name": "David W. York",
+      "orcid": "https://orcid.org/0000-0003-4778-3607",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4778-3607"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210115918",
+       "display_name": "Procter & Gamble (United Kingdom)",
+       "ror": "https://ror.org/02a8cv967",
+       "country_code": "GB",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210115918",
+        "https://openalex.org/I74680897"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "D. York",
+     "raw_affiliation_strings": [
+      "Procter and Gamble Technical Centre, Newcastle upon Tyne, NE27 0QW, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Procter and Gamble Technical Centre, Newcastle upon Tyne, NE27 0QW, UK",
+       "institution_ids": [
+        "https://openalex.org/I4210115918"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5059404790",
+      "display_name": "Jon A. Preece",
+      "orcid": "https://orcid.org/0000-0003-3255-2566",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3255-2566"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J. A. Preece",
+     "raw_affiliation_strings": [
+      "School of Chemistry, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemistry, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5083059558",
+      "display_name": "Ted E. Goodwin",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "T. E. Goodwin",
+     "raw_affiliation_strings": [
+      "ENCAPSYS\u00ae, Appleton, P. O. Box 359, Appleton, WI, 54912-0359, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "ENCAPSYS\u00ae, Appleton, P. O. Box 359, Appleton, WI, 54912-0359, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5008995033",
+      "display_name": "Zhibing Zhang",
+      "orcid": "https://orcid.org/0000-0003-2797-9098",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2797-9098"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Z. Zhang",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham, B15 2TT, UK",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s11340-012-9605-5",
+    "doi": "https://doi.org/10.1007/s11340-012-9605-5",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s11340-012-9605-5",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S164098111",
+     "display_name": "Experimental Mechanics",
+     "issn_l": "0014-4851",
+     "issn": [
+      "0014-4851",
+      "1741-2765"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Experimental Mechanics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 12,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2331998458",
+   "doi": "https://doi.org/10.1021/ie303451s",
+   "title": "Structure and Mechanical Properties of Consumer-Friendly PMMA Microcapsules",
+   "publication_year": 2013,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5070169322",
+      "display_name": "Xuemiao Pan",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xuemiao Pan",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5066054977",
+      "display_name": "Ruben Mercad\u00e9\u2010Prieto",
+      "orcid": "https://orcid.org/0000-0003-0487-7400",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0487-7400"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ruben Mercad\u00e9-Prieto",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064308414",
+      "display_name": "David W. York",
+      "orcid": "https://orcid.org/0000-0003-4778-3607",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4778-3607"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130828816",
+       "display_name": "University of Leeds",
+       "ror": "https://ror.org/024mrxd33",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130828816"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "David York",
+     "raw_affiliation_strings": [
+      "School of Process,\rEnvironmental\rand Materials Engineering, Engineering Building, University of Leeds, Leeds LS2 9JT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Process,\rEnvironmental\rand Materials Engineering, Engineering Building, University of Leeds, Leeds LS2 9JT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I130828816"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5059404790",
+      "display_name": "Jon A. Preece",
+      "orcid": "https://orcid.org/0000-0003-3255-2566",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3255-2566"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130828816",
+       "display_name": "University of Leeds",
+       "ror": "https://ror.org/024mrxd33",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130828816"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jon A. Preece",
+     "raw_affiliation_strings": [
+      "School of Process,\rEnvironmental\rand Materials Engineering, Engineering Building, University of Leeds, Leeds LS2 9JT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Process,\rEnvironmental\rand Materials Engineering, Engineering Building, University of Leeds, Leeds LS2 9JT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I130828816"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5008995033",
+      "display_name": "Zhibing Zhang",
+      "orcid": "https://orcid.org/0000-0003-2797-9098",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2797-9098"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I79619799",
+       "display_name": "University of Birmingham",
+       "ror": "https://ror.org/03angcq70",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Zhibing Zhang",
+     "raw_affiliation_strings": [
+      "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Chemical Engineering, University of Birmingham, Edgbaston, Birmingham B15\r2TT, U.K",
+       "institution_ids": [
+        "https://openalex.org/I79619799"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/ie303451s",
+    "doi": "https://doi.org/10.1021/ie303451s",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/ie303451s",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S202680183",
+     "display_name": "Industrial & Engineering Chemistry Research",
+     "issn_l": "0888-5885",
+     "issn": [
+      "0888-5885",
+      "1520-5045"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Industrial &amp; Engineering Chemistry Research",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Environmentally": [
+     0
+    ],
+    "and": [
+     1,
+     81,
+     149,
+     158
+    ],
+    "consumer-friendly": [
+     2
+    ],
+    "poly(methyl": [
+     3
+    ],
+    "methacrylate)": [
+     4
+    ],
+    "(PMMA)": [
+     5
+    ],
+    "microcapsules": [
+     6,
+     58,
+     113,
+     125,
+     131,
+     170
+    ],
+    "were": [
+     7,
+     39,
+     47,
+     121,
+     162
+    ],
+    "prepared": [
+     8
+    ],
+    "on": [
+     9,
+     119
+    ],
+    "the": [
+     10,
+     64,
+     78,
+     99,
+     135,
+     140,
+     150,
+     155,
+     159,
+     166
+    ],
+    "basis": [
+     11
+    ],
+    "of": [
+     12,
+     57,
+     91,
+     110,
+     139,
+     165,
+     175
+    ],
+    "an": [
+     13
+    ],
+    "in": [
+     14,
+     77
+    ],
+    "situ": [
+     15
+    ],
+    "polymerization": [
+     16,
+     65
+    ],
+    "reaction": [
+     17,
+     66,
+     100,
+     167
+    ],
+    "to": [
+     18,
+     24,
+     27,
+     61,
+     181
+    ],
+    "encapsulate": [
+     19,
+     182
+    ],
+    "perfume": [
+     20,
+     79
+    ],
+    "oil,": [
+     21
+    ],
+    "which": [
+     22,
+     68
+    ],
+    "aims": [
+     23
+    ],
+    "be": [
+     25,
+     95,
+     179
+    ],
+    "delivered": [
+     26
+    ],
+    "fabric": [
+     28
+    ],
+    "surfaces": [
+     29,
+     117
+    ],
+    "via": [
+     30
+    ],
+    "liquid": [
+     31
+    ],
+    "detergents.": [
+     32
+    ],
+    "Microcapsules": [
+     33,
+     86
+    ],
+    "with": [
+     34,
+     49,
+     63,
+     87,
+     144,
+     171
+    ],
+    "a": [
+     35,
+     42,
+     50,
+     72,
+     88,
+     172
+    ],
+    "narrow": [
+     36
+    ],
+    "size": [
+     37
+    ],
+    "distribution": [
+     38
+    ],
+    "produced": [
+     40,
+     96
+    ],
+    "using": [
+     41,
+     71
+    ],
+    "membrane": [
+     43
+    ],
+    "emulsification": [
+     44
+    ],
+    "system;": [
+     45
+    ],
+    "results": [
+     46
+    ],
+    "compared": [
+     48
+    ],
+    "standard": [
+     51
+    ],
+    "homogenization": [
+     52
+    ],
+    "procedure.": [
+     53
+    ],
+    "The": [
+     54,
+     102,
+     169
+    ],
+    "shell": [
+     55,
+     92,
+     176
+    ],
+    "thickness": [
+     56
+    ],
+    "was": [
+     59,
+     69
+    ],
+    "found": [
+     60,
+     163
+    ],
+    "increase": [
+     62
+    ],
+    "time,": [
+     67
+    ],
+    "measured": [
+     70
+    ],
+    "lipophilic": [
+     73
+    ],
+    "fluorescent": [
+     74
+    ],
+    "dye": [
+     75
+    ],
+    "dissolved": [
+     76
+    ],
+    "oil": [
+     80
+    ],
+    "confocal": [
+     82
+    ],
+    "laser": [
+     83
+    ],
+    "scanning": [
+     84
+    ],
+    "microscopy.": [
+     85
+    ],
+    "wide": [
+     89,
+     173
+    ],
+    "range": [
+     90,
+     174
+    ],
+    "thicknesses": [
+     93,
+     177
+    ],
+    "could": [
+     94
+    ],
+    "by": [
+     97
+    ],
+    "modifying": [
+     98
+    ],
+    "time.": [
+     101,
+     168
+    ],
+    "force": [
+     103
+    ],
+    "versus": [
+     104
+    ],
+    "displacement": [
+     105
+    ],
+    "profiles": [
+     106
+    ],
+    "obtained": [
+     107
+    ],
+    "from": [
+     108
+    ],
+    "compression": [
+     109
+    ],
+    "single": [
+     111
+    ],
+    "such": [
+     112,
+     153
+    ],
+    "between": [
+     114
+    ],
+    "two": [
+     115
+    ],
+    "parallel": [
+     116
+    ],
+    "based": [
+     118
+    ],
+    "micromanipulation": [
+     120
+    ],
+    "very": [
+     122
+    ],
+    "different:": [
+     123
+    ],
+    "thin-shell": [
+     124
+    ],
+    "burst": [
+     126
+    ],
+    "under": [
+     127
+    ],
+    "compression,": [
+     128
+    ],
+    "whereas": [
+     129
+    ],
+    "thick-shell": [
+     130
+    ],
+    "did": [
+     132
+    ],
+    "not.": [
+     133
+    ],
+    "However,": [
+     134
+    ],
+    "intrinsic": [
+     136
+    ],
+    "mechanical": [
+     137
+    ],
+    "properties": [
+     138
+    ],
+    "PMMA": [
+     141
+    ],
+    "shells,": [
+     142
+    ],
+    "determined": [
+     143
+    ],
+    "finite": [
+     145
+    ],
+    "element": [
+     146
+    ],
+    "modeling": [
+     147
+    ],
+    "(FEM)": [
+     148
+    ],
+    "experimental": [
+     151
+    ],
+    "data,": [
+     152
+    ],
+    "as": [
+     154
+    ],
+    "elastic": [
+     156
+    ],
+    "modulus": [
+     157
+    ],
+    "rupture": [
+     160
+    ],
+    "stress,": [
+     161
+    ],
+    "independent": [
+     164
+    ],
+    "may": [
+     178
+    ],
+    "used": [
+     180
+    ],
+    "different": [
+     183
+    ],
+    "oil-based": [
+     184
+    ],
+    "active": [
+     185
+    ],
+    "ingredients": [
+     186
+    ],
+    "for": [
+     187
+    ],
+    "potential": [
+     188
+    ],
+    "industrial": [
+     189
+    ],
+    "applications.": [
+     190
+    ]
+   },
+   "cited_by_count": 58,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4380324295",
+   "doi": "https://doi.org/10.1007/s40571-023-00617-7",
+   "title": "Mesoscopic study on mechanical properties and dynamic damage characteristics of self-healing microcapsule",
+   "publication_year": 2023,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5100571789",
+      "display_name": "Haipeng Yin",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I22716506",
+       "display_name": "Lanzhou University of Technology",
+       "ror": "https://ror.org/03panb555",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Haipeng Yin",
+     "raw_affiliation_strings": [
+      "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China",
+       "institution_ids": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5034313357",
+      "display_name": "Youtang Li",
+      "orcid": "https://orcid.org/0009-0009-0429-9234",
+      "observed_orcids": [
+       "https://orcid.org/0009-0009-0429-9234",
+       "https://orcid.org/0000-0003-4274-2849"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I22716506",
+       "display_name": "Lanzhou University of Technology",
+       "ror": "https://ror.org/03panb555",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Youtang Li",
+     "raw_affiliation_strings": [
+      "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China",
+       "institution_ids": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100711535",
+      "display_name": "Hua Gui Huang",
+      "orcid": "https://orcid.org/0000-0002-4945-5888",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4945-5888"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I22716506",
+       "display_name": "Lanzhou University of Technology",
+       "ror": "https://ror.org/03panb555",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Hua Huang",
+     "raw_affiliation_strings": [
+      "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4945-5888",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Mechanical and Electrical Engineering, Lanzhou University of Technology, Lanzhou, 730050, China",
+       "institution_ids": [
+        "https://openalex.org/I22716506"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1007/s40571-023-00617-7",
+    "doi": "https://doi.org/10.1007/s40571-023-00617-7",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/s40571-023-00617-7",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2765036585",
+     "display_name": "Computational Particle Mechanics",
+     "issn_l": "2196-4378",
+     "issn": [
+      "2196-4378",
+      "2196-4386"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "poland-100",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computational Particle Mechanics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "In": [
+     0,
+     56
+    ],
+    "the": [
+     1,
+     19,
+     29,
+     35,
+     44,
+     58,
+     80,
+     83,
+     104,
+     112,
+     120,
+     128,
+     135,
+     145,
+     148,
+     154,
+     169,
+     171,
+     176,
+     179,
+     181,
+     183,
+     187,
+     190,
+     200,
+     209,
+     214,
+     226,
+     230,
+     236,
+     240,
+     252,
+     276,
+     292
+    ],
+    "field": [
+     2,
+     217
+    ],
+    "of": [
+     3,
+     13,
+     32,
+     47,
+     95,
+     103,
+     130,
+     140,
+     147,
+     160,
+     178,
+     186,
+     202,
+     211,
+     220,
+     263,
+     275,
+     278
+    ],
+    "smart": [
+     4
+    ],
+    "materials,": [
+     5
+    ],
+    "microencapsulated": [
+     6
+    ],
+    "self-healing": [
+     7
+    ],
+    "technology": [
+     8
+    ],
+    "has": [
+     9,
+     66
+    ],
+    "received": [
+     10
+    ],
+    "a": [
+     11,
+     51,
+     92,
+     96,
+     141,
+     161
+    ],
+    "lot": [
+     12
+    ],
+    "attention": [
+     14
+    ],
+    "in": [
+     15,
+     42,
+     69,
+     74,
+     225,
+     235,
+     291
+    ],
+    "recent": [
+     16
+    ],
+    "years.": [
+     17
+    ],
+    "However,": [
+     18
+    ],
+    "existing": [
+     20
+    ],
+    "microcapsule": [
+     21,
+     131,
+     149,
+     258
+    ],
+    "preparation": [
+     22
+    ],
+    "techniques": [
+     23
+    ],
+    "continue": [
+     24
+    ],
+    "to": [
+     25,
+     90,
+     126
+    ],
+    "have": [
+     26
+    ],
+    "difficulties": [
+     27,
+     41
+    ],
+    "controlling": [
+     28
+    ],
+    "structural": [
+     30,
+     53
+    ],
+    "parameters": [
+     31,
+     133
+    ],
+    "microcapsules": [
+     33,
+     48,
+     223
+    ],
+    "at": [
+     34
+    ],
+    "microscopic": [
+     36
+    ],
+    "scale,": [
+     37
+    ],
+    "and": [
+     38,
+     101,
+     117,
+     138,
+     152,
+     157,
+     174,
+     193,
+     205,
+     229,
+     254,
+     268,
+     270,
+     281,
+     289
+    ],
+    "there": [
+     39
+    ],
+    "are": [
+     40,
+     108,
+     124
+    ],
+    "investigating": [
+     43,
+     70
+    ],
+    "mechanical": [
+     45,
+     114
+    ],
+    "properties": [
+     46
+    ],
+    "based": [
+     49
+    ],
+    "on": [
+     50,
+     134
+    ],
+    "single": [
+     52,
+     97,
+     142,
+     162
+    ],
+    "parameter": [
+     54
+    ],
+    "experimentally.": [
+     55
+    ],
+    "addition,": [
+     57
+    ],
+    "commonly": [
+     59
+    ],
+    "used": [
+     60,
+     89
+    ],
+    "Finite": [
+     61
+    ],
+    "Element": [
+     62,
+     85
+    ],
+    "Method": [
+     63,
+     86
+    ],
+    "(FEM)": [
+     64
+    ],
+    "also": [
+     65,
+     239
+    ],
+    "significant": [
+     67
+    ],
+    "limitations": [
+     68
+    ],
+    "dynamic": [
+     71
+    ],
+    "damage": [
+     72,
+     150,
+     233,
+     242
+    ],
+    "problems": [
+     73
+    ],
+    "non-homogeneous,": [
+     75
+    ],
+    "discontinuous": [
+     76
+    ],
+    "materials.": [
+     77
+    ],
+    "To": [
+     78
+    ],
+    "address": [
+     79
+    ],
+    "aforementioned": [
+     81
+    ],
+    "issues,": [
+     82
+    ],
+    "Discrete": [
+     84
+    ],
+    "(DEM)": [
+     87
+    ],
+    "is": [
+     88,
+     165
+    ],
+    "create": [
+     91
+    ],
+    "numerical": [
+     93
+    ],
+    "model": [
+     94,
+     107,
+     116
+    ],
+    "microcapsule.": [
+     98,
+     163
+    ],
+    "The": [
+     99
+    ],
+    "reliability": [
+     100
+    ],
+    "feasibility": [
+     102
+    ],
+    "discrete": [
+     105,
+     121
+    ],
+    "element": [
+     106,
+     122
+    ],
+    "demonstrated": [
+     109
+    ],
+    "by": [
+     110
+    ],
+    "utilizing": [
+     111
+    ],
+    "microcapsule's": [
+     113
+    ],
+    "intrinsic": [
+     115
+    ],
+    "experiments.": [
+     118
+    ],
+    "Further,": [
+     119
+    ],
+    "models": [
+     123
+    ],
+    "employed": [
+     125
+    ],
+    "analyze": [
+     127
+    ],
+    "influence": [
+     129
+    ],
+    "structure/material": [
+     132
+    ],
+    "crack": [
+     136
+    ],
+    "resistance": [
+     137,
+     185
+    ],
+    "fracturability": [
+     139
+    ],
+    "microcapsule,": [
+     143,
+     180,
+     188
+    ],
+    "discuss": [
+     144
+    ],
+    "micromechanics": [
+     146
+    ],
+    "process,": [
+     151
+    ],
+    "predict": [
+     153
+    ],
+    "rupture": [
+     155,
+     158,
+     191,
+     195,
+     284
+    ],
+    "mode": [
+     156
+    ],
+    "location": [
+     159
+    ],
+    "It": [
+     164
+    ],
+    "shown": [
+     166
+    ],
+    "that": [
+     167
+    ],
+    "(1)": [
+     168
+    ],
+    "larger": [
+     170
+    ],
+    "wall": [
+     172,
+     203
+    ],
+    "thickness": [
+     173,
+     204
+    ],
+    "smaller": [
+     175
+    ],
+    "diameter": [
+     177
+    ],
+    "stronger": [
+     182
+    ],
+    "deformation": [
+     184,
+     222,
+     257,
+     267
+    ],
+    "but": [
+     189
+    ],
+    "load": [
+     192
+    ],
+    "nominal": [
+     194
+    ],
+    "stress": [
+     196,
+     216
+    ],
+    "increase": [
+     197,
+     201,
+     210
+    ],
+    "linearly": [
+     198
+    ],
+    "with": [
+     199,
+     208
+    ],
+    "decrease": [
+     206
+    ],
+    "nonlinearly": [
+     207
+    ],
+    "diameter;": [
+     212
+    ],
+    "(2)": [
+     213
+    ],
+    "maximum": [
+     215
+    ],
+    "during": [
+     218
+    ],
+    "compression": [
+     219,
+     259
+    ],
+    "small": [
+     221
+    ],
+    "occurs": [
+     224
+    ],
+    "polar": [
+     227,
+     237
+    ],
+    "region,": [
+     228,
+     238
+    ],
+    "initial": [
+     231
+    ],
+    "scattered": [
+     232,
+     241,
+     287
+    ],
+    "appears": [
+     234
+    ],
+    "gradually": [
+     243,
+     271
+    ],
+    "develop": [
+     244
+    ],
+    "into": [
+     245
+    ],
+    "one": [
+     246
+    ],
+    "or": [
+     247
+    ],
+    "more": [
+     248
+    ],
+    "main": [
+     249
+    ],
+    "cracks": [
+     250,
+     288
+    ],
+    "along": [
+     251
+    ],
+    "meridian": [
+     253
+    ],
+    "(3)": [
+     255
+    ],
+    "large": [
+     256
+    ],
+    "through": [
+     260
+    ],
+    "three": [
+     261,
+     273
+    ],
+    "stages": [
+     262
+    ],
+    "elastic": [
+     264
+    ],
+    "deformation,": [
+     265
+    ],
+    "plastic": [
+     266
+    ],
+    "hardening,": [
+     269
+    ],
+    "occur": [
+     272
+    ],
+    "kinds": [
+     274
+    ],
+    "morphology": [
+     277
+    ],
+    "\"spherical\",": [
+     279
+    ],
+    "\"drum-shaped\"": [
+     280
+    ],
+    "\"butterfly-shaped\",": [
+     282
+    ],
+    "while": [
+     283
+    ],
+    "after": [
+     285
+    ],
+    "producing": [
+     286
+    ],
+    "fragments": [
+     290
+    ],
+    "near-polar": [
+     293
+    ],
+    "region.": [
+     294
+    ]
+   },
+   "cited_by_count": 8,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1007/s40571-023-00617-7",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4311968041",
+   "doi": "https://doi.org/10.1016/j.ijmecsci.2022.108053",
+   "title": "Maximum prime vertical strain criterion to predict rupture of core-shell microspheres",
+   "publication_year": 2022,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5061635198",
+      "display_name": "Yiheng Sun",
+      "orcid": "https://orcid.org/0000-0003-1740-1356",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1740-1356"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yiheng Sun",
+     "raw_affiliation_strings": [
+      "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+      "Key Laboratory of Special Equipment Safety Testing Technology of Zhejiang Province, Hangzhou 310020, China",
+      "Zhejiang Academy of Special Equipment Science, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Key Laboratory of Special Equipment Safety Testing Technology of Zhejiang Province, Hangzhou 310020, China",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Zhejiang Academy of Special Equipment Science, Hangzhou, China",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5000257725",
+      "display_name": "Guijing Dou",
+      "orcid": "https://orcid.org/0000-0001-9902-6507",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9902-6507"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Guijing Dou",
+     "raw_affiliation_strings": [
+      "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+      "Key Laboratory of E&M (Zhejiang University of Technology), Ministry of Education & Zhejiang Province, Hangzhou 310023, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Key Laboratory of E&M (Zhejiang University of Technology), Ministry of Education & Zhejiang Province, Hangzhou 310023, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100544656",
+      "display_name": "Wu Kang",
+      "orcid": "https://orcid.org/0009-0005-1374-9365",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-1374-9365"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Kang Wu",
+     "raw_affiliation_strings": [
+      "Key Laboratory of Special Equipment Safety Testing Technology of Zhejiang Province, Hangzhou 310020, China",
+      "Zhejiang Academy of Special Equipment Science, Hangzhou, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Key Laboratory of Special Equipment Safety Testing Technology of Zhejiang Province, Hangzhou 310020, China",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Zhejiang Academy of Special Equipment Science, Hangzhou, China",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5004296084",
+      "display_name": "Peijian Chen",
+      "orcid": "https://orcid.org/0000-0002-4834-7981",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4834-7981"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I25757504",
+       "display_name": "China University of Mining and Technology",
+       "ror": "https://ror.org/01xt2dr21",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I25757504"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4391768053",
+       "display_name": "State Key Laboratory for Geomechanics and Deep Underground Engineering",
+       "ror": "https://ror.org/041818q22",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I25757504",
+        "https://openalex.org/I4391768053"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Peijian Chen",
+     "raw_affiliation_strings": [
+      "State Key Laboratory for Geomechanics and Deep Underground Engineering, School of Mechanics and Civil Engineering, China University of Mining and Technology, Xuzhou 221116, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4834-7981",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory for Geomechanics and Deep Underground Engineering, School of Mechanics and Civil Engineering, China University of Mining and Technology, Xuzhou 221116, China",
+       "institution_ids": [
+        "https://openalex.org/I25757504",
+        "https://openalex.org/I4391768053"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5069756245",
+      "display_name": "Taihua Zhang",
+      "orcid": "https://orcid.org/0000-0001-9228-8360",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9228-8360"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I82880672",
+       "display_name": "Beihang University",
+       "ror": "https://ror.org/00wk2mp56",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I82880672"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Taihua Zhang",
+     "raw_affiliation_strings": [
+      "Institute of Solid Mechanics, Beihang University, Beijing 100191, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Solid Mechanics, Beihang University, Beijing 100191, China",
+       "institution_ids": [
+        "https://openalex.org/I82880672"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068557976",
+      "display_name": "Guangjian Peng",
+      "orcid": "https://orcid.org/0000-0002-6189-9174",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6189-9174"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55712492",
+       "display_name": "Zhejiang University of Technology",
+       "ror": "https://ror.org/02djqfd08",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Guangjian Peng",
+     "raw_affiliation_strings": [
+      "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+      "Key Laboratory of E&M (Zhejiang University of Technology), Ministry of Education & Zhejiang Province, Hangzhou 310023, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-6189-9174",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Mechanical Engineering, Zhejiang University of Technology, No. 288 Liuhe Road, Hangzhou 310023, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Key Laboratory of E&M (Zhejiang University of Technology), Ministry of Education & Zhejiang Province, Hangzhou 310023, China",
+       "institution_ids": [
+        "https://openalex.org/I55712492"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ijmecsci.2022.108053",
+    "doi": "https://doi.org/10.1016/j.ijmecsci.2022.108053",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ijmecsci.2022.108053",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S72716621",
+     "display_name": "International Journal of Mechanical Sciences",
+     "issn_l": "0020-7403",
+     "issn": [
+      "0020-7403",
+      "1879-2162"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Mechanical Sciences",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 11,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7106491066",
+   "doi": "https://doi.org/10.1016/j.ijsolstr.2025.113782",
+   "title": "Failure mechanism analysis of microcapsule-modified concrete via state-based peridynamics",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Yizhou Huang",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183067930",
+       "display_name": "Shanghai Jiao Tong University",
+       "ror": "https://ror.org/0220qvk04",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I183067930"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I200769079",
+       "display_name": "Hong Kong University of Science and Technology",
+       "ror": "https://ror.org/00q4vv597",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I200769079"
+       ]
+      }
+     ],
+     "countries": [
+      "CN",
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yizhou Huang",
+     "raw_affiliation_strings": [
+      "Department of Mechanical and Aerospace Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China",
+      "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical and Aerospace Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China",
+       "institution_ids": [
+        "https://openalex.org/I200769079"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I183067930"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Zhiyang Yao",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183067930",
+       "display_name": "Shanghai Jiao Tong University",
+       "ror": "https://ror.org/0220qvk04",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I183067930"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zhiyang Yao",
+     "raw_affiliation_strings": [
+      "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I183067930"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5067652590",
+      "display_name": "Cheng Qiu",
+      "orcid": "https://orcid.org/0000-0002-0133-0410",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0133-0410"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I19820366",
+       "display_name": "Chinese Academy of Sciences",
+       "ror": "https://ror.org/034t30j35",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I19820366"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210157653",
+       "display_name": "Institute of Mechanics",
+       "ror": "https://ror.org/057jnjd73",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210157653"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Cheng Qiu",
+     "raw_affiliation_strings": [
+      "Institute of Mechanics, Chinese Academy of Sciences, Beijing, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Mechanics, Chinese Academy of Sciences, Beijing, China",
+       "institution_ids": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210157653"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Yile Hu",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183067930",
+       "display_name": "Shanghai Jiao Tong University",
+       "ror": "https://ror.org/0220qvk04",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I183067930"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Yile Hu",
+     "raw_affiliation_strings": [
+      "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Lab of Civil Aircraft Structures Testing, School of Aeronautics and Astronautics, Shanghai Jiao Tong University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I183067930"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5043842990",
+      "display_name": "Jinglei Yang",
+      "orcid": "https://orcid.org/0000-0002-9413-9016",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9413-9016",
+       "https://orcid.org/0000-0002-1530-618X",
+       "https://orcid.org/0009-0008-0969-4316"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I200769079",
+       "display_name": "Hong Kong University of Science and Technology",
+       "ror": "https://ror.org/00q4vv597",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I200769079"
+       ]
+      }
+     ],
+     "countries": [
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jinglei Yang",
+     "raw_affiliation_strings": [
+      "Department of Mechanical and Aerospace Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China",
+      "HKUST Shenzhen-Hong Kong Collaborative Innovation Research Institute, Futian, Shenzhen, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical and Aerospace Engineering, The Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong SAR, China",
+       "institution_ids": [
+        "https://openalex.org/I200769079"
+       ]
+      },
+      {
+       "raw_affiliation_string": "HKUST Shenzhen-Hong Kong Collaborative Innovation Research Institute, Futian, Shenzhen, China",
+       "institution_ids": [
+        "https://openalex.org/I200769079"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.ijsolstr.2025.113782",
+    "doi": "https://doi.org/10.1016/j.ijsolstr.2025.113782",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ijsolstr.2025.113782",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S189344224",
+     "display_name": "International Journal of Solids and Structures",
+     "issn_l": "0020-7683",
+     "issn": [
+      "0020-7683",
+      "1879-2146"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-2",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Solids and Structures",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 1,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

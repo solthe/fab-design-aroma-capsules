@@ -1,0 +1,9490 @@
+{
+ "query_id": "food_flavour_controlled",
+ "cluster": "food-science",
+ "query": "flavour controlled release",
+ "results": [
+  {
+   "id": "https://openalex.org/W2130911623",
+   "doi": "https://doi.org/10.1111/j.1365-2621.2005.00980.x",
+   "title": "Flavour encapsulation and controlled release \u2013 a review",
+   "publication_year": 2005,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5011245230",
+      "display_name": "Atmane Madene",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4400573212",
+       "display_name": "Institut National Polytechnique de Lorraine",
+       "ror": "https://ror.org/01xjq7424",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4400573212",
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Atmane Madene",
+     "raw_affiliation_strings": [
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5042808984",
+      "display_name": "Muriel Jacquot",
+      "orcid": "https://orcid.org/0000-0003-4081-663X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4081-663X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4400573212",
+       "display_name": "Institut National Polytechnique de Lorraine",
+       "ror": "https://ror.org/01xjq7424",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4400573212",
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Muriel Jacquot",
+     "raw_affiliation_strings": [
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5064776844",
+      "display_name": "Jo\u00ebl Scher",
+      "orcid": "https://orcid.org/0000-0002-2946-5229",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2946-5229"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4400573212",
+       "display_name": "Institut National Polytechnique de Lorraine",
+       "ror": "https://ror.org/01xjq7424",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4400573212",
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jo\u00ebl Scher",
+     "raw_affiliation_strings": [
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5062331893",
+      "display_name": "St\u00e9phane Desobry",
+      "orcid": "https://orcid.org/0000-0002-8992-4845",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8992-4845"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4400573212",
+       "display_name": "Institut National Polytechnique de Lorraine",
+       "ror": "https://ror.org/01xjq7424",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4400573212",
+        "https://openalex.org/I90183372"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "St\u00e9phane Desobry",
+     "raw_affiliation_strings": [
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+      "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et Ge\u0301nie Alimentaires, ENSAIA \u2013 2, avenue de la Fore\u0302t de Haye \u2013 BP 172, F-54505 Vandoeuvre-Le\u0300s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institut National Polytechnique de Lorraine (INPL), Laboratoire de Science et G\u00e9nie Alimentaires, ENSAIA \u2013 2, avenue de la For\u00eat de Haye \u2013 BP 172, F-54505 Vandoeuvre-L\u00e8s-Nancy Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4400573212"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1111/j.1365-2621.2005.00980.x",
+    "doi": "https://doi.org/10.1111/j.1365-2621.2005.00980.x",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/j.1365-2621.2005.00980.x",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S106548112",
+     "display_name": "International Journal of Food Science & Technology",
+     "issn_l": "0950-5423",
+     "issn": [
+      "0950-5423",
+      "1365-2621"
+     ],
+     "is_oa": false,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "jufo-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Food Science &amp; Technology",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Summary": [
+     0
+    ],
+    "Flavours": [
+     1
+    ],
+    "can": [
+     2,
+     20,
+     57
+    ],
+    "be": [
+     3,
+     21,
+     58
+    ],
+    "among": [
+     4
+    ],
+    "the": [
+     5,
+     115,
+     119,
+     122,
+     127,
+     140
+    ],
+    "most": [
+     6
+    ],
+    "valuable": [
+     7
+    ],
+    "ingredients": [
+     8
+    ],
+    "in": [
+     9,
+     76,
+     126,
+     137
+    ],
+    "any": [
+     10
+    ],
+    "food": [
+     11,
+     39,
+     154
+    ],
+    "formula.": [
+     12
+    ],
+    "Even": [
+     13
+    ],
+    "small": [
+     14
+    ],
+    "amounts": [
+     15
+    ],
+    "of": [
+     16,
+     38,
+     69,
+     80,
+     109,
+     118,
+     139,
+     150
+    ],
+    "some": [
+     17,
+     67
+    ],
+    "aroma": [
+     18
+    ],
+    "substance": [
+     19
+    ],
+    "expensive,": [
+     22
+    ],
+    "and": [
+     23,
+     29,
+     55,
+     85,
+     104,
+     121,
+     147
+    ],
+    "because": [
+     24
+    ],
+    "they": [
+     25
+    ],
+    "are": [
+     26
+    ],
+    "usually": [
+     27
+    ],
+    "delicate": [
+     28
+    ],
+    "volatile,": [
+     30
+    ],
+    "preserving": [
+     31
+    ],
+    "them": [
+     32
+    ],
+    "is": [
+     33
+    ],
+    "often": [
+     34
+    ],
+    "a": [
+     35,
+     51,
+     77
+    ],
+    "top": [
+     36
+    ],
+    "concern": [
+     37
+    ],
+    "manufacturers.": [
+     40
+    ],
+    "Encapsulation": [
+     41,
+     79
+    ],
+    "describes": [
+     42,
+     132
+    ],
+    "different": [
+     43,
+     89
+    ],
+    "processes": [
+     44
+    ],
+    "to": [
+     45,
+     60,
+     65
+    ],
+    "cover": [
+     46
+    ],
+    "an": [
+     47
+    ],
+    "active": [
+     48
+    ],
+    "compound": [
+     49
+    ],
+    "with": [
+     50
+    ],
+    "protective": [
+     52
+    ],
+    "wall": [
+     53
+    ],
+    "material": [
+     54
+    ],
+    "it": [
+     56
+    ],
+    "employed": [
+     59
+    ],
+    "treat": [
+     61
+    ],
+    "flavours": [
+     62,
+     81
+    ],
+    "so": [
+     63
+    ],
+    "as": [
+     64,
+     92
+    ],
+    "impart": [
+     66
+    ],
+    "degree": [
+     68
+    ],
+    "protection": [
+     70
+    ],
+    "against": [
+     71
+    ],
+    "evaporation,": [
+     72
+    ],
+    "reaction,": [
+     73
+    ],
+    "or": [
+     74,
+     97
+    ],
+    "migration": [
+     75
+    ],
+    "food.": [
+     78
+    ],
+    "has": [
+     82
+    ],
+    "been": [
+     83
+    ],
+    "attempted": [
+     84
+    ],
+    "commercialized": [
+     86
+    ],
+    "using": [
+     87
+    ],
+    "many": [
+     88
+    ],
+    "methods": [
+     90
+    ],
+    "such": [
+     91
+    ],
+    "spray": [
+     93,
+     95,
+     98
+    ],
+    "drying,": [
+     94,
+     102
+    ],
+    "chilling": [
+     96
+    ],
+    "cooling,": [
+     99
+    ],
+    "extrusion,": [
+     100
+    ],
+    "freeze": [
+     101
+    ],
+    "coacervation": [
+     103
+    ],
+    "molecular": [
+     105
+    ],
+    "inclusion.": [
+     106
+    ],
+    "The": [
+     107
+    ],
+    "choice": [
+     108
+    ],
+    "appropriate": [
+     110
+    ],
+    "microencapsulation": [
+     111
+    ],
+    "technique": [
+     112
+    ],
+    "depends": [
+     113
+    ],
+    "upon": [
+     114
+    ],
+    "end": [
+     116
+    ],
+    "use": [
+     117
+    ],
+    "product": [
+     120
+    ],
+    "processing": [
+     123
+    ],
+    "conditions": [
+     124
+    ],
+    "involved": [
+     125,
+     146
+    ],
+    "manufacturing": [
+     128
+    ],
+    "product.": [
+     129
+    ],
+    "This": [
+     130
+    ],
+    "overview": [
+     131
+    ],
+    "each": [
+     133
+    ],
+    "method": [
+     134
+    ],
+    "cited": [
+     135
+    ],
+    "above": [
+     136
+    ],
+    "terms": [
+     138
+    ],
+    "basic": [
+     141
+    ],
+    "chemical": [
+     142
+    ],
+    "and/or": [
+     143
+    ],
+    "physical": [
+     144
+    ],
+    "principles": [
+     145
+    ],
+    "covers": [
+     148
+    ],
+    "mechanisms": [
+     149
+    ],
+    "flavour": [
+     151
+    ],
+    "release": [
+     152
+    ],
+    "from": [
+     153
+    ],
+    "matrices.": [
+     155
+    ]
+   },
+   "cited_by_count": 1223,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2079229957",
+   "doi": "https://doi.org/10.3390/s8031488",
+   "title": "Application of Electrostatic Extrusion \u2013 Flavour Encapsulation and Controlled Release",
+   "publication_year": 2008,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5020332400",
+      "display_name": "Verica Manojlovi\u0107",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Verica Manojlovic",
+     "raw_affiliation_strings": [
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. manojlovicverica@yahoo.com"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. manojlovicverica@yahoo.com",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5072916203",
+      "display_name": "Nevenka Z. Raji\u0107",
+      "orcid": "https://orcid.org/0000-0003-0761-0912",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0761-0912"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Nevenka Rajic",
+     "raw_affiliation_strings": [
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. nena@tmf.bg.ac.yu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. nena@tmf.bg.ac.yu",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5048984393",
+      "display_name": "Jasna Djonlagi\u0107",
+      "orcid": "https://orcid.org/0000-0002-8394-7560",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8394-7560"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jasna Djonlagic",
+     "raw_affiliation_strings": [
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. jasna@elab.tmf.bg.ac.yu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. jasna@elab.tmf.bg.ac.yu",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5068812801",
+      "display_name": "Bojana Obradovi\u0107",
+      "orcid": "https://orcid.org/0000-0002-7276-0442",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7276-0442"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bojana Obradovic",
+     "raw_affiliation_strings": [
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. bojana@tmf.bg.ac.yu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. bojana@tmf.bg.ac.yu",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5052908668",
+      "display_name": "Viktor Nedovi\u0107",
+      "orcid": "https://orcid.org/0000-0002-8943-0087",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8943-0087"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Viktor Nedovic",
+     "raw_affiliation_strings": [
+      "Department of Food Technology and Biochemistry, Faculty of Agriculture, University in Belgrade, Nemanjina 6, 11081 Belgrade-Zemun, Serbia",
+      "Department of Food Technology and Biochemistry, Faculty of Agriculture, University in Belgrade, Nemanjina 6, 11081 Belgrade-Zemun, Serbia. vnedovic@bg.ac.yu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Technology and Biochemistry, Faculty of Agriculture, University in Belgrade, Nemanjina 6, 11081 Belgrade-Zemun, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Food Technology and Biochemistry, Faculty of Agriculture, University in Belgrade, Nemanjina 6, 11081 Belgrade-Zemun, Serbia. vnedovic@bg.ac.yu",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5085142504",
+      "display_name": "Branko Bugarski",
+      "orcid": "https://orcid.org/0000-0002-1846-8555",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1846-8555"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4068193",
+       "display_name": "University of Belgrade",
+       "ror": "https://ror.org/02qsmb048",
+       "country_code": "RS",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ],
+     "countries": [
+      "RS"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Branko Bugarski",
+     "raw_affiliation_strings": [
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+      "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. branko@tmf.bg.ac.yu"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Faculty of Technology and Metallurgy, University of Belgrade, Karnegijeva 4, 11120 Belgrade, Serbia. branko@tmf.bg.ac.yu",
+       "institution_ids": [
+        "https://openalex.org/I4068193"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3390/s8031488",
+    "doi": "https://doi.org/10.3390/s8031488",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/s8031488",
+    "pdf_url": "https://www.mdpi.com/1424-8220/8/3/1488/pdf?version=1403308077",
+    "source": {
+     "id": "https://openalex.org/S101949793",
+     "display_name": "Sensors",
+     "issn_l": "1424-8220",
+     "issn": [
+      "1424-8220"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sensors",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     37,
+     98,
+     142,
+     165,
+     186
+    ],
+    "subject": [
+     1
+    ],
+    "of": [
+     2,
+     8,
+     31,
+     45,
+     58,
+     79,
+     100,
+     128,
+     133,
+     162,
+     184,
+     195,
+     210
+    ],
+    "this": [
+     3,
+     71
+    ],
+    "study": [
+     4,
+     72
+    ],
+    "was": [
+     5,
+     18,
+     26,
+     83,
+     106,
+     145
+    ],
+    "the": [
+     6,
+     21,
+     29,
+     68,
+     147,
+     152,
+     160,
+     169,
+     182,
+     196,
+     207,
+     211
+    ],
+    "development": [
+     7
+    ],
+    "flavour": [
+     9
+    ],
+    "alginate": [
+     10,
+     53,
+     101,
+     129
+    ],
+    "formulationsaimed": [
+     11
+    ],
+    "for": [
+     12,
+     28
+    ],
+    "thermally": [
+     13
+    ],
+    "processed": [
+     14
+    ],
+    "foods.": [
+     15
+    ],
+    "Ethyl": [
+     16
+    ],
+    "vanilline": [
+     17,
+     33,
+     105,
+     197
+    ],
+    "used": [
+     19
+    ],
+    "as": [
+     20
+    ],
+    "model": [
+     22
+    ],
+    "flavourcompound.": [
+     23
+    ],
+    "Electrostatic": [
+     24
+    ],
+    "extrusion": [
+     25
+    ],
+    "applied": [
+     27
+    ],
+    "encapsulation": [
+     30
+    ],
+    "ethyl": [
+     32,
+     104
+    ],
+    "inalginate": [
+     34
+    ],
+    "gel": [
+     35
+    ],
+    "microbeads.": [
+     36
+    ],
+    "obtained": [
+     38,
+     187
+    ],
+    "microbeads": [
+     39
+    ],
+    "with": [
+     40,
+     151,
+     174
+    ],
+    "approx.": [
+     41,
+     155
+    ],
+    "10": [
+     42
+    ],
+    "%": [
+     43,
+     51
+    ],
+    "w/w": [
+     44,
+     52
+    ],
+    "ethylvanilline": [
+     46
+    ],
+    "encapsulated": [
+     47
+    ],
+    "in": [
+     48,
+     70,
+     85,
+     146,
+     168
+    ],
+    "about": [
+     49
+    ],
+    "2": [
+     50
+    ],
+    "were": [
+     54,
+     140
+    ],
+    "uniformly": [
+     55
+    ],
+    "sized": [
+     56
+    ],
+    "spheres": [
+     57
+    ],
+    "about450": [
+     59
+    ],
+    "\u03bcm.": [
+     60
+    ],
+    "Chemical": [
+     61
+    ],
+    "characterization": [
+     62
+    ],
+    "by": [
+     63
+    ],
+    "H-NMR": [
+     64
+    ],
+    "spectroscopy": [
+     65
+    ],
+    "revealed": [
+     66
+    ],
+    "that": [
+     67,
+     190
+    ],
+    "alginateused": [
+     69
+    ],
+    "had": [
+     73
+    ],
+    "a": [
+     74,
+     94,
+     175
+    ],
+    "high": [
+     75
+    ],
+    "content": [
+     76
+    ],
+    "(67": [
+     77
+    ],
+    "%)": [
+     78
+    ],
+    "guluronic": [
+     80
+    ],
+    "residues": [
+     81
+    ],
+    "and": [
+     82,
+     91,
+     110,
+     131
+    ],
+    "rich": [
+     84
+    ],
+    "GG": [
+     86
+    ],
+    "diadblocks": [
+     87
+    ],
+    "(FGG": [
+     88
+    ],
+    "=": [
+     89
+    ],
+    "55%)": [
+     90
+    ],
+    "thus": [
+     92
+    ],
+    "presented": [
+     93
+    ],
+    "high-quality": [
+     95
+    ],
+    "immobilisation": [
+     96
+    ],
+    "matrix.": [
+     97
+    ],
+    "thermalbehaviour": [
+     99
+    ],
+    "beads": [
+     102
+    ],
+    "encapsulating": [
+     103
+    ],
+    "investigated": [
+     107
+    ],
+    "bythermogravimetric": [
+     108
+    ],
+    "(TG)": [
+     109
+    ],
+    "differential": [
+     111
+    ],
+    "scanning": [
+     112
+    ],
+    "calorimetry": [
+     113
+    ],
+    "measurements": [
+     114
+    ],
+    "(TG-DSC)under": [
+     115
+    ],
+    "heating": [
+     116,
+     202
+    ],
+    "conditions": [
+     117
+    ],
+    "which": [
+     118
+    ],
+    "mimicked": [
+     119
+    ],
+    "usual": [
+     120
+    ],
+    "food": [
+     121
+    ],
+    "processing": [
+     122
+    ],
+    "to": [
+     123,
+     159,
+     181,
+     206
+    ],
+    "provide": [
+     124
+    ],
+    "informationabout": [
+     125
+    ],
+    "thermal": [
+     126
+    ],
+    "decomposition": [
+     127
+    ],
+    "matrix": [
+     130
+    ],
+    "kinetics": [
+     132
+    ],
+    "aroma": [
+     134,
+     212
+    ],
+    "release.": [
+     135
+    ],
+    "Two": [
+     136
+    ],
+    "wellresolved": [
+     137
+    ],
+    "weight": [
+     138
+    ],
+    "losses": [
+     139
+    ],
+    "observed.": [
+     141
+    ],
+    "first": [
+     143
+    ],
+    "one": [
+     144
+    ],
+    "50-150": [
+     148
+    ],
+    "\u00b0C": [
+     149,
+     171,
+     179,
+     193
+    ],
+    "temperaturerange": [
+     150
+    ],
+    "maximum": [
+     153
+    ],
+    "at": [
+     154,
+     203
+    ],
+    "112": [
+     156
+    ],
+    "\u00b0C,": [
+     157
+    ],
+    "corresponding": [
+     158
+    ],
+    "dehydration": [
+     161
+    ],
+    "thepolymer": [
+     163
+    ],
+    "network.": [
+     164
+    ],
+    "second": [
+     166
+    ],
+    "loss": [
+     167,
+     209
+    ],
+    "220-325": [
+     170
+    ],
+    "temperature": [
+     172
+    ],
+    "range,": [
+     173
+    ],
+    "maximumat": [
+     176
+    ],
+    "~": [
+     177
+    ],
+    "247": [
+     178
+    ],
+    "corresponded": [
+     180
+    ],
+    "release": [
+     183
+    ],
+    "vanilline.": [
+     185
+    ],
+    "results": [
+     188
+    ],
+    "indicate": [
+     189
+    ],
+    "up": [
+     191
+    ],
+    "to230": [
+     192
+    ],
+    "most": [
+     194
+    ],
+    "remained": [
+     198
+    ],
+    "intacta,": [
+     199
+    ],
+    "while": [
+     200
+    ],
+    "prolonged": [
+     201
+    ],
+    "elevatedtemperatures": [
+     204
+    ],
+    "led": [
+     205
+    ],
+    "entire": [
+     208
+    ],
+    "compound.": [
+     213
+    ]
+   },
+   "cited_by_count": 57,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://www.mdpi.com/1424-8220/8/3/1488/pdf?version=1403308077",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W2776245288",
+   "doi": "https://doi.org/10.1016/j.foodhyd.2017.12.023",
+   "title": "Polysaccharide food matrices for controlling the release, retention and perception of flavours",
+   "publication_year": 2017,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5101037160",
+      "display_name": "Sarah L. Cook",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I71052956",
+       "display_name": "University of Reading",
+       "ror": "https://ror.org/05v62cm79",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Sarah L. Cook",
+     "raw_affiliation_strings": [
+      "Department of Pharmacy, University of Reading, Whiteknights, PO Box 224, Reading, Berks RG6 6AD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmacy, University of Reading, Whiteknights, PO Box 224, Reading, Berks RG6 6AD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5008641725",
+      "display_name": "Lisa Methven",
+      "orcid": "https://orcid.org/0000-0001-6940-7579",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6940-7579"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I71052956",
+       "display_name": "University of Reading",
+       "ror": "https://ror.org/05v62cm79",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Lisa Methven",
+     "raw_affiliation_strings": [
+      "Department of Food and Nutrition Sciences, University of Reading, Whiteknights, Reading, Berks RG6 6AD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food and Nutrition Sciences, University of Reading, Whiteknights, Reading, Berks RG6 6AD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5087862989",
+      "display_name": "Jane K. Parker",
+      "orcid": "https://orcid.org/0000-0003-4121-5481",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4121-5481"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I71052956",
+       "display_name": "University of Reading",
+       "ror": "https://ror.org/05v62cm79",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jane K. Parker",
+     "raw_affiliation_strings": [
+      "Department of Food and Nutrition Sciences, University of Reading, Whiteknights, Reading, Berks RG6 6AD, United Kingdom"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-4121-5481",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food and Nutrition Sciences, University of Reading, Whiteknights, Reading, Berks RG6 6AD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5037839028",
+      "display_name": "Vitaliy V. Khutoryanskiy",
+      "orcid": "https://orcid.org/0000-0002-7221-2630",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7221-2630"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I71052956",
+       "display_name": "University of Reading",
+       "ror": "https://ror.org/05v62cm79",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Vitaliy V. Khutoryanskiy",
+     "raw_affiliation_strings": [
+      "Department of Pharmacy, University of Reading, Whiteknights, PO Box 224, Reading, Berks RG6 6AD, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Pharmacy, University of Reading, Whiteknights, PO Box 224, Reading, Berks RG6 6AD, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I71052956"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodhyd.2017.12.023",
+    "doi": "https://doi.org/10.1016/j.foodhyd.2017.12.023",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodhyd.2017.12.023",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168584722",
+     "display_name": "Food Hydrocolloids",
+     "issn_l": "0268-005X",
+     "issn": [
+      "0268-005X",
+      "1873-7137"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Hydrocolloids",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 52,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2496284953",
+   "doi": "https://doi.org/10.1533/9781845698218.148",
+   "title": "Encapsulation and Controlled Release of Flavours and Fragrances",
+   "publication_year": 2005,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5044004662",
+      "display_name": "H.C. Greenblatt",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "H.C. Greenblatt",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011488345",
+      "display_name": "M. Dombroski",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "M. Dombroski",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5088190099",
+      "display_name": "W. Klishevich",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "W. Klishevich",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110467604",
+      "display_name": "James Kirkpatrick",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "J. Kirkpatrick",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5025953216",
+      "display_name": "Inayat Bajwa",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "I. Bajwa",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "W. Garrison",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "W. Garrison",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5086366896",
+      "display_name": "B.K. Redding",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "B.K. Redding",
+     "raw_affiliation_strings": [
+      "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "M-CAP TECHNOLOGIES INTERNATIONAL, PO BOX 7136, WILMINGTON, DELAWARE 19810-0136, USA",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1533/9781845698218.148",
+    "doi": "https://doi.org/10.1533/9781845698218.148",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1533/9781845698218.148",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463230",
+     "display_name": "Elsevier eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Encapsulation and Controlled Release",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 9,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2228245356",
+   "doi": "https://doi.org/10.1533/9781845693367.169",
+   "title": "Controlled release of flavour in food products",
+   "publication_year": 2007,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5063253901",
+      "display_name": "Gary A. Reineccius",
+      "orcid": "https://orcid.org/0000-0003-1817-8758",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1817-8758"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130238516",
+       "display_name": "University of Minnesota",
+       "ror": "https://ror.org/017zqws13",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130238516"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "G. Reineccius",
+     "raw_affiliation_strings": [
+      "University of Minnesota, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Minnesota, USA",
+       "institution_ids": [
+        "https://openalex.org/I130238516"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1533/9781845693367.169",
+    "doi": "https://doi.org/10.1533/9781845693367.169",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1533/9781845693367.169",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463230",
+     "display_name": "Elsevier eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Modifying Flavour in Food",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 5,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4237235025",
+   "doi": "https://doi.org/10.1201/9781439823842.ch9",
+   "title": "Controlled release of flavour in food products",
+   "publication_year": 2007,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5063253901",
+      "display_name": "Gary A. Reineccius",
+      "orcid": "https://orcid.org/0000-0003-1817-8758",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1817-8758"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "G Reineccius",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1201/9781439823842.ch9",
+    "doi": "https://doi.org/10.1201/9781439823842.ch9",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1201/9781439823842.ch9",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463075",
+     "display_name": "CRC Press eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320584",
+     "host_organization_name": "CRC Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320584",
+      "https://openalex.org/P4310320547"
+     ],
+     "host_organization_lineage_names": [
+      "CRC Press",
+      "Taylor & Francis"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Modifying Flavour in Food",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 1,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1766940028",
+   "doi": "https://doi.org/10.1039/9781847551214-00043",
+   "title": "Controlled deposition and release of flavour to control aftertaste in-mouth",
+   "publication_year": 2004,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5109153585",
+      "display_name": "Ingrid A. M. Appelqvist",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "I.A.M. Appelqvist",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5023580388",
+      "display_name": "Mark E Malone",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "M. E. Malone",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5038885130",
+      "display_name": "Terry C. Goff",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "T. C. Goff",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5016671891",
+      "display_name": "Emmanuel Heinrich",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "E. Heinrich",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": null,
+      "display_name": "A. Nandi",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "A. Nandi",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1039/9781847551214-00043",
+    "doi": "https://doi.org/10.1039/9781847551214-00043",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1039/9781847551214-00043",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463862",
+     "display_name": "Royal Society of Chemistry eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320556",
+     "host_organization_name": "Royal Society of Chemistry",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320556"
+     ],
+     "host_organization_lineage_names": [
+      "Royal Society of Chemistry"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Gums and Stabilisers for the Food Industry 12",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 7,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1997653228",
+   "doi": "https://doi.org/10.1016/j.carbpol.2010.01.016",
+   "title": "Encapsulation of aroma compounds in biopolymeric emulsion based edible films to control flavour release",
+   "publication_year": 2010,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5073773076",
+      "display_name": "Eva Marcuzzo",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I129043915",
+       "display_name": "University of Udine",
+       "ror": "https://ror.org/05ht0mh31",
+       "country_code": "IT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I129043915"
+       ]
+      }
+     ],
+     "countries": [
+      "IT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Eva Marcuzzo",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Udine, via Sondrio 2/A, 33100 Udine, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Udine, via Sondrio 2/A, 33100 Udine, France",
+       "institution_ids": [
+        "https://openalex.org/I129043915"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5091585249",
+      "display_name": "Alessandro Sensidoni",
+      "orcid": "https://orcid.org/0000-0002-4056-368X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4056-368X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I129043915",
+       "display_name": "University of Udine",
+       "ror": "https://ror.org/05ht0mh31",
+       "country_code": "IT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I129043915"
+       ]
+      }
+     ],
+     "countries": [
+      "IT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Alessandro Sensidoni",
+     "raw_affiliation_strings": [
+      "Department of Food Science, University of Udine, via Sondrio 2/A, 33100 Udine, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Food Science, University of Udine, via Sondrio 2/A, 33100 Udine, France",
+       "institution_ids": [
+        "https://openalex.org/I129043915"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5059188947",
+      "display_name": "Fr\u00e9d\u00e9ric Debeaufort",
+      "orcid": "https://orcid.org/0000-0002-4760-0500",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4760-0500"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177064439",
+       "display_name": "Universit\u00e9 de Bourgogne",
+       "ror": "https://ror.org/03k1bsr36",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177064439",
+        "https://openalex.org/I4405253280"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405256255",
+       "display_name": "Institut Universitaire de Technologie de Dijon/Auxerre",
+       "ror": "https://ror.org/03zav0w05",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4405253280",
+        "https://openalex.org/I4405256255"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Fr\u00e9d\u00e9ric Debeaufort",
+     "raw_affiliation_strings": [
+      "EMMA, Universit\u00e9 de Bourgogne-Agrosup Dijon, 1 esplanade Erasme, F-21000 Dijon, France",
+      "IUT-DIJON, Dpt BioEngineering, Blvd Docteur Petitjean, BP 17867, F-21078 Dijon Cedex, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "EMMA, Universit\u00e9 de Bourgogne-Agrosup Dijon, 1 esplanade Erasme, F-21000 Dijon, France",
+       "institution_ids": [
+        "https://openalex.org/I177064439"
+       ]
+      },
+      {
+       "raw_affiliation_string": "IUT-DIJON, Dpt BioEngineering, Blvd Docteur Petitjean, BP 17867, F-21078 Dijon Cedex, France",
+       "institution_ids": [
+        "https://openalex.org/I4405256255"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5111452966",
+      "display_name": "Andr\u00e9e J. Voilley",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177064439",
+       "display_name": "Universit\u00e9 de Bourgogne",
+       "ror": "https://ror.org/03k1bsr36",
+       "country_code": "FR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I177064439",
+        "https://openalex.org/I4405253280"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Andr\u00e9e Voilley",
+     "raw_affiliation_strings": [
+      "EMMA, Universit\u00e9 de Bourgogne-Agrosup Dijon, 1 esplanade Erasme, F-21000 Dijon, France"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "EMMA, Universit\u00e9 de Bourgogne-Agrosup Dijon, 1 esplanade Erasme, F-21000 Dijon, France",
+       "institution_ids": [
+        "https://openalex.org/I177064439"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.carbpol.2010.01.016",
+    "doi": "https://doi.org/10.1016/j.carbpol.2010.01.016",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.carbpol.2010.01.016",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S64311837",
+     "display_name": "Carbohydrate Polymers",
+     "issn_l": "0144-8617",
+     "issn": [
+      "0144-8617",
+      "1879-1344"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Carbohydrate Polymers",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 78,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2396220521",
+   "doi": null,
+   "title": "Controlled release of flavour by enzymic hydrolysis of glycosidic precursors.",
+   "publication_year": 1999,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5056223386",
+      "display_name": "Hemingway Km",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Hemingway Km",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "mag:2396220521",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://europepmc.org/theses/ETH/287161",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400806",
+     "display_name": "Europe PMC (PubMed Central)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1303153112",
+     "host_organization_name": "European Bioinformatics Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/I1303153112"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 0,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4309982629",
+   "doi": null,
+   "title": "Structural factors which control flavour release from gum arabic",
+   "publication_year": 2010,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5043425507",
+      "display_name": "Nicolas Hucher",
+      "orcid": "https://orcid.org/0000-0001-6184-8660",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6184-8660"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4392021200",
+       "display_name": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "ror": "https://ror.org/01km8f434",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141576021",
+        "https://openalex.org/I4210105918",
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Hucher, Nicolas",
+     "raw_affiliation_strings": [
+      "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "institution_ids": [
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5001630928",
+      "display_name": "Michel Grisel",
+      "orcid": "https://orcid.org/0000-0003-0480-8747",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0480-8747"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4392021200",
+       "display_name": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "ror": "https://ror.org/01km8f434",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141576021",
+        "https://openalex.org/I4210105918",
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Grisel, Michel",
+     "raw_affiliation_strings": [
+      "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "institution_ids": [
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021038277",
+      "display_name": "Estelle Bernadi",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4392021200",
+       "display_name": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "ror": "https://ror.org/01km8f434",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141576021",
+        "https://openalex.org/I4210105918",
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bernadi, Estelle",
+     "raw_affiliation_strings": [
+      "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "institution_ids": [
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5061741433",
+      "display_name": "Catherine Malhiac",
+      "orcid": "https://orcid.org/0000-0002-2985-3336",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2985-3336"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4392021200",
+       "display_name": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "ror": "https://ror.org/01km8f434",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141576021",
+        "https://openalex.org/I4210105918",
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Malhiac, Catherine",
+     "raw_affiliation_strings": [
+      "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "institution_ids": [
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5043559921",
+      "display_name": "G\u00e9raldine Savary",
+      "orcid": "https://orcid.org/0000-0001-9752-6727",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9752-6727"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4392021200",
+       "display_name": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "ror": "https://ror.org/01km8f434",
+       "country_code": "FR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I141576021",
+        "https://openalex.org/I4210105918",
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ],
+     "countries": [
+      "FR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Savary, G\u00e9raldine",
+     "raw_affiliation_strings": [
+      "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Unit\u00e9 de Recherche en Chimie Organique et Macromol\u00e9culaire",
+       "institution_ids": [
+        "https://openalex.org/I4392021200"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:HAL:hal-02567222v1",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://normandie-univ.hal.science/hal-02567222",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402512",
+     "display_name": "HAL (Le Centre pour la Communication Scientifique Directe)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1294671590",
+     "host_organization_name": "Centre National de la Recherche Scientifique",
+     "host_organization_lineage": [
+      "https://openalex.org/I1294671590"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "The World Conference on New developments in Acacia gum research and products, Sep 2010, Wrexham, United Kingdom",
+    "raw_type": "info:eu-repo/semantics/conferenceObject"
+   },
+   "abstract_inverted_index": {
+    "International": [
+     0
+    ],
+    "audience": [
+     1
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4413944049",
+   "doi": "https://doi.org/10.1016/j.foodhyd.2025.111929",
+   "title": "Controlled oral destabilization of food emulsions for sequential aroma release and profiled flavour perception",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Weina Meng",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I75059550",
+       "display_name": "Zhejiang Gongshang University",
+       "ror": "https://ror.org/0569mkk41",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Weina Meng",
+     "raw_affiliation_strings": [
+      "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China",
+       "institution_ids": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5020468094",
+      "display_name": "Jianshe Chen",
+      "orcid": "https://orcid.org/0000-0002-7000-1469",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7000-1469"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405277821",
+       "display_name": "Singapore Institute of Food and Biotechnology Innovation",
+       "ror": "https://ror.org/040p65634",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405277821"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I75059550",
+       "display_name": "Zhejiang Gongshang University",
+       "ror": "https://ror.org/0569mkk41",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ],
+     "countries": [
+      "CN",
+      "SG"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jianshe Chen",
+     "raw_affiliation_strings": [
+      "Division of Food and Sensory Science, Singapore Institute of Food and Biotechnology Innovation (SIFBI), A\u2217Star, 31 Biopolis Way, 138669, Singapore",
+      "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Division of Food and Sensory Science, Singapore Institute of Food and Biotechnology Innovation (SIFBI), A\u2217Star, 31 Biopolis Way, 138669, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4405277821"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China",
+       "institution_ids": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5009217816",
+      "display_name": "Kun\u2010Lin Yang",
+      "orcid": "https://orcid.org/0000-0002-7958-9334",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7958-9334"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I55538621",
+       "display_name": "China Jiliang University",
+       "ror": "https://ror.org/05v1y0t93",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I55538621"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Kun Yang",
+     "raw_affiliation_strings": [
+      "China College of Life Sciences, China Jiliang University, Hangzhou, Zhejiang, 310018, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "China College of Life Sciences, China Jiliang University, Hangzhou, Zhejiang, 310018, China",
+       "institution_ids": [
+        "https://openalex.org/I55538621"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5134607608",
+      "display_name": "Yang Zhu",
+      "orcid": "https://orcid.org/0000-0002-6696-4764",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6696-4764"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I75059550",
+       "display_name": "Zhejiang Gongshang University",
+       "ror": "https://ror.org/0569mkk41",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Yang Zhu",
+     "raw_affiliation_strings": [
+      "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-6696-4764",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Laboratory of Food Oral Processing, School of Food Science and Biotechnology, Zhejiang Gongshang University, Hangzhou, 310018, China",
+       "institution_ids": [
+        "https://openalex.org/I75059550"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodhyd.2025.111929",
+    "doi": "https://doi.org/10.1016/j.foodhyd.2025.111929",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodhyd.2025.111929",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168584722",
+     "display_name": "Food Hydrocolloids",
+     "issn_l": "0268-005X",
+     "issn": [
+      "0268-005X",
+      "1873-7137"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Hydrocolloids",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 6,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2732499265",
+   "doi": null,
+   "title": "A unique zero length cell (ZLC) approach to investigate the controlled release of drugs and flavours from functionalised calcium carbonates (FCC)",
+   "publication_year": 2015,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5013353945",
+      "display_name": "Charlotte L. Levy",
+      "orcid": "https://orcid.org/0000-0002-5153-3873",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5153-3873"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Charlotte L. Levy",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0002-5153-3873",
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5035920172",
+      "display_name": "Graham Peter Matthews",
+      "orcid": "https://orcid.org/0000-0003-4742-7098",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4742-7098",
+       "https://orcid.org/0000-0003-2563-0976"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "G. Peter Matthews",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0003-4742-7098",
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5008965158",
+      "display_name": "Daniel Gantenbein A",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Daniel Gantenbein",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108099799",
+      "display_name": "Patrick A.C. Gane",
+      "orcid": "https://orcid.org/0000-0002-2421-8528",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2421-8528"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Patrick Gane",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0002-2421-8528",
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5026511875",
+      "display_name": "Andrew Turner",
+      "orcid": "https://orcid.org/0000-0003-0505-4561",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0505-4561"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Andrew M. Turner",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0002-9864-7536",
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "mag:2732499265",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://research.aalto.fi/en/publications/publication(d785d240-2b8d-4b41-b5c6-18d9d8561abd).html",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": null,
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": null
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1968319341",
+   "doi": "https://doi.org/10.1016/s0924-2244(97)01095-9",
+   "title": "Effect of food composition and microstructure on volatile flavour release",
+   "publication_year": 1997,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5069866573",
+      "display_name": "C. Druaux",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "C. Druaux",
+     "raw_affiliation_strings": [
+      "Laboratoire de G\u00e9nie des Proc\u00e9d\u00e9s Alimentaires et Biotechnologiques, ENSBANA, 1 Esplanade Erasme, F-21000 Dijon, France (fax: +33-3-80-39-66-11)"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Laboratoire de G\u00e9nie des Proc\u00e9d\u00e9s Alimentaires et Biotechnologiques, ENSBANA, 1 Esplanade Erasme, F-21000 Dijon, France (fax: +33-3-80-39-66-11)",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5111452966",
+      "display_name": "Andr\u00e9e J. Voilley",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "A. Voilley",
+     "raw_affiliation_strings": [
+      "Laboratoire de G\u00e9nie des Proc\u00e9d\u00e9s Alimentaires et Biotechnologiques, ENSBANA, 1 Esplanade Erasme, F-21000 Dijon, France (fax: +33-3-80-39-66-11)"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Laboratoire de G\u00e9nie des Proc\u00e9d\u00e9s Alimentaires et Biotechnologiques, ENSBANA, 1 Esplanade Erasme, F-21000 Dijon, France (fax: +33-3-80-39-66-11)",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/s0924-2244(97)01095-9",
+    "doi": "https://doi.org/10.1016/s0924-2244(97)01095-9",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/s0924-2244(97)01095-9",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S89023782",
+     "display_name": "Trends in Food Science & Technology",
+     "issn_l": "0924-2244",
+     "issn": [
+      "0924-2244",
+      "1879-3053"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-2",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Trends in Food Science &amp; Technology",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 152,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2107797031",
+   "doi": "https://doi.org/10.1093/chemse/27.7.583",
+   "title": "The Effect of Viscosity on the Perception of Flavour",
+   "publication_year": 2002,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5111591833",
+      "display_name": "Tracey Hollowood",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "T.A. Hollowood",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK. tracy.haddock@nottingham.ac.uk",
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of#N##N#Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK. tracy.haddock@nottingham.ac.uk",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of#N##N#Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1093/chemse/27.7.583",
+    "doi": "https://doi.org/10.1093/chemse/27.7.583",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1093/chemse/27.7.583",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S8722945",
+     "display_name": "Chemical Senses",
+     "issn_l": "0379-864X",
+     "issn": [
+      "0379-864X",
+      "1464-3553"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "erih-plus",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Chemical Senses",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "trained": [
+     1
+    ],
+    "sensory": [
+     2
+    ],
+    "panel": [
+     3
+    ],
+    "assessed": [
+     4
+    ],
+    "flavour": [
+     5,
+     21,
+     24,
+     64,
+     126,
+     154
+    ],
+    "and": [
+     6,
+     20,
+     25,
+     156,
+     163
+    ],
+    "sweetness": [
+     7,
+     26,
+     100,
+     157
+    ],
+    "intensity": [
+     8,
+     65,
+     85,
+     155
+    ],
+    "in": [
+     9,
+     83,
+     124,
+     143,
+     158,
+     169
+    ],
+    "solutions": [
+     10,
+     30,
+     160
+    ],
+    "containing": [
+     11,
+     161
+    ],
+    "varying": [
+     12
+    ],
+    "concentrations": [
+     13,
+     57,
+     77
+    ],
+    "of": [
+     14,
+     27,
+     44,
+     58,
+     90,
+     101,
+     131
+    ],
+    "hydroxy": [
+     15
+    ],
+    "propyl": [
+     16
+    ],
+    "methylcellulose": [
+     17
+    ],
+    "(HPMC),": [
+     18
+    ],
+    "sugar": [
+     19
+    ],
+    "volatile.": [
+     22
+    ],
+    "The": [
+     23,
+     81,
+     98
+    ],
+    "the": [
+     28,
+     42,
+     48,
+     67,
+     88,
+     102,
+     113,
+     122,
+     128,
+     135,
+     141,
+     167
+    ],
+    "viscous": [
+     29,
+     159
+    ],
+    "were": [
+     31,
+     149
+    ],
+    "rated": [
+     32
+    ],
+    "using": [
+     33,
+     52
+    ],
+    "magnitude": [
+     34
+    ],
+    "estimation": [
+     35
+    ],
+    "with": [
+     36,
+     108
+    ],
+    "a": [
+     37,
+     70,
+     105
+    ],
+    "controlled": [
+     38
+    ],
+    "modulus.": [
+     39
+    ],
+    "In": [
+     40
+    ],
+    "addition,": [
+     41
+    ],
+    "concentration": [
+     43,
+     130
+    ],
+    "volatile": [
+     45,
+     132
+    ],
+    "released": [
+     46
+    ],
+    "on": [
+     47,
+     134
+    ],
+    "breath": [
+     49,
+     136
+    ],
+    "was": [
+     50,
+     73,
+     117,
+     137
+    ],
+    "measured": [
+     51,
+     133
+    ],
+    "MS": [
+     53
+    ],
+    "Nose.": [
+     54
+    ],
+    "For": [
+     55
+    ],
+    "low": [
+     56
+    ],
+    "HPMC": [
+     59,
+     110,
+     144,
+     162
+    ],
+    "(<0.5": [
+     60
+    ],
+    "g/100": [
+     61,
+     79
+    ],
+    "g),": [
+     62
+    ],
+    "perceived": [
+     63,
+     84,
+     99,
+     125,
+     153
+    ],
+    "remained": [
+     66
+    ],
+    "same;": [
+     68
+    ],
+    "however,": [
+     69
+    ],
+    "steady": [
+     71
+    ],
+    "decrease": [
+     72
+    ],
+    "noted": [
+     74
+    ],
+    "at": [
+     75,
+     87,
+     115
+    ],
+    "higher": [
+     76
+    ],
+    "(>0.6": [
+     78
+    ],
+    "g).": [
+     80
+    ],
+    "change": [
+     82,
+     123,
+     142
+    ],
+    "occurred": [
+     86
+    ],
+    "point": [
+     89
+    ],
+    "random": [
+     91
+    ],
+    "coil": [
+     92
+    ],
+    "overlap": [
+     93
+    ],
+    "(c(*))": [
+     94
+    ],
+    "for": [
+     95,
+     166
+    ],
+    "this": [
+     96
+    ],
+    "hydrocolloid.": [
+     97
+    ],
+    "solution": [
+     103
+    ],
+    "showed": [
+     104
+    ],
+    "similar": [
+     106
+    ],
+    "pattern": [
+     107
+    ],
+    "increasing": [
+     109
+    ],
+    "concentration,": [
+     111
+    ],
+    "although": [
+     112
+    ],
+    "inflection": [
+     114
+    ],
+    "c(*)": [
+     116
+    ],
+    "not": [
+     118,
+     138
+    ],
+    "so": [
+     119
+    ],
+    "obvious.": [
+     120
+    ],
+    "Despite": [
+     121
+    ],
+    "intensity,": [
+     127
+    ],
+    "actual": [
+     129
+    ],
+    "affected": [
+     139
+    ],
+    "by": [
+     140
+    ],
+    "concentration.": [
+     145
+    ],
+    "Low-order": [
+     146
+    ],
+    "polynomial": [
+     147
+    ],
+    "models": [
+     148
+    ],
+    "produced": [
+     150
+    ],
+    "to": [
+     151
+    ],
+    "describe": [
+     152
+    ],
+    "potential": [
+     164
+    ],
+    "explanations": [
+     165
+    ],
+    "changes": [
+     168
+    ],
+    "perception": [
+     170
+    ],
+    "are": [
+     171
+    ],
+    "discussed.": [
+     172
+    ]
+   },
+   "cited_by_count": 281,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W60346875",
+   "doi": "https://doi.org/10.1533/9781845696603.2.294",
+   "title": "Measurement and simulation of flavour release from foods",
+   "publication_year": 2009,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5100633180",
+      "display_name": "Andrew J. Taylor",
+      "orcid": "https://orcid.org/0000-0003-0336-7484",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0336-7484"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "A.J. Taylor",
+     "raw_affiliation_strings": [
+      "University of Nottingham, UK",
+      "University of Nottingham, UK\u00a0"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Nottingham, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "University of Nottingham, UK\u00a0",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1533/9781845696603.2.294",
+    "doi": "https://doi.org/10.1533/9781845696603.2.294",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1533/9781845696603.2.294",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463230",
+     "display_name": "Elsevier eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Designing Functional Foods",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 5,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2006059677",
+   "doi": "https://doi.org/10.1016/s0308-8146(00)00182-5",
+   "title": "Atmospheric pressure chemical ionisation mass spectrometry for in vivo analysis of volatile flavour release",
+   "publication_year": 2000,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "A Taylor",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "A Taylor",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK",
+      "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, University of Nottingham, Sutton Bonington Campus, Loughborough, LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/s0308-8146(00)00182-5",
+    "doi": "https://doi.org/10.1016/s0308-8146(00)00182-5",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/s0308-8146(00)00182-5",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S98026630",
+     "display_name": "Food Chemistry",
+     "issn_l": "0308-8146",
+     "issn": [
+      "0308-8146",
+      "1873-7072"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Chemistry",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 237,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4416355257",
+   "doi": "https://doi.org/10.18174/681619",
+   "title": "Releasing the flavour : Understanding texture and flavour perception of plant-based meat analogues",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5103124013",
+      "display_name": "Rutger Brouwer",
+      "orcid": "https://orcid.org/0009-0000-2189-4531",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-2189-4531"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I913481162",
+       "display_name": "Wageningen University & Research",
+       "ror": "https://ror.org/04qw24q55",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I913481162"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Rutger J. Brouwer",
+     "raw_affiliation_strings": [
+      "Wageningen University & Research",
+      "Physics and Physical Chemistry of Foods"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0000-2189-4531",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Wageningen University & Research",
+       "institution_ids": [
+        "https://openalex.org/I913481162"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Physics and Physical Chemistry of Foods",
+       "institution_ids": []
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.18174/681619",
+    "doi": "https://doi.org/10.18174/681619",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.18174/681619",
+    "pdf_url": null,
+    "source": null,
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Wageningen University",
+    "raw_type": "dissertation"
+   },
+   "abstract_inverted_index": {
+    "Plant-based": [
+     0
+    ],
+    "meat": [
+     1,
+     33
+    ],
+    "analogues": [
+     2
+    ],
+    "(PBMAs)": [
+     3
+    ],
+    "are": [
+     4,
+     250
+    ],
+    "recognised": [
+     5
+    ],
+    "as": [
+     6,
+     53,
+     80,
+     147,
+     158,
+     410,
+     446
+    ],
+    "sustainable": [
+     7
+    ],
+    "alternatives": [
+     8
+    ],
+    "to": [
+     9,
+     97,
+     269,
+     436
+    ],
+    "meat.": [
+     10
+    ],
+    "However,": [
+     11
+    ],
+    "replicating": [
+     12
+    ],
+    "the": [
+     13,
+     60,
+     99,
+     234,
+     239,
+     330,
+     349,
+     353,
+     378,
+     419
+    ],
+    "sensory": [
+     14,
+     40,
+     466
+    ],
+    "quality": [
+     15,
+     467
+    ],
+    "of": [
+     16,
+     62,
+     121,
+     241,
+     253,
+     333,
+     380
+    ],
+    "meat,": [
+     17
+    ],
+    "particularly": [
+     18
+    ],
+    "flavour": [
+     19,
+     46,
+     54,
+     63,
+     89,
+     103,
+     117,
+     413
+    ],
+    "and": [
+     20,
+     47,
+     86,
+     92,
+     113,
+     119,
+     123,
+     150,
+     160,
+     170,
+     219,
+     258,
+     275,
+     284,
+     326,
+     341,
+     366,
+     396,
+     401,
+     429,
+     449,
+     456,
+     468
+    ],
+    "texture,": [
+     21,
+     110
+    ],
+    "remains": [
+     22
+    ],
+    "a": [
+     23,
+     74,
+     206,
+     278
+    ],
+    "major": [
+     24
+    ],
+    "challenge": [
+     25
+    ],
+    "that": [
+     26,
+     101,
+     176,
+     247,
+     304,
+     362
+    ],
+    "limits": [
+     27
+    ],
+    "consumer": [
+     28,
+     471
+    ],
+    "acceptance.": [
+     29,
+     472
+    ],
+    "To": [
+     30
+    ],
+    "effectively": [
+     31
+    ],
+    "reduce": [
+     32
+    ],
+    "consumption,": [
+     34
+    ],
+    "PBMAs": [
+     35,
+     122,
+     416
+    ],
+    "must": [
+     36
+    ],
+    "offer": [
+     37
+    ],
+    "an": [
+     38,
+     270
+    ],
+    "appealing": [
+     39
+    ],
+    "experience,": [
+     41
+    ],
+    "which": [
+     42
+    ],
+    "requires": [
+     43
+    ],
+    "improving": [
+     44,
+     464
+    ],
+    "both": [
+     45
+    ],
+    "texture.": [
+     48
+    ],
+    "Achieving": [
+     49
+    ],
+    "this": [
+     50,
+     78,
+     407
+    ],
+    "is": [
+     51,
+     179,
+     424,
+     434
+    ],
+    "complex,": [
+     52
+    ],
+    "perception": [
+     55,
+     104,
+     178,
+     259,
+     320
+    ],
+    "depends": [
+     56,
+     417
+    ],
+    "not": [
+     57,
+     224,
+     300
+    ],
+    "only": [
+     58
+    ],
+    "on": [
+     59,
+     67,
+     108,
+     243,
+     255,
+     418
+    ],
+    "presence": [
+     61
+    ],
+    "compounds": [
+     64
+    ],
+    "but": [
+     65,
+     277,
+     406
+    ],
+    "also": [
+     66,
+     156
+    ],
+    "their": [
+     68
+    ],
+    "release": [
+     69,
+     90,
+     118,
+     184,
+     218,
+     229,
+     257,
+     298,
+     315,
+     365,
+     414,
+     423,
+     433
+    ],
+    "during": [
+     70,
+     185
+    ],
+    "consumption.": [
+     71
+    ],
+    "Texture": [
+     72
+    ],
+    "plays": [
+     73
+    ],
+    "crucial": [
+     75
+    ],
+    "role": [
+     76,
+     252,
+     379
+    ],
+    "in": [
+     77,
+     105,
+     136,
+     168,
+     171,
+     213,
+     215,
+     272,
+     280,
+     295,
+     321,
+     324,
+     352,
+     382,
+     403,
+     415
+    ],
+    "process,": [
+     79
+    ],
+    "it": [
+     81
+    ],
+    "influences": [
+     82,
+     196
+    ],
+    "oral": [
+     83,
+     114
+    ],
+    "processing": [
+     84,
+     115
+    ],
+    "behaviour": [
+     85
+    ],
+    "thereby": [
+     87
+    ],
+    "affects": [
+     88
+    ],
+    "kinetics": [
+     91
+    ],
+    "dynamic": [
+     93
+    ],
+    "perception.This": [
+     94
+    ],
+    "thesis": [
+     95
+    ],
+    "aimed": [
+     96
+    ],
+    "understand": [
+     98
+    ],
+    "mechanisms": [
+     100
+    ],
+    "influence": [
+     102
+    ],
+    "PBMAs,": [
+     106
+    ],
+    "focusing": [
+     107
+    ],
+    "how": [
+     109
+    ],
+    "especially": [
+     111
+    ],
+    "juiciness,": [
+     112,
+     214,
+     281,
+     454
+    ],
+    "affect": [
+     116
+    ],
+    "perception.Juiciness": [
+     120
+    ],
+    "beef": [
+     124,
+     153,
+     285,
+     389
+    ],
+    "patties": [
+     125,
+     144,
+     154,
+     199,
+     322
+    ],
+    "was": [
+     126,
+     260,
+     299,
+     316,
+     386
+    ],
+    "modulated": [
+     127
+    ],
+    "by": [
+     128,
+     182,
+     262,
+     426,
+     440
+    ],
+    "varying": [
+     129,
+     201,
+     263
+    ],
+    "cooking": [
+     130
+    ],
+    "temperature.": [
+     131
+    ],
+    "Lower": [
+     132
+    ],
+    "core": [
+     133
+    ],
+    "temperatures": [
+     134
+    ],
+    "resulted": [
+     135
+    ],
+    "higher": [
+     137
+    ],
+    "juiciness": [
+     138,
+     141,
+     177,
+     195,
+     202,
+     242
+    ],
+    "intensities.": [
+     139
+    ],
+    "As": [
+     140
+    ],
+    "increased,": [
+     142
+    ],
+    "PBMA": [
+     143,
+     465
+    ],
+    "were": [
+     145,
+     155,
+     203
+    ],
+    "perceived": [
+     146,
+     157,
+     220,
+     288
+    ],
+    "less": [
+     148
+    ],
+    "dry": [
+     149
+    ],
+    "fattier,": [
+     151
+    ],
+    "while": [
+     152,
+     373,
+     431
+    ],
+    "softer": [
+     159
+    ],
+    "more": [
+     161,
+     346
+    ],
+    "tender.": [
+     162
+    ],
+    "Juiciness": [
+     163
+    ],
+    "intensity": [
+     164,
+     222,
+     290
+    ],
+    "correlated": [
+     165,
+     345
+    ],
+    "positively": [
+     166
+    ],
+    "with": [
+     167,
+     200,
+     205,
+     292,
+     348,
+     357,
+     394
+    ],
+    "vitro": [
+     169
+    ],
+    "vivo": [
+     172,
+     216,
+     296
+    ],
+    "serum": [
+     173,
+     183,
+     228,
+     327,
+     355,
+     364,
+     427
+    ],
+    "release,": [
+     174,
+     198
+    ],
+    "suggesting": [
+     175,
+     246,
+     361
+    ],
+    "primarily": [
+     180
+    ],
+    "determined": [
+     181
+    ],
+    "mastication": [
+     186
+    ],
+    "rather": [
+     187,
+     311
+    ],
+    "than": [
+     188,
+     312,
+     356
+    ],
+    "bolus": [
+     189,
+     235,
+     437
+    ],
+    "properties": [
+     190
+    ],
+    "at": [
+     191
+    ],
+    "swallowing.To": [
+     192
+    ],
+    "assess": [
+     193
+    ],
+    "whether": [
+     194
+    ],
+    "aroma": [
+     197,
+     208,
+     217,
+     231,
+     244,
+     256,
+     289,
+     297,
+     308,
+     432,
+     457
+    ],
+    "spiked": [
+     204
+    ],
+    "peppermint-like": [
+     207
+    ],
+    "compound": [
+     209,
+     420
+    ],
+    "(menthone).": [
+     210
+    ],
+    "Despite": [
+     211
+    ],
+    "differences": [
+     212
+    ],
+    "peppermint": [
+     221
+    ],
+    "did": [
+     223
+    ],
+    "differ": [
+     225
+    ],
+    "significantly.": [
+     226
+    ],
+    "Limited": [
+     227
+    ],
+    "or": [
+     230
+    ],
+    "entrapment": [
+     232
+    ],
+    "within": [
+     233
+    ],
+    "may": [
+     236
+    ],
+    "have": [
+     237
+    ],
+    "reduced": [
+     238
+    ],
+    "effect": [
+     240,
+     408
+    ],
+    "perception,": [
+     245
+    ],
+    "juiciness-aroma": [
+     248
+    ],
+    "relationships": [
+     249
+    ],
+    "product-specific.The": [
+     251
+    ],
+    "hardness": [
+     254,
+     325
+    ],
+    "examined": [
+     261
+    ],
+    "methylcellulose": [
+     264,
+     267,
+     447
+    ],
+    "concentration.": [
+     265
+    ],
+    "Increasing": [
+     266,
+     329
+    ],
+    "led": [
+     268
+    ],
+    "increase": [
+     271
+    ],
+    "hardness,": [
+     273,
+     294
+    ],
+    "chewiness,": [
+     274
+    ],
+    "dryness,": [
+     276
+    ],
+    "decrease": [
+     279
+    ],
+    "saltiness,": [
+     282,
+     455
+    ],
+    "umami,": [
+     283
+    ],
+    "flavour.": [
+     286
+    ],
+    "Although": [
+     287
+    ],
+    "decreased": [
+     291
+    ],
+    "increasing": [
+     293
+    ],
+    "significantly": [
+     301
+    ],
+    "affected,": [
+     302
+    ],
+    "indicating": [
+     303
+    ],
+    "texture": [
+     305
+    ],
+    "mainly": [
+     306
+    ],
+    "influenced": [
+     307
+    ],
+    "through": [
+     309,
+     318
+    ],
+    "perceptual": [
+     310
+    ],
+    "physicochemical": [
+     313
+    ],
+    "mechanisms.Taste": [
+     314
+    ],
+    "investigated": [
+     317
+    ],
+    "sodium": [
+     319,
+     350,
+     359,
+     368,
+     376,
+     422
+    ],
+    "differing": [
+     323
+    ],
+    "release.": [
+     328
+    ],
+    "hydration": [
+     331,
+     451
+    ],
+    "ratio": [
+     332
+    ],
+    "textured": [
+     334
+    ],
+    "vegetable": [
+     335
+    ],
+    "protein": [
+     336
+    ],
+    "(TVP)": [
+     337
+    ],
+    "produced": [
+     338
+    ],
+    "softer,": [
+     339
+    ],
+    "juicier,": [
+     340
+    ],
+    "saltier": [
+     342
+    ],
+    "patties.": [
+     343
+    ],
+    "Saltiness": [
+     344
+    ],
+    "strongly": [
+     347
+    ],
+    "concentration": [
+     351
+    ],
+    "released": [
+     354
+    ],
+    "total": [
+     358
+    ],
+    "content,": [
+     360
+    ],
+    "controlling": [
+     363
+    ],
+    "its": [
+     367
+    ],
+    "content": [
+     369,
+     448
+    ],
+    "could": [
+     370
+    ],
+    "maintain": [
+     371
+    ],
+    "saltiness": [
+     372
+    ],
+    "reducing": [
+     374
+    ],
+    "overall": [
+     375
+    ],
+    "levels.Additionally,": [
+     377
+    ],
+    "viscosity": [
+     381,
+     411
+    ],
+    "savoury": [
+     383,
+     399
+    ],
+    "enhancement": [
+     384
+    ],
+    "(koku)": [
+     385
+    ],
+    "studied": [
+     387
+    ],
+    "using": [
+     388
+    ],
+    "broths.": [
+     390
+    ],
+    "Yeast": [
+     391
+    ],
+    "extract": [
+     392
+    ],
+    "combined": [
+     393
+    ],
+    "MSG": [
+     395
+    ],
+    "IMP": [
+     397
+    ],
+    "enhanced": [
+     398
+    ],
+    "richness": [
+     400
+    ],
+    "duration": [
+     402
+    ],
+    "low-viscosity": [
+     404
+    ],
+    "broths,": [
+     405
+    ],
+    "diminished": [
+     409
+    ],
+    "increased.Overall,": [
+     412
+    ],
+    "type:": [
+     421
+    ],
+    "driven": [
+     425
+    ],
+    "composition": [
+     428
+    ],
+    "quantity,": [
+     430
+    ],
+    "linked": [
+     435
+    ],
+    "breakdown": [
+     438
+    ],
+    "affected": [
+     439
+    ],
+    "hardness.": [
+     441
+    ],
+    "Adjusting": [
+     442
+    ],
+    "formulation": [
+     443
+    ],
+    "parameters": [
+     444
+    ],
+    "such": [
+     445
+    ],
+    "TVP": [
+     450
+    ],
+    "can": [
+     452
+    ],
+    "enhance": [
+     453
+    ],
+    "perception.": [
+     458
+    ],
+    "These": [
+     459
+    ],
+    "insights": [
+     460
+    ],
+    "provide": [
+     461
+    ],
+    "guidance": [
+     462
+    ],
+    "for": [
+     463
+    ],
+    "promote": [
+     469
+    ],
+    "greater": [
+     470
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://research.wur.nl/en/publications/releasing-the-flavour-understanding-texture-and-flavour-perceptio",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W3023013342",
+   "doi": "https://doi.org/10.1201/9781439828496.ch11",
+   "title": "Measurement and simulation of flavour release from foods",
+   "publication_year": 2009,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5041656620",
+      "display_name": "A.J. Taylor",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "A Taylor",
+     "raw_affiliation_strings": [
+      "University of Nottingham , UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "University of Nottingham , UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1201/9781439828496.ch11",
+    "doi": "https://doi.org/10.1201/9781439828496.ch11",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1201/9781439828496.ch11",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463075",
+     "display_name": "CRC Press eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320584",
+     "host_organization_name": "CRC Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320584",
+      "https://openalex.org/P4310320547"
+     ],
+     "host_organization_lineage_names": [
+      "CRC Press",
+      "Taylor & Francis"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Designing Functional Foods",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": {
+    "Abstract:": [
+     0
+    ],
+    "Unless": [
+     6
+    ],
+    "foods": [
+     7
+    ],
+    "taste": [
+     8
+    ],
+    "good,": [
+     9
+    ],
+    "humans": [
+     10
+    ],
+    "will": [
+     11,
+     19
+    ],
+    "not": [
+     12
+    ],
+    "consume": [
+     13
+    ],
+    "them": [
+     14
+    ],
+    "and": [
+     15,
+     59,
+     63,
+     97
+    ],
+    "any": [
+     16
+    ],
+    "nutritional": [
+     17
+    ],
+    "benefits": [
+     18
+    ],
+    "be": [
+     20,
+     54,
+     72,
+     94
+    ],
+    "lost.": [
+     21
+    ],
+    "Understanding": [
+     22
+    ],
+    "the": [
+     23,
+     33,
+     44,
+     64,
+     84,
+     98
+    ],
+    "mechanisms": [
+     24
+    ],
+    "involved": [
+     25
+    ],
+    "in": [
+     26,
+     57,
+     60,
+     82,
+     87,
+     90
+    ],
+    "human": [
+     27
+    ],
+    "flavour": [
+     28,
+     39,
+     49
+    ],
+    "perception": [
+     29,
+     45
+    ],
+    "has": [
+     30,
+     79
+    ],
+    "led": [
+     31
+    ],
+    "to": [
+     32
+    ],
+    "development": [
+     34
+    ],
+    "of": [
+     35,
+     43,
+     48,
+     66,
+     76
+    ],
+    "analyses": [
+     36
+    ],
+    "that": [
+     37
+    ],
+    "measure": [
+     38
+    ],
+    "at": [
+     40
+    ],
+    "different": [
+     41
+    ],
+    "stages": [
+     42
+    ],
+    "process.": [
+     46
+    ],
+    "Release": [
+     47
+    ],
+    "chemicals": [
+     50
+    ],
+    "from": [
+     51
+    ],
+    "food": [
+     52,
+     67
+    ],
+    "can": [
+     53,
+     71,
+     93
+    ],
+    "monitored": [
+     55
+    ],
+    "using": [
+     56
+    ],
+    "vivo": [
+     58,
+     88
+    ],
+    "vitro": [
+     61,
+     91
+    ],
+    "systems": [
+     62
+    ],
+    "effect": [
+     65
+    ],
+    "structure": [
+     68
+    ],
+    "on": [
+     69
+    ],
+    "release": [
+     70,
+     85
+    ],
+    "assessed.": [
+     73
+    ],
+    "The": [
+     74
+    ],
+    "complexity": [
+     75
+    ],
+    "oral": [
+     77
+    ],
+    "processing": [
+     78
+    ],
+    "hindered": [
+     80
+    ],
+    "progress": [
+     81
+    ],
+    "modelling": [
+     83
+    ],
+    "processes": [
+     86
+    ],
+    "but": [
+     89
+    ],
+    "experiments": [
+     92
+    ],
+    "better": [
+     95
+    ],
+    "controlled": [
+     96
+    ],
+    "basic": [
+     99
+    ],
+    "physicochemical": [
+     100
+    ],
+    "principles": [
+     101
+    ],
+    "established.": [
+     102
+    ]
+   },
+   "cited_by_count": 2,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W334128613",
+   "doi": "https://doi.org/10.1201/9781439823842",
+   "title": "Modifying Flavour in Food",
+   "publication_year": 2007,
+   "authorships": [],
+   "primary_location": {
+    "id": "doi:10.1201/9781439823842",
+    "doi": "https://doi.org/10.1201/9781439823842",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1201/9781439823842",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306463075",
+     "display_name": "CRC Press eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320584",
+     "host_organization_name": "CRC Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320584",
+      "https://openalex.org/P4310320547"
+     ],
+     "host_organization_lineage_names": [
+      "CRC Press",
+      "Taylor & Francis"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "book"
+   },
+   "abstract_inverted_index": {
+    "Modifying": [
+     0
+    ],
+    "flavour:": [
+     1
+    ],
+    "an": [
+     2
+    ],
+    "introduction": [
+     3
+    ],
+    "Flavouring": [
+     4
+    ],
+    "substances:": [
+     5
+    ],
+    "from": [
+     6,
+     15
+    ],
+    "chemistry": [
+     7,
+     39
+    ],
+    "and": [
+     8,
+     40,
+     55,
+     81
+    ],
+    "carriers": [
+     9
+    ],
+    "to": [
+     10,
+     20
+    ],
+    "legislation": [
+     11
+    ],
+    "Extraction": [
+     12
+    ],
+    "of": [
+     13,
+     49,
+     64
+    ],
+    "flavourings": [
+     14,
+     42,
+     92
+    ],
+    "natural": [
+     16
+    ],
+    "sources": [
+     17
+    ],
+    "From": [
+     18
+    ],
+    "fermentation": [
+     19
+    ],
+    "white": [
+     21
+    ],
+    "biotechnology:": [
+     22
+    ],
+    "how": [
+     23
+    ],
+    "microbial": [
+     24
+    ],
+    "catalysts": [
+     25
+    ],
+    "generate": [
+     26
+    ],
+    "flavours": [
+     27
+    ],
+    "New": [
+     28,
+     53
+    ],
+    "developments": [
+     29
+    ],
+    "in": [
+     30,
+     60,
+     66,
+     70,
+     75,
+     79,
+     87
+    ],
+    "yeast": [
+     31
+    ],
+    "extracts": [
+     32
+    ],
+    "for": [
+     33,
+     58,
+     85,
+     93
+    ],
+    "use": [
+     34,
+     59,
+     86
+    ],
+    "as": [
+     35
+    ],
+    "flavour": [
+     36,
+     51,
+     65
+    ],
+    "enhancers": [
+     37
+    ],
+    "Chiral": [
+     38
+    ],
+    "food": [
+     41,
+     67,
+     95
+    ],
+    "Formulating": [
+     43
+    ],
+    "low": [
+     44
+    ],
+    "fat": [
+     45
+    ],
+    "food:": [
+     46
+    ],
+    "the": [
+     47,
+     90
+    ],
+    "challenge": [
+     48
+    ],
+    "retaining": [
+     50
+    ],
+    "quality": [
+     52
+    ],
+    "pungent": [
+     54
+    ],
+    "cooling": [
+     56
+    ],
+    "compounds": [
+     57
+    ],
+    "foods": [
+     61,
+     76,
+     80,
+     88
+    ],
+    "Controlled": [
+     62
+    ],
+    "release": [
+     63
+    ],
+    "products": [
+     68
+    ],
+    "Developments": [
+     69
+    ],
+    "sweeteners": [
+     71
+    ],
+    "Enhancing": [
+     72
+    ],
+    "umami": [
+     73
+    ],
+    "taste": [
+     74
+    ],
+    "Bitter": [
+     77
+    ],
+    "blockers": [
+     78
+    ],
+    "pharmaceuticals": [
+     82
+    ],
+    "Masking": [
+     83
+    ],
+    "agents": [
+     84
+    ],
+    "Selecting": [
+     89
+    ],
+    "right": [
+     91
+    ],
+    "a": [
+     94
+    ],
+    "product.": [
+     96
+    ]
+   },
+   "cited_by_count": 33,
+   "type": "book",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1537601394",
+   "doi": null,
+   "title": "Relationship between texture of gels and flavour release",
+   "publication_year": 2009,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5054078705",
+      "display_name": "Andreas Koliandris",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Andreas Koliandris",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:eprints.nottingham.ac.uk:11689",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://eprints.nottingham.ac.uk/11689/1/503802.pdf",
+    "pdf_url": "https://eprints.nottingham.ac.uk/11689/1/503802.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306402014",
+     "display_name": "Nottingham ePrints (University of Nottingham)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I142263535",
+     "host_organization_name": "University of Nottingham",
+     "host_organization_lineage": [
+      "https://openalex.org/I142263535"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Thesis (University of Nottingham only)"
+   },
+   "abstract_inverted_index": {
+    "To": [
+     0,
+     386
+    ],
+    "provide": [
+     1
+    ],
+    "further": [
+     2
+    ],
+    "insight": [
+     3
+    ],
+    "into": [
+     4,
+     69
+    ],
+    "the": [
+     5,
+     8,
+     55,
+     112,
+     116,
+     125,
+     132,
+     155,
+     206,
+     222,
+     228,
+     235,
+     255,
+     276,
+     300,
+     304,
+     309,
+     312,
+     318,
+     322,
+     326,
+     354,
+     365,
+     388,
+     453,
+     466,
+     469,
+     481,
+     504,
+     511,
+     579,
+     586
+    ],
+    "relationship": [
+     6
+    ],
+    "between": [
+     7,
+     111,
+     353,
+     480,
+     510
+    ],
+    "structure": [
+     9
+    ],
+    "of": [
+     10,
+     17,
+     22,
+     33,
+     118,
+     139,
+     145,
+     157,
+     168,
+     175,
+     181,
+     209,
+     216,
+     221,
+     227,
+     233,
+     248,
+     251,
+     291,
+     311,
+     314,
+     321,
+     370,
+     383,
+     390,
+     411,
+     455,
+     468,
+     526,
+     592
+    ],
+    "hydrocolloid": [
+     11,
+     459,
+     482
+    ],
+    "solutions": [
+     12,
+     21,
+     50,
+     397,
+     426,
+     460,
+     472
+    ],
+    "and": [
+     13,
+     15,
+     19,
+     24,
+     28,
+     37,
+     43,
+     54,
+     74,
+     172,
+     192,
+     211,
+     415,
+     441,
+     461,
+     484,
+     486,
+     514
+    ],
+    "gels": [
+     14,
+     29,
+     56,
+     63,
+     113,
+     135,
+     164,
+     223,
+     258,
+     277,
+     366,
+     462,
+     488,
+     554
+    ],
+    "perception": [
+     16,
+     457
+    ],
+    "taste": [
+     18
+    ],
+    "flavour,": [
+     20
+    ],
+    "gelatin": [
+     23,
+     201,
+     279,
+     301,
+     371,
+     379,
+     391,
+     396,
+     412,
+     513
+    ],
+    "locust": [
+     25,
+     44,
+     423
+    ],
+    "bean": [
+     26,
+     45,
+     424
+    ],
+    "gum,": [
+     27
+    ],
+    "prepared": [
+     30,
+     557
+    ],
+    "from": [
+     31,
+     66,
+     254
+    ],
+    "mixtures": [
+     32,
+     208
+    ],
+    "(a)": [
+     34
+    ],
+    "high": [
+     35,
+     137,
+     166,
+     173,
+     368,
+     408
+    ],
+    "acyl": [
+     36,
+     39,
+     141,
+     170,
+     571,
+     589
+    ],
+    "low": [
+     38,
+     140,
+     169,
+     231,
+     491
+    ],
+    "gellan": [
+     40,
+     171,
+     327
+    ],
+    "(b)": [
+     41
+    ],
+    "carrageenan": [
+     42
+    ],
+    "gum": [
+     46,
+     425
+    ],
+    "were": [
+     47,
+     57,
+     64,
+     99,
+     402,
+     429,
+     556,
+     563,
+     575
+    ],
+    "studied.": [
+     48
+    ],
+    "Both": [
+     49
+    ],
+    "contained": [
+     51,
+     377
+    ],
+    "sodium": [
+     52
+    ],
+    "chloride": [
+     53
+    ],
+    "flavoured": [
+     58
+    ],
+    "with": [
+     59,
+     101,
+     188,
+     392,
+     404,
+     431,
+     565
+    ],
+    "ethyl": [
+     60,
+     119,
+     384
+    ],
+    "butyrate.": [
+     61,
+     385
+    ],
+    "\\nThe": [
+     62
+    ],
+    "classified": [
+     65
+    ],
+    "rheological": [
+     67,
+     219,
+     236
+    ],
+    "measurements": [
+     68,
+     98
+    ],
+    "3": [
+     70
+    ],
+    "categories:": [
+     71
+    ],
+    "strong/brittle,": [
+     72
+    ],
+    "intermediate": [
+     73
+    ],
+    "soft/elastic.": [
+     75
+    ],
+    "Volatile": [
+     76,
+     329
+    ],
+    "release": [
+     77,
+     117,
+     144,
+     180,
+     190,
+     268,
+     330,
+     382,
+     416,
+     440,
+     467
+    ],
+    "was": [
+     78,
+     122,
+     152,
+     202,
+     325,
+     331,
+     417,
+     435,
+     517,
+     582
+    ],
+    "measured": [
+     79,
+     332
+    ],
+    "by": [
+     80,
+     124,
+     154,
+     241,
+     333,
+     465,
+     476,
+     489,
+     558,
+     560
+    ],
+    "monitoring": [
+     81,
+     334
+    ],
+    "nose": [
+     82,
+     193,
+     335
+    ],
+    "space": [
+     83,
+     194,
+     336
+    ],
+    "volatile": [
+     84,
+     195,
+     337
+    ],
+    "concentration": [
+     85,
+     196,
+     215,
+     338
+    ],
+    "during": [
+     86,
+     269,
+     339
+    ],
+    "consumption": [
+     87,
+     340
+    ],
+    "using": [
+     88,
+     341
+    ],
+    "Atmospheric": [
+     89,
+     342
+    ],
+    "Pressure": [
+     90,
+     343
+    ],
+    "Chemical": [
+     91,
+     344
+    ],
+    "Ionisation-Mass": [
+     92,
+     345
+    ],
+    "Spectrometry": [
+     93,
+     346
+    ],
+    "(APCI-MS).": [
+     94
+    ],
+    "In": [
+     95,
+     420,
+     471
+    ],
+    "addition": [
+     96
+    ],
+    "headspace": [
+     97,
+     104
+    ],
+    "performed": [
+     100,
+     359
+    ],
+    "APCI-MS.": [
+     102
+    ],
+    "The": [
+     103,
+     143,
+     218
+    ],
+    "concentrations": [
+     105,
+     409,
+     447
+    ],
+    "did": [
+     106
+    ],
+    "not": [
+     107,
+     261,
+     499
+    ],
+    "exhibit": [
+     108
+    ],
+    "significant": [
+     109,
+     351
+    ],
+    "differences": [
+     110,
+     352
+    ],
+    "systems": [
+     114
+    ],
+    "but": [
+     115,
+     348,
+     507
+    ],
+    "butyrate": [
+     120
+    ],
+    "in-nose": [
+     121
+    ],
+    "affected": [
+     123
+    ],
+    "matrix,": [
+     126
+    ],
+    "showing": [
+     127
+    ],
+    "a": [
+     128,
+     148,
+     198,
+     289,
+     490,
+     538
+    ],
+    "higher": [
+     129,
+     179,
+     246,
+     281,
+     381
+    ],
+    "intensity": [
+     130,
+     454
+    ],
+    "for": [
+     131,
+     595
+    ],
+    "more": [
+     133
+    ],
+    "brittle": [
+     134,
+     163,
+     257
+    ],
+    "containing": [
+     136,
+     165,
+     278,
+     367,
+     400,
+     427
+    ],
+    "levels": [
+     138,
+     167,
+     232,
+     247
+    ],
+    "gellan.": [
+     142
+    ],
+    "Na'": [
+     146
+    ],
+    "following": [
+     147
+    ],
+    "two": [
+     149
+    ],
+    "bite": [
+     150
+    ],
+    "compression": [
+     151
+    ],
+    "monitored": [
+     153
+    ],
+    "use": [
+     156
+    ],
+    "an": [
+     158,
+     569
+    ],
+    "ion": [
+     159
+    ],
+    "specific": [
+     160
+    ],
+    "electrode.": [
+     161
+    ],
+    "The\\nmore": [
+     162
+    ],
+    "amount": [
+     174
+    ],
+    "K-carrageenan": [
+     176
+    ],
+    "exhibited": [
+     177,
+     280,
+     380
+    ],
+    "significantly": [
+     178
+    ],
+    "Na'.": [
+     182
+    ],
+    "Strain": [
+     183
+    ],
+    "at": [
+     184,
+     274,
+     360,
+     398,
+     407,
+     445,
+     493,
+     522,
+     528,
+     585
+    ],
+    "break": [
+     185
+    ],
+    "correlated": [
+     186
+    ],
+    "inversely": [
+     187
+    ],
+    "salt": [
+     189,
+     282,
+     401,
+     428,
+     439
+    ],
+    "(r2=-0.87)": [
+     191
+    ],
+    "(r2=-0.55).\\nIn": [
+     197
+    ],
+    "later": [
+     199
+    ],
+    "stage": [
+     200
+    ],
+    "added": [
+     203
+    ],
+    "(1-5%)": [
+     204
+    ],
+    "in": [
+     205,
+     303,
+     458,
+     487,
+     503,
+     537
+    ],
+    "previous": [
+     207,
+     256
+    ],
+    "HA-Gellan": [
+     210
+    ],
+    "LA-Gellan": [
+     212,
+     234
+    ],
+    "(constant": [
+     213
+    ],
+    "polysaccharide": [
+     214,
+     446
+    ],
+    "0.6%).": [
+     217
+    ],
+    "analysis": [
+     220
+    ],
+    "yielded": [
+     224
+    ],
+    "different": [
+     225,
+     355,
+     361,
+     573
+    ],
+    "behaviour": [
+     226,
+     253,
+     479,
+     506
+    ],
+    "gels.": [
+     229,
+     356
+    ],
+    "At": [
+     230,
+     245
+    ],
+    "data": [
+     237
+    ],
+    "can": [
+     238,
+     545
+    ],
+    "be": [
+     239,
+     535,
+     546
+    ],
+    "explained": [
+     240
+    ],
+    "polymer": [
+     242,
+     263
+    ],
+    "blending": [
+     243,
+     264
+    ],
+    "laws.": [
+     244
+    ],
+    "LA-Gellan,": [
+     249
+    ],
+    "development": [
+     250
+    ],
+    "elastic": [
+     252
+    ],
+    "observed": [
+     259,
+     294
+    ],
+    "does": [
+     260
+    ],
+    "fit": [
+     262
+    ],
+    "law": [
+     265
+    ],
+    "theory.": [
+     266
+    ],
+    "Flavour": [
+     267
+    ],
+    "diffusion": [
+     270
+    ],
+    "experiment": [
+     271
+    ],
+    "showed": [
+     272,
+     349,
+     363
+    ],
+    "that": [
+     273,
+     288,
+     299,
+     317,
+     364,
+     437,
+     452,
+     519,
+     567
+    ],
+    "37\u00b0C": [
+     275
+    ],
+    "release.": [
+     283
+    ],
+    "Temperature": [
+     284
+    ],
+    "sweeps": [
+     285
+    ],
+    "have": [
+     286
+    ],
+    "shown": [
+     287,
+     518
+    ],
+    "drop": [
+     290,
+     313
+    ],
+    "G'": [
+     292,
+     315
+    ],
+    "is": [
+     293,
+     306,
+     450,
+     463,
+     474,
+     599
+    ],
+    "around": [
+     295
+    ],
+    "27-28\u00b0": [
+     296
+    ],
+    "C": [
+     297
+    ],
+    "indicating": [
+     298
+    ],
+    "present": [
+     302
+    ],
+    "mixture": [
+     305
+    ],
+    "melting.": [
+     307
+    ],
+    "However": [
+     308
+    ],
+    "level": [
+     310
+    ],
+    "indicates": [
+     316
+    ],
+    "continuous": [
+     319
+    ],
+    "phase": [
+     320
+    ],
+    "gel": [
+     323
+    ],
+    "composite": [
+     324
+    ],
+    "system.": [
+     328
+    ],
+    "(APCI-MS)": [
+     347
+    ],
+    "no": [
+     350
+    ],
+    "Headspace": [
+     357
+    ],
+    "experiments": [
+     358
+    ],
+    "temperatures": [
+     362
+    ],
+    "amounts": [
+     369
+    ],
+    "when": [
+     372,
+     422
+    ],
+    "compared": [
+     373,
+     564
+    ],
+    "to": [
+     374
+    ],
+    "control": [
+     375
+    ],
+    "gels\\nthat": [
+     376
+    ],
+    "0%": [
+     378
+    ],
+    "mimic": [
+     387
+    ],
+    "mixing": [
+     389,
+     413,
+     442,
+     478,
+     509
+    ],
+    "saliva": [
+     393,
+     485
+    ],
+    "after": [
+     394
+    ],
+    "melting,": [
+     395
+    ],
+    "50\u00b0C": [
+     399
+    ],
+    "mixed": [
+     403,
+     430
+    ],
+    "water.": [
+     405
+    ],
+    "Even": [
+     406
+    ],
+    "(30%)": [
+     410
+    ],
+    "efficiency": [
+     414,
+     443
+    ],
+    "very": [
+     418,
+     583
+    ],
+    "efficient.": [
+     419
+    ],
+    "contrast": [
+     421
+    ],
+    "distilled": [
+     432
+    ],
+    "water": [
+     433
+    ],
+    "it": [
+     434
+    ],
+    "found": [
+     436
+    ],
+    "both": [
+     438
+    ],
+    "decreased": [
+     444
+    ],
+    "above": [
+     448
+    ],
+    "c*.\\nIt": [
+     449
+    ],
+    "concluded": [
+     451
+    ],
+    "flavour": [
+     456
+    ],
+    "dominated": [
+     464
+    ],
+    "tastant.": [
+     470
+    ],
+    "this": [
+     473,
+     593
+    ],
+    "favoured": [
+     475
+    ],
+    "good": [
+     477,
+     508
+    ],
+    "solution": [
+     483
+    ],
+    "strain": [
+     492
+    ],
+    "break.": [
+     494
+    ],
+    "A": [
+     495
+    ],
+    "gelatine": [
+     496
+    ],
+    "replacement": [
+     497
+    ],
+    "should": [
+     498
+    ],
+    "only": [
+     500
+    ],
+    "show": [
+     501
+    ],
+    "melt": [
+     502
+    ],
+    "mouth": [
+     505
+    ],
+    "melted": [
+     512
+    ],
+    "saliva.": [
+     515
+    ],
+    "It": [
+     516
+    ],
+    "thermal": [
+     520
+    ],
+    "processing": [
+     521,
+     562
+    ],
+    "121\u00b0C": [
+     523
+    ],
+    "induced": [
+     524
+    ],
+    "deacetylation": [
+     525,
+     540,
+     549,
+     559
+    ],
+    "HA-gellan": [
+     527
+    ],
+    "much": [
+     529
+    ],
+    "lower": [
+     530
+    ],
+    "pH": [
+     531
+    ],
+    "than": [
+     532
+    ],
+    "would": [
+     533
+    ],
+    "normally": [
+     534
+    ],
+    "needed": [
+     536
+    ],
+    "typical": [
+     539
+    ],
+    "process.": [
+     541
+    ],
+    "Therefore": [
+     542
+    ],
+    "new": [
+     543
+    ],
+    "textures": [
+     544,
+     574
+    ],
+    "achieved": [
+     547
+    ],
+    "through": [
+     548,
+     550
+    ],
+    "heat": [
+     551,
+     561
+    ],
+    "processing.": [
+     552
+    ],
+    "When": [
+     553
+    ],
+    "which": [
+     555
+    ],
+    "blends": [
+     566
+    ],
+    "had": [
+     568
+    ],
+    "equivalent": [
+     570
+    ],
+    "content": [
+     572
+    ],
+    "obtained": [
+     576
+    ],
+    "even": [
+     577
+    ],
+    "though": [
+     578
+    ],
+    "Young's": [
+     580
+    ],
+    "modulus": [
+     581
+    ],
+    "similar": [
+     584
+    ],
+    "same": [
+     587
+    ],
+    "total": [
+     588
+    ],
+    "content.\\nThe": [
+     590
+    ],
+    "implications": [
+     591
+    ],
+    "work": [
+     594
+    ],
+    "gelled": [
+     596
+    ],
+    "petfood": [
+     597
+    ],
+    "products": [
+     598
+    ],
+    "discussed.": [
+     600
+    ]
+   },
+   "cited_by_count": 3,
+   "type": "dissertation",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://uilis.unsyiah.ac.id/opentheses/items/show/3998",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W67375010",
+   "doi": "https://doi.org/10.1016/s0167-4501(06)80138-x",
+   "title": "MS-nose flavour release profile mimic using an olfactometer",
+   "publication_year": 2006,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5073974572",
+      "display_name": "P.M.T. de Kok",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210163498",
+       "display_name": "Nederlands Instituut Voor Zuivel Oonderzoek",
+       "ror": "https://ror.org/05ddg7v64",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Peter M.T. de Kok",
+     "raw_affiliation_strings": [
+      "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5079832139",
+      "display_name": "Alexandra E. M. Boelrijk",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210163498",
+       "display_name": "Nederlands Instituut Voor Zuivel Oonderzoek",
+       "ror": "https://ror.org/05ddg7v64",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Alexandra E.M. Boelrijk",
+     "raw_affiliation_strings": [
+      "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5061704667",
+      "display_name": "Catrienus de Jong",
+      "orcid": "https://orcid.org/0000-0002-3393-899X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3393-899X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210163498",
+       "display_name": "Nederlands Instituut Voor Zuivel Oonderzoek",
+       "ror": "https://ror.org/05ddg7v64",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Catrienus de Jong",
+     "raw_affiliation_strings": [
+      "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011742212",
+      "display_name": "Maurits J. M. Burgering",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210163498",
+       "display_name": "Nederlands Instituut Voor Zuivel Oonderzoek",
+       "ror": "https://ror.org/05ddg7v64",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maurits J.M. Burgering",
+     "raw_affiliation_strings": [
+      "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5110339600",
+      "display_name": "Marc A. Jacobs",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210163498",
+       "display_name": "Nederlands Instituut Voor Zuivel Oonderzoek",
+       "ror": "https://ror.org/05ddg7v64",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Marc A. Jacobs",
+     "raw_affiliation_strings": [
+      "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "NIZO food research, Flavour Division, P.O. Box 20, 6710 BA Ede, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4210163498"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/s0167-4501(06)80138-x",
+    "doi": "https://doi.org/10.1016/s0167-4501(06)80138-x",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/s0167-4501(06)80138-x",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764666503",
+     "display_name": "Developments in food science",
+     "issn_l": "0167-4501",
+     "issn": [
+      "0167-4501",
+      "2211-9345"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Developments in Food Science",
+    "raw_type": "book-chapter"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 5,
+   "type": "book-chapter",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2053698352",
+   "doi": "https://doi.org/10.1111/j.1365-2621.2005.00973.x",
+   "title": "Correlating instrumental measurements of texture and flavour release with human perception",
+   "publication_year": 2005,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031893436",
+      "display_name": "David J. Cook",
+      "orcid": "https://orcid.org/0000-0002-4967-3287",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4967-3287"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "David J Cook",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5111591833",
+      "display_name": "Tracey Hollowood",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tracey A Hollowood",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5034163727",
+      "display_name": "Robert Linforth",
+      "orcid": "https://orcid.org/0000-0003-1946-6540",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1946-6540"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Robert S T Linforth",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5100633180",
+      "display_name": "Andrew J. Taylor",
+      "orcid": "https://orcid.org/0000-0003-0336-7484",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0336-7484"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I142263535",
+       "display_name": "University of Nottingham",
+       "ror": "https://ror.org/01ee9ar58",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Andrew J Taylor",
+     "raw_affiliation_strings": [
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+      "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD ,",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Samworth Flavour Laboratory, Division of Food Sciences, The University of Nottingham, Sutton Bonington Campus, Loughborough, Leicestershire LE12 5RD, UK",
+       "institution_ids": [
+        "https://openalex.org/I142263535"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1111/j.1365-2621.2005.00973.x",
+    "doi": "https://doi.org/10.1111/j.1365-2621.2005.00973.x",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/j.1365-2621.2005.00973.x",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S106548112",
+     "display_name": "International Journal of Food Science & Technology",
+     "issn_l": "0950-5423",
+     "issn": [
+      "0950-5423",
+      "1365-2621"
+     ],
+     "is_oa": false,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "jufo-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Food Science and Technology",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "Attempts": [
+     1
+    ],
+    "to": [
+     2,
+     84
+    ],
+    "correlate": [
+     3
+    ],
+    "sensory": [
+     4,
+     43,
+     72,
+     86,
+     101,
+     114
+    ],
+    "perception": [
+     5
+    ],
+    "with": [
+     6,
+     31,
+     99
+    ],
+    "analytical": [
+     7,
+     112
+    ],
+    "measurement": [
+     8
+    ],
+    "of": [
+     9,
+     15,
+     33,
+     51,
+     63,
+     69
+    ],
+    "the": [
+     10,
+     34,
+     46,
+     61,
+     126
+    ],
+    "physical": [
+     11
+    ],
+    "or": [
+     12
+    ],
+    "chemical": [
+     13
+    ],
+    "properties": [
+     14
+    ],
+    "a": [
+     16,
+     67,
+     89,
+     108,
+     121
+    ],
+    "food": [
+     17,
+     52
+    ],
+    "are": [
+     18,
+     28,
+     58
+    ],
+    "widespread": [
+     19
+    ],
+    "in": [
+     20,
+     45
+    ],
+    "both": [
+     21
+    ],
+    "industry": [
+     22
+    ],
+    "and": [
+     23,
+     42,
+     48,
+     71,
+     113
+    ],
+    "academia.": [
+     24
+    ],
+    "Reasons": [
+     25
+    ],
+    "for": [
+     26,
+     76
+    ],
+    "this": [
+     27,
+     94
+    ],
+    "discussed,": [
+     29
+    ],
+    "along": [
+     30
+    ],
+    "some": [
+     32
+    ],
+    "techniques": [
+     35,
+     73
+    ],
+    "employed.": [
+     36
+    ],
+    "The": [
+     37
+    ],
+    "inter-relationship": [
+     38
+    ],
+    "between": [
+     39,
+     111,
+     125
+    ],
+    "instrumental": [
+     40,
+     70
+    ],
+    "analysis": [
+     41
+    ],
+    "evaluation": [
+     44
+    ],
+    "development": [
+     47
+    ],
+    "quality": [
+     49,
+     87
+    ],
+    "control": [
+     50
+    ],
+    "products": [
+     53
+    ],
+    "is": [
+     54,
+     104
+    ],
+    "emphasized.": [
+     55
+    ],
+    "Three": [
+     56
+    ],
+    "examples": [
+     57
+    ],
+    "drawn": [
+     59
+    ],
+    "from": [
+     60
+    ],
+    "field": [
+     62
+    ],
+    "flavour": [
+     64
+    ],
+    "research,": [
+     65
+    ],
+    "where": [
+     66
+    ],
+    "combination": [
+     68
+    ],
+    "was": [
+     74
+    ],
+    "used": [
+     75,
+     83
+    ],
+    "different": [
+     77
+    ],
+    "purposes.": [
+     78
+    ],
+    "Instrumental": [
+     79
+    ],
+    "measures": [
+     80
+    ],
+    "may": [
+     81
+    ],
+    "be": [
+     82
+    ],
+    "predict": [
+     85
+    ],
+    "within": [
+     88
+    ],
+    "known": [
+     90
+    ],
+    "design": [
+     91
+    ],
+    "space,": [
+     92
+    ],
+    "provided": [
+     93
+    ],
+    "has": [
+     95
+    ],
+    "first": [
+     96
+    ],
+    "been": [
+     97
+    ],
+    "validated": [
+     98
+    ],
+    "appropriate": [
+     100
+    ],
+    "methodology.": [
+     102
+    ],
+    "It": [
+     103
+    ],
+    "true,": [
+     105
+    ],
+    "however,": [
+     106
+    ],
+    "that": [
+     107,
+     120
+    ],
+    "significant": [
+     109
+    ],
+    "correlation": [
+     110
+    ],
+    "data": [
+     115
+    ],
+    "does": [
+     116
+    ],
+    "not": [
+     117
+    ],
+    "necessarily": [
+     118
+    ],
+    "imply": [
+     119
+    ],
+    "causal": [
+     122
+    ],
+    "relationship": [
+     123
+    ],
+    "exists": [
+     124
+    ],
+    "two.": [
+     127
+    ]
+   },
+   "cited_by_count": 65,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W1998583819",
+   "doi": "https://doi.org/10.1016/j.foodchem.2008.03.029",
+   "title": "Release of phenolic flavour precursors during wort production: Influence of process parameters and grist composition on ferulic acid release during brewing",
+   "publication_year": 2008,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5026473340",
+      "display_name": "Nele Vanbeneden",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Nele Vanbeneden",
+     "raw_affiliation_strings": [
+      "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057107846",
+      "display_name": "Tom Van Roey",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tom Van Roey",
+     "raw_affiliation_strings": [
+      "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5028583365",
+      "display_name": "Filip Willems",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Filip Willems",
+     "raw_affiliation_strings": [
+      "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110447705",
+      "display_name": "Filip Delvaux",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Filip Delvaux",
+     "raw_affiliation_strings": [
+      "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5110076305",
+      "display_name": "Freddy R. Delvaux",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I99464096",
+       "display_name": "KU Leuven",
+       "ror": "https://ror.org/05f950310",
+       "country_code": "BE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ],
+     "countries": [
+      "BE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Freddy R. Delvaux",
+     "raw_affiliation_strings": [
+      "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centre for Malting and Brewing Science, Department of Microbial and Molecular Systems, Food and Microbial Technology, K.U. Leuven, Kasteelpark Arenberg 22, B-3001 Leuven, Belgium",
+       "institution_ids": [
+        "https://openalex.org/I99464096"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodchem.2008.03.029",
+    "doi": "https://doi.org/10.1016/j.foodchem.2008.03.029",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.foodchem.2008.03.029",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S98026630",
+     "display_name": "Food Chemistry",
+     "issn_l": "0308-8146",
+     "issn": [
+      "0308-8146",
+      "1873-7072"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Chemistry",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 74,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W106552188",
+   "doi": null,
+   "title": "Influence of Fat on Flavour and Flavour Development in Cheddar Cheese",
+   "publication_year": 2010,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5050521119",
+      "display_name": "M.A. Drake",
+      "orcid": "https://orcid.org/0000-0002-4744-2493",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4744-2493"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "M.A. Drake",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0002-4744-2493",
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032753892",
+      "display_name": "R. Evan Miracle",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "R.E. Miracle",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5032502185",
+      "display_name": "Donald J. McMahon",
+      "orcid": "https://orcid.org/0000-0002-7923-8542",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7923-8542"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Donald J. McMahon",
+     "raw_affiliation_strings": [],
+     "raw_orcid": "https://orcid.org/0000-0002-7923-8542",
+     "affiliations": []
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:digitalcommons.usu.edu:nfs_facpub-1212",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://digitalcommons.usu.edu/nfs_facpub/213",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4377196327",
+     "display_name": "Digital Commons - USU (Utah State University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I121980950",
+     "host_organization_name": "Utah State University",
+     "host_organization_lineage": [
+      "https://openalex.org/I121980950"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Nutrition, Dietetics, and Food Sciences Faculty Publications",
+    "raw_type": "text"
+   },
+   "abstract_inverted_index": {
+    "Fat": [
+     0,
+     14
+    ],
+    "plays": [
+     1
+    ],
+    "a": [
+     2,
+     98,
+     155,
+     184,
+     191,
+     200
+    ],
+    "critical": [
+     3
+    ],
+    "role": [
+     4
+    ],
+    "in": [
+     5,
+     19,
+     44,
+     81,
+     142,
+     146,
+     148,
+     157,
+     183,
+     213,
+     226
+    ],
+    "the": [
+     6,
+     45,
+     52,
+     116,
+     158
+    ],
+    "flavour": [
+     7,
+     9,
+     23,
+     84,
+     123,
+     125,
+     153,
+     163,
+     242
+    ],
+    "and": [
+     8,
+     24,
+     66,
+     94,
+     105,
+     124,
+     128,
+     154,
+     210
+    ],
+    "development": [
+     10,
+     164
+    ],
+    "of": [
+     11,
+     21,
+     27,
+     30,
+     118,
+     131,
+     160,
+     171
+    ],
+    "cheddar": [
+     12,
+     36,
+     109,
+     133,
+     227
+    ],
+    "cheese.": [
+     13
+    ],
+    "reduction": [
+     15,
+     120,
+     225
+    ],
+    "below": [
+     16
+    ],
+    "50%": [
+     17,
+     104
+    ],
+    "results": [
+     18,
+     221
+    ],
+    "loss": [
+     20
+    ],
+    "desirable": [
+     22
+    ],
+    "increased": [
+     25,
+     212
+    ],
+    "intensities": [
+     26
+    ],
+    "off-flavours.": [
+     28
+    ],
+    "Removal": [
+     29
+    ],
+    "fat": [
+     31,
+     68,
+     75,
+     107,
+     119,
+     143,
+     195,
+     224
+    ],
+    "from": [
+     32,
+     137
+    ],
+    "an": [
+     33
+    ],
+    "aged": [
+     34,
+     161
+    ],
+    "full-fat": [
+     35,
+     65,
+     138,
+     167,
+     218
+    ],
+    "cheese": [
+     37,
+     46,
+     78,
+     122,
+     162,
+     215
+    ],
+    "demonstrates": [
+     38
+    ],
+    "that": [
+     39,
+     74,
+     223
+    ],
+    "nonpolar": [
+     40
+    ],
+    "flavour-active": [
+     41
+    ],
+    "volatiles": [
+     42
+    ],
+    "remained": [
+     43
+    ],
+    "matrix": [
+     47,
+     95,
+     186,
+     193
+    ],
+    "rather": [
+     48,
+     86
+    ],
+    "than": [
+     49,
+     87,
+     177
+    ],
+    "partitioning": [
+     50,
+     93
+    ],
+    "into": [
+     51
+    ],
+    "fat.": [
+     53
+    ],
+    "Previous": [
+     54
+    ],
+    "work": [
+     55
+    ],
+    "has": [
+     56
+    ],
+    "also": [
+     57
+    ],
+    "demonstrated": [
+     58
+    ],
+    "volatile": [
+     59,
+     129,
+     230,
+     236
+    ],
+    "compound": [
+     60,
+     231,
+     237
+    ],
+    "profile": [
+     61
+    ],
+    "differences": [
+     62
+    ],
+    "between": [
+     63
+    ],
+    "commercial": [
+     64
+    ],
+    "reduced": [
+     67,
+     108,
+     196
+    ],
+    "cheeses.": [
+     69,
+     168,
+     219
+    ],
+    "These": [
+     70,
+     220
+    ],
+    "studies": [
+     71
+    ],
+    "collectively": [
+     72,
+     240
+    ],
+    "suggest": [
+     73
+    ],
+    "removal": [
+     76
+    ],
+    "alters": [
+     77,
+     229
+    ],
+    "biochemistry,": [
+     79
+    ],
+    "resulting": [
+     80
+    ],
+    "distinct": [
+     82,
+     136
+    ],
+    "sensory": [
+     83,
+     88
+    ],
+    "profiles": [
+     85
+    ],
+    "effects": [
+     89
+    ],
+    "solely": [
+     90
+    ],
+    "due": [
+     91
+    ],
+    "to": [
+     92,
+     113,
+     166,
+     190,
+     217,
+     239
+    ],
+    "effects.": [
+     96
+    ],
+    "Recently,": [
+     97
+    ],
+    "replicated": [
+     99
+    ],
+    "controlled": [
+     100
+    ],
+    "study": [
+     101
+    ],
+    "with": [
+     102
+    ],
+    "full-fat,": [
+     103
+    ],
+    "83%": [
+     106
+    ],
+    "cheeses": [
+     110,
+     134,
+     139,
+     228
+    ],
+    "was": [
+     111
+    ],
+    "applied": [
+     112
+    ],
+    "directly": [
+     114
+    ],
+    "evaluate": [
+     115
+    ],
+    "impact": [
+     117,
+     241
+    ],
+    "on": [
+     121
+    ],
+    "development.": [
+     126
+    ],
+    "Flavour": [
+     127
+    ],
+    "components": [
+     130
+    ],
+    "low-fat": [
+     132,
+     214
+    ],
+    "were": [
+     135
+    ],
+    "(p<0.05).": [
+     140,
+     198
+    ],
+    "Decreases": [
+     141
+    ],
+    "content": [
+     144
+    ],
+    "resulted": [
+     145
+    ],
+    "decreases": [
+     147
+    ],
+    "milkfat": [
+     149
+    ],
+    "flavour,": [
+     150
+    ],
+    "higher": [
+     151
+    ],
+    "whey": [
+     152
+    ],
+    "decrease": [
+     156
+    ],
+    "rate": [
+     159
+    ],
+    "compared": [
+     165,
+     189,
+     216
+    ],
+    "Sensory": [
+     169
+    ],
+    "thresholds": [
+     170
+    ],
+    "isolated": [
+     172
+    ],
+    "key": [
+     173
+    ],
+    "compounds": [
+     174,
+     182,
+     207
+    ],
+    "revealed": [
+     175
+    ],
+    "greater": [
+     176
+    ],
+    "100-fold": [
+     178
+    ],
+    "increases": [
+     179
+    ],
+    "for": [
+     180,
+     205
+    ],
+    "some": [
+     181
+    ],
+    "fat-based": [
+     185
+    ],
+    "(full-fat": [
+     187
+    ],
+    "cheese)": [
+     188
+    ],
+    "water-based": [
+     192
+    ],
+    "(83%": [
+     194
+    ],
+    "cheeses)": [
+     197
+    ],
+    "As": [
+     199
+    ],
+    "result,": [
+     201
+    ],
+    "odour": [
+     202
+    ],
+    "activity": [
+     203
+    ],
+    "values": [
+     204
+    ],
+    "certain": [
+     206
+    ],
+    "including": [
+     208
+    ],
+    "homofuraneol": [
+     209
+    ],
+    "phenylacetaldehyde": [
+     211
+    ],
+    "demonstrate": [
+     222
+    ],
+    "production": [
+     232
+    ],
+    "as": [
+     233,
+     235
+    ],
+    "well": [
+     234
+    ],
+    "release": [
+     238
+    ],
+    "perception.": [
+     243
+    ]
+   },
+   "cited_by_count": 5,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4404641189",
+   "doi": "https://doi.org/10.1002/ffj.3829",
+   "title": "Thermal Release Behaviour of Six Aldehyde Flavours Under Heating Condition",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5035674407",
+      "display_name": "Junsong Zhang",
+      "orcid": "https://orcid.org/0000-0002-5990-0834",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5990-0834"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I23171815",
+       "display_name": "Zhengzhou University of Light Industry",
+       "ror": "https://ror.org/05fwr8z16",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Junsong Zhang",
+     "raw_affiliation_strings": [
+      "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101377743",
+      "display_name": "Qianhua Tian",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I23171815",
+       "display_name": "Zhengzhou University of Light Industry",
+       "ror": "https://ror.org/05fwr8z16",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Qianhua Tian",
+     "raw_affiliation_strings": [
+      "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5059206705",
+      "display_name": "Jiqing Xie",
+      "orcid": "https://orcid.org/0000-0002-6467-6195",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6467-6195"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2800556661",
+       "display_name": "China Tobacco",
+       "ror": "https://ror.org/030d08e08",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jiqing Xie",
+     "raw_affiliation_strings": [
+      "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5104326276",
+      "display_name": "Xianli Rao",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2800556661",
+       "display_name": "China Tobacco",
+       "ror": "https://ror.org/030d08e08",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xianli Rao",
+     "raw_affiliation_strings": [
+      "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101419251",
+      "display_name": "Ruili Li",
+      "orcid": "https://orcid.org/0000-0001-9036-9976",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9036-9976"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I23171815",
+       "display_name": "Zhengzhou University of Light Industry",
+       "ror": "https://ror.org/05fwr8z16",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ruili Li",
+     "raw_affiliation_strings": [
+      "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Tianyu Zhou",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2800556661",
+       "display_name": "China Tobacco",
+       "ror": "https://ror.org/030d08e08",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tianyu Zhou",
+     "raw_affiliation_strings": [
+      "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Xiaoyun Zheng",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2800556661",
+       "display_name": "China Tobacco",
+       "ror": "https://ror.org/030d08e08",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Xiaoyun Zheng",
+     "raw_affiliation_strings": [
+      "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Technology Center China Tobacco Jiangsu Industrial Co. Ltd.  Nanjing Jiangsu P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I2800556661"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5102871406",
+      "display_name": "Jiaqi Wang",
+      "orcid": "https://orcid.org/0009-0009-2753-9069",
+      "observed_orcids": [
+       "https://orcid.org/0009-0009-2753-9069"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I23171815",
+       "display_name": "Zhengzhou University of Light Industry",
+       "ror": "https://ror.org/05fwr8z16",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jiaqi Wang",
+     "raw_affiliation_strings": [
+      "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5050624315",
+      "display_name": "Miao Liang",
+      "orcid": "https://orcid.org/0000-0001-9649-0435",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9649-0435",
+       "https://orcid.org/0009-0001-8325-2259"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I23171815",
+       "display_name": "Zhengzhou University of Light Industry",
+       "ror": "https://ror.org/05fwr8z16",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Miao Liang",
+     "raw_affiliation_strings": [
+      "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Tobacco Science and Engineering Zhengzhou University of Light Industry  Zhengzhou Henan P. R. China",
+       "institution_ids": [
+        "https://openalex.org/I23171815"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1002/ffj.3829",
+    "doi": "https://doi.org/10.1002/ffj.3829",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1002/ffj.3829",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S83413509",
+     "display_name": "Flavour and Fragrance Journal",
+     "issn_l": "0882-5734",
+     "issn": [
+      "0882-5734",
+      "1099-1026"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Flavour and Fragrance Journal",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "ABSTRACT": [
+     0
+    ],
+    "The": [
+     1,
+     97,
+     132
+    ],
+    "investigation": [
+     2
+    ],
+    "of": [
+     3,
+     8,
+     26,
+     52,
+     80,
+     85,
+     113,
+     134,
+     164,
+     204,
+     234,
+     243
+    ],
+    "the": [
+     4,
+     22,
+     49,
+     56,
+     77,
+     102,
+     146,
+     155,
+     191,
+     202,
+     208,
+     222,
+     230,
+     239,
+     251
+    ],
+    "thermal": [
+     5,
+     23,
+     70,
+     107,
+     147,
+     231
+    ],
+    "release": [
+     6,
+     24,
+     71,
+     117,
+     129,
+     160,
+     232
+    ],
+    "properties": [
+     7
+    ],
+    "flavours": [
+     9,
+     30,
+     82,
+     104,
+     137,
+     184,
+     210
+    ],
+    "under": [
+     10,
+     59,
+     83
+    ],
+    "heating": [
+     11,
+     60,
+     223
+    ],
+    "conditions": [
+     12
+    ],
+    "is": [
+     13
+    ],
+    "essential": [
+     14
+    ],
+    "for": [
+     15
+    ],
+    "their": [
+     16
+    ],
+    "application": [
+     17
+    ],
+    "in": [
+     18,
+     111
+    ],
+    "related": [
+     19
+    ],
+    "products.": [
+     20
+    ],
+    "Herein,": [
+     21
+    ],
+    "processes": [
+     25,
+     110
+    ],
+    "six": [
+     27,
+     135
+    ],
+    "typical": [
+     28
+    ],
+    "aldehyde": [
+     29,
+     81,
+     136,
+     183,
+     235
+    ],
+    "with": [
+     31,
+     69
+    ],
+    "different": [
+     32,
+     106,
+     186
+    ],
+    "boiling": [
+     33
+    ],
+    "points": [
+     34
+    ],
+    "were": [
+     35,
+     247
+    ],
+    "evaluated": [
+     36
+    ],
+    "via": [
+     37
+    ],
+    "thermogravimetric\u2010derivative": [
+     38
+    ],
+    "thermogravimetric": [
+     39
+    ],
+    "(TG\u2010DTG)": [
+     40
+    ],
+    "and": [
+     41,
+     55,
+     87,
+     93,
+     127,
+     142,
+     152,
+     157,
+     170,
+     190,
+     217,
+     221
+    ],
+    "differential": [
+     42
+    ],
+    "scanning": [
+     43
+    ],
+    "calorimetry": [
+     44
+    ],
+    "(DSC).": [
+     45
+    ],
+    "To": [
+     46
+    ],
+    "further": [
+     47
+    ],
+    "study": [
+     48
+    ],
+    "relative": [
+     50
+    ],
+    "proportions": [
+     51
+    ],
+    "prototype": [
+     53
+    ],
+    "evaporation": [
+     54
+    ],
+    "pyrolytic": [
+     57,
+     206,
+     219,
+     245
+    ],
+    "products": [
+     58,
+     72
+    ],
+    "conditions,": [
+     61
+    ],
+    "we": [
+     62
+    ],
+    "developed": [
+     63
+    ],
+    "a": [
+     64
+    ],
+    "temperature\u2010controlled": [
+     65
+    ],
+    "tube": [
+     66
+    ],
+    "furnace": [
+     67
+    ],
+    "combined": [
+     68
+    ],
+    "capturing": [
+     73
+    ],
+    "device": [
+     74
+    ],
+    "to": [
+     75,
+     197,
+     201
+    ],
+    "simulate": [
+     76
+    ],
+    "pyrolysis": [
+     78,
+     241
+    ],
+    "process": [
+     79
+    ],
+    "temperature": [
+     84,
+     114,
+     118,
+     120,
+     130
+    ],
+    "350\u00b0C": [
+     86
+    ],
+    "three": [
+     88
+    ],
+    "atmospheres": [
+     89,
+     224
+    ],
+    "(9%,": [
+     90
+    ],
+    "21%": [
+     91
+    ],
+    "oxygen": [
+     92
+    ],
+    "100%": [
+     94
+    ],
+    "nitrogen),": [
+     95
+    ],
+    "respectively.": [
+     96,
+     176
+    ],
+    "TG\u2010DTG": [
+     98
+    ],
+    "curves": [
+     99
+    ],
+    "showed": [
+     100,
+     180
+    ],
+    "that": [
+     101,
+     181
+    ],
+    "selected": [
+     103,
+     209
+    ],
+    "exhibited": [
+     105,
+     185,
+     225
+    ],
+    "weight": [
+     108,
+     123
+    ],
+    "loss": [
+     109,
+     124
+    ],
+    "terms": [
+     112
+    ],
+    "range,": [
+     115
+    ],
+    "initial": [
+     116
+    ],
+    "(Ti),": [
+     119
+    ],
+    "at": [
+     121
+    ],
+    "maximum": [
+     122
+    ],
+    "rate": [
+     125
+    ],
+    "(Tmax)": [
+     126
+    ],
+    "final": [
+     128
+    ],
+    "(Tf).": [
+     131
+    ],
+    "Tmax": [
+     133
+    ],
+    "was": [
+     138
+    ],
+    "located": [
+     139
+    ],
+    "between": [
+     140
+    ],
+    "173.73\u00b0C": [
+     141
+    ],
+    "269.12\u00b0C": [
+     143
+    ],
+    "depending": [
+     144
+    ],
+    "on": [
+     145,
+     229,
+     250
+    ],
+    "stability.": [
+     148
+    ],
+    "Among": [
+     149
+    ],
+    "them,": [
+     150
+    ],
+    "cinnamaldehyde": [
+     151
+    ],
+    "p\u2010anisaldehyde": [
+     153
+    ],
+    "possessed": [
+     154
+    ],
+    "lowest": [
+     156
+    ],
+    "highest": [
+     158
+    ],
+    "comprehensive": [
+     159
+    ],
+    "index": [
+     161
+    ],
+    "(CRI)": [
+     162
+    ],
+    "values": [
+     163
+    ],
+    "1.07": [
+     165
+    ],
+    "\u00d7": [
+     166,
+     168,
+     172,
+     174
+    ],
+    "10\u22123%/(min": [
+     167,
+     173
+    ],
+    "oC2)": [
+     169
+    ],
+    "9.81": [
+     171
+    ],
+    "oC2),": [
+     175
+    ],
+    "Meanwhile,": [
+     177
+    ],
+    "DSC": [
+     178
+    ],
+    "analysis": [
+     179
+    ],
+    "all": [
+     182
+    ],
+    "heat": [
+     187
+    ],
+    "absorption": [
+     188
+    ],
+    "behaviour,": [
+     189
+    ],
+    "enthalpy": [
+     192
+    ],
+    "changes": [
+     193
+    ],
+    "ranged": [
+     194
+    ],
+    "from": [
+     195
+    ],
+    "236.10": [
+     196
+    ],
+    "393.80": [
+     198
+    ],
+    "J/g.": [
+     199
+    ],
+    "According": [
+     200
+    ],
+    "distribution": [
+     203
+    ],
+    "released": [
+     205
+    ],
+    "products,": [
+     207
+    ],
+    "can": [
+     211
+    ],
+    "be": [
+     212
+    ],
+    "classified": [
+     213
+    ],
+    "as": [
+     214
+    ],
+    "stabilised": [
+     215
+    ],
+    "aldehydes": [
+     216,
+     246
+    ],
+    "significantly": [
+     218,
+     244
+    ],
+    "aldehydes,": [
+     220
+    ],
+    "an": [
+     226
+    ],
+    "obvious": [
+     227
+    ],
+    "effect": [
+     228
+    ],
+    "behaviour": [
+     233
+    ],
+    "flavours.": [
+     236
+    ],
+    "In": [
+     237
+    ],
+    "addition,": [
+     238
+    ],
+    "possible": [
+     240
+    ],
+    "schemes": [
+     242
+    ],
+    "proposed": [
+     248
+    ],
+    "based": [
+     249
+    ],
+    "molecular": [
+     252
+    ],
+    "structure.": [
+     253
+    ]
+   },
+   "cited_by_count": 3,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

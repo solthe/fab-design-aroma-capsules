@@ -1,0 +1,2388 @@
+{
+ "query_id": "food_multilayer_aroma",
+ "cluster": "food-science",
+ "query": "multilayer encapsulation aroma release",
+ "results": [
+  {
+   "id": "https://openalex.org/W2318507018",
+   "doi": "https://doi.org/10.1021/am401871u",
+   "title": "Layer-by-Layer Assembled Multilayer Shells for Encapsulation and Release of Fragrance",
+   "publication_year": 2013,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5090250590",
+      "display_name": "Anton Sadovoy",
+      "orcid": "https://orcid.org/0000-0002-1996-1106",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1996-1106"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Anton V. Sadovoy",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5069549009",
+      "display_name": "Maria V. Lomova",
+      "orcid": "https://orcid.org/0000-0002-7464-1754",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7464-1754"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I125219893",
+       "display_name": "Saratov State University",
+       "ror": "https://ror.org/05jcsqx24",
+       "country_code": "RU",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I125219893"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I166337079",
+       "display_name": "Queen Mary University of London",
+       "ror": "https://ror.org/026zzn846",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ],
+     "countries": [
+      "GB",
+      "RU"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maria V. Lomova",
+     "raw_affiliation_strings": [
+      "Saratov State University, 83 Astrakhanskaya Street, Saratov, 410012, Russia",
+      "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Saratov State University, 83 Astrakhanskaya Street, Saratov, 410012, Russia",
+       "institution_ids": [
+        "https://openalex.org/I125219893"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071460952",
+      "display_name": "Maria N. Antipina",
+      "orcid": "https://orcid.org/0000-0001-8535-5772",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8535-5772"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maria N. Antipina",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5083852657",
+      "display_name": "Norbert A. Braun",
+      "orcid": "https://orcid.org/0000-0002-6134-8882",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6134-8882"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Norbert A. Braun",
+     "raw_affiliation_strings": [
+      "Symrise Asia Pacific Pte. Ltd., Scent & Care, Innovation, 226 Pandan Loop, Singapore 128412, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Symrise Asia Pacific Pte. Ltd., Scent & Care, Innovation, 226 Pandan Loop, Singapore 128412, Singapore",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5063248406",
+      "display_name": "Gleb B. Sukhorukov",
+      "orcid": "https://orcid.org/0000-0001-6213-0562",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6213-0562"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I166337079",
+       "display_name": "Queen Mary University of London",
+       "ror": "https://ror.org/026zzn846",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Gleb B. Sukhorukov",
+     "raw_affiliation_strings": [
+      "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School\rof Engineering and Material Science, Queen Mary University of London, Mile End Road, London, E1 4NS, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I166337079"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5000031890",
+      "display_name": "Maxim V. Kiryukhin",
+      "orcid": "https://orcid.org/0000-0001-8960-5089",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8960-5089"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I115228651",
+       "display_name": "Agency for Science, Technology and Research",
+       "ror": "https://ror.org/036wvzt09",
+       "country_code": "SG",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I115228651"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210123095",
+       "display_name": "Institute of Materials Research and Engineering",
+       "ror": "https://ror.org/02sepg748",
+       "country_code": "SG",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095",
+        "https://openalex.org/I91275662"
+       ]
+      }
+     ],
+     "countries": [
+      "SG"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Maxim V. Kiryukhin",
+     "raw_affiliation_strings": [
+      "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Materials Research and Engineering, Agency for Science, Technology and Research (A*STAR), 3 Research Link, 117602, Singapore",
+       "institution_ids": [
+        "https://openalex.org/I115228651",
+        "https://openalex.org/I4210123095"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/am401871u",
+    "doi": "https://doi.org/10.1021/am401871u",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/am401871u",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S164001016",
+     "display_name": "ACS Applied Materials & Interfaces",
+     "issn_l": "1944-8244",
+     "issn": [
+      "1944-8244",
+      "1944-8252"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACS Applied Materials &amp; Interfaces",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Layer-by-layer": [
+     0
+    ],
+    "assembled": [
+     1
+    ],
+    "shells": [
+     2
+    ],
+    "are": [
+     3
+    ],
+    "prospective": [
+     4
+    ],
+    "candidates": [
+     5
+    ],
+    "for": [
+     6
+    ],
+    "encapsulation,": [
+     7
+    ],
+    "stabilization,": [
+     8
+    ],
+    "storage,": [
+     9
+    ],
+    "and": [
+     10,
+     23,
+     62,
+     89,
+     142
+    ],
+    "release": [
+     11,
+     164
+    ],
+    "of": [
+     12,
+     20,
+     33,
+     46,
+     52,
+     78,
+     103,
+     106,
+     122,
+     128,
+     168,
+     175,
+     184
+    ],
+    "fragrances.": [
+     13
+    ],
+    "A": [
+     14
+    ],
+    "shell": [
+     15,
+     145
+    ],
+    "comprising": [
+     16
+    ],
+    "four": [
+     17
+    ],
+    "alternative": [
+     18
+    ],
+    "layers": [
+     19
+    ],
+    "a": [
+     21,
+     24,
+     34,
+     50
+    ],
+    "protein": [
+     22
+    ],
+    "polyphenol": [
+     25
+    ],
+    "is": [
+     26,
+     73,
+     124
+    ],
+    "employed": [
+     27,
+     54
+    ],
+    "to": [
+     28,
+     199
+    ],
+    "encapsulate": [
+     29
+    ],
+    "the": [
+     30,
+     68,
+     100,
+     112,
+     115,
+     120,
+     143,
+     157
+    ],
+    "dispersed": [
+     31
+    ],
+    "phase": [
+     32
+    ],
+    "fragrance-containing": [
+     35
+    ],
+    "oil-in-water": [
+     36
+    ],
+    "emulsion.": [
+     37
+    ],
+    "The": [
+     38,
+     70,
+     126,
+     151,
+     173
+    ],
+    "model": [
+     39
+    ],
+    "fragrance": [
+     40,
+     108,
+     130,
+     154,
+     177
+    ],
+    "used": [
+     41
+    ],
+    "in": [
+     42,
+     59
+    ],
+    "this": [
+     43
+    ],
+    "work": [
+     44
+    ],
+    "consists": [
+     45
+    ],
+    "10": [
+     47,
+     107
+    ],
+    "ingredients,": [
+     48
+    ],
+    "covering": [
+     49
+    ],
+    "range": [
+     51
+    ],
+    "typically": [
+     53
+    ],
+    "aroma": [
+     55
+    ],
+    "molecules,": [
+     56
+    ],
+    "all": [
+     57
+    ],
+    "premixed": [
+     58
+    ],
+    "equal": [
+     60
+    ],
+    "mass": [
+     61
+    ],
+    "with": [
+     63,
+     192
+    ],
+    "sunflower": [
+     64
+    ],
+    "oil": [
+     65
+    ],
+    "acting": [
+     66
+    ],
+    "as": [
+     67,
+     83
+    ],
+    "base.": [
+     69
+    ],
+    "encapsulated": [
+     71,
+     133
+    ],
+    "emulsion": [
+     72,
+     137
+    ],
+    "stable": [
+     74
+    ],
+    "after": [
+     75
+    ],
+    "2": [
+     76
+    ],
+    "months": [
+     77
+    ],
+    "storage": [
+     79
+    ],
+    "at": [
+     80,
+     139,
+     170
+    ],
+    "4": [
+     81
+    ],
+    "\u00b0C": [
+     82,
+     141
+    ],
+    "revealed": [
+     84
+    ],
+    "by": [
+     85
+    ],
+    "static": [
+     86
+    ],
+    "light": [
+     87
+    ],
+    "scattering": [
+     88
+    ],
+    "confocal": [
+     90
+    ],
+    "laser": [
+     91
+    ],
+    "scanning": [
+     92
+    ],
+    "microscopy.": [
+     93
+    ],
+    "Gas": [
+     94
+    ],
+    "chromatography/mass": [
+     95
+    ],
+    "spectrometry": [
+     96
+    ],
+    "data": [
+     97
+    ],
+    "show": [
+     98
+    ],
+    "that": [
+     99
+    ],
+    "encapsulation": [
+     101
+    ],
+    "efficiency": [
+     102
+    ],
+    "8": [
+     104
+    ],
+    "out": [
+     105
+    ],
+    "ingredients": [
+     109,
+     131,
+     155,
+     195
+    ],
+    "depends": [
+     110
+    ],
+    "on": [
+     111
+    ],
+    "water": [
+     113
+    ],
+    "solubility:": [
+     114
+    ],
+    "less": [
+     116
+    ],
+    "water-soluble": [
+     117
+    ],
+    "an": [
+     118
+    ],
+    "ingredient,": [
+     119
+    ],
+    "more": [
+     121
+    ],
+    "it": [
+     123,
+     189
+    ],
+    "encapsulated.": [
+     125
+    ],
+    "amount": [
+     127
+    ],
+    "these": [
+     129,
+     193
+    ],
+    "remaining": [
+     132
+    ],
+    "decreases": [
+     134
+    ],
+    "linearly": [
+     135
+    ],
+    "upon": [
+     136,
+     186
+    ],
+    "incubation": [
+     138,
+     169,
+     188
+    ],
+    "40": [
+     140,
+     171
+    ],
+    "multilayer": [
+     144
+    ],
+    "does": [
+     146
+    ],
+    "not": [
+     147
+    ],
+    "hinder": [
+     148
+    ],
+    "their": [
+     149
+    ],
+    "release.": [
+     150
+    ],
+    "other": [
+     152
+    ],
+    "two": [
+     153,
+     194
+    ],
+    "having": [
+     156
+    ],
+    "lowest": [
+     158
+    ],
+    "saturation": [
+     159
+    ],
+    "vapor": [
+     160
+    ],
+    "pressure": [
+     161
+    ],
+    "demonstrate": [
+     162
+    ],
+    "sustained": [
+     163
+    ],
+    "over": [
+     165,
+     181
+    ],
+    "5": [
+     166
+    ],
+    "days": [
+     167,
+     183
+    ],
+    "\u00b0C.": [
+     172
+    ],
+    "composition": [
+     174
+    ],
+    "released": [
+     176
+    ],
+    "remains": [
+     178
+    ],
+    "almost": [
+     179
+    ],
+    "constant": [
+     180
+    ],
+    "3": [
+     182
+    ],
+    "incubation,": [
+     185
+    ],
+    "further": [
+     187
+    ],
+    "becomes": [
+     190
+    ],
+    "enriched": [
+     191
+    ],
+    "when": [
+     196
+    ],
+    "others": [
+     197
+    ],
+    "start": [
+     198
+    ],
+    "be": [
+     200
+    ],
+    "depleted.": [
+     201
+    ]
+   },
+   "cited_by_count": 84,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W3119897899",
+   "doi": "https://doi.org/10.1016/j.micromeso.2021.110882",
+   "title": "Controlled release of essential oils using laminar nanoclay and porous halloysite / essential oil composites in a multilayer film reservoir",
+   "publication_year": 2021,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5063468196",
+      "display_name": "J.N. Saucedo-Zu\u00f1iga",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.N. Saucedo-Zu\u00f1iga",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5070755383",
+      "display_name": "S. S\u00e1nchez\u2010Vald\u00e9s",
+      "orcid": "https://orcid.org/0000-0003-2071-4353",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2071-4353"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "S. S\u00e1nchez-Valdes",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5056914679",
+      "display_name": "Eduardo Ram\u00edrez\u2010Vargas",
+      "orcid": "https://orcid.org/0000-0001-8081-7384",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8081-7384"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "E. Ram\u00edrez-Vargas",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5030445196",
+      "display_name": "Larissa Guill\u00e9n",
+      "orcid": "https://orcid.org/0000-0001-8642-5699",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8642-5699"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210154133",
+       "display_name": "Instituto de Ecolog\u00eda",
+       "ror": "https://ror.org/03yvabt26",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210154133"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "L. Guillen",
+     "raw_affiliation_strings": [
+      "Instituto de Ecolog\u0131\u0301a A.C., Xalapa, Veracruz, 91000, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Instituto de Ecolog\u0131\u0301a A.C., Xalapa, Veracruz, 91000, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4210154133"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "L.F. Ramos-deValle",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "L.F. Ramos-deValle",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5071301007",
+      "display_name": "Abril Zoraida Graciano-Verdugo",
+      "orcid": "https://orcid.org/0000-0003-1020-3840",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1020-3840"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4061448",
+       "display_name": "Universidad de Sonora",
+       "ror": "https://ror.org/00c32gy34",
+       "country_code": "MX",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4061448"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "A. Graciano-Verdugo",
+     "raw_affiliation_strings": [
+      "Departamento de Ciencias Qu\u00edmico Biologicas, Universidad de Sonora, Hermosillo, Sonora, 83000, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Departamento de Ciencias Qu\u00edmico Biologicas, Universidad de Sonora, Hermosillo, Sonora, 83000, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4061448"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5041180952",
+      "display_name": "Jorge Alonso Uribe-Calderon",
+      "orcid": "https://orcid.org/0000-0003-1203-9618",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1203-9618"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405260580",
+       "display_name": "Centro de Investigaci\u00f3n Cient\u00edfica de Yucat\u00e1n, A.C",
+       "ror": "https://ror.org/03znw6w55",
+       "country_code": "MX",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210163111",
+        "https://openalex.org/I4405260580"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.A. Uribe-Calder\u00f3n",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n Cient\u00edfica de Yucat\u00e1n A.C, M\u00e9rida, Yucat\u00e1n, 97205, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n Cient\u00edfica de Yucat\u00e1n A.C, M\u00e9rida, Yucat\u00e1n, 97205, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405260580"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5060478484",
+      "display_name": "Mario Valera\u2010Zaragoza",
+      "orcid": "https://orcid.org/0000-0003-4341-5997",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4341-5997"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210098721",
+       "display_name": "Universidad del Papaloapan",
+       "ror": "https://ror.org/012wxwj57",
+       "country_code": "MX",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210098721"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "M. Valera-Zaragoza",
+     "raw_affiliation_strings": [
+      "Instituto de Qu\u00edmica Aplicada, Universidad del Papaloapan, Oaxaca, 68301, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Instituto de Qu\u00edmica Aplicada, Universidad del Papaloapan, Oaxaca, 68301, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4210098721"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021148649",
+      "display_name": "Tom\u00e1s Lozano",
+      "orcid": "https://orcid.org/0000-0001-9975-1709",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9975-1709"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I177400693",
+       "display_name": "Instituto Tecnol\u00f3gico de Ciudad Madero",
+       "ror": "https://ror.org/04cymm537",
+       "country_code": "MX",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I1302736544",
+        "https://openalex.org/I177400693",
+        "https://openalex.org/I4210090124",
+        "https://openalex.org/I4405258672"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "T. Lozano-Ram\u00edrez",
+     "raw_affiliation_strings": [
+      "Instituto Tecnol\u00f3gico de Cd. Madero, Cd. Madero, Tamaulipas, 89440, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Instituto Tecnol\u00f3gico de Cd. Madero, Cd. Madero, Tamaulipas, 89440, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I177400693"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "J.A. Rodr\u00edguez-Gonz\u00e1lez",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.A. Rodr\u00edguez-Gonz\u00e1lez",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5070690129",
+      "display_name": "Jos\u00e9 Javier Borjas\u2010Ramos",
+      "orcid": "https://orcid.org/0000-0002-6725-7404",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6725-7404"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.J. Borjas-Ramos",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5052954200",
+      "display_name": "Jos\u00e9 David Zuluaga\u2010Parra",
+      "orcid": "https://orcid.org/0000-0002-2560-4826",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2560-4826"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405269410",
+       "display_name": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada",
+       "ror": "https://ror.org/042tbpc82",
+       "country_code": "MX",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ],
+     "countries": [
+      "MX"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "J.D. Zuluaga-Parra",
+     "raw_affiliation_strings": [
+      "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Investigaci\u00f3n en Qu\u00edmica Aplicada, Saltillo, Coahuila, 25294, Mexico",
+       "institution_ids": [
+        "https://openalex.org/I4405269410"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.micromeso.2021.110882",
+    "doi": "https://doi.org/10.1016/j.micromeso.2021.110882",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.micromeso.2021.110882",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S52195378",
+     "display_name": "Microporous and Mesoporous Materials",
+     "issn_l": "1387-1811",
+     "issn": [
+      "1387-1811",
+      "1873-3093"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-2",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Microporous and Mesoporous Materials",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 61,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7163663223",
+   "doi": "https://doi.org/10.1016/j.foodchem.2026.149973",
+   "title": "On-demand, thermally triggered burst release of essential oils via native complex coacervate-stabilized emulsion gels in instant beverages",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5110004383",
+      "display_name": "Bo Gyeong Kim",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I138925566",
+       "display_name": "Ewha Womans University",
+       "ror": "https://ror.org/053fp5c05",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138925566"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I88761825",
+       "display_name": "Korea University of Science and Technology",
+       "ror": "https://ror.org/000qzf213",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I88761825"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bo Gyeong Kim",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+       "institution_ids": [
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I88761825"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea",
+       "institution_ids": [
+        "https://openalex.org/I138925566",
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5110004383",
+      "display_name": "Bo Gyeong Kim",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I138925566",
+       "display_name": "Ewha Womans University",
+       "ror": "https://ror.org/053fp5c05",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138925566"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I88761825",
+       "display_name": "Korea University of Science and Technology",
+       "ror": "https://ror.org/000qzf213",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I88761825"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Bo Gyeong Kim",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+       "institution_ids": [
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I88761825"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea",
+       "institution_ids": [
+        "https://openalex.org/I138925566",
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101413045",
+      "display_name": "Min Kyung Park",
+      "orcid": "https://orcid.org/0000-0002-3619-9491",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3619-9491"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Min Kyung Park",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea",
+       "institution_ids": [
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5065162048",
+      "display_name": "Bum\u2010Keun Kim",
+      "orcid": "https://orcid.org/0000-0002-9752-741X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9752-741X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I138925566",
+       "display_name": "Ewha Womans University",
+       "ror": "https://ror.org/053fp5c05",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138925566"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I88761825",
+       "display_name": "Korea University of Science and Technology",
+       "ror": "https://ror.org/000qzf213",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I88761825"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Bum-Keun Kim",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+       "institution_ids": [
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I88761825"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea",
+       "institution_ids": [
+        "https://openalex.org/I138925566",
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5065162048",
+      "display_name": "Bum\u2010Keun Kim",
+      "orcid": "https://orcid.org/0000-0002-9752-741X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9752-741X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I138925566",
+       "display_name": "Ewha Womans University",
+       "ror": "https://ror.org/053fp5c05",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138925566"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I88761825",
+       "display_name": "Korea University of Science and Technology",
+       "ror": "https://ror.org/000qzf213",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I88761825"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Bum-Keun Kim",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Biotechnology, University of Science and Technology, Daejeon 34113, South Korea. Electronic address: bkkim@kfri.re.kr",
+       "institution_ids": [
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I88761825"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea; Department of Food Science and Engineering, Ewha Womans University, Seoul 03760, South Korea",
+       "institution_ids": [
+        "https://openalex.org/I138925566",
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5060816633",
+      "display_name": "Eun Young Jeon",
+      "orcid": "https://orcid.org/0000-0003-0632-7533",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0632-7533"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210114577",
+       "display_name": "Korea Food Research Institute",
+       "ror": "https://ror.org/028jp5z02",
+       "country_code": "KR",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2801339556",
+        "https://openalex.org/I4210114577",
+        "https://openalex.org/I4210144908",
+        "https://openalex.org/I4387152098"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Eun Young Jeon",
+     "raw_affiliation_strings": [
+      "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea. Electronic address: jey1365@kfri.re.kr"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Group of Food Processing, Korea Food Research Institute, Wanju 55365, South Korea. Electronic address: jey1365@kfri.re.kr",
+       "institution_ids": [
+        "https://openalex.org/I4210114577"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.foodchem.2026.149973",
+    "doi": "https://doi.org/10.1016/j.foodchem.2026.149973",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.foodchem.2026.149973",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S98026630",
+     "display_name": "Food Chemistry",
+     "issn_l": "0308-8146",
+     "issn": [
+      "0308-8146",
+      "1873-7072"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-2",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Chemistry",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0
+    ],
+    "application": [
+     1
+    ],
+    "of": [
+     2,
+     103
+    ],
+    "grapefruit": [
+     3
+    ],
+    "essential": [
+     4
+    ],
+    "oil": [
+     5
+    ],
+    "(GEO)": [
+     6
+    ],
+    "in": [
+     7,
+     80,
+     127,
+     136
+    ],
+    "acidic,": [
+     8
+    ],
+    "high-sugar": [
+     9
+    ],
+    "syrups": [
+     10
+    ],
+    "is": [
+     11,
+     90
+    ],
+    "hindered": [
+     12
+    ],
+    "by": [
+     13,
+     92
+    ],
+    "the": [
+     14,
+     17,
+     48,
+     101
+    ],
+    "release": [
+     15,
+     74,
+     89,
+     119,
+     143
+    ],
+    "paradox:": [
+     16
+    ],
+    "need": [
+     18
+    ],
+    "for": [
+     19,
+     144
+    ],
+    "structural": [
+     20,
+     70
+    ],
+    "confinement": [
+     21
+    ],
+    "during": [
+     22
+    ],
+    "storage": [
+     23,
+     134
+    ],
+    "versus": [
+     24
+    ],
+    "rapid": [
+     25,
+     107
+    ],
+    "aroma": [
+     26,
+     142
+    ],
+    "liberation": [
+     27
+    ],
+    "upon": [
+     28
+    ],
+    "consumption.": [
+     29
+    ],
+    "This": [
+     30,
+     130
+    ],
+    "study": [
+     31
+    ],
+    "developed": [
+     32
+    ],
+    "a": [
+     33,
+     81,
+     93
+    ],
+    "marine-derived": [
+     34
+    ],
+    "liquid": [
+     35
+    ],
+    "encapsulation": [
+     36,
+     56
+    ],
+    "platform": [
+     37
+    ],
+    "using": [
+     38
+    ],
+    "fish": [
+     39
+    ],
+    "gelatin-fucoidan": [
+     40
+    ],
+    "complex": [
+     41
+    ],
+    "coacervates": [
+     42
+    ],
+    "(COA).": [
+     43
+    ],
+    "Optimized": [
+     44
+    ],
+    "at": [
+     45,
+     58,
+     97
+    ],
+    "pH": [
+     46
+    ],
+    "3.3,": [
+     47
+    ],
+    "COA": [
+     49
+    ],
+    "formed": [
+     50
+    ],
+    "robust": [
+     51
+    ],
+    "interfacial": [
+     52,
+     104
+    ],
+    "multilayers,": [
+     53
+    ],
+    "achieving": [
+     54
+    ],
+    "96.1%": [
+     55
+    ],
+    "efficiency": [
+     57
+    ],
+    "60%": [
+     59
+    ],
+    "GEO": [
+     60,
+     73,
+     108,
+     118
+    ],
+    "content.": [
+     61
+    ],
+    "Unlike": [
+     62
+    ],
+    "conventional": [
+     63
+    ],
+    "powders,": [
+     64
+    ],
+    "GEO-COA": [
+     65
+    ],
+    "maintained": [
+     66
+    ],
+    "homogeneous": [
+     67
+    ],
+    "dispersion": [
+     68
+    ],
+    "and": [
+     69
+    ],
+    "integrity,": [
+     71
+    ],
+    "suppressing": [
+     72
+    ],
+    "to": [
+     75
+    ],
+    "<10.3%": [
+     76
+    ],
+    "over": [
+     77
+    ],
+    "28": [
+     78
+    ],
+    "d": [
+     79
+    ],
+    "real-food": [
+     82
+    ],
+    "syrup": [
+     83
+    ],
+    "matrix.": [
+     84
+    ],
+    "A": [
+     85
+    ],
+    "thermally": [
+     86
+    ],
+    "triggered": [
+     87
+    ],
+    "burst": [
+     88
+    ],
+    "driven": [
+     91
+    ],
+    "critical": [
+     94
+    ],
+    "viscoelastic": [
+     95
+    ],
+    "transition": [
+     96
+    ],
+    "42.5": [
+     98
+    ],
+    "\u00b0C,": [
+     99
+    ],
+    "where": [
+     100
+    ],
+    "loss": [
+     102
+    ],
+    "rigidity": [
+     105
+    ],
+    "enables": [
+     106
+    ],
+    "release.": [
+     109
+    ],
+    "Consequently,": [
+     110
+    ],
+    "dilution": [
+     111
+    ],
+    "with": [
+     112,
+     123
+    ],
+    "80": [
+     113
+    ],
+    "\u00b0C": [
+     114
+    ],
+    "water": [
+     115
+    ],
+    "induced": [
+     116
+    ],
+    "95.6%": [
+     117
+    ],
+    "within": [
+     120
+    ],
+    "2": [
+     121
+    ],
+    "min": [
+     122
+    ],
+    "an": [
+     124
+    ],
+    "immediate": [
+     125
+    ],
+    "surge": [
+     126
+    ],
+    "headspace": [
+     128
+    ],
+    "volatiles.": [
+     129
+    ],
+    "strategy": [
+     131
+    ],
+    "ensures": [
+     132
+    ],
+    "long-term": [
+     133
+    ],
+    "stability": [
+     135
+    ],
+    "acidic": [
+     137
+    ],
+    "syrups,": [
+     138
+    ],
+    "while": [
+     139
+    ],
+    "providing": [
+     140
+    ],
+    "on-demand": [
+     141
+    ],
+    "instant": [
+     145
+    ],
+    "hot-beverage": [
+     146
+    ],
+    "applications.": [
+     147
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1016/j.foodchem.2026.149973",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4200422200",
+   "doi": "https://doi.org/10.1016/j.fpsl.2021.100781",
+   "title": "Essential oils as natural antimicrobials for application in edible coatings for minimally processed apple and melon: A review on antimicrobial activity and characteristics of food models",
+   "publication_year": 2021,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5009849013",
+      "display_name": "Renata Fialho Teixeira",
+      "orcid": "https://orcid.org/0000-0001-5725-777X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5725-777X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169248161",
+       "display_name": "Universidade Federal de Pelotas",
+       "ror": "https://ror.org/05msy9z54",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Renata Fialho Teixeira",
+     "raw_affiliation_strings": [
+      "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5016603508",
+      "display_name": "Cl\u00f3vis Ant\u00f4nio Balbinot Filho",
+      "orcid": "https://orcid.org/0000-0001-5667-4168",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5667-4168"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169248161",
+       "display_name": "Universidade Federal de Pelotas",
+       "ror": "https://ror.org/05msy9z54",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Cl\u00f3vis Ant\u00f4nio Balbinot Filho",
+     "raw_affiliation_strings": [
+      "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5087032509",
+      "display_name": "Caroline Dellinghausen Borges",
+      "orcid": "https://orcid.org/0000-0002-8467-3418",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8467-3418"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I169248161",
+       "display_name": "Universidade Federal de Pelotas",
+       "ror": "https://ror.org/05msy9z54",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Caroline Dellinghausen Borges",
+     "raw_affiliation_strings": [
+      "Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Campus Cap\u00e3o do Le\u00e3o, pr\u00e9dio 4, 96010-900 Pelotas, RS, Brazil",
+      "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Campus Cap\u00e3o do Le\u00e3o, pr\u00e9dio 4, 96010-900 Pelotas, RS, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I169248161"
+       ]
+      },
+      {
+       "raw_affiliation_string": "P\u00f3s-Gradua\u00e7\u00e3o em Ci\u00eancia dos Alimentos, Centro de Ci\u00eancias Qu\u00edmicas, Farmac\u00eauticas e de Alimentos, Universidade Federal de Pelotas (UFPel), Pelotas, RS, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I169248161"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.fpsl.2021.100781",
+    "doi": "https://doi.org/10.1016/j.fpsl.2021.100781",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.fpsl.2021.100781",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764480744",
+     "display_name": "Food Packaging and Shelf Life",
+     "issn_l": "2214-2894",
+     "issn": [
+      "2214-2894"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Food Packaging and Shelf Life",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 63,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

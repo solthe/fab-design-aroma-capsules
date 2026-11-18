@@ -1,0 +1,7075 @@
+{
+ "query_id": "seeds",
+ "cluster": "seed",
+ "query": "verified sweep DOIs",
+ "results": [
+  {
+   "id": "https://openalex.org/W2411353178",
+   "doi": "https://doi.org/10.1021/acs.molpharmaceut.5b00510",
+   "title": "3D Printing of Medicines: Engineering Novel Oral Devices with Unique Design and Drug Release Characteristics",
+   "publication_year": 2015,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5031888549",
+      "display_name": "\u00c1lvaro Goyanes",
+      "orcid": "https://orcid.org/0000-0002-3378-6797",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3378-6797"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I200284239",
+       "display_name": "Universidade de Santiago de Compostela",
+       "ror": "https://ror.org/030eybx10",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I200284239"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405283614",
+       "display_name": "UCL School of Pharmacy",
+       "ror": "https://ror.org/01zna6t55",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "ES",
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Alvaro Goyanes",
+     "raw_affiliation_strings": [
+      "Department\rof Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago\rde Compostela, Spain",
+      "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+      "Department of Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela , 15782 Santiago de Compostela, Spain.; UCL School of Pharmacy, University College London , 29-39 Brunswick Square, London WC1N 1AX, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department\rof Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago\rde Compostela, Spain",
+       "institution_ids": [
+        "https://openalex.org/I200284239"
+       ]
+      },
+      {
+       "raw_affiliation_string": "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela , 15782 Santiago de Compostela, Spain.; UCL School of Pharmacy, University College London , 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I200284239",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5115883408",
+      "display_name": "Jie Wang",
+      "orcid": "https://orcid.org/0000-0003-4170-8470",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4170-8470"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405283614",
+       "display_name": "UCL School of Pharmacy",
+       "ror": "https://ror.org/01zna6t55",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jie Wang",
+     "raw_affiliation_strings": [
+      "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+      "UCL School of Pharmacy, University College London, 29-39 Brunswick Square,#R#London WC1N 1AX, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "raw_affiliation_string": "UCL School of Pharmacy, University College London, 29-39 Brunswick Square,#R#London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5090574722",
+      "display_name": "Asma B. M. Buanz",
+      "orcid": "https://orcid.org/0000-0002-2556-1256",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2556-1256"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405283614",
+       "display_name": "UCL School of Pharmacy",
+       "ror": "https://ror.org/01zna6t55",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Asma Buanz",
+     "raw_affiliation_strings": [
+      "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+      "UCL School of Pharmacy, University College London, 29-39 Brunswick Square,#R#London WC1N 1AX, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "raw_affiliation_string": "UCL School of Pharmacy, University College London, 29-39 Brunswick Square,#R#London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011459414",
+      "display_name": "Ram\u00f3n Mart\u0131\u0301nez-Pacheco",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I200284239",
+       "display_name": "Universidade de Santiago de Compostela",
+       "ror": "https://ror.org/030eybx10",
+       "country_code": "ES",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I200284239"
+       ]
+      }
+     ],
+     "countries": [
+      "ES"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ram\u00f3n Mart\u00ednez-Pacheco",
+     "raw_affiliation_strings": [
+      "Department\rof Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago\rde Compostela, Spain",
+      "Department of Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago de Compostela, Spain"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department\rof Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago\rde Compostela, Spain",
+       "institution_ids": [
+        "https://openalex.org/I200284239"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Pharmacy and Pharmaceutical Technology, Faculty of Pharmacy, University of Santiago de Compostela, 15782 Santiago de Compostela, Spain",
+       "institution_ids": [
+        "https://openalex.org/I200284239"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5112524419",
+      "display_name": "Richard Telford",
+      "orcid": "https://orcid.org/0000-0002-0920-8671",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0920-8671"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I139894009",
+       "display_name": "University of Bradford",
+       "ror": "https://ror.org/00vs8d940",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I139894009"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Richard Telford",
+     "raw_affiliation_strings": [
+      "School\rof Chemistry and Forensic Sciences, Faculty of Life Sciences, University of Bradford, Bradford BD7 1DP, United Kingdom",
+      "School of Chemistry and Forensic Sciences, Faculty of Life Sciences, University of Bradford , Bradford BD7 1DP, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School\rof Chemistry and Forensic Sciences, Faculty of Life Sciences, University of Bradford, Bradford BD7 1DP, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I139894009"
+       ]
+      },
+      {
+       "raw_affiliation_string": "School of Chemistry and Forensic Sciences, Faculty of Life Sciences, University of Bradford , Bradford BD7 1DP, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I139894009"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5063675922",
+      "display_name": "Simon Gaisford",
+      "orcid": "https://orcid.org/0000-0003-1000-3208",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1000-3208"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405283614",
+       "display_name": "UCL School of Pharmacy",
+       "ror": "https://ror.org/01zna6t55",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Simon Gaisford",
+     "raw_affiliation_strings": [
+      "FabRx Ltd., 3 Romney\rRoad, Ashford, Kent TN24 0RW, United Kingdom",
+      "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+      "FabRx Ltd., 3 Romney Road, Ashford, Kent TN24 0RW, United Kingdom.; UCL School of Pharmacy, University College London , 29-39 Brunswick Square, London WC1N 1AX, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "FabRx Ltd., 3 Romney\rRoad, Ashford, Kent TN24 0RW, United Kingdom",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "raw_affiliation_string": "FabRx Ltd., 3 Romney Road, Ashford, Kent TN24 0RW, United Kingdom.; UCL School of Pharmacy, University College London , 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5020162492",
+      "display_name": "Abdul W. Basit",
+      "orcid": "https://orcid.org/0000-0002-5368-6603",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5368-6603"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405283614",
+       "display_name": "UCL School of Pharmacy",
+       "ror": "https://ror.org/01zna6t55",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Abdul W. Basit",
+     "raw_affiliation_strings": [
+      "FabRx Ltd., 3 Romney\rRoad, Ashford, Kent TN24 0RW, United Kingdom",
+      "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "FabRx Ltd., 3 Romney\rRoad, Ashford, Kent TN24 0RW, United Kingdom",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "UCL\rSchool of Pharmacy, University College London, 29-39 Brunswick Square, London WC1N 1AX, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I4405283614",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/acs.molpharmaceut.5b00510",
+    "doi": "https://doi.org/10.1021/acs.molpharmaceut.5b00510",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/acs.molpharmaceut.5b00510",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S204562082",
+     "display_name": "Molecular Pharmaceutics",
+     "issn_l": "1543-8384",
+     "issn": [
+      "1543-8384",
+      "1543-8392"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-2",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Molecular Pharmaceutics",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Three": [
+     0
+    ],
+    "dimensional": [
+     1
+    ],
+    "printing": [
+     2,
+     274
+    ],
+    "(3D": [
+     3
+    ],
+    "printing)": [
+     4
+    ],
+    "was": [
+     5,
+     20,
+     49,
+     101,
+     132,
+     167,
+     215,
+     227,
+     258
+    ],
+    "used": [
+     6,
+     50,
+     133
+    ],
+    "to": [
+     7,
+     32,
+     51,
+     103,
+     134,
+     157,
+     229,
+     275
+    ],
+    "fabricate": [
+     8,
+     276
+    ],
+    "novel": [
+     9
+    ],
+    "oral": [
+     10
+    ],
+    "drug": [
+     11,
+     82,
+     105,
+     177,
+     192,
+     220,
+     233,
+     246,
+     286
+    ],
+    "delivery": [
+     12
+    ],
+    "devices": [
+     13,
+     79,
+     279
+    ],
+    "with": [
+     14,
+     22,
+     25,
+     60,
+     83,
+     94,
+     123,
+     280
+    ],
+    "specialized": [
+     15,
+     281
+    ],
+    "design": [
+     16,
+     88,
+     282
+    ],
+    "configurations.": [
+     17
+    ],
+    "Each": [
+     18
+    ],
+    "device": [
+     19,
+     113
+    ],
+    "loaded": [
+     21
+    ],
+    "multiple": [
+     23
+    ],
+    "actives,": [
+     24
+    ],
+    "the": [
+     26,
+     33,
+     40,
+     81,
+     104,
+     107,
+     141,
+     145,
+     149,
+     165,
+     176,
+     197,
+     200,
+     203,
+     206,
+     223,
+     240,
+     245,
+     248,
+     250,
+     255,
+     261,
+     264,
+     270
+    ],
+    "intent": [
+     27
+    ],
+    "of": [
+     28,
+     35,
+     42,
+     57,
+     76,
+     144,
+     148,
+     162,
+     164,
+     179,
+     199,
+     205,
+     210,
+     219,
+     242,
+     244,
+     263,
+     272
+    ],
+    "applying": [
+     29
+    ],
+    "this": [
+     30
+    ],
+    "process": [
+     31
+    ],
+    "production": [
+     34
+    ],
+    "personalized": [
+     36
+    ],
+    "medicines": [
+     37
+    ],
+    "tailored": [
+     38
+    ],
+    "at": [
+     39
+    ],
+    "point": [
+     41
+    ],
+    "dispensing": [
+     43
+    ],
+    "or": [
+     44,
+     55,
+     235
+    ],
+    "use.": [
+     45
+    ],
+    "A": [
+     46,
+     70
+    ],
+    "filament": [
+     47
+    ],
+    "extruder": [
+     48
+    ],
+    "obtain": [
+     52
+    ],
+    "drug-loaded--paracetamol": [
+     53
+    ],
+    "(acetaminophen)": [
+     54
+    ],
+    "caffeine--filaments": [
+     56
+    ],
+    "poly(vinyl": [
+     58
+    ],
+    "alcohol)": [
+     59
+    ],
+    "characteristics": [
+     61,
+     262
+    ],
+    "suitable": [
+     62
+    ],
+    "for": [
+     63,
+     252
+    ],
+    "use": [
+     64
+    ],
+    "in": [
+     65,
+     106,
+     186,
+     247
+    ],
+    "fused-deposition": [
+     66
+    ],
+    "modeling": [
+     67
+    ],
+    "3D": [
+     68,
+     72,
+     273
+    ],
+    "printing.": [
+     69
+    ],
+    "multinozzle": [
+     71
+    ],
+    "printer": [
+     73
+    ],
+    "enabled": [
+     74
+    ],
+    "fabrication": [
+     75
+    ],
+    "capsule-shaped": [
+     77
+    ],
+    "solid": [
+     78
+    ],
+    "containing": [
+     80,
+     97,
+     126,
+     278
+    ],
+    "different": [
+     84,
+     102,
+     128
+    ],
+    "internal": [
+     85,
+     256
+    ],
+    "structures.": [
+     86
+    ],
+    "The": [
+     87,
+     267
+    ],
+    "configurations": [
+     89,
+     283
+    ],
+    "included": [
+     90
+    ],
+    "a": [
+     91,
+     111,
+     115,
+     119,
+     127,
+     172
+    ],
+    "multilayer": [
+     92,
+     207
+    ],
+    "device,": [
+     93
+    ],
+    "each": [
+     95,
+     124
+    ],
+    "layer": [
+     96
+    ],
+    "drug,": [
+     98
+    ],
+    "whose": [
+     99
+    ],
+    "identity": [
+     100
+    ],
+    "adjacent": [
+     108
+    ],
+    "layers,": [
+     109
+    ],
+    "and": [
+     110,
+     181,
+     213,
+     217,
+     284
+    ],
+    "two-compartment": [
+     112
+    ],
+    "comprising": [
+     114
+    ],
+    "caplet": [
+     116,
+     121
+    ],
+    "embedded": [
+     117
+    ],
+    "within": [
+     118
+    ],
+    "larger": [
+     120
+    ],
+    "(DuoCaplet),": [
+     122
+    ],
+    "compartment": [
+     125,
+     257
+    ],
+    "drug.": [
+     129
+    ],
+    "Raman": [
+     130
+    ],
+    "spectroscopy": [
+     131
+    ],
+    "collect": [
+     135
+    ],
+    "2-dimensional": [
+     136
+    ],
+    "hyper": [
+     137
+    ],
+    "spectral": [
+     138
+    ],
+    "arrays": [
+     139,
+     150
+    ],
+    "across": [
+     140
+    ],
+    "entire": [
+     142
+    ],
+    "surface": [
+     143
+    ],
+    "devices.": [
+     146,
+     201
+    ],
+    "Processing": [
+     147
+    ],
+    "using": [
+     151,
+     295
+    ],
+    "direct": [
+     152
+    ],
+    "classical": [
+     153
+    ],
+    "least-squares": [
+     154
+    ],
+    "component": [
+     155
+    ],
+    "matching": [
+     156
+    ],
+    "produce": [
+     158
+    ],
+    "false": [
+     159
+    ],
+    "color": [
+     160
+    ],
+    "representations": [
+     161
+    ],
+    "distribution": [
+     163
+    ],
+    "drugs": [
+     166
+    ],
+    "used.": [
+     168
+    ],
+    "This": [
+     169
+    ],
+    "clearly": [
+     170
+    ],
+    "showed": [
+     171,
+     190
+    ],
+    "definitive": [
+     173
+    ],
+    "separation": [
+     174
+    ],
+    "between": [
+     175
+    ],
+    "layers": [
+     178
+    ],
+    "paracetamol": [
+     180,
+     212
+    ],
+    "caffeine.": [
+     182
+    ],
+    "Drug": [
+     183
+    ],
+    "release": [
+     184,
+     193,
+     209,
+     234,
+     237,
+     253,
+     287
+    ],
+    "tests": [
+     185
+    ],
+    "biorelevant": [
+     187
+    ],
+    "bicarbonate": [
+     188
+    ],
+    "media": [
+     189
+    ],
+    "unique": [
+     191,
+     285
+    ],
+    "profiles": [
+     194
+    ],
+    "dependent": [
+     195,
+     259
+    ],
+    "on": [
+     196,
+     260
+    ],
+    "macrostructure": [
+     198
+    ],
+    "In": [
+     202
+    ],
+    "case": [
+     204
+    ],
+    "devices,": [
+     208
+    ],
+    "both": [
+     211
+    ],
+    "caffeine": [
+     214
+    ],
+    "simultaneous": [
+     216
+    ],
+    "independent": [
+     218
+    ],
+    "solubility.": [
+     221
+    ],
+    "With": [
+     222
+    ],
+    "DuoCaplet": [
+     224
+    ],
+    "design,": [
+     225
+    ],
+    "it": [
+     226
+    ],
+    "possible": [
+     228,
+     294
+    ],
+    "engineer": [
+     230
+    ],
+    "either": [
+     231
+    ],
+    "rapid": [
+     232
+    ],
+    "delayed": [
+     236
+    ],
+    "by": [
+     238
+    ],
+    "selecting": [
+     239
+    ],
+    "site": [
+     241
+    ],
+    "incorporation": [
+     243
+    ],
+    "device;": [
+     249
+    ],
+    "lag-time": [
+     251
+    ],
+    "from": [
+     254
+    ],
+    "external": [
+     265
+    ],
+    "layer.": [
+     266
+    ],
+    "study": [
+     268
+    ],
+    "confirms": [
+     269
+    ],
+    "potential": [
+     271
+    ],
+    "multiple-drug": [
+     277
+    ],
+    "characteristics,": [
+     288
+    ],
+    "which": [
+     289
+    ],
+    "would": [
+     290
+    ],
+    "not": [
+     291
+    ],
+    "otherwise": [
+     292
+    ],
+    "be": [
+     293
+    ],
+    "conventional": [
+     296
+    ],
+    "manufacturing": [
+     297
+    ],
+    "methods.": [
+     298
+    ]
+   },
+   "cited_by_count": 514,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W873157661",
+   "doi": "https://doi.org/10.1021/acs.nanolett.5b01688",
+   "title": "3D Printed Programmable Release Capsules",
+   "publication_year": 2015,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5102837102",
+      "display_name": "Maneesh K. Gupta",
+      "orcid": "https://orcid.org/0000-0001-8378-6595",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8378-6595"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maneesh K. Gupta",
+     "raw_affiliation_strings": [
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5009801178",
+      "display_name": "Fanben Meng",
+      "orcid": "https://orcid.org/0000-0002-3309-2568",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3309-2568"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Fanben Meng",
+     "raw_affiliation_strings": [
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5043689362",
+      "display_name": "Blake N. Johnson",
+      "orcid": "https://orcid.org/0000-0003-4668-2011",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4668-2011"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Blake N. Johnson",
+     "raw_affiliation_strings": [
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002088036",
+      "display_name": "Yong Lin Kong",
+      "orcid": "https://orcid.org/0000-0003-0270-2068",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0270-2068"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yong Lin Kong",
+     "raw_affiliation_strings": [
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5080799231",
+      "display_name": "Limei Tian",
+      "orcid": "https://orcid.org/0000-0002-1931-8567",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1931-8567"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I204465549",
+       "display_name": "Washington University in St. Louis",
+       "ror": "https://ror.org/01yc7t268",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I204465549"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Limei Tian",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States",
+       "institution_ids": [
+        "https://openalex.org/I204465549"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5089568992",
+      "display_name": "Yao\u2010Wen Yeh",
+      "orcid": "https://orcid.org/0000-0003-2483-7502",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2483-7502"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130238516",
+       "display_name": "University of Minnesota",
+       "ror": "https://ror.org/017zqws13",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130238516"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I204465549",
+       "display_name": "Washington University in St. Louis",
+       "ror": "https://ror.org/01yc7t268",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I204465549"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yao-Wen Yeh",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States",
+      "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455, United States",
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States",
+       "institution_ids": [
+        "https://openalex.org/I204465549"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455, United States",
+       "institution_ids": [
+        "https://openalex.org/I130238516"
+       ]
+      },
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5022574300",
+      "display_name": "Nina B. Masters",
+      "orcid": "https://orcid.org/0000-0002-3155-6058",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3155-6058"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I20089843",
+       "display_name": "Princeton University",
+       "ror": "https://ror.org/00hx57361",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Nina Masters",
+     "raw_affiliation_strings": [
+      "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+      "Princeton University#TAB#"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "\u2020 Department of Mechanical and Aerospace Engineering and \u2021 Department of Electrical Engineering, Princeton University, Princeton, New Jersey 08544, United States",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Princeton University#TAB#",
+       "institution_ids": [
+        "https://openalex.org/I20089843"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006211092",
+      "display_name": "Srikanth Singamaneni",
+      "orcid": "https://orcid.org/0000-0002-7203-2613",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7203-2613"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I204465549",
+       "display_name": "Washington University in St. Louis",
+       "ror": "https://ror.org/01yc7t268",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I204465549"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Srikanth Singamaneni",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering and Materials Science, Washington University in St. Louis, St. Louis, Missouri 63130, United States",
+       "institution_ids": [
+        "https://openalex.org/I204465549"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5036242738",
+      "display_name": "Michael C. McAlpine",
+      "orcid": "https://orcid.org/0000-0001-7869-7598",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7869-7598"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130238516",
+       "display_name": "University of Minnesota",
+       "ror": "https://ror.org/017zqws13",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130238516"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I2800403580",
+       "display_name": "University of Minnesota System",
+       "ror": "https://ror.org/03grvy078",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I2800403580"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Michael C. McAlpine",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455, United States",
+      "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455 (United States)"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455, United States",
+       "institution_ids": [
+        "https://openalex.org/I130238516"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, University of Minnesota, Minneapolis, Minnesota 55455 (United States)",
+       "institution_ids": [
+        "https://openalex.org/I130238516",
+        "https://openalex.org/I2800403580"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/acs.nanolett.5b01688",
+    "doi": "https://doi.org/10.1021/acs.nanolett.5b01688",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/acs.nanolett.5b01688",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S143846845",
+     "display_name": "Nano Letters",
+     "issn_l": "1530-6984",
+     "issn": [
+      "1530-6984",
+      "1530-6992"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nano Letters",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     187
+    ],
+    "development": [
+     1,
+     33
+    ],
+    "of": [
+     2,
+     38,
+     84,
+     94,
+     106,
+     134,
+     148,
+     170,
+     180,
+     189,
+     202,
+     209,
+     218,
+     231
+    ],
+    "methods": [
+     3,
+     49
+    ],
+    "for": [
+     4,
+     81,
+     160,
+     223
+    ],
+    "achieving": [
+     5
+    ],
+    "precise": [
+     6,
+     152,
+     206
+    ],
+    "spatiotemporal": [
+     7,
+     243
+    ],
+    "control": [
+     8,
+     153,
+     244
+    ],
+    "over": [
+     9,
+     154,
+     245
+    ],
+    "chemical": [
+     10
+    ],
+    "and": [
+     11,
+     27,
+     45,
+     55,
+     109,
+     157,
+     166,
+     178,
+     220
+    ],
+    "biomolecular": [
+     12,
+     57,
+     203,
+     246
+    ],
+    "gradients": [
+     13,
+     37,
+     60,
+     86
+    ],
+    "could": [
+     14
+    ],
+    "enable": [
+     15,
+     242
+    ],
+    "significant": [
+     16
+    ],
+    "advances": [
+     17
+    ],
+    "in": [
+     18,
+     225
+    ],
+    "areas": [
+     19
+    ],
+    "such": [
+     20
+    ],
+    "as": [
+     21
+    ],
+    "synthetic": [
+     22
+    ],
+    "tissue": [
+     23,
+     32
+    ],
+    "engineering,": [
+     24
+    ],
+    "biotic-abiotic": [
+     25
+    ],
+    "interfaces,": [
+     26
+    ],
+    "bionanotechnology.": [
+     28
+    ],
+    "Living": [
+     29
+    ],
+    "organisms": [
+     30
+    ],
+    "guide": [
+     31
+    ],
+    "through": [
+     34
+    ],
+    "highly": [
+     35,
+     196
+    ],
+    "orchestrated": [
+     36
+    ],
+    "biomolecules": [
+     39
+    ],
+    "that": [
+     40
+    ],
+    "direct": [
+     41
+    ],
+    "cell": [
+     42
+    ],
+    "growth,": [
+     43
+    ],
+    "migration,": [
+     44
+    ],
+    "differentiation.": [
+     46
+    ],
+    "While": [
+     47
+    ],
+    "numerous": [
+     48
+    ],
+    "have": [
+     50
+    ],
+    "been": [
+     51
+    ],
+    "developed": [
+     52
+    ],
+    "to": [
+     53,
+     75,
+     102,
+     163,
+     241
+    ],
+    "manipulate": [
+     54
+    ],
+    "implement": [
+     56
+    ],
+    "gradients,": [
+     58,
+     219
+    ],
+    "integrating": [
+     59
+    ],
+    "into": [
+     61,
+     183
+    ],
+    "multiplexed,": [
+     62
+    ],
+    "three-dimensional": [
+     63
+    ],
+    "(3D)": [
+     64
+    ],
+    "matrices": [
+     65
+    ],
+    "remains": [
+     66
+    ],
+    "a": [
+     67,
+     73,
+     110,
+     140,
+     184,
+     237
+    ],
+    "critical": [
+     68
+    ],
+    "challenge.": [
+     69
+    ],
+    "Here": [
+     70
+    ],
+    "we": [
+     71
+    ],
+    "present": [
+     72
+    ],
+    "method": [
+     74,
+     193
+    ],
+    "3D": [
+     76,
+     167,
+     191,
+     229
+    ],
+    "print": [
+     77
+    ],
+    "stimuli-responsive": [
+     78
+    ],
+    "core/shell": [
+     79
+    ],
+    "capsules": [
+     80,
+     91,
+     172,
+     234
+    ],
+    "programmable": [
+     82,
+     216,
+     232
+    ],
+    "release": [
+     83,
+     179,
+     233
+    ],
+    "multiplexed": [
+     85,
+     168
+    ],
+    "within": [
+     87
+    ],
+    "hydrogel": [
+     88,
+     185
+    ],
+    "matrices.": [
+     89
+    ],
+    "These": [
+     90
+    ],
+    "are": [
+     92
+    ],
+    "composed": [
+     93
+    ],
+    "an": [
+     95,
+     114
+    ],
+    "aqueous": [
+     96
+    ],
+    "core,": [
+     97
+    ],
+    "which": [
+     98,
+     130
+    ],
+    "can": [
+     99,
+     122
+    ],
+    "be": [
+     100,
+     123
+    ],
+    "formulated": [
+     101
+    ],
+    "maintain": [
+     103
+    ],
+    "the": [
+     104,
+     120,
+     135,
+     146,
+     149,
+     161,
+     214
+    ],
+    "activity": [
+     105
+    ],
+    "payload": [
+     107
+    ],
+    "biomolecules,": [
+     108
+    ],
+    "poly(lactic-co-glycolic)": [
+     111
+    ],
+    "acid": [
+     112
+    ],
+    "(PLGA,": [
+     113
+    ],
+    "FDA": [
+     115
+    ],
+    "approved": [
+     116
+    ],
+    "polymer)": [
+     117
+    ],
+    "shell.": [
+     118
+    ],
+    "Importantly,": [
+     119
+    ],
+    "shell": [
+     121
+    ],
+    "loaded": [
+     124
+    ],
+    "with": [
+     125,
+     139,
+     174
+    ],
+    "plasmonic": [
+     126
+    ],
+    "gold": [
+     127
+    ],
+    "nanorods": [
+     128
+    ],
+    "(AuNRs),": [
+     129
+    ],
+    "permits": [
+     131
+    ],
+    "selective": [
+     132
+    ],
+    "rupturing": [
+     133
+    ],
+    "capsule": [
+     136,
+     210
+    ],
+    "when": [
+     137
+    ],
+    "irradiated": [
+     138
+    ],
+    "laser": [
+     141
+    ],
+    "wavelength": [
+     142
+    ],
+    "specifically": [
+     143
+    ],
+    "determined": [
+     144
+    ],
+    "by": [
+     145
+    ],
+    "lengths": [
+     147
+    ],
+    "nanorods.": [
+     150
+    ],
+    "This": [
+     151
+    ],
+    "space,": [
+     155
+    ],
+    "time,": [
+     156
+    ],
+    "selectivity": [
+     158
+    ],
+    "allows": [
+     159
+    ],
+    "ability": [
+     162
+    ],
+    "pattern": [
+     164
+    ],
+    "2D": [
+     165
+    ],
+    "arrays": [
+     169
+    ],
+    "enzyme-loaded": [
+     171
+    ],
+    "along": [
+     173
+    ],
+    "tunable": [
+     175
+    ],
+    "laser-triggered": [
+     176
+    ],
+    "rupture": [
+     177
+    ],
+    "active": [
+     181
+    ],
+    "enzymes": [
+     182
+    ],
+    "ambient.": [
+     186
+    ],
+    "advantages": [
+     188
+    ],
+    "this": [
+     190
+    ],
+    "printing-based": [
+     192
+    ],
+    "include": [
+     194
+    ],
+    "(1)": [
+     195
+    ],
+    "monodisperse": [
+     197
+    ],
+    "capsules,": [
+     198
+    ],
+    "(2)": [
+     199
+    ],
+    "efficient": [
+     200
+    ],
+    "encapsulation": [
+     201
+    ],
+    "payloads,": [
+     204
+    ],
+    "(3)": [
+     205
+    ],
+    "spatial": [
+     207
+    ],
+    "patterning": [
+     208
+    ],
+    "arrays,": [
+     211
+    ],
+    "(4)": [
+     212
+    ],
+    "\"on": [
+     213
+    ],
+    "fly\"": [
+     215
+    ],
+    "reconfiguration": [
+     217
+    ],
+    "(5)": [
+     221
+    ],
+    "versatility": [
+     222
+    ],
+    "incorporation": [
+     224
+    ],
+    "hierarchical": [
+     226
+    ],
+    "architectures.": [
+     227
+    ],
+    "Indeed,": [
+     228
+    ],
+    "printing": [
+     230
+    ],
+    "may": [
+     235
+    ],
+    "represent": [
+     236
+    ],
+    "powerful": [
+     238
+    ],
+    "new": [
+     239
+    ],
+    "tool": [
+     240
+    ],
+    "gradients.": [
+     247
+    ]
+   },
+   "cited_by_count": 190,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4536147",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W3162332319",
+   "doi": "https://doi.org/10.1145/3411764.3445097",
+   "title": "Freeform Fabrication of Fluidic Edible Materials",
+   "publication_year": 2021,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5089619893",
+      "display_name": "Humphrey Yang",
+      "orcid": "https://orcid.org/0000-0002-3424-0972",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3424-0972"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Humphrey Yang",
+     "raw_affiliation_strings": [
+      "Human-Computer Interaction Institute Carnegie Mellon University, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Human-Computer Interaction Institute Carnegie Mellon University, United States",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5021342005",
+      "display_name": "Danli Luo",
+      "orcid": "https://orcid.org/0000-0001-6459-2859",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6459-2859"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Danli Luo",
+     "raw_affiliation_strings": [
+      "Human-Computer Interaction Institute Carnegie Mellon University, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Human-Computer Interaction Institute Carnegie Mellon University, United States",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5040342784",
+      "display_name": "Kuanren Qian",
+      "orcid": "https://orcid.org/0000-0002-6746-7129",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6746-7129"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Kuanren Qian",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering Carnegie Mellon University, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering Carnegie Mellon University, United States",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5052051114",
+      "display_name": "Lining Yao",
+      "orcid": "https://orcid.org/0000-0002-8842-2317",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8842-2317",
+       "https://orcid.org/0000-0003-2791-434X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Lining Yao",
+     "raw_affiliation_strings": [
+      "Human-Computer Interaction Institute Carnegie Mellon University, United States"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Human-Computer Interaction Institute Carnegie Mellon University, United States",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3411764.3445097",
+    "doi": "https://doi.org/10.1145/3411764.3445097",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3411764.3445097",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3411764.3445097",
+    "source": {
+     "id": "https://openalex.org/S4363607743",
+     "display_name": "CHI Conference on Human Factors in Computing Systems",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "From": [
+     0
+    ],
+    "providing": [
+     1
+    ],
+    "nutrition": [
+     2
+    ],
+    "to": [
+     3,
+     47,
+     64,
+     74,
+     93,
+     139
+    ],
+    "facilitating": [
+     4
+    ],
+    "social": [
+     5
+    ],
+    "exchanges,": [
+     6
+    ],
+    "food": [
+     7,
+     25,
+     42,
+     76,
+     96
+    ],
+    "plays": [
+     8
+    ],
+    "an": [
+     9,
+     27
+    ],
+    "essential": [
+     10
+    ],
+    "role": [
+     11
+    ],
+    "in": [
+     12,
+     23
+    ],
+    "our": [
+     13
+    ],
+    "daily": [
+     14
+    ],
+    "lives": [
+     15
+    ],
+    "and": [
+     16,
+     30,
+     52,
+     84,
+     111,
+     124,
+     133
+    ],
+    "cultures.": [
+     17
+    ],
+    "In": [
+     18,
+     59
+    ],
+    "HCI,": [
+     19
+    ],
+    "we": [
+     20,
+     62
+    ],
+    "are": [
+     21,
+     136
+    ],
+    "interested": [
+     22
+    ],
+    "using": [
+     24
+    ],
+    "as": [
+     26
+    ],
+    "interaction": [
+     28,
+     143
+    ],
+    "medium": [
+     29
+    ],
+    "a": [
+     31,
+     56
+    ],
+    "context": [
+     32
+    ],
+    "of": [
+     33,
+     40
+    ],
+    "personal": [
+     34
+    ],
+    "fabrication.": [
+     35
+    ],
+    "Yet,": [
+     36
+    ],
+    "the": [
+     37,
+     75,
+     81,
+     88,
+     106,
+     116,
+     141
+    ],
+    "design": [
+     38,
+     67,
+     121,
+     144
+    ],
+    "space": [
+     39,
+     68
+    ],
+    "available": [
+     41
+    ],
+    "printing": [
+     43,
+     73,
+     89,
+     117
+    ],
+    "methods": [
+     44,
+     113
+    ],
+    "is": [
+     45
+    ],
+    "limited": [
+     46
+    ],
+    "shapes": [
+     48,
+     86
+    ],
+    "with": [
+     49,
+     97
+    ],
+    "minimal": [
+     50
+    ],
+    "overhangs": [
+     51
+    ],
+    "materials": [
+     53,
+     83
+    ],
+    "that": [
+     54
+    ],
+    "have": [
+     55
+    ],
+    "paste-like": [
+     57
+    ],
+    "consistency.": [
+     58
+    ],
+    "this": [
+     60,
+     66
+    ],
+    "work,": [
+     61
+    ],
+    "seek": [
+     63
+    ],
+    "expand": [
+     65
+    ],
+    "by": [
+     69
+    ],
+    "adapting": [
+     70
+    ],
+    "support": [
+     71,
+     108
+    ],
+    "bath-assisted": [
+     72
+    ],
+    "context.": [
+     77
+    ],
+    "The": [
+     78
+    ],
+    "bath": [
+     79,
+     109
+    ],
+    "scaffolds": [
+     80
+    ],
+    "embedded": [
+     82
+    ],
+    "preserves": [
+     85
+    ],
+    "during": [
+     87
+    ],
+    "processes,": [
+     90
+    ],
+    "enabling": [
+     91
+    ],
+    "us": [
+     92
+    ],
+    "create": [
+     94
+    ],
+    "freeform": [
+     95
+    ],
+    "fluid-like": [
+     98
+    ],
+    "materials.": [
+     99
+    ],
+    "We": [
+     100
+    ],
+    "provide": [
+     101
+    ],
+    "users": [
+     102
+    ],
+    "guidelines": [
+     103
+    ],
+    "for": [
+     104
+    ],
+    "choosing": [
+     105
+    ],
+    "appropriate": [
+     107
+    ],
+    "type": [
+     110
+    ],
+    "processing": [
+     112
+    ],
+    "depending": [
+     114
+    ],
+    "on": [
+     115
+    ],
+    "material's": [
+     118
+    ],
+    "properties.": [
+     119
+    ],
+    "A": [
+     120
+    ],
+    "tool": [
+     122
+    ],
+    "suite": [
+     123
+    ],
+    "application": [
+     125
+    ],
+    "examples,": [
+     126
+    ],
+    "including": [
+     127
+    ],
+    "confectionery": [
+     128
+    ],
+    "arts,": [
+     129
+    ],
+    "4D": [
+     130
+    ],
+    "printed": [
+     131
+    ],
+    "food,": [
+     132
+    ],
+    "edible": [
+     134
+    ],
+    "displays": [
+     135
+    ],
+    "also": [
+     137
+    ],
+    "offered": [
+     138
+    ],
+    "demonstrate": [
+     140
+    ],
+    "enabled": [
+     142
+    ],
+    "space.": [
+     145
+    ]
+   },
+   "cited_by_count": 30,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3411764.3445097",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W2893109327",
+   "doi": "https://doi.org/10.1208/s12249-018-1176-z",
+   "title": "Virtual Prototyping and Parametric Design of 3D-Printed Tablets Based on the Solution of Inverse Problem",
+   "publication_year": 2018,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5038866648",
+      "display_name": "Mat\u011bj Nov\u00e1k",
+      "orcid": "https://orcid.org/0000-0001-9205-6850",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9205-6850"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Mat\u011bj Nov\u00e1k",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+      "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5111203095",
+      "display_name": "Tereza Boleslavsk\u00e1",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Tereza Boleslavsk\u00e1",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+      "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5036998425",
+      "display_name": "Zden\u011bk Grof",
+      "orcid": "https://orcid.org/0000-0002-8004-952X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8004-952X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zden\u011bk Grof",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5010112165",
+      "display_name": "Adam Wan\u011bk",
+      "orcid": "https://orcid.org/0000-0002-8926-2570",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8926-2570"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Adam Wan\u011bk",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032399643",
+      "display_name": "Ale\u0161 Zadra\u017eil",
+      "orcid": "https://orcid.org/0000-0002-9368-4004",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9368-4004"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ale\u0161 Zadra\u017eil",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5040702506",
+      "display_name": "Josef Ber\u00e1nek",
+      "orcid": "https://orcid.org/0009-0002-6933-5733",
+      "observed_orcids": [
+       "https://orcid.org/0009-0002-6933-5733",
+       "https://orcid.org/0000-0003-4857-0961"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Josef Ber\u00e1nek",
+     "raw_affiliation_strings": [
+      "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5017886000",
+      "display_name": "Pavel Kova\u010d\u00edk",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Pavel Kova\u010d\u00edk",
+     "raw_affiliation_strings": [
+      "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Zentiva, k.s, U Kabelovny 130, 102 00, Prague 10, Czech Republic",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5082076422",
+      "display_name": "Franti\u0161ek \u0160t\u0115p\u00e1nek",
+      "orcid": "https://orcid.org/0000-0001-9288-4568",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9288-4568"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I9073902",
+       "display_name": "University of Chemistry and Technology, Prague",
+       "ror": "https://ror.org/05ggn0a85",
+       "country_code": "CZ",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ],
+     "countries": [
+      "CZ"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Franti\u0161ek \u0160t\u011bp\u00e1nek",
+     "raw_affiliation_strings": [
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic. Frantisek.Stepanek@vscht.cz",
+      "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9288-4568",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic. Frantisek.Stepanek@vscht.cz",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical Engineering, University of Chemistry and Technology, Prague, Technick\u00e1 5, 166 28, Prague 6, Czech Republic",
+       "institution_ids": [
+        "https://openalex.org/I9073902"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1208/s12249-018-1176-z",
+    "doi": "https://doi.org/10.1208/s12249-018-1176-z",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1208/s12249-018-1176-z",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S1234972",
+     "display_name": "AAPS PharmSciTech",
+     "issn_l": "1530-9932",
+     "issn": [
+      "1530-9932"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "AAPS PharmSciTech",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 22,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4220699091",
+   "doi": "https://doi.org/10.1039/d1sm01761f",
+   "title": "Edible mechanical metamaterials with designed fracture for mouthfeel control",
+   "publication_year": 2022,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": null,
+      "display_name": "Andr\u00e9 Souto",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405255903",
+       "display_name": "Institute of Physics",
+       "ror": "https://ror.org/03hxzy361",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I887064364",
+       "display_name": "University of Amsterdam",
+       "ror": "https://ror.org/04dkp9463",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I887064364"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Andr\u00e9 Souto",
+     "raw_affiliation_strings": [
+      "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5002129923",
+      "display_name": "Jian Zhang",
+      "orcid": "https://orcid.org/0000-0002-8872-7348",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8872-7348"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I98358874",
+       "display_name": "Delft University of Technology",
+       "ror": "https://ror.org/02e2c7k09",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I98358874"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jian Zhang",
+     "raw_affiliation_strings": [
+      "Faculty of Mechanical, Maritime and Materials Engineering, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-8872-7348",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Mechanical, Maritime and Materials Engineering, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I98358874"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5067455650",
+      "display_name": "Alejandro M. Arag\u00f3n",
+      "orcid": "https://orcid.org/0000-0003-2275-6207",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2275-6207"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I98358874",
+       "display_name": "Delft University of Technology",
+       "ror": "https://ror.org/02e2c7k09",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I98358874"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Alejandro M. Arag\u00f3n",
+     "raw_affiliation_strings": [
+      "Faculty of Mechanical, Maritime and Materials Engineering, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2275-6207",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Faculty of Mechanical, Maritime and Materials Engineering, Delft University of Technology, Mekelweg 2, 2628 CD Delft, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I98358874"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5024814091",
+      "display_name": "Krassimir P. Velikov",
+      "orcid": "https://orcid.org/0000-0002-8838-1201",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8838-1201"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I193662353",
+       "display_name": "Utrecht University",
+       "ror": "https://ror.org/04pp8hn57",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I193662353"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4405255903",
+       "display_name": "Institute of Physics",
+       "ror": "https://ror.org/03hxzy361",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I887064364",
+       "display_name": "University of Amsterdam",
+       "ror": "https://ror.org/04dkp9463",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I887064364"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Krassimir P. Velikov",
+     "raw_affiliation_strings": [
+      "Debye Institute for NanoMaterials Science, Utrecht University, 3584 CC, Utrecht, The Netherlands",
+      "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands",
+      "Unilever Innovation Centre Wageningen, 6708 WH Wageningen, The Netherlands"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-8838-1201",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Debye Institute for NanoMaterials Science, Utrecht University, 3584 CC, Utrecht, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I193662353"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Unilever Innovation Centre Wageningen, 6708 WH Wageningen, The Netherlands",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5034935548",
+      "display_name": "Corentin Coulais",
+      "orcid": "https://orcid.org/0000-0002-3174-5836",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3174-5836"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4405255903",
+       "display_name": "Institute of Physics",
+       "ror": "https://ror.org/03hxzy361",
+       "country_code": "NL",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I887064364",
+       "display_name": "University of Amsterdam",
+       "ror": "https://ror.org/04dkp9463",
+       "country_code": "NL",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I887064364"
+       ]
+      }
+     ],
+     "countries": [
+      "NL"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Corentin Coulais",
+     "raw_affiliation_strings": [
+      "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-3174-5836",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Physics, University of Amsterdam, 1098 XH Amsterdam, The Netherlands",
+       "institution_ids": [
+        "https://openalex.org/I4405255903",
+        "https://openalex.org/I887064364"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1039/d1sm01761f",
+    "doi": "https://doi.org/10.1039/d1sm01761f",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1039/d1sm01761f",
+    "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2022/sm/d1sm01761f",
+    "source": {
+     "id": "https://openalex.org/S6377669",
+     "display_name": "Soft Matter",
+     "issn_l": "1744-683X",
+     "issn": [
+      "1744-683X",
+      "1744-6848"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "medline",
+      "norway-2",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320556",
+     "host_organization_name": "Royal Society of Chemistry",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320556"
+     ],
+     "host_organization_lineage_names": [
+      "Royal Society of Chemistry"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Soft Matter",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Metamaterials": [
+     0,
+     18
+    ],
+    "can": [
+     1
+    ],
+    "display": [
+     2
+    ],
+    "unusual": [
+     3
+    ],
+    "and": [
+     4,
+     27,
+     45,
+     80,
+     85,
+     90,
+     127
+    ],
+    "superior": [
+     5
+    ],
+    "properties": [
+     6,
+     62,
+     94
+    ],
+    "that": [
+     7,
+     92
+    ],
+    "come": [
+     8
+    ],
+    "from": [
+     9
+    ],
+    "their": [
+     10,
+     16,
+     38
+    ],
+    "carefully": [
+     11
+    ],
+    "designed": [
+     12
+    ],
+    "structure": [
+     13
+    ],
+    "rather": [
+     14
+    ],
+    "than": [
+     15
+    ],
+    "composition.": [
+     17
+    ],
+    "have": [
+     19
+    ],
+    "permeated": [
+     20
+    ],
+    "large": [
+     21
+    ],
+    "swatches": [
+     22
+    ],
+    "of": [
+     23,
+     88,
+     122
+    ],
+    "science,": [
+     24
+    ],
+    "including": [
+     25
+    ],
+    "electromagnetics": [
+     26
+    ],
+    "mechanics.": [
+     28
+    ],
+    "Although": [
+     29
+    ],
+    "metamaterials": [
+     30,
+     58,
+     109,
+     123
+    ],
+    "hold": [
+     31
+    ],
+    "the": [
+     32,
+     82,
+     86,
+     120
+    ],
+    "promise": [
+     33
+    ],
+    "for": [
+     34,
+     119
+    ],
+    "realizing": [
+     35
+    ],
+    "technological": [
+     36
+    ],
+    "advances,": [
+     37
+    ],
+    "potential": [
+     39
+    ],
+    "to": [
+     40,
+     63,
+     78,
+     105,
+     124,
+     128
+    ],
+    "enhance": [
+     41,
+     129
+    ],
+    "interactions": [
+     42
+    ],
+    "between": [
+     43
+    ],
+    "humans": [
+     44
+    ],
+    "materials": [
+     46
+    ],
+    "has": [
+     47
+    ],
+    "largely": [
+     48
+    ],
+    "remained": [
+     49
+    ],
+    "unexplored.": [
+     50
+    ],
+    "Here,": [
+     51
+    ],
+    "we": [
+     52,
+     74
+    ],
+    "devise": [
+     53
+    ],
+    "a": [
+     54,
+     71
+    ],
+    "class": [
+     55
+    ],
+    "edible": [
+     56,
+     108
+    ],
+    "mechanical": [
+     57
+    ],
+    "with": [
+     59,
+     110
+    ],
+    "tailored": [
+     60
+    ],
+    "fracture": [
+     61,
+     83,
+     113,
+     126
+    ],
+    "control": [
+     64,
+     81,
+     125
+    ],
+    "mouthfeel": [
+     65,
+     98
+    ],
+    "sensory": [
+     66
+    ],
+    "experience.": [
+     67,
+     99
+    ],
+    "Using": [
+     68
+    ],
+    "chocolate": [
+     69
+    ],
+    "as": [
+     70
+    ],
+    "model": [
+     72
+    ],
+    "material,": [
+     73
+    ],
+    "first": [
+     75
+    ],
+    "demonstrate": [
+     76,
+     91
+    ],
+    "how": [
+     77
+    ],
+    "create": [
+     79
+    ],
+    "anisotropy,": [
+     84
+    ],
+    "number": [
+     87
+    ],
+    "cracks,": [
+     89
+    ],
+    "these": [
+     93
+    ],
+    "are": [
+     95
+    ],
+    "captured": [
+     96
+    ],
+    "in": [
+     97
+    ],
+    "We": [
+     100
+    ],
+    "further": [
+     101
+    ],
+    "use": [
+     102,
+     121
+    ],
+    "topology": [
+     103
+    ],
+    "optimization": [
+     104
+    ],
+    "rationally": [
+     106
+    ],
+    "design": [
+     107
+    ],
+    "maximally": [
+     111
+    ],
+    "anisotropic": [
+     112
+    ],
+    "strength.": [
+     114
+    ],
+    "Our": [
+     115
+    ],
+    "work": [
+     116
+    ],
+    "opens": [
+     117
+    ],
+    "avenues": [
+     118
+    ],
+    "human-matter": [
+     130
+    ],
+    "interactions.": [
+     131
+    ]
+   },
+   "cited_by_count": 18,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://pubs.rsc.org/en/content/articlepdf/2022/sm/d1sm01761f",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W2042762206",
+   "doi": "https://doi.org/10.1021/jf980090f",
+   "title": "Computer Simulation of Flavor Release from Solid Foods in the Mouth",
+   "publication_year": 1998,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5017811793",
+      "display_name": "Marcus Harrison",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2799300731",
+       "display_name": "Norwich Research Park",
+       "ror": "https://ror.org/0062dz060",
+       "country_code": "GB",
+       "type": "archive",
+       "lineage": [
+        "https://openalex.org/I2799300731"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I3018370718",
+       "display_name": "Quadram Institute",
+       "ror": "https://ror.org/04td3ys19",
+       "country_code": "GB",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2799693246",
+        "https://openalex.org/I3018370718",
+        "https://openalex.org/I4210087105"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Marcus Harrison",
+     "raw_affiliation_strings": [
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Steven Campbell",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2799300731",
+       "display_name": "Norwich Research Park",
+       "ror": "https://ror.org/0062dz060",
+       "country_code": "GB",
+       "type": "archive",
+       "lineage": [
+        "https://openalex.org/I2799300731"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I3018370718",
+       "display_name": "Quadram Institute",
+       "ror": "https://ror.org/04td3ys19",
+       "country_code": "GB",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2799693246",
+        "https://openalex.org/I3018370718",
+        "https://openalex.org/I4210087105"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Steven Campbell",
+     "raw_affiliation_strings": [
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5109898064",
+      "display_name": "B.P. Hills",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2799300731",
+       "display_name": "Norwich Research Park",
+       "ror": "https://ror.org/0062dz060",
+       "country_code": "GB",
+       "type": "archive",
+       "lineage": [
+        "https://openalex.org/I2799300731"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I3018370718",
+       "display_name": "Quadram Institute",
+       "ror": "https://ror.org/04td3ys19",
+       "country_code": "GB",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I2799693246",
+        "https://openalex.org/I3018370718",
+        "https://openalex.org/I4210087105"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Brian P. Hills",
+     "raw_affiliation_strings": [
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+      "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich, NR4\u20097UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Food Research, Norwich Research Park, Colney Lane, Norwich NR4 7UA, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I2799300731",
+        "https://openalex.org/I3018370718"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/jf980090f",
+    "doi": "https://doi.org/10.1021/jf980090f",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/jf980090f",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S134644764",
+     "display_name": "Journal of Agricultural and Food Chemistry",
+     "issn_l": "0021-8561",
+     "issn": [
+      "0021-8561",
+      "1520-5118"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-3",
+      "ki-jl-2",
+      "medline",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Agricultural and Food Chemistry",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "computer": [
+     1
+    ],
+    "simulation": [
+     2
+    ],
+    "describing": [
+     3
+    ],
+    "flavor": [
+     4,
+     18,
+     27,
+     81,
+     120
+    ],
+    "release": [
+     5,
+     19,
+     82,
+     121
+    ],
+    "from": [
+     6
+    ],
+    "solid": [
+     7
+    ],
+    "foods": [
+     8
+    ],
+    "in": [
+     9,
+     98
+    ],
+    "the": [
+     10,
+     24,
+     30,
+     38,
+     52,
+     77,
+     86,
+     91,
+     95,
+     102,
+     117
+    ],
+    "mouth": [
+     11
+    ],
+    "is": [
+     12,
+     20,
+     57
+    ],
+    "presented.": [
+     13
+    ],
+    "The": [
+     14,
+     54,
+     73
+    ],
+    "rate-limiting": [
+     15
+    ],
+    "step": [
+     16
+    ],
+    "for": [
+     17
+    ],
+    "assumed": [
+     21
+    ],
+    "to": [
+     22,
+     65
+    ],
+    "be": [
+     23,
+     35
+    ],
+    "transport": [
+     25
+    ],
+    "of": [
+     26,
+     41,
+     80,
+     94,
+     119
+    ],
+    "volatiles": [
+     28
+    ],
+    "across": [
+     29
+    ],
+    "food\u2212saliva": [
+     31
+    ],
+    "interface,": [
+     32
+    ],
+    "which": [
+     33
+    ],
+    "can": [
+     34
+    ],
+    "described": [
+     36
+    ],
+    "by": [
+     37,
+     59
+    ],
+    "stagnant-layer": [
+     39
+    ],
+    "theory": [
+     40
+    ],
+    "mass": [
+     42,
+     87,
+     127
+    ],
+    "transfer.": [
+     43
+    ],
+    "Saliva": [
+     44
+    ],
+    "flow,": [
+     45
+    ],
+    "mastication,": [
+     46
+    ],
+    "and": [
+     47,
+     62,
+     90,
+     105,
+     112
+    ],
+    "swallowing": [
+     48,
+     113
+    ],
+    "are": [
+     49
+    ],
+    "incorporated": [
+     50
+    ],
+    "into": [
+     51
+    ],
+    "model.": [
+     53
+    ],
+    "mastication": [
+     55,
+     111,
+     132
+    ],
+    "process": [
+     56
+    ],
+    "simulated": [
+     58
+    ],
+    "introducing": [
+     60
+    ],
+    "selection": [
+     61
+    ],
+    "breakage": [
+     63
+    ],
+    "functions": [
+     64
+    ],
+    "generate": [
+     66
+    ],
+    "particle": [
+     67
+    ],
+    "size": [
+     68
+    ],
+    "distributions": [
+     69
+    ],
+    "after": [
+     70
+    ],
+    "each": [
+     71
+    ],
+    "chew.": [
+     72
+    ],
+    "results": [
+     74
+    ],
+    "predict": [
+     75
+    ],
+    "that": [
+     76
+    ],
+    "initial": [
+     78
+    ],
+    "rate": [
+     79
+    ],
+    "primarily": [
+     83
+    ],
+    "depends": [
+     84
+    ],
+    "on": [
+     85,
+     101
+    ],
+    "transfer": [
+     88
+    ],
+    "coefficient": [
+     89
+    ],
+    "fracture": [
+     92
+    ],
+    "mechanics": [
+     93
+    ],
+    "food,": [
+     96
+    ],
+    "which,": [
+     97
+    ],
+    "turn,": [
+     99
+    ],
+    "depend": [
+     100
+    ],
+    "food's": [
+     103
+    ],
+    "structure": [
+     104
+    ],
+    "composition.": [
+     106
+    ],
+    "In": [
+     107
+    ],
+    "contrast,": [
+     108
+    ],
+    "an": [
+     109
+    ],
+    "individual's": [
+     110
+    ],
+    "pattern": [
+     114
+    ],
+    "greatly": [
+     115
+    ],
+    "influences": [
+     116
+    ],
+    "rates": [
+     118
+    ],
+    "at": [
+     122
+    ],
+    "longer": [
+     123
+    ],
+    "times.": [
+     124
+    ],
+    "Keywords:": [
+     125
+    ],
+    "Interfacial": [
+     126
+    ],
+    "transfer;": [
+     128
+    ],
+    "swallowing;": [
+     129
+    ],
+    "saliva;": [
+     130
+    ],
+    "partitioning;": [
+     131
+    ]
+   },
+   "cited_by_count": 47,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4409870590",
+   "doi": "https://doi.org/10.1145/3706599.3720200",
+   "title": "AromaBite: Augmenting Flavor Experiences Through Edible Retronasal Scent Release",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5028859657",
+      "display_name": "Yucheng Li",
+      "orcid": "https://orcid.org/0009-0005-1179-9465",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-1179-9465"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I181326427",
+       "display_name": "Donghua University",
+       "ror": "https://ror.org/035psfh38",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yucheng Li",
+     "raw_affiliation_strings": [
+      "College of Fashion and Design, Donghua University, Shanghai, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0005-1179-9465",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Fashion and Design, Donghua University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5013069970",
+      "display_name": "Yanan Wang",
+      "orcid": "https://orcid.org/0000-0001-9053-3270",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9053-3270"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I181326427",
+       "display_name": "Donghua University",
+       "ror": "https://ror.org/035psfh38",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yanan Wang",
+     "raw_affiliation_strings": [
+      "College of Fashion and Design, Donghua University, Shanghai, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9053-3270",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Fashion and Design, Donghua University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5117354346",
+      "display_name": "Mengyuan Xiong",
+      "orcid": "https://orcid.org/0009-0006-0713-7319",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-0713-7319"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I181326427",
+       "display_name": "Donghua University",
+       "ror": "https://ror.org/035psfh38",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Mengyuan Xiong",
+     "raw_affiliation_strings": [
+      "Donghua University, Shanghai, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0006-0713-7319",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Donghua University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5030150257",
+      "display_name": "Max Chen",
+      "orcid": "https://orcid.org/0000-0002-2738-6017",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2738-6017"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I107077323",
+       "display_name": "Worcester Polytechnic Institute",
+       "ror": "https://ror.org/05ejpqr48",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I107077323"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Max Chen",
+     "raw_affiliation_strings": [
+      "Interactive Media and Game Development, Worcester Polytechnic Institute, Worcester, Massachusetts, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2738-6017",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Interactive Media and Game Development, Worcester Polytechnic Institute, Worcester, Massachusetts, USA",
+       "institution_ids": [
+        "https://openalex.org/I107077323"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006499219",
+      "display_name": "Yifan Yan",
+      "orcid": "https://orcid.org/0009-0007-5735-1193",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-5735-1193"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I181326427",
+       "display_name": "Donghua University",
+       "ror": "https://ror.org/035psfh38",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yifan Yan",
+     "raw_affiliation_strings": [
+      "Donghua University, Shanghai, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-5735-1193",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Donghua University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I181326427"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100749818",
+      "display_name": "Junxian Li",
+      "orcid": "https://orcid.org/0009-0002-1408-9993",
+      "observed_orcids": [
+       "https://orcid.org/0009-0002-1408-9993"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I76130692",
+       "display_name": "Zhejiang University",
+       "ror": "https://ror.org/00a2xv884",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I76130692"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Junxian Li",
+     "raw_affiliation_strings": [
+      "College of Computer Science and Technology, Zhejiang University, Hangzhou, Zhejiang, China"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0002-1408-9993",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Computer Science and Technology, Zhejiang University, Hangzhou, Zhejiang, China",
+       "institution_ids": [
+        "https://openalex.org/I76130692"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101930301",
+      "display_name": "Qi Wang",
+      "orcid": "https://orcid.org/0000-0002-2688-8306",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2688-8306"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I116953780",
+       "display_name": "Tongji University",
+       "ror": "https://ror.org/03rc6as71",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I116953780"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Qi Wang",
+     "raw_affiliation_strings": [
+      "College of Design and Innovation, Tongji University, Shanghai, China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2688-8306",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Design and Innovation, Tongji University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I116953780"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": null,
+      "display_name": "Preben Hansen",
+      "orcid": "https://orcid.org/0000-0002-2466-2530",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2466-2530"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161593684",
+       "display_name": "Stockholm University",
+       "ror": "https://ror.org/05f0yaq80",
+       "country_code": "SE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161593684"
+       ]
+      }
+     ],
+     "countries": [
+      "SE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Preben Hansen",
+     "raw_affiliation_strings": [
+      "Dept of Computer and Systems Sciences, Stockholm University, Kista, Sweden"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2466-2530",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Dept of Computer and Systems Sciences, Stockholm University, Kista, Sweden",
+       "institution_ids": [
+        "https://openalex.org/I161593684"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3706599.3720200",
+    "doi": "https://doi.org/10.1145/3706599.3720200",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/3706599.3720200",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407087610",
+     "display_name": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": null,
+   "cited_by_count": 2,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7169511480",
+   "doi": "https://doi.org/10.1002/advs.76523",
+   "title": "Multiscale Coupling From Mastication to Retronasal Aroma Perception: The PG\u2010DTCFN Model and Multiphysics Simulation",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5056984938",
+      "display_name": "Che Shen",
+      "orcid": "https://orcid.org/0000-0003-1188-7332",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1188-7332"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Che Shen",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1188-7332",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108563459",
+      "display_name": "Xiongfeng He",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xiongfeng He",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5133765473",
+      "display_name": "Zihao Li",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zihao Li",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5133821154",
+      "display_name": "Zidong Chen",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I139322472",
+       "display_name": "Universiti Sains Malaysia",
+       "ror": "https://ror.org/02rgb2k63",
+       "country_code": "MY",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I139322472"
+       ]
+      }
+     ],
+     "countries": [
+      "MY"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zidong Chen",
+     "raw_affiliation_strings": [
+      "School of Computer Sciences Universiti Sains Malaysia  Gelugor Penang Malaysia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Computer Sciences Universiti Sains Malaysia  Gelugor Penang Malaysia",
+       "institution_ids": [
+        "https://openalex.org/I139322472"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5141090214",
+      "display_name": "Jiajin Sun",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jiajin Sun",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5114219302",
+      "display_name": "Xinyu Jiang",
+      "orcid": "https://orcid.org/0009-0006-5748-4044",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-5748-4044"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Xinyu Jiang",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5157733183",
+      "display_name": "Yunhui Zhang",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yunhui Zhang",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5133780823",
+      "display_name": "Lizhang Wu",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Lizhang Wu",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5141105794",
+      "display_name": "Ran Wang",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ran Wang",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": null,
+      "display_name": "Jingnan Lu",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jingnan Lu",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100408046",
+      "display_name": "Bo Wang",
+      "orcid": "https://orcid.org/0000-0002-0443-5912",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0443-5912"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I97009856",
+       "display_name": "Bohai University",
+       "ror": "https://ror.org/01kdzej58",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I97009856"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Bo Wang",
+     "raw_affiliation_strings": [
+      "College of Food Science and Technology Bohai University  Jinzhou China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0443-5912",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "College of Food Science and Technology Bohai University  Jinzhou China",
+       "institution_ids": [
+        "https://openalex.org/I97009856"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5055971785",
+      "display_name": "Kezhou Cai",
+      "orcid": "https://orcid.org/0000-0001-9676-0829",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9676-0829"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Kezhou Cai",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9676-0829",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5001283133",
+      "display_name": "Baocai Xu",
+      "orcid": "https://orcid.org/0000-0002-0706-8863",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0706-8863"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16365422",
+       "display_name": "Hefei University of Technology",
+       "ror": "https://ror.org/02czkny70",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Baocai Xu",
+     "raw_affiliation_strings": [
+      "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0706-8863",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Engineering Research Center of Bio\u2010process Ministry of Education Hefei University of Technology  Hefei China",
+       "institution_ids": [
+        "https://openalex.org/I16365422"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1002/advs.76523",
+    "doi": "https://doi.org/10.1002/advs.76523",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1002/advs.76523",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2737737698",
+     "display_name": "Advanced Science",
+     "issn_l": "2198-3844",
+     "issn": [
+      "2198-3844"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-b",
+      "jufo-1",
+      "ki-jl-2",
+      "medline",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advanced Science",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Retronasal": [
+     0
+    ],
+    "olfaction": [
+     1
+    ],
+    "is": [
+     2,
+     146
+    ],
+    "central": [
+     3,
+     18,
+     50
+    ],
+    "to": [
+     4,
+     16,
+     38,
+     49,
+     140,
+     191
+    ],
+    "food": [
+     5
+    ],
+    "flavor": [
+     6,
+     218
+    ],
+    "perception,": [
+     7
+    ],
+    "yet": [
+     8
+    ],
+    "its": [
+     9
+    ],
+    "multiscale": [
+     10
+    ],
+    "mechanisms": [
+     11
+    ],
+    "from": [
+     12,
+     46,
+     112,
+     137,
+     189
+    ],
+    "the": [
+     13,
+     17,
+     44,
+     65,
+     87,
+     185
+    ],
+    "oral": [
+     14
+    ],
+    "processing": [
+     15
+    ],
+    "nervous": [
+     19
+    ],
+    "system": [
+     20
+    ],
+    "lack": [
+     21
+    ],
+    "systematic": [
+     22
+    ],
+    "elucidation.": [
+     23
+    ],
+    "This": [
+     24,
+     144,
+     194
+    ],
+    "study": [
+     25,
+     195
+    ],
+    "employs": [
+     26
+    ],
+    "grilled": [
+     27
+    ],
+    "lamb": [
+     28
+    ],
+    "skewers": [
+     29
+    ],
+    "as": [
+     30
+    ],
+    "a": [
+     31,
+     40,
+     70,
+     76,
+     158,
+     180,
+     197,
+     213
+    ],
+    "model,": [
+     32
+    ],
+    "integrating": [
+     33,
+     200
+    ],
+    "multi-dimensional": [
+     34
+    ],
+    "data": [
+     35
+    ],
+    "and": [
+     36,
+     61,
+     125,
+     153,
+     209
+    ],
+    "simulations": [
+     37
+    ],
+    "construct": [
+     39
+    ],
+    "research": [
+     41
+    ],
+    "paradigm": [
+     42,
+     216
+    ],
+    "tracing": [
+     43
+    ],
+    "pathway": [
+     45
+    ],
+    "bolus": [
+     47,
+     59,
+     204
+    ],
+    "release": [
+     48
+    ],
+    "perception.": [
+     51
+    ],
+    "Results": [
+     52
+    ],
+    "reveal": [
+     53
+    ],
+    "that": [
+     54
+    ],
+    "extended": [
+     55
+    ],
+    "grilling": [
+     56
+    ],
+    "time": [
+     57
+    ],
+    "increases": [
+     58
+    ],
+    "hardness": [
+     60
+    ],
+    "chewing": [
+     62,
+     190
+    ],
+    "force,": [
+     63
+    ],
+    "with": [
+     64,
+     91,
+     118
+    ],
+    "12": [
+     66
+    ],
+    "min": [
+     67
+    ],
+    "sample": [
+     68
+    ],
+    "exhibiting": [
+     69
+    ],
+    "collision": [
+     71
+    ],
+    "intensity": [
+     72
+    ],
+    "of": [
+     73,
+     100,
+     109,
+     175
+    ],
+    "1.128,": [
+     74
+    ],
+    "establishing": [
+     75
+    ],
+    "dual-kinetic": [
+     77
+    ],
+    "profile": [
+     78
+    ],
+    "for": [
+     79,
+     161,
+     217
+    ],
+    "aroma": [
+     80,
+     84,
+     111,
+     177
+    ],
+    "release.": [
+     81
+    ],
+    "Efficiently": [
+     82
+    ],
+    "transported": [
+     83
+    ],
+    "molecules": [
+     85
+    ],
+    "target": [
+     86
+    ],
+    "olfactory": [
+     88
+    ],
+    "cleft": [
+     89
+    ],
+    "region,": [
+     90
+    ],
+    "characteristic": [
+     92
+    ],
+    "volatile": [
+     93
+    ],
+    "compounds": [
+     94
+    ],
+    "substantially": [
+     95
+    ],
+    "enriched": [
+     96
+    ],
+    "at": [
+     97
+    ],
+    "30": [
+     98
+    ],
+    "s": [
+     99
+    ],
+    "chewing.": [
+     101
+    ],
+    "Electroencephalogram": [
+     102
+    ],
+    "(EEG)": [
+     103
+    ],
+    "analysis": [
+     104
+    ],
+    "distinguishes": [
+     105
+    ],
+    "basic": [
+     106
+    ],
+    "neural": [
+     107,
+     210
+    ],
+    "encoding": [
+     108
+    ],
+    "isolated": [
+     110
+    ],
+    "multisensory": [
+     113
+    ],
+    "cross-modal": [
+     114
+    ],
+    "integration": [
+     115
+    ],
+    "during": [
+     116
+    ],
+    "eating,": [
+     117
+    ],
+    "enhanced": [
+     119
+    ],
+    "coupling": [
+     120
+    ],
+    "between": [
+     121
+    ],
+    "prefrontal": [
+     122
+    ],
+    "alpha": [
+     123
+    ],
+    "asymmetry": [
+     124
+    ],
+    "midline": [
+     126
+    ],
+    "theta": [
+     127
+    ],
+    "power": [
+     128
+    ],
+    "(r": [
+     129
+    ],
+    "=": [
+     130
+    ],
+    "0.36),": [
+     131
+    ],
+    "delineating": [
+     132
+    ],
+    "an": [
+     133
+    ],
+    "inferred": [
+     134
+    ],
+    "three-stage": [
+     135
+    ],
+    "framework": [
+     136,
+     145,
+     199
+    ],
+    "peripheral": [
+     138
+    ],
+    "input": [
+     139
+    ],
+    "reward-associated": [
+     141
+    ],
+    "cortical": [
+     142
+    ],
+    "responses.": [
+     143
+    ],
+    "proposed": [
+     147
+    ],
+    "based": [
+     148
+    ],
+    "on": [
+     149
+    ],
+    "EEG": [
+     150
+    ],
+    "spatiotemporal": [
+     151
+    ],
+    "patterns": [
+     152
+    ],
+    "source": [
+     154
+    ],
+    "localization": [
+     155
+    ],
+    "results,": [
+     156
+    ],
+    "providing": [
+     157,
+     212
+    ],
+    "testable": [
+     159
+    ],
+    "model": [
+     160
+    ],
+    "future": [
+     162
+    ],
+    "mechanistic": [
+     163
+    ],
+    "studies.": [
+     164
+    ],
+    "A": [
+     165
+    ],
+    "physics-guided": [
+     166
+    ],
+    "dual-timescale": [
+     167
+    ],
+    "cross-field": [
+     168
+    ],
+    "interaction": [
+     169
+    ],
+    "network": [
+     170
+    ],
+    "achieves": [
+     171
+    ],
+    "high-accuracy,": [
+     172
+    ],
+    "interpretable": [
+     173
+    ],
+    "prediction": [
+     174
+    ],
+    "retronasal": [
+     176
+    ],
+    "intensity,": [
+     178
+    ],
+    "while": [
+     179
+    ],
+    "complementary": [
+     181
+    ],
+    "multiphysics": [
+     182
+    ],
+    "simulation": [
+     183
+    ],
+    "reproduces": [
+     184
+    ],
+    "complete": [
+     186
+    ],
+    "physical": [
+     187
+    ],
+    "process": [
+     188
+    ],
+    "nasal": [
+     192
+    ],
+    "transport.": [
+     193
+    ],
+    "pioneers": [
+     196
+    ],
+    "unified": [
+     198
+    ],
+    "macro-scale": [
+     201
+    ],
+    "processing,": [
+     202
+    ],
+    "meso-scale": [
+     203
+    ],
+    "evolution,": [
+     205
+    ],
+    "micro-scale": [
+     206
+    ],
+    "molecular": [
+     207
+    ],
+    "transport,": [
+     208
+    ],
+    "responses,": [
+     211
+    ],
+    "transferable": [
+     214
+    ],
+    "methodological": [
+     215
+    ],
+    "science.": [
+     219
+    ]
+   },
+   "cited_by_count": 1,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://doi.org/10.1002/advs.76523",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417289395",
+   "doi": "https://doi.org/10.1016/j.cad.2026.104136",
+   "title": "PILL-CoDe: Inverse design of polypills via automatic differentiation for prescribed drug-release kinetics",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5071750843",
+      "display_name": "Rahul Kumar Padhy",
+      "orcid": "https://orcid.org/0009-0000-0500-4308",
+      "observed_orcids": [
+       "https://orcid.org/0009-0000-0500-4308"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I135310074",
+       "display_name": "University of Wisconsin\u2013Madison",
+       "ror": "https://ror.org/01y2jtd41",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I135310074"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Rahul Kumar Padhy",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering, University of Wisconsin-Madison, Madison, WI, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, University of Wisconsin-Madison, Madison, WI, USA",
+       "institution_ids": [
+        "https://openalex.org/I135310074"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5087134720",
+      "display_name": "Aaditya Chandrasekhar",
+      "orcid": "https://orcid.org/0000-0002-3124-6631",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3124-6631"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I111979921",
+       "display_name": "Northwestern University",
+       "ror": "https://ror.org/000e0be47",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I111979921"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Aaditya Chandrasekhar",
+     "raw_affiliation_strings": [
+      "Department of Mechanical Engineering, Northwestern University, Evanston, IL, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Mechanical Engineering, Northwestern University, Evanston, IL, USA",
+       "institution_ids": [
+        "https://openalex.org/I111979921"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5006261007",
+      "display_name": "Amir M. Mirzendehdel",
+      "orcid": "https://orcid.org/0000-0002-4407-1877",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4407-1877"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I146416000",
+       "display_name": "University of Kansas",
+       "ror": "https://ror.org/001tmjg57",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I146416000"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Amir M. Mirzendehdel",
+     "raw_affiliation_strings": [
+      "Department of Aerospace Engineering, University of Kansas, Lawrence, KS, USA"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Aerospace Engineering, University of Kansas, Lawrence, KS, USA",
+       "institution_ids": [
+        "https://openalex.org/I146416000"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.cad.2026.104136",
+    "doi": "https://doi.org/10.1016/j.cad.2026.104136",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.cad.2026.104136",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0010448526001065/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210171473",
+     "display_name": "Computer-Aided Design",
+     "issn_l": "0010-4485",
+     "issn": [
+      "0010-4485",
+      "1879-2685"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "ccf-b",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computer-Aided Design",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Polypills": [
+     0
+    ],
+    "are": [
+     1,
+     61
+    ],
+    "single": [
+     2
+    ],
+    "oral": [
+     3
+    ],
+    "dosage": [
+     4
+    ],
+    "forms": [
+     5
+    ],
+    "that": [
+     6,
+     84
+    ],
+    "combine": [
+     7
+    ],
+    "multiple": [
+     8
+    ],
+    "active": [
+     9
+    ],
+    "pharmaceutical": [
+     10
+    ],
+    "ingredients": [
+     11
+    ],
+    "and": [
+     12,
+     21,
+     74,
+     89,
+     117,
+     127,
+     151,
+     162,
+     172
+    ],
+    "excipients,": [
+     13,
+     39
+    ],
+    "enabling": [
+     14
+    ],
+    "fixed-dose": [
+     15
+    ],
+    "combination": [
+     16
+    ],
+    "therapies,": [
+     17
+    ],
+    "coordinated": [
+     18
+    ],
+    "multi-phase": [
+     19
+    ],
+    "release,": [
+     20
+    ],
+    "precise": [
+     22
+    ],
+    "customization": [
+     23,
+     42
+    ],
+    "of": [
+     24,
+     37,
+     43,
+     67,
+     71,
+     103,
+     113,
+     124,
+     149,
+     169
+    ],
+    "patient-specific": [
+     25
+    ],
+    "treatment": [
+     26
+    ],
+    "protocols.": [
+     27
+    ],
+    "Recent": [
+     28
+    ],
+    "advances": [
+     29
+    ],
+    "in": [
+     30,
+     132
+    ],
+    "additive": [
+     31
+    ],
+    "manufacturing": [
+     32
+    ],
+    "facilitate": [
+     33
+    ],
+    "the": [
+     34,
+     64,
+     68,
+     104,
+     114,
+     134,
+     158
+    ],
+    "physical": [
+     35
+    ],
+    "realization": [
+     36
+    ],
+    "multi-material": [
+     38
+    ],
+    "offering": [
+     40
+    ],
+    "superior": [
+     41
+    ],
+    "target": [
+     44,
+     174
+    ],
+    "release": [
+     45,
+     75,
+     175
+    ],
+    "profiles.": [
+     46,
+     176
+    ],
+    "However,": [
+     47
+    ],
+    "polypill": [
+     48,
+     81
+    ],
+    "formulations": [
+     49
+    ],
+    "remain": [
+     50
+    ],
+    "tuned": [
+     51
+    ],
+    "by": [
+     52
+    ],
+    "ad": [
+     53
+    ],
+    "hoc": [
+     54
+    ],
+    "parameter": [
+     55
+    ],
+    "sweeps.": [
+     56
+    ],
+    "The": [
+     57,
+     97
+    ],
+    "current": [
+     58
+    ],
+    "design": [
+     59
+    ],
+    "workflows": [
+     60
+    ],
+    "ill-suited": [
+     62
+    ],
+    "for": [
+     63,
+     146
+    ],
+    "systematic": [
+     65
+    ],
+    "exploration": [
+     66
+    ],
+    "high-dimensional": [
+     69
+    ],
+    "space": [
+     70
+    ],
+    "shapes,": [
+     72
+    ],
+    "compositions,": [
+     73
+    ],
+    "behaviors.": [
+     76
+    ],
+    "We": [
+     77,
+     156
+    ],
+    "present": [
+     78
+    ],
+    "PILL-CoDe,": [
+     79
+    ],
+    "a": [
+     80,
+     100,
+     108,
+     121
+    ],
+    "co-design": [
+     82
+    ],
+    "framework": [
+     83,
+     98
+    ],
+    "simultaneously": [
+     85
+    ],
+    "optimizes": [
+     86
+    ],
+    "tablet": [
+     87
+    ],
+    "geometry": [
+     88,
+     106
+    ],
+    "excipient": [
+     90,
+     115
+    ],
+    "distribution": [
+     91
+    ],
+    "to": [
+     92
+    ],
+    "match": [
+     93
+    ],
+    "prescribed": [
+     94
+    ],
+    "drug-release": [
+     95
+    ],
+    "kinetics.": [
+     96
+    ],
+    "couples": [
+     99
+    ],
+    "supershape": [
+     101
+    ],
+    "parametrization": [
+     102
+    ],
+    "pill": [
+     105
+    ],
+    "with": [
+     107,
+     140
+    ],
+    "coordinate-based": [
+     109
+    ],
+    "neural": [
+     110
+    ],
+    "network": [
+     111
+    ],
+    "representation": [
+     112
+    ],
+    "distribution,": [
+     116
+    ],
+    "governs": [
+     118
+    ],
+    "dissolution": [
+     119
+    ],
+    "through": [
+     120,
+     160
+    ],
+    "coupled": [
+     122
+    ],
+    "system": [
+     123
+    ],
+    "modified": [
+     125
+    ],
+    "Allen-Cahn": [
+     126
+    ],
+    "Fickian": [
+     128
+    ],
+    "diffusion": [
+     129
+    ],
+    "equations.": [
+     130
+    ],
+    "Implemented": [
+     131
+    ],
+    "JAX,": [
+     133
+    ],
+    "entire": [
+     135
+    ],
+    "pipeline": [
+     136
+    ],
+    "is": [
+     137
+    ],
+    "end-to-end": [
+     138
+    ],
+    "differentiable,": [
+     139
+    ],
+    "automatic": [
+     141
+    ],
+    "differentiation": [
+     142
+    ],
+    "providing": [
+     143
+    ],
+    "exact": [
+     144
+    ],
+    "sensitivities": [
+     145
+    ],
+    "gradient-based": [
+     147
+    ],
+    "co-optimization": [
+     148
+    ],
+    "shape": [
+     150
+    ],
+    "composition": [
+     152
+    ],
+    "under": [
+     153
+    ],
+    "manufacturability": [
+     154
+    ],
+    "constraints.": [
+     155
+    ],
+    "demonstrate": [
+     157
+    ],
+    "method": [
+     159
+    ],
+    "single-phase": [
+     161
+    ],
+    "multi-excipient": [
+     163
+    ],
+    "case": [
+     164
+    ],
+    "studies,": [
+     165
+    ],
+    "showing": [
+     166
+    ],
+    "accurate": [
+     167
+    ],
+    "matching": [
+     168
+    ],
+    "both": [
+     170
+    ],
+    "monotonic": [
+     171
+    ],
+    "non-monotonic": [
+     173
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0010448526001065/pdf",
+    "any_repository_has_fulltext": true
+   }
+  },
+  {
+   "id": "https://openalex.org/W7164568427",
+   "doi": "https://doi.org/10.1145/3800645.3812893",
+   "title": "ChewTect: Designing Temporal Food Texture via Computational Molding",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5033554424",
+      "display_name": "Yamato Miyatake",
+      "orcid": "https://orcid.org/0000-0003-1241-0114",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1241-0114"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I72253084",
+       "display_name": "Saitama University",
+       "ror": "https://ror.org/02evnh647",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Yamato Miyatake",
+     "raw_affiliation_strings": [
+      "Graduate School of Science and Engineering, Saitama University, Saitama, Saitama, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-1241-0114",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate School of Science and Engineering, Saitama University, Saitama, Saitama, Japan",
+       "institution_ids": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5138526743",
+      "display_name": "Aoi Yamada",
+      "orcid": "https://orcid.org/0009-0007-0033-216X",
+      "observed_orcids": [
+       "https://orcid.org/0009-0007-0033-216X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I72253084",
+       "display_name": "Saitama University",
+       "ror": "https://ror.org/02evnh647",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Aoi Yamada",
+     "raw_affiliation_strings": [
+      "Graduate School of Science and Engineering, Saitama University, Saitama, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0009-0007-0033-216X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate School of Science and Engineering, Saitama University, Saitama, Japan",
+       "institution_ids": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5067580146",
+      "display_name": "Huaishu Peng",
+      "orcid": "https://orcid.org/0000-0002-2749-4835",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2749-4835"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I66946132",
+       "display_name": "University of Maryland, College Park",
+       "ror": "https://ror.org/047s2c258",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I66946132"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Huaishu Peng",
+     "raw_affiliation_strings": [
+      "Computer Science, University of Maryland, College Park, Maryland, USA"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-2749-4835",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Computer Science, University of Maryland, College Park, Maryland, USA",
+       "institution_ids": [
+        "https://openalex.org/I66946132"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5028668884",
+      "display_name": "Parinya Punpongsanon",
+      "orcid": "https://orcid.org/0000-0003-2720-7768",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2720-7768"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I72253084",
+       "display_name": "Saitama University",
+       "ror": "https://ror.org/02evnh647",
+       "country_code": "JP",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ],
+     "countries": [
+      "JP"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Parinya Punpongsanon",
+     "raw_affiliation_strings": [
+      "Graduate School of Science and Engineering, Saitama University, Saitama, Japan"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2720-7768",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Graduate School of Science and Engineering, Saitama University, Saitama, Japan",
+       "institution_ids": [
+        "https://openalex.org/I72253084"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3800645.3812893",
+    "doi": "https://doi.org/10.1145/3800645.3812893",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3800645.3812893",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608268",
+     "display_name": "Designing Interactive Systems Conference",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2026 Designing Interactive Systems Conference",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "Food": [
+     0
+    ],
+    "texture": [
+     1,
+     54,
+     77,
+     90,
+     122
+    ],
+    "plays": [
+     2
+    ],
+    "a": [
+     3,
+     56,
+     63,
+     82
+    ],
+    "crucial": [
+     4
+    ],
+    "role": [
+     5
+    ],
+    "in": [
+     6
+    ],
+    "the": [
+     7,
+     12,
+     20,
+     24,
+     68,
+     87,
+     115,
+     133
+    ],
+    "overall": [
+     8
+    ],
+    "sensory": [
+     9,
+     106
+    ],
+    "experience": [
+     10
+    ],
+    "and": [
+     11,
+     45,
+     99,
+     120,
+     129,
+     135
+    ],
+    "functional": [
+     13
+    ],
+    "properties": [
+     14,
+     96
+    ],
+    "of": [
+     15,
+     71,
+     105
+    ],
+    "food,": [
+     16
+    ],
+    "evolving": [
+     17
+    ],
+    "dynamically": [
+     18
+    ],
+    "from": [
+     19,
+     97
+    ],
+    "first": [
+     21
+    ],
+    "bite": [
+     22,
+     134
+    ],
+    "to": [
+     23,
+     73,
+     148,
+     153
+    ],
+    "final": [
+     25
+    ],
+    "chew.": [
+     26
+    ],
+    "Traditional": [
+     27
+    ],
+    "methods": [
+     28
+    ],
+    "for": [
+     29
+    ],
+    "modifying": [
+     30
+    ],
+    "food": [
+     31,
+     72,
+     76,
+     89,
+     150,
+     156
+    ],
+    "texture,": [
+     32
+    ],
+    "such": [
+     33
+    ],
+    "as": [
+     34,
+     55
+    ],
+    "adjusting": [
+     35
+    ],
+    "cooking": [
+     36
+    ],
+    "parameters,": [
+     37
+    ],
+    "often": [
+     38
+    ],
+    "compromise": [
+     39
+    ],
+    "other": [
+     40
+    ],
+    "key": [
+     41
+    ],
+    "attributes,": [
+     42,
+     101
+    ],
+    "including": [
+     43
+    ],
+    "appearance": [
+     44
+    ],
+    "nutritional": [
+     46
+    ],
+    "value,": [
+     47
+    ],
+    "whereas": [
+     48
+    ],
+    "existing": [
+     49
+    ],
+    "computational": [
+     50,
+     64
+    ],
+    "approaches": [
+     51
+    ],
+    "largely": [
+     52
+    ],
+    "treat": [
+     53
+    ],
+    "static,": [
+     57
+    ],
+    "monolithic": [
+     58
+    ],
+    "attribute.": [
+     59
+    ],
+    "This": [
+     60,
+     92
+    ],
+    "paper": [
+     61
+    ],
+    "presents": [
+     62
+    ],
+    "method": [
+     65,
+     80
+    ],
+    "that": [
+     66,
+     126,
+     145
+    ],
+    "modulates": [
+     67
+    ],
+    "internal": [
+     69,
+     118
+    ],
+    "structure": [
+     70,
+     119
+    ],
+    "design": [
+     74,
+     143
+    ],
+    "temporal": [
+     75,
+     121,
+     155
+    ],
+    "experiences.": [
+     78
+    ],
+    "Our": [
+     79
+    ],
+    "generates": [
+     81
+    ],
+    "silicone": [
+     83
+    ],
+    "mold": [
+     84
+    ],
+    "based": [
+     85
+    ],
+    "on": [
+     86
+    ],
+    "desired": [
+     88
+    ],
+    "experience.": [
+     91
+    ],
+    "approach": [
+     93
+    ],
+    "decouples": [
+     94
+    ],
+    "textural": [
+     95
+    ],
+    "visual": [
+     98
+    ],
+    "amount": [
+     100
+    ],
+    "enabling": [
+     102
+    ],
+    "independent": [
+     103
+    ],
+    "tuning": [
+     104
+    ],
+    "factors": [
+     107
+    ],
+    "during": [
+     108
+    ],
+    "different": [
+     109
+    ],
+    "oral": [
+     110
+    ],
+    "processing": [
+     111
+    ],
+    "stages.": [
+     112
+    ],
+    "We": [
+     113,
+     139
+    ],
+    "characterize": [
+     114
+    ],
+    "relationship": [
+     116
+    ],
+    "between": [
+     117
+    ],
+    "perception,": [
+     123
+    ],
+    "specifically": [
+     124
+    ],
+    "finding": [
+     125
+    ],
+    "infill": [
+     127
+    ],
+    "pattern": [
+     128
+    ],
+    "shell": [
+     130
+    ],
+    "thickness": [
+     131
+    ],
+    "control": [
+     132
+    ],
+    "chewing": [
+     136
+    ],
+    "phases,": [
+     137
+    ],
+    "respectively.": [
+     138
+    ],
+    "present": [
+     140
+    ],
+    "an": [
+     141
+    ],
+    "interactive": [
+     142
+    ],
+    "interface": [
+     144
+    ],
+    "allows": [
+     146
+    ],
+    "users": [
+     147
+    ],
+    "create": [
+     149
+    ],
+    "items": [
+     151
+    ],
+    "tailored": [
+     152
+    ],
+    "specific": [
+     154
+    ],
+    "textures.": [
+     157
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "conference-paper",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1145/3800645.3812893",
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}

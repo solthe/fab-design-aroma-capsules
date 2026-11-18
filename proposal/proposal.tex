@@ -1,0 +1,95 @@
+% 6.4420 Project Proposal: one page. Compiles on Overleaf with pdfLaTeX.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.55in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{multicol}
+\setlist{nosep,leftmargin=1.3em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.5pt}
+\pagestyle{empty}
+
+% ---- Changes since the Oct 20 pitch are shown in blue.
+% ---- Set \showchangesfalse before submitting to print everything in black.
+\newif\ifshowchanges
+\showchangestrue
+\definecolor{chg}{HTML}{1D4ED8}
+\newcommand{\chg}[1]{\ifshowchanges{\color{chg}#1}\else#1\fi}
+
+\newcommand{\sect}[1]{\vspace{2pt}{\normalsize\bfseries #1}\par}
+\newcommand{\lab}[1]{\textbf{#1}}
+
+\begin{document}
+
+{\large\bfseries Programming Aroma in Time: Computational Design of Timed-Release Edible Capsules}\\[1pt]
+Sol Choi (solch@mit.edu) \quad 6.4420 project proposal \quad October 27, 2026
+\ifshowchanges\hfill{\footnotesize\color{chg}Blue = changed since the pitch}\fi
+
+\sect{1\quad Problem}
+Most of what we call flavor is aroma smelled from inside the mouth, and it changes over the 30--60\,s of chewing. In the time-intensity studies I collected, aroma onsets fall between about 3.5 and 16\,s~\cite{shen,wang}, and changing only the shape of a potato chip moved its aroma peak from 6 to 12\,s~\cite{wang}. Structure sets timing, yet nobody designs structure to hit a chosen time.
+\lab{Goal:} pick when each of two aromas starts (lime at 5\,s, lavender at 20\,s) and computationally design a layered edible capsule that releases them on that schedule.
+
+\sect{2\quad State of the art: how timed release is designed today}
+I built a searchable database of 426 papers across six fields (\href{https://solthe.github.io/aroma-capsules/}{solthe.github.io/aroma-capsules}) and hand-scored the 19 closest. \chg{Current approaches fall into four groups:}
+\begin{itemize}
+\item \chg{\textbf{Mixed-matrix recipes.}} Flavors are mixed into ingredients that dissolve at different speeds, as in timed-flavor gum~\cite{gum} or saliva-sensitive emulsions that released two aromas in sequence~\cite{meng}. Timing is found by trial and error, with no way to aim for a target.
+\item \chg{\textbf{Coated or layered capsules.}} Each aroma gets its own shell~\cite{sadovoy}, with thickness tuned by hand.
+\item \textbf{Mouth models} predict release from a food that already exists~\cite{harrison,digimouth}, but are only run forward, to check a design, not to create one.
+\item \textbf{Inverse design} exists in pharma: PILL-CoDe designs pills for a chosen release curve~\cite{pillcode}, but over hours in the gut, with no aroma and no chewing. Edible structure design controls fracture~\cite{souto}, texture~\cite{chewtect} or scent storage~\cite{aromabite}, not aroma timing.
+\end{itemize}
+\lab{What I improve on:} \chg{replace trial-and-error tuning with inverse design: start from target times and compute the layers.}
+
+\sect{3\quad Approach}
+A simulation pipeline that takes two target times and returns a capsule design. Aroma soaking through a 0.5\,mm gel layer takes minutes, far longer than a chew, so timing must come from \emph{layers dissolving in saliva} and \emph{the shell cracking under a bite}.
+
+\lab{Inputs (what the design can change).} \chg{A round capsule with nested layers, like a jawbreaker:} lavender core, barrier, lime layer, outer shell. Variables: core size, three layer thicknesses, and shell and barrier materials (isomalt, gelatin, or cocoa butter). \lab{Fixed:} each material's dissolving rate and strength, aroma properties (from the literature), chewing rate, bite force.\\
+\lab{Outputs.} Release of each aroma over 0--60\,s, \chg{its start time (when release reaches 10\% of its peak)}, and when the shell cracks.\\
+\lab{Constraints.} Layers $\ge$0.5\,mm; capsule $\le$12\,mm across; same aroma amounts in every design.\\
+\lab{Assumptions.} \chg{The mouth is treated as one well-mixed space, and I predict when aroma is released, not when a person perceives it.}
+
+\lab{Method.}
+\begin{enumerate}
+\item \textbf{Release model (Python).} Each layer dissolves from the outside at its material's rate; an aroma escapes quickly once its layer opens, and slowly before. \chg{The capsule is round with even layers, so the model only tracks depth from the surface and a run takes seconds.}
+\item \textbf{Crack rule (small FEM study).} \chg{A few FEniCSx runs of a hollow shell pressed between two plates give the thinnest shell a bite can break (fallback: a thin-shell formula~\cite{mercade}).}
+\item \textbf{Design search.} \chg{Run a few hundred random designs to map which start-time pairs are possible, then use Bayesian optimization (an existing library) to find the design closest to the targets; the model is fast, so no surrogate is needed.}
+\item \textbf{Check.} \chg{Change each thickness and material value of the best design by $\pm$10\%, one at a time,} and re-run it.
+\end{enumerate}
+
+\sect{4\quad Evaluation}
+\chg{\lab{How release is measured.} For every design, the model outputs the concentration of each aroma in the mouth air over 0--60\,s. Labs measure the same quantity by headspace analysis (artificial saliva, a chewing simulator, GC-MS or PTR-MS) or in the nose during eating~\cite{digimouth}, so the curves can later be checked against real ones. From each pair of curves I read three numbers: each aroma's start time, the gap between the two starts, and how much the two curves overlap.}
+
+\chg{\lab{Comparison with current approaches.} I model each approach in the same simulator, with the same capsule size and aroma amounts: (a) \emph{mixed matrix}, both aromas in one dissolving body; (b) \emph{coated particles}, one shell per aroma with hand-picked thicknesses; (c) \emph{trial and error}, the best of 20 random layered designs, about what a person would try by hand; and (d) my optimized design.} Success means:
+\begin{itemize}
+\item \textbf{Hits the target:} my design releases lime and then lavender, each within 3\,s of 5\,s and 20\,s, \chg{with less overlap than (a)--(c)}.
+\item \textbf{Holds up:} after every 10\% change, lime still comes first and both start times stay within 3\,s.
+\item \textbf{The model can be trusted:} it matches a hand calculation for one layer, changes by $<$0.5\,s with smaller time steps, and \chg{roughly reproduces one published release curve~\cite{harrison}}.
+\item \chg{\textbf{If 5\,s / 20\,s is impossible:} the map of possible timing pairs from step 3 is still a result, and I report the closest design.}
+\end{itemize}
+
+\textbf{Timeline.} Oct 27--Nov 9: release model and table of material values. Nov 10--17: crack rule (\emph{checkpoint:} one simulated capsule releasing two aromas in order). Nov 18--Dec 1: design search and timing map. Dec 2--10: comparison, 10\% check, report.
+
+\vspace{1pt}
+{\scriptsize
+\renewcommand{\section}[2]{}
+\begin{multicols}{2}
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{shen} C.~Shen et al., Multiscale coupling from mastication to retronasal aroma perception, \emph{Adv.\ Sci.}, 2026. doi:10.1002/advs.76523
+\bibitem{wang} Y.~Wang et al., Structural design dictates flavor release kinetics in potato chips, \emph{Curr.\ Res.\ Food Sci.}, 2026. doi:10.1016/j.crfs.2026.101432
+\bibitem{gum} Gum composition with plural time releasing flavors, US Patent 4{,}485{,}118, 1984.
+\bibitem{meng} W.~Meng et al., Controlled oral destabilization of food emulsions for sequential aroma release, \emph{Food Hydrocoll.}, 2026. doi:10.1016/j.foodhyd.2025.111929
+\bibitem{sadovoy} A.~Sadovoy et al., Layer-by-layer assembled multilayer shells for encapsulation and release of fragrance, \emph{ACS Appl.\ Mater.\ Interfaces}, 2013. doi:10.1021/am401871u
+\bibitem{harrison} M.~Harrison et al., Computer simulation of flavor release from solid foods in the mouth, \emph{J.\ Agric.\ Food Chem.}, 1998. doi:10.1021/jf980090f
+\bibitem{digimouth} C.~Peltier et al., Modeling aroma release during in vivo food oral processing using digimouth, \emph{bioRxiv}, 2026. doi:10.64898/2026.10.01.755679
+\bibitem{pillcode} R.\,K.~Padhy et al., PILL-CoDe: inverse design of polypills for prescribed drug-release kinetics, \emph{Comput.-Aided Des.}, 2026. doi:10.1016/j.cad.2026.104136
+\bibitem{souto} A.~Souto et al., Edible mechanical metamaterials with designed fracture for mouthfeel control, \emph{Soft Matter}, 2022. doi:10.1039/d1sm01761f
+\bibitem{chewtect} Y.~Miyatake et al., ChewTect: designing temporal food texture via computational molding, \emph{ACM DIS}, 2026. doi:10.1145/3800645.3812893
+\bibitem{aromabite} Y.~Li et al., AromaBite: edible retronasal scent release, \emph{CHI EA}, 2025. doi:10.1145/3706599.3720200
+\bibitem{mercade} R.~Mercad\'e-Prieto et al., Failure of elastic-plastic core--shell microcapsules under compression, \emph{AIChE J.}, 2011. doi:10.1002/aic.12804
+\end{thebibliography}
+\end{multicols}}
+
+\end{document}

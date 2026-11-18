@@ -1,0 +1,15 @@
+sequential           A mixed matrix       loss 0.1689  onset err lime 0.0 lav 11.0  overlap 1.00  evals 3
+sequential           B coated particles   loss 0.0526  onset err lime 0.0 lav 6.0  overlap 0.49  evals 72
+sequential           C random x20         loss 0.6383  onset err lime 29.0 lav 5.0  overlap 0.09  evals 20
+sequential           D Bayesian opt x60   loss 0.0946  onset err lime 2.0 lav 2.0  overlap 0.38  evals 60
+sequential           E topology opt       loss 0.0204  onset err lime 0.0 lav 2.0  overlap 0.21  evals 600
+lavender_first       A mixed matrix       loss 0.2193  onset err lime 14.0 lav 0.0  overlap 1.00  evals 3
+lavender_first       B coated particles   loss 0.0572  onset err lime 4.0 lav 0.0  overlap 0.34  evals 72
+lavender_first       C random x20         loss 0.5131  onset err lime 15.0 lav 6.0  overlap 0.09  evals 20
+lavender_first       D Bayesian opt x60   loss 0.0583  onset err lime 2.0 lav 2.0  overlap 0.26  evals 60
+lavender_first       E topology opt       loss 0.0142  onset err lime 1.0 lav 0.0  overlap 0.12  evals 600
+burst_then_sustain   A mixed matrix       loss 0.3580  onset err lime 0.0 lav 12.0  overlap 1.00  evals 3
+burst_then_sustain   B coated particles   loss 0.0904  onset err lime 0.0 lav 2.0  overlap 0.32  evals 72
+burst_then_sustain   C random x20         loss 0.8904  onset err lime 9.0 lav 4.0  overlap 1.00  evals 20
+burst_then_sustain   D Bayesian opt x60   loss 0.1064  onset err lime 3.0 lav 1.0  overlap 0.25  evals 60
+burst_then_sustain   E topology opt       loss 0.0230  onset err lime 0.0 lav 1.0  overlap 0.14  evals 600

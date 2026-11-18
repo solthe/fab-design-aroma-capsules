@@ -1,0 +1,12747 @@
+{
+ "query_id": "meta_lattice_release",
+ "cluster": "metamaterials",
+ "query": "lattice porous structure controlled release 3D printed",
+ "results": [
+  {
+   "id": "https://openalex.org/W7115892144",
+   "doi": "https://doi.org/10.3103/s1068335625603413",
+   "title": "3D Printed Hierarchical Lattice Metamaterials: Integration of Mechanical Strength and Ultrasonic Sensitivity for Biomedical Applications",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5078211465",
+      "display_name": "Igor Vladimirovich Shishkovsky",
+      "orcid": "https://orcid.org/0000-0002-4404-9020",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4404-9020"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I118517470",
+       "display_name": "P.N. Lebedev Physical Institute of the Russian Academy of Sciences",
+       "ror": "https://ror.org/01jkd3546",
+       "country_code": "RU",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I118517470",
+        "https://openalex.org/I1313323035",
+        "https://openalex.org/I2800498218",
+        "https://openalex.org/I4210096333"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I1313323035",
+       "display_name": "Russian Academy of Sciences",
+       "ror": "https://ror.org/05qrfxd25",
+       "country_code": "RU",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1313323035"
+       ]
+      }
+     ],
+     "countries": [
+      "RU"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "I. V. Shishkovsky",
+     "raw_affiliation_strings": [
+      "Samara Branch, Lebedev Physical Institute, Russian Academy of Sciences, 443011, Samara, Russia"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Samara Branch, Lebedev Physical Institute, Russian Academy of Sciences, 443011, Samara, Russia",
+       "institution_ids": [
+        "https://openalex.org/I118517470",
+        "https://openalex.org/I1313323035"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3103/s1068335625603413",
+    "doi": "https://doi.org/10.3103/s1068335625603413",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.3103/s1068335625603413",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S177388524",
+     "display_name": "Bulletin of the Lebedev Physics Institute",
+     "issn_l": "1068-3356",
+     "issn": [
+      "1068-3356",
+      "1934-838X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "dongbi-d",
+      "jufo-1",
+      "poland-20",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310320267",
+     "host_organization_name": "Pleiades Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320267",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Pleiades Publishing",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Bulletin of the Lebedev Physics Institute",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Abstract\u2014": [
+     0
+    ],
+    "This": [
+     1,
+     104
+    ],
+    "paper": [
+     2
+    ],
+    "presents": [
+     3
+    ],
+    "an": [
+     4
+    ],
+    "integrated": [
+     5
+    ],
+    "study": [
+     6,
+     37
+    ],
+    "into": [
+     7
+    ],
+    "the": [
+     8,
+     38,
+     44,
+     81,
+     96,
+     126,
+     129,
+     138
+    ],
+    "acoustic": [
+     9,
+     72
+    ],
+    "properties": [
+     10
+    ],
+    "of": [
+     11,
+     16,
+     40,
+     59,
+     84,
+     100,
+     128,
+     140
+    ],
+    "hierarchical": [
+     12
+    ],
+    "3D-printed": [
+     13
+    ],
+    "metamaterials": [
+     14,
+     134
+    ],
+    "made": [
+     15
+    ],
+    "polylactide,": [
+     17
+    ],
+    "which": [
+     18
+    ],
+    "have": [
+     19
+    ],
+    "been": [
+     20
+    ],
+    "developed": [
+     21
+    ],
+    "for": [
+     22,
+     95,
+     109
+    ],
+    "utilization": [
+     23
+    ],
+    "in": [
+     24,
+     43,
+     116,
+     143
+    ],
+    "tissue": [
+     25
+    ],
+    "engineering": [
+     26
+    ],
+    "applications.": [
+     27
+    ],
+    "A": [
+     28
+    ],
+    "numerical": [
+     29
+    ],
+    "finite": [
+     30
+    ],
+    "element": [
+     31
+    ],
+    "modeling": [
+     32
+    ],
+    "was": [
+     33
+    ],
+    "carried": [
+     34
+    ],
+    "out": [
+     35
+    ],
+    "to": [
+     36
+    ],
+    "propagation": [
+     39
+    ],
+    "ultrasonic": [
+     41,
+     101
+    ],
+    "waves": [
+     42
+    ],
+    "1\u20139": [
+     45
+    ],
+    "MHz": [
+     46
+    ],
+    "range": [
+     47
+    ],
+    "through": [
+     48
+    ],
+    "lattice": [
+     49,
+     133
+    ],
+    "structures": [
+     50,
+     87,
+     112
+    ],
+    "shaped": [
+     51
+    ],
+    "as": [
+     52,
+     113
+    ],
+    "octahedrons,": [
+     53
+    ],
+    "honeycombs,": [
+     54
+    ],
+    "or": [
+     55,
+     115
+    ],
+    "diamonds.": [
+     56
+    ],
+    "The": [
+     57,
+     123
+    ],
+    "influence": [
+     58
+    ],
+    "geometric": [
+     60
+    ],
+    "topology": [
+     61
+    ],
+    "and": [
+     62,
+     98,
+     135,
+     137
+    ],
+    "effective": [
+     63
+    ],
+    "physical": [
+     64
+    ],
+    "parameters": [
+     65
+    ],
+    "(Young\u2019s": [
+     66
+    ],
+    "modulus,": [
+     67
+    ],
+    "density,": [
+     68
+    ],
+    "sound": [
+     69
+    ],
+    "velocity)": [
+     70
+    ],
+    "on": [
+     71
+    ],
+    "pressure": [
+     73
+    ],
+    "distribution": [
+     74
+    ],
+    "is": [
+     75,
+     78
+    ],
+    "discussed.": [
+     76
+    ],
+    "It": [
+     77
+    ],
+    "shown": [
+     79
+    ],
+    "that": [
+     80
+    ],
+    "studied": [
+     82
+    ],
+    "types": [
+     83
+    ],
+    "triple": [
+     85
+    ],
+    "periodic": [
+     86
+    ],
+    "with": [
+     88,
+     120
+    ],
+    "minimal": [
+     89
+    ],
+    "surface": [
+     90
+    ],
+    "area": [
+     91
+    ],
+    "demonstrate": [
+     92
+    ],
+    "unique": [
+     93
+    ],
+    "patterns": [
+     94
+    ],
+    "localization": [
+     97
+    ],
+    "scattering": [
+     99
+    ],
+    "field": [
+     102
+    ],
+    "energy.": [
+     103
+    ],
+    "finding": [
+     105
+    ],
+    "opens": [
+     106
+    ],
+    "up": [
+     107
+    ],
+    "opportunities": [
+     108
+    ],
+    "using": [
+     110,
+     145
+    ],
+    "such": [
+     111
+    ],
+    "scaffolds": [
+     114
+    ],
+    "controlled": [
+     117
+    ],
+    "drug": [
+     118
+    ],
+    "release": [
+     119
+    ],
+    "diagnostic": [
+     121
+    ],
+    "function.": [
+     122
+    ],
+    "findings": [
+     124
+    ],
+    "enable": [
+     125
+    ],
+    "prediction": [
+     127
+    ],
+    "interaction": [
+     130
+    ],
+    "between": [
+     131
+    ],
+    "porous": [
+     132
+    ],
+    "ultrasound": [
+     136,
+     147
+    ],
+    "optimization": [
+     139
+    ],
+    "their": [
+     141
+    ],
+    "application": [
+     142
+    ],
+    "dynamics": [
+     144
+    ],
+    "noninvasive": [
+     146
+    ],
+    "diagnostics.": [
+     148
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4393008487",
+   "doi": "https://doi.org/10.1021/acsapm.3c02744",
+   "title": "Emulsion-Free 3D Printing of Inherently Porous Molecularly Imprinted Polymers with Tailored Macroscopic Geometries",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5091234648",
+      "display_name": "Benedikt Keitel",
+      "orcid": "https://orcid.org/0000-0002-9064-7224",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9064-7224"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I196349391",
+       "display_name": "Universit\u00e4t Ulm",
+       "ror": "https://ror.org/032000t02",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Benedikt Keitel",
+     "raw_affiliation_strings": [
+      "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5042774266",
+      "display_name": "Alex Domingues Batista",
+      "orcid": "https://orcid.org/0000-0002-9617-8094",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9617-8094"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I196349391",
+       "display_name": "Universit\u00e4t Ulm",
+       "ror": "https://ror.org/032000t02",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Alex D. Batista",
+     "raw_affiliation_strings": [
+      "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-9617-8094",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5094203947",
+      "display_name": "Simon Schimana",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I196349391",
+       "display_name": "Universit\u00e4t Ulm",
+       "ror": "https://ror.org/032000t02",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Simon Schimana",
+     "raw_affiliation_strings": [
+      "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057611416",
+      "display_name": "Boris Mizaikoff",
+      "orcid": "https://orcid.org/0000-0002-5583-7962",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5583-7962"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I196349391",
+       "display_name": "Universit\u00e4t Ulm",
+       "ror": "https://ror.org/032000t02",
+       "country_code": "DE",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I196349391"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210119362",
+       "display_name": "Hahn-Schickard-Gesellschaft f\u00fcr angewandte Forschung",
+       "ror": "https://ror.org/02reezy47",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I4210119362"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Boris Mizaikoff",
+     "raw_affiliation_strings": [
+      "Hahn-Schickard, Sedanstra\u00dfe 14, 89077 Ulm, Germany",
+      "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-5583-7962",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Hahn-Schickard, Sedanstra\u00dfe 14, 89077 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I4210119362"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Institute of Analytical and Bioanalytical Chemistry, Ulm University, Albert-Einstein-Allee 11, 89081 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I196349391"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5073594992",
+      "display_name": "Mehmet Dinc",
+      "orcid": "https://orcid.org/0000-0002-4250-312X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4250-312X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210119362",
+       "display_name": "Hahn-Schickard-Gesellschaft f\u00fcr angewandte Forschung",
+       "ror": "https://ror.org/02reezy47",
+       "country_code": "DE",
+       "type": "nonprofit",
+       "lineage": [
+        "https://openalex.org/I4210119362"
+       ]
+      }
+     ],
+     "countries": [
+      "DE"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Mehmet Dinc",
+     "raw_affiliation_strings": [
+      "Hahn-Schickard, Sedanstra\u00dfe 14, 89077 Ulm, Germany"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-4250-312X",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Hahn-Schickard, Sedanstra\u00dfe 14, 89077 Ulm, Germany",
+       "institution_ids": [
+        "https://openalex.org/I4210119362"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1021/acsapm.3c02744",
+    "doi": "https://doi.org/10.1021/acsapm.3c02744",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1021/acsapm.3c02744",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210221646",
+     "display_name": "ACS Applied Polymer Materials",
+     "issn_l": "2637-6105",
+     "issn": [
+      "2637-6105"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACS Applied Polymer Materials",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "High": [
+     0
+    ],
+    "Resolution": [
+     1
+    ],
+    "Image": [
+     2
+    ],
+    "Download": [
+     3
+    ],
+    "MS": [
+     4
+    ],
+    "PowerPoint": [
+     5
+    ],
+    "Slide": [
+     6
+    ],
+    "Molecularly": [
+     7
+    ],
+    "imprinted": [
+     8,
+     78,
+     130
+    ],
+    "polymers": [
+     9,
+     36,
+     113,
+     131
+    ],
+    "(MIPs)": [
+     10
+    ],
+    "with": [
+     11,
+     26,
+     79
+    ],
+    "customizable": [
+     12
+    ],
+    "macroscopic": [
+     13,
+     39,
+     63
+    ],
+    "shapes": [
+     14
+    ],
+    "expand": [
+     15
+    ],
+    "the": [
+     16,
+     54,
+     71,
+     85,
+     97,
+     103,
+     109,
+     123
+    ],
+    "scope": [
+     17
+    ],
+    "of": [
+     18,
+     35,
+     57,
+     89,
+     125,
+     136
+    ],
+    "molecular": [
+     19,
+     27,
+     43
+    ],
+    "imprints\u2019": [
+     20
+    ],
+    "impressive": [
+     21
+    ],
+    "applications.": [
+     22
+    ],
+    "Combining": [
+     23
+    ],
+    "3D": [
+     24
+    ],
+    "printing": [
+     25
+    ],
+    "imprinting": [
+     28
+    ],
+    "technology": [
+     29
+    ],
+    "enables": [
+     30
+    ],
+    "reproducible": [
+     31
+    ],
+    "and": [
+     32,
+     87,
+     145
+    ],
+    "scalable": [
+     33
+    ],
+    "fabrication": [
+     34,
+     56
+    ],
+    "in": [
+     37,
+     60,
+     140
+    ],
+    "tailored": [
+     38
+    ],
+    "structures": [
+     40
+    ],
+    "while": [
+     41
+    ],
+    "preserving": [
+     42
+    ],
+    "recognition": [
+     44
+    ],
+    "properties.": [
+     45
+    ],
+    "This": [
+     46
+    ],
+    "study": [
+     47
+    ],
+    "introduces": [
+     48
+    ],
+    "a": [
+     49,
+     134
+    ],
+    "photocurable,": [
+     50
+    ],
+    "3D-printable": [
+     51
+    ],
+    "formulation": [
+     52
+    ],
+    "for": [
+     53,
+     84,
+     106,
+     133
+    ],
+    "emulsion-free": [
+     55
+    ],
+    "porous": [
+     58,
+     75,
+     110,
+     126
+    ],
+    "MIPs": [
+     59,
+     99
+    ],
+    "highly": [
+     61
+    ],
+    "structured": [
+     62
+    ],
+    "geometries": [
+     64
+    ],
+    "using": [
+     65
+    ],
+    "polymerization-induced": [
+     66
+    ],
+    "phase": [
+     67
+    ],
+    "separation.": [
+     68
+    ],
+    "To": [
+     69
+    ],
+    "prove": [
+     70
+    ],
+    "principle,": [
+     72
+    ],
+    "an": [
+     73
+    ],
+    "inherently": [
+     74
+    ],
+    "lattice": [
+     76
+    ],
+    "cube": [
+     77
+    ],
+    "17\u03b2-estradiol": [
+     80
+    ],
+    "(E2)": [
+     81
+    ],
+    "is": [
+     82
+    ],
+    "investigated": [
+     83
+    ],
+    "extraction": [
+     86
+    ],
+    "enrichment": [
+     88
+    ],
+    "this": [
+     90
+    ],
+    "hormone.": [
+     91
+    ],
+    "Surprisingly,": [
+     92
+    ],
+    "incubation": [
+     93
+    ],
+    "studies": [
+     94
+    ],
+    "revealed": [
+     95
+    ],
+    "that": [
+     96
+    ],
+    "3D-printed": [
+     98
+    ],
+    "exhibit": [
+     100
+    ],
+    "approximately": [
+     101
+    ],
+    "double": [
+     102
+    ],
+    "binding": [
+     104
+    ],
+    "capacity": [
+     105
+    ],
+    "E2": [
+     107
+    ],
+    "than": [
+     108
+    ],
+    "nonimprinted": [
+     111
+    ],
+    "control": [
+     112
+    ],
+    "despite": [
+     114
+    ],
+    "their": [
+     115
+    ],
+    "similar": [
+     116
+    ],
+    "surface": [
+     117
+    ],
+    "area.": [
+     118
+    ],
+    "The": [
+     119
+    ],
+    "remarkable": [
+     120
+    ],
+    "results": [
+     121
+    ],
+    "highlight": [
+     122
+    ],
+    "potential": [
+     124
+    ],
+    "additively": [
+     127
+    ],
+    "manufactured": [
+     128
+    ],
+    "molecularly": [
+     129
+    ],
+    "(AM-MIPs)": [
+     132
+    ],
+    "plethora": [
+     135
+    ],
+    "exciting": [
+     137
+    ],
+    "applications,": [
+     138
+    ],
+    "e.g.,": [
+     139
+    ],
+    "filters,": [
+     141
+    ],
+    "sensors,": [
+     142
+    ],
+    "release": [
+     143
+    ],
+    "systems,": [
+     144
+    ],
+    "biomedical": [
+     146
+    ],
+    "engineering.": [
+     147
+    ]
+   },
+   "cited_by_count": 29,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1021/acsapm.3c02744",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W7151063078",
+   "doi": "https://doi.org/10.1016/j.jwpe.2026.110024",
+   "title": "3D-Printed phosphoric acid-activated metakaolin-based geopolymers for acid mine drainage remediation",
+   "publication_year": 2026,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5025992419",
+      "display_name": "Gabriel Andr\u00e9 Tochetto",
+      "orcid": "https://orcid.org/0000-0003-1656-505X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1656-505X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I138689650",
+       "display_name": "University of Padua",
+       "ror": "https://ror.org/00240q980",
+       "country_code": "IT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138689650"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4104125",
+       "display_name": "Universidade Federal de Santa Catarina",
+       "ror": "https://ror.org/041akq887",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ],
+     "countries": [
+      "BR",
+      "IT"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Gabriel Tochetto",
+     "raw_affiliation_strings": [
+      "Industrial Engineering Department, University of Padova, 35131, Padova, PD, Italy",
+      "Sanitary and Environmental Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Industrial Engineering Department, University of Padova, 35131, Padova, PD, Italy",
+       "institution_ids": [
+        "https://openalex.org/I138689650"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Sanitary and Environmental Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5032009641",
+      "display_name": "Paolo Colombo",
+      "orcid": "https://orcid.org/0000-0001-8005-6618",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-8005-6618"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I130769515",
+       "display_name": "Pennsylvania State University",
+       "ror": "https://ror.org/04p491231",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I130769515"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I138689650",
+       "display_name": "University of Padua",
+       "ror": "https://ror.org/00240q980",
+       "country_code": "IT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I138689650"
+       ]
+      }
+     ],
+     "countries": [
+      "IT",
+      "US"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Paolo Colombo",
+     "raw_affiliation_strings": [
+      "Industrial Engineering Department, University of Padova, 35131, Padova, PD, Italy",
+      "Materials Science and Engineering Department, The Pennsylvania State University, 16801, PA, the United States of America"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Industrial Engineering Department, University of Padova, 35131, Padova, PD, Italy",
+       "institution_ids": [
+        "https://openalex.org/I138689650"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Materials Science and Engineering Department, The Pennsylvania State University, 16801, PA, the United States of America",
+       "institution_ids": [
+        "https://openalex.org/I130769515"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5061374560",
+      "display_name": "Dachamir Hotza",
+      "orcid": "https://orcid.org/0000-0002-7086-3085",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7086-3085"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4104125",
+       "display_name": "Universidade Federal de Santa Catarina",
+       "ror": "https://ror.org/041akq887",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Dachamir Hotza",
+     "raw_affiliation_strings": [
+      "Chemical Engineering and Food Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Chemical Engineering and Food Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5075246180",
+      "display_name": "Maria Eliza Nagel-Hassemer",
+      "orcid": "https://orcid.org/0000-0002-7732-7218",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7732-7218"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4104125",
+       "display_name": "Universidade Federal de Santa Catarina",
+       "ror": "https://ror.org/041akq887",
+       "country_code": "BR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ],
+     "countries": [
+      "BR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Maria Eliza Nagel-Hassemer",
+     "raw_affiliation_strings": [
+      "Sanitary and Environmental Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Sanitary and Environmental Engineering Department, Federal University of Santa Catarina, 88040-900, Florian\u00f3polis, SC, Brazil",
+       "institution_ids": [
+        "https://openalex.org/I4104125"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.jwpe.2026.110024",
+    "doi": "https://doi.org/10.1016/j.jwpe.2026.110024",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.jwpe.2026.110024",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764434589",
+     "display_name": "Journal of Water Process Engineering",
+     "issn_l": "2214-7144",
+     "issn": [
+      "2214-7144"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Water Process Engineering",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "study": [
+     1
+    ],
+    "investigates": [
+     2
+    ],
+    "a": [
+     3,
+     35,
+     43,
+     134,
+     206
+    ],
+    "3D-printed": [
+     4,
+     214
+    ],
+    "phosphoric": [
+     5,
+     29,
+     198
+    ],
+    "acid-based": [
+     6
+    ],
+    "geopolymer": [
+     7
+    ],
+    "(PAGP)": [
+     8
+    ],
+    "for": [
+     9,
+     185,
+     195
+    ],
+    "remediation": [
+     10
+    ],
+    "of": [
+     11,
+     91
+    ],
+    "real": [
+     12,
+     250
+    ],
+    "acid": [
+     13,
+     199
+    ],
+    "mine": [
+     14
+    ],
+    "drainage": [
+     15
+    ],
+    "(AMD).": [
+     16
+    ],
+    "Lattice": [
+     17
+    ],
+    "structures": [
+     18
+    ],
+    "were": [
+     19,
+     142
+    ],
+    "fabricated": [
+     20
+    ],
+    "by": [
+     21,
+     144
+    ],
+    "direct": [
+     22
+    ],
+    "ink": [
+     23,
+     211
+    ],
+    "writing": [
+     24
+    ],
+    "(DIW)": [
+     25
+    ],
+    "from": [
+     26,
+     249
+    ],
+    "metakaolin": [
+     27
+    ],
+    "and": [
+     28,
+     42,
+     54,
+     88,
+     123,
+     129,
+     150,
+     178,
+     221,
+     243
+    ],
+    "acid.": [
+     30
+    ],
+    "Laponite": [
+     31,
+     191,
+     229
+    ],
+    "was": [
+     32,
+     49,
+     119
+    ],
+    "added": [
+     33
+    ],
+    "as": [
+     34,
+     205
+    ],
+    "rheological": [
+     36,
+     68,
+     193
+    ],
+    "agent": [
+     37
+    ],
+    "to": [
+     38,
+     51,
+     154,
+     235
+    ],
+    "ensure": [
+     39
+    ],
+    "shape": [
+     40
+    ],
+    "retention,": [
+     41
+    ],
+    "non-ionic": [
+     44
+    ],
+    "triblock": [
+     45,
+     63
+    ],
+    "copolymer": [
+     46,
+     64
+    ],
+    "(poloxamer-type": [
+     47
+    ],
+    "surfactant)": [
+     48
+    ],
+    "used": [
+     50
+    ],
+    "improve": [
+     52
+    ],
+    "printability": [
+     53
+    ],
+    "promote": [
+     55
+    ],
+    "macropore": [
+     56
+    ],
+    "formation.": [
+     57
+    ],
+    "Among": [
+     58
+    ],
+    "the": [
+     59,
+     66,
+     97,
+     115,
+     163
+    ],
+    "formulations,": [
+     60
+    ],
+    "0.7": [
+     61
+    ],
+    "wt%": [
+     62
+    ],
+    "provided": [
+     65
+    ],
+    "best": [
+     67
+    ],
+    "balance,": [
+     69
+    ],
+    "combining": [
+     70
+    ],
+    "high": [
+     71,
+     83
+    ],
+    "viscosity": [
+     72
+    ],
+    "at": [
+     73
+    ],
+    "rest": [
+     74
+    ],
+    "with": [
+     75,
+     111
+    ],
+    "fast": [
+     76
+    ],
+    "thixotropic": [
+     77
+    ],
+    "recovery.": [
+     78
+    ],
+    "The": [
+     79
+    ],
+    "printed": [
+     80
+    ],
+    "PAGP": [
+     81,
+     173
+    ],
+    "exhibited": [
+     82
+    ],
+    "total": [
+     84,
+     219
+    ],
+    "porosity": [
+     85,
+     220
+    ],
+    "(\u223c45": [
+     86
+    ],
+    "vol%)": [
+     87
+    ],
+    "compressive": [
+     89,
+     226
+    ],
+    "strength": [
+     90
+    ],
+    "13.72": [
+     92,
+     222
+    ],
+    "\u00b1": [
+     93,
+     223
+    ],
+    "0.33": [
+     94,
+     224
+    ],
+    "MPa.": [
+     95
+    ],
+    "However,": [
+     96
+    ],
+    "BET": [
+     98
+    ],
+    "specific": [
+     99
+    ],
+    "surface": [
+     100,
+     241
+    ],
+    "area": [
+     101,
+     242
+    ],
+    "remained": [
+     102
+    ],
+    "low": [
+     103
+    ],
+    "(4.89": [
+     104
+    ],
+    "m": [
+     105
+    ],
+    "2": [
+     106
+    ],
+    "g": [
+     107
+    ],
+    "\u22121": [
+     108
+    ],
+    "),": [
+     109
+    ],
+    "consistent": [
+     110
+    ],
+    "negligible": [
+     112
+    ],
+    "micro/mesoporosity": [
+     113
+    ],
+    "despite": [
+     114
+    ],
+    "macroporous": [
+     116
+    ],
+    "architecture.": [
+     117
+    ],
+    "Remediation": [
+     118
+    ],
+    "assessed": [
+     120
+    ],
+    "in": [
+     121,
+     138,
+     231
+    ],
+    "batch": [
+     122
+    ],
+    "recirculating": [
+     124
+    ],
+    "fixed-bed": [
+     125
+    ],
+    "tests": [
+     126
+    ],
+    "using": [
+     127
+    ],
+    "raw": [
+     128
+    ],
+    "pre-neutralized": [
+     130
+    ],
+    "AMD.": [
+     131,
+     251
+    ],
+    "Rather": [
+     132
+    ],
+    "than": [
+     133
+    ],
+    "monotonic": [
+     135
+    ],
+    "adsorption-controlled": [
+     136
+    ],
+    "decrease": [
+     137
+    ],
+    "metals,": [
+     139
+    ],
+    "concentration": [
+     140
+    ],
+    "profiles": [
+     141
+    ],
+    "dominated": [
+     143
+    ],
+    "solid\u2013liquid": [
+     145
+    ],
+    "re-equilibration,": [
+     146
+    ],
+    "including": [
+     147
+    ],
+    "sorbent-induced": [
+     148
+    ],
+    "acidification": [
+     149,
+     245
+    ],
+    "magnesium": [
+     151,
+     237
+    ],
+    "release": [
+     152
+    ],
+    "attributed": [
+     153
+    ],
+    "laponite": [
+     155
+    ],
+    "instability": [
+     156,
+     230
+    ],
+    "under": [
+     157
+    ],
+    "highly": [
+     158,
+     171
+    ],
+    "acidic,": [
+     159
+    ],
+    "multicomponent": [
+     160
+    ],
+    "conditions.": [
+     161
+    ],
+    "Overall,": [
+     162
+    ],
+    "results": [
+     164
+    ],
+    "show": [
+     165
+    ],
+    "that": [
+     166
+    ],
+    "DIW": [
+     167
+    ],
+    "can": [
+     168
+    ],
+    "produce": [
+     169
+    ],
+    "robust,": [
+     170
+    ],
+    "porous": [
+     172
+    ],
+    "architectures,": [
+     174
+    ],
+    "but": [
+     175
+    ],
+    "additive": [
+     176
+    ],
+    "stability": [
+     177,
+     194
+    ],
+    "solution": [
+     179
+    ],
+    "conditioning": [
+     180
+    ],
+    "effects": [
+     181
+    ],
+    "must": [
+     182
+    ],
+    "be": [
+     183
+    ],
+    "controlled": [
+     184
+    ],
+    "practical": [
+     186
+    ],
+    "mining-water": [
+     187
+    ],
+    "treatment": [
+     188
+    ],
+    "applications.": [
+     189
+    ],
+    "\u2022": [
+     190,
+     201,
+     213,
+     228,
+     239
+    ],
+    "ensures": [
+     192
+    ],
+    "3D": [
+     196
+    ],
+    "printing": [
+     197
+    ],
+    "geopolymers.": [
+     200
+    ],
+    "Pluronic": [
+     202
+    ],
+    "F-127": [
+     203
+    ],
+    "acts": [
+     204
+    ],
+    "macropore-creating": [
+     207
+    ],
+    "agent,": [
+     208
+    ],
+    "optimizing": [
+     209
+    ],
+    "also": [
+     210
+    ],
+    "printability.": [
+     212
+    ],
+    "lattices": [
+     215
+    ],
+    "possessed": [
+     216
+    ],
+    "45": [
+     217
+    ],
+    "vol%": [
+     218
+    ],
+    "MPa": [
+     225
+    ],
+    "strength.": [
+     227
+    ],
+    "acidic": [
+     232
+    ],
+    "AMD": [
+     233
+    ],
+    "leads": [
+     234
+    ],
+    "undesirable": [
+     236
+    ],
+    "leaching.": [
+     238
+    ],
+    "Low": [
+     240
+    ],
+    "sorbent": [
+     244
+    ],
+    "limit": [
+     246
+    ],
+    "metal": [
+     247
+    ],
+    "removal": [
+     248
+    ]
+   },
+   "cited_by_count": 4,
+   "type": "article",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "hybrid",
+    "oa_url": "https://doi.org/10.1016/j.jwpe.2026.110024",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4225403238",
+   "doi": "https://doi.org/10.1088/1758-5090/ac6c4c",
+   "title": "Manufacturing of self-standing multi-layered 3D-bioprinted alginate-hyaluronate constructs by controlling the cross-linking mechanisms for tissue engineering applications",
+   "publication_year": 2022,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5057312260",
+      "display_name": "Gopinathan Janarthanan",
+      "orcid": "https://orcid.org/0000-0002-0851-2874",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0851-2874"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I118373667",
+       "display_name": "Seoul National University of Science and Technology",
+       "ror": "https://ror.org/00chfja07",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Gopinathan Janarthanan",
+     "raw_affiliation_strings": [
+      "Convergence Institute of Biomedical Engineering and Biomaterials, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+      "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0002-0851-2874",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Convergence Institute of Biomedical Engineering and Biomaterials, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5108272784",
+      "display_name": "Jung Hyun Kim",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I118373667",
+       "display_name": "Seoul National University of Science and Technology",
+       "ror": "https://ror.org/00chfja07",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Jung Hyun Kim",
+     "raw_affiliation_strings": [
+      "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5058741888",
+      "display_name": "In-Gul Kim",
+      "orcid": "https://orcid.org/0000-0002-4369-5389",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4369-5389"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2802835388",
+       "display_name": "Seoul National University Hospital",
+       "ror": "https://ror.org/01z4nnt86",
+       "country_code": "KR",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I139264467",
+        "https://openalex.org/I2802835388"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ingul Kim",
+     "raw_affiliation_strings": [
+      "Otorhinolarygology, Seoul National University Hospital, Seoul, Republic of Korea"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Otorhinolarygology, Seoul National University Hospital, Seoul, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I2802835388"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5045341449",
+      "display_name": "Chibum Lee",
+      "orcid": "https://orcid.org/0000-0001-9749-9810",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9749-9810"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I118373667",
+       "display_name": "Seoul National University of Science and Technology",
+       "ror": "https://ror.org/00chfja07",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chibum Lee",
+     "raw_affiliation_strings": [
+      "Mechanical System Design Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-9749-9810",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Mechanical System Design Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5057678674",
+      "display_name": "Eun\u2010Jae Chung",
+      "orcid": "https://orcid.org/0000-0003-3918-7717",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-3918-7717",
+       "https://orcid.org/0000-0002-5288-9070"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I2802835388",
+       "display_name": "Seoul National University Hospital",
+       "ror": "https://ror.org/01z4nnt86",
+       "country_code": "KR",
+       "type": "healthcare",
+       "lineage": [
+        "https://openalex.org/I139264467",
+        "https://openalex.org/I2802835388"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Eun-Jae Chung",
+     "raw_affiliation_strings": [
+      "Otorhinolarygology, Seoul National University Hospital, Seoul, Republic of Korea"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-3918-7717",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Otorhinolarygology, Seoul National University Hospital, Seoul, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I2802835388"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5077266712",
+      "display_name": "Insup Noh",
+      "orcid": "https://orcid.org/0000-0003-0696-7768",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-0696-7768"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I118373667",
+       "display_name": "Seoul National University of Science and Technology",
+       "ror": "https://ror.org/00chfja07",
+       "country_code": "KR",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ],
+     "countries": [
+      "KR"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Insup Noh",
+     "raw_affiliation_strings": [
+      "Convergence Institute of Biomedical Engineering and Biomaterials, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+      "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-0696-7768",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Convergence Institute of Biomedical Engineering and Biomaterials, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Department of Chemical and Biomolecular Engineering, Seoul National University of Science and Technology, Seoul 01811, Republic of Korea",
+       "institution_ids": [
+        "https://openalex.org/I118373667"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1088/1758-5090/ac6c4c",
+    "doi": "https://doi.org/10.1088/1758-5090/ac6c4c",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1088/1758-5090/ac6c4c",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S26035906",
+     "display_name": "Biofabrication",
+     "issn_l": "1758-5082",
+     "issn": [
+      "1758-5082",
+      "1758-5090"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-a",
+      "jufo-1",
+      "ki-jl-1",
+      "medline",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320083",
+     "host_organization_name": "IOP Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320083",
+      "https://openalex.org/P4310311669"
+     ],
+     "host_organization_lineage_names": [
+      "IOP Publishing",
+      "Institute of Physics"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Biofabrication",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "Three-dimensional": [
+     1
+    ],
+    "(3D)": [
+     2
+    ],
+    "bioprinting": [
+     3,
+     16,
+     313
+    ],
+    "of": [
+     4,
+     29,
+     103,
+     113,
+     121,
+     124,
+     129,
+     136,
+     151,
+     155,
+     215,
+     237,
+     264,
+     308
+    ],
+    "self-supporting": [
+     5
+    ],
+    "stable": [
+     6
+    ],
+    "tissue": [
+     7,
+     20,
+     316
+    ],
+    "and": [
+     8,
+     22,
+     40,
+     68,
+     81,
+     90,
+     95,
+     126,
+     169,
+     208,
+     219,
+     228,
+     241,
+     272,
+     294,
+     298,
+     318
+    ],
+    "organ": [
+     9
+    ],
+    "structure": [
+     10
+    ],
+    "is": [
+     11,
+     52,
+     106
+    ],
+    "critically": [
+     12
+    ],
+    "important": [
+     13
+    ],
+    "in": [
+     14,
+     45,
+     165,
+     285,
+     311
+    ],
+    "extrusion-based": [
+     15
+    ],
+    "system,": [
+     17
+    ],
+    "especially": [
+     18
+    ],
+    "for": [
+     19,
+     315
+    ],
+    "engineering": [
+     21,
+     317
+    ],
+    "regenerative": [
+     23,
+     319
+    ],
+    "medicine": [
+     24,
+     320
+    ],
+    "applications.": [
+     25
+    ],
+    "However,": [
+     26
+    ],
+    "the": [
+     27,
+     104,
+     111,
+     118,
+     122,
+     127,
+     130,
+     133,
+     141,
+     176,
+     192,
+     216,
+     222,
+     232,
+     246,
+     262,
+     268,
+     305
+    ],
+    "development": [
+     28
+    ],
+    "self-standing": [
+     30
+    ],
+    "bioinks": [
+     31
+    ],
+    "with": [
+     32,
+     92,
+     185,
+     321
+    ],
+    "desired": [
+     33
+    ],
+    "crosslinking": [
+     34,
+     75,
+     253
+    ],
+    "density,": [
+     35
+    ],
+    "biocompatibility,": [
+     36
+    ],
+    "tunable": [
+     37,
+     96,
+     322
+    ],
+    "mechanical": [
+     38,
+     97,
+     247
+    ],
+    "strength": [
+     39
+    ],
+    "other": [
+     41,
+     177
+    ],
+    "properties": [
+     42,
+     248
+    ],
+    "like": [
+     43
+    ],
+    "self-healing,": [
+     44
+    ],
+    "situ": [
+     46
+    ],
+    "gelation,": [
+     47
+    ],
+    "drug": [
+     48
+    ],
+    "or": [
+     49
+    ],
+    "protein": [
+     50
+    ],
+    "incorporation": [
+     51
+    ],
+    "still": [
+     53
+    ],
+    "a": [
+     54,
+     61,
+     148
+    ],
+    "challenge.": [
+     55
+    ],
+    "In": [
+     56,
+     258,
+     284
+    ],
+    "this": [
+     57
+    ],
+    "study,": [
+     58
+    ],
+    "we": [
+     59
+    ],
+    "report": [
+     60
+    ],
+    "hydrogel": [
+     62
+    ],
+    "bioink": [
+     63
+    ],
+    "prepared": [
+     64
+    ],
+    "from": [
+     65,
+     191
+    ],
+    "alginate": [
+     66,
+     125
+    ],
+    "(Alg)": [
+     67
+    ],
+    "hyaluronic": [
+     69
+    ],
+    "acid": [
+     70,
+     240
+    ],
+    "(HA)": [
+     71
+    ],
+    "crosslinked": [
+     72,
+     229
+    ],
+    "through": [
+     73
+    ],
+    "multiple": [
+     74
+    ],
+    "mechanisms,": [
+     76
+    ],
+    "i.e.": [
+     77
+    ],
+    "acyl-hydrazone,": [
+     78
+    ],
+    "hydrazide": [
+     79
+    ],
+    "interactions": [
+     80
+    ],
+    "calcium": [
+     82,
+     256
+    ],
+    "ions.": [
+     83
+    ],
+    "These": [
+     84
+    ],
+    "Alg-HA": [
+     85,
+     137,
+     288
+    ],
+    "gels": [
+     86,
+     105,
+     181,
+     233
+    ],
+    "were": [
+     87,
+     249
+    ],
+    "highly": [
+     88
+    ],
+    "dynamic": [
+     89,
+     101
+    ],
+    "shear-thinning": [
+     91
+    ],
+    "exceptional": [
+     93
+    ],
+    "biocompatibility": [
+     94,
+     292
+    ],
+    "properties.": [
+     98,
+     323
+    ],
+    "The": [
+     99,
+     179,
+     210
+    ],
+    "increased": [
+     100,
+     170,
+     186,
+     295
+    ],
+    "nature": [
+     102
+    ],
+    "mainly": [
+     107
+    ],
+    "chemically": [
+     108
+    ],
+    "attributed": [
+     109
+    ],
+    "to": [
+     110
+    ],
+    "presence": [
+     112
+    ],
+    "acyl-hydrazone": [
+     114
+    ],
+    "bonds": [
+     115
+    ],
+    "formed": [
+     116
+    ],
+    "between": [
+     117
+    ],
+    "amine": [
+     119
+    ],
+    "groups": [
+     120
+    ],
+    "acyl-hydrazide": [
+     123
+    ],
+    "monoaldehyde": [
+     128
+    ],
+    "HA.": [
+     131
+    ],
+    "Among": [
+     132
+    ],
+    "different": [
+     134,
+     255
+    ],
+    "combinations": [
+     135
+    ],
+    "gel": [
+     138,
+     146,
+     289
+    ],
+    "compositions": [
+     139
+    ],
+    "prepared,": [
+     140
+    ],
+    "A5H5": [
+     142,
+     180
+    ],
+    "(Alginate-acyl-hydrazide:HA-monoaldehyde,": [
+     143
+    ],
+    "ratio": [
+     144
+    ],
+    "50:50)": [
+     145
+    ],
+    "showed": [
+     147,
+     182,
+     221,
+     234,
+     290
+    ],
+    "gelation": [
+     149
+    ],
+    "time": [
+     150,
+     172
+    ],
+    "\u223c60": [
+     152
+    ],
+    "s,": [
+     153
+    ],
+    "viscosity": [
+     154
+    ],
+    "\u223c400": [
+     156
+    ],
+    "Pa": [
+     157
+    ],
+    "s": [
+     158
+    ],
+    "(at": [
+     159
+    ],
+    "zero": [
+     160
+    ],
+    "shear": [
+     161
+    ],
+    "rate),": [
+     162
+    ],
+    "high": [
+     163,
+     183,
+     278,
+     291
+    ],
+    "stability": [
+     164,
+     188
+    ],
+    "various": [
+     166
+    ],
+    "pH": [
+     167
+    ],
+    "solutions": [
+     168
+    ],
+    "degradation": [
+     171
+    ],
+    "(>50": [
+     173
+    ],
+    "days)": [
+     174
+    ],
+    "than": [
+     175
+    ],
+    "samples.": [
+     178
+    ],
+    "printability": [
+     184
+    ],
+    "post-printing": [
+     187
+    ],
+    "as": [
+     189
+    ],
+    "observed": [
+     190
+    ],
+    "3D": [
+     193,
+     217,
+     269,
+     312
+    ],
+    "printed": [
+     194
+    ],
+    "structures": [
+     195
+    ],
+    "(e.g.": [
+     196
+    ],
+    "hollow": [
+     197
+    ],
+    "tube": [
+     198
+    ],
+    "(\u223c100": [
+     199
+    ],
+    "layers),": [
+     200,
+     204
+    ],
+    "porous": [
+     201
+    ],
+    "cube": [
+     202
+    ],
+    "(\u223c50": [
+     203
+    ],
+    "star,": [
+     205
+    ],
+    "heart-in,": [
+     206
+    ],
+    "meniscus": [
+     207
+    ],
+    "lattice).": [
+     209
+    ],
+    "scanning": [
+     211
+    ],
+    "electron": [
+     212
+    ],
+    "microscopy": [
+     213
+    ],
+    "analysis": [
+     214
+    ],
+    "constructs": [
+     218,
+     276
+    ],
+    "hydrogels": [
+     220,
+     310
+    ],
+    "interconnected": [
+     223
+    ],
+    "pores": [
+     224
+    ],
+    "(\u223c181": [
+     225
+    ],
+    "\u00b5": [
+     226
+    ],
+    "m)": [
+     227
+    ],
+    "networks.": [
+     230
+    ],
+    "Further,": [
+     231
+    ],
+    "sustained": [
+     235
+    ],
+    "release": [
+     236
+    ],
+    "5-amino": [
+     238
+    ],
+    "salicylic": [
+     239
+    ],
+    "bovine": [
+     242
+    ],
+    "serum": [
+     243
+    ],
+    "albumin.": [
+     244
+    ],
+    "Also,": [
+     245
+    ],
+    "tuned": [
+     250
+    ],
+    "by": [
+     251
+    ],
+    "secondary": [
+     252
+    ],
+    "via": [
+     254
+    ],
+    "concentrations.": [
+     257
+    ],
+    "vitro": [
+     259
+    ],
+    "assays": [
+     260
+    ],
+    "confirmed": [
+     261
+    ],
+    "cytocompatibility": [
+     263
+    ],
+    "these": [
+     265,
+     309
+    ],
+    "gels,": [
+     266
+    ],
+    "where": [
+     267
+    ],
+    "bioprinted": [
+     270
+    ],
+    "lattice": [
+     271
+    ],
+    "tubular": [
+     273
+    ],
+    "(\u223c70": [
+     274
+    ],
+    "layers)": [
+     275
+    ],
+    "demonstrated": [
+     277
+    ],
+    "cell": [
+     279
+    ],
+    "viability": [
+     280
+    ],
+    "under": [
+     281
+    ],
+    "fluorescence": [
+     282
+    ],
+    "analysis.": [
+     283
+    ],
+    "vivo": [
+     286
+    ],
+    "studies,": [
+     287
+    ],
+    "(>90%)": [
+     293
+    ],
+    "angiogenesis": [
+     296
+    ],
+    "(threefolds)": [
+     297
+    ],
+    "reduced": [
+     299
+    ],
+    "macrophage": [
+     300
+    ],
+    "infiltration": [
+     301
+    ],
+    "(twofold": [
+     302
+    ],
+    "decrease),": [
+     303
+    ],
+    "demonstrating": [
+     304
+    ],
+    "promising": [
+     306
+    ],
+    "potential": [
+     307
+    ],
+    "applications": [
+     314
+    ]
+   },
+   "cited_by_count": 46,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4417311996",
+   "doi": "https://doi.org/10.3389/fmats.2025.1756188",
+   "title": "Editorial: Metallic biomaterials for medical applications - volume II",
+   "publication_year": 2025,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5039179669",
+      "display_name": "Deyu Jiang",
+      "orcid": "https://orcid.org/0009-0002-8302-3306",
+      "observed_orcids": [
+       "https://orcid.org/0009-0002-8302-3306"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183067930",
+       "display_name": "Shanghai Jiao Tong University",
+       "ror": "https://ror.org/0220qvk04",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I183067930"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4391767745",
+       "display_name": "State Key Laboratory of Metal Matrix Composites",
+       "ror": "https://ror.org/031z5jh56",
+       "country_code": null,
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I183067930",
+        "https://openalex.org/I4391767745"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Deyu Jiang",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Metal Matrix Composites, School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I183067930",
+        "https://openalex.org/I4391767745"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5079202384",
+      "display_name": "Lechun Xie",
+      "orcid": "https://orcid.org/0000-0003-4914-3793",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4914-3793"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I196699116",
+       "display_name": "Wuhan University of Technology",
+       "ror": "https://ror.org/03fe7t173",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I196699116"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Lechun Xie",
+     "raw_affiliation_strings": [
+      "School of Automotive Engineering, Wuhan University of Technology, Wuhan, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Automotive Engineering, Wuhan University of Technology, Wuhan, China",
+       "institution_ids": [
+        "https://openalex.org/I196699116"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5073315164",
+      "display_name": "Chaozong Liu",
+      "orcid": "https://orcid.org/0000-0002-9854-4043",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9854-4043",
+       "https://orcid.org/0009-0006-0371-1299"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I45129253",
+       "display_name": "University College London",
+       "ror": "https://ror.org/02jx3x895",
+       "country_code": "GB",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I124357947",
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Chaozong Liu",
+     "raw_affiliation_strings": [
+      "Division of Surgery and Interventional Science, University College London, London, United Kingdom"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Division of Surgery and Interventional Science, University College London, London, United Kingdom",
+       "institution_ids": [
+        "https://openalex.org/I45129253"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5113256233",
+      "display_name": "Liqiang Wang",
+      "orcid": "https://orcid.org/0000-0002-3006-5070",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3006-5070"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I183067930",
+       "display_name": "Shanghai Jiao Tong University",
+       "ror": "https://ror.org/0220qvk04",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I183067930"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4391767745",
+       "display_name": "State Key Laboratory of Metal Matrix Composites",
+       "ror": "https://ror.org/031z5jh56",
+       "country_code": null,
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I183067930",
+        "https://openalex.org/I4391767745"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Liqiang Wang",
+     "raw_affiliation_strings": [
+      "State Key Laboratory of Metal Matrix Composites, School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Laboratory of Metal Matrix Composites, School of Material Science and Engineering, Shanghai Jiao Tong University, Shanghai, China",
+       "institution_ids": [
+        "https://openalex.org/I183067930",
+        "https://openalex.org/I4391767745"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.3389/fmats.2025.1756188",
+    "doi": "https://doi.org/10.3389/fmats.2025.1756188",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3389/fmats.2025.1756188",
+    "pdf_url": "https://public-pages-files-2025.frontiersin.org/journals/materials/articles/10.3389/fmats.2025.1756188/pdf",
+    "source": {
+     "id": "https://openalex.org/S2595389538",
+     "display_name": "Frontiers in Materials",
+     "issn_l": "2296-8016",
+     "issn": [
+      "2296-8016"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320527",
+     "host_organization_name": "Frontiers Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320527"
+     ],
+     "host_organization_lineage_names": [
+      "Frontiers Media"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Frontiers in Materials",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "germ": [
+     0
+    ],
+    "agglutinin": [
+     1
+    ],
+    "staining,": [
+     2
+    ],
+    "is": [
+     3,
+     454,
+     461,
+     478,
+     616,
+     624,
+     796,
+     1206
+    ],
+    "reduced": [
+     4
+    ],
+    "on": [
+     5,
+     33,
+     347,
+     550,
+     827,
+     958
+    ],
+    "UV-LIPSS": [
+     6,
+     533
+    ],
+    "Ti6Al7Nb.": [
+     7
+    ],
+    "Together,": [
+     8
+    ],
+    "these": [
+     9,
+     1079,
+     1273
+    ],
+    "results": [
+     10
+    ],
+    "support": [
+     11
+    ],
+    "a": [
+     12,
+     178,
+     243,
+     343,
+     367,
+     430,
+     463,
+     468,
+     479,
+     526,
+     537,
+     797,
+     1114
+    ],
+    "design": [
+     13,
+     41,
+     154,
+     528,
+     822,
+     1230
+    ],
+    "strategy": [
+     14
+    ],
+    "in": [
+     15,
+     83,
+     92,
+     106,
+     128,
+     146,
+     181,
+     251,
+     301,
+     318,
+     335,
+     360,
+     517,
+     596,
+     645,
+     672,
+     688,
+     717,
+     764,
+     781,
+     838,
+     856,
+     903,
+     1013,
+     1141
+    ],
+    "which": [
+     16,
+     920
+    ],
+    "surface": [
+     17,
+     45,
+     534,
+     812,
+     994,
+     1240
+    ],
+    "nano-patterning": [
+     18
+    ],
+    "alone,": [
+     19
+    ],
+    "without": [
+     20,
+     102
+    ],
+    "altering": [
+     21
+    ],
+    "bulk": [
+     22,
+     1219
+    ],
+    "alloy": [
+     23,
+     453,
+     588,
+     805,
+     1229
+    ],
+    "chemistry,": [
+     24
+    ],
+    "can": [
+     25,
+     155,
+     434,
+     563,
+     1161,
+     1285
+    ],
+    "both": [
+     26,
+     313,
+     751,
+     1014
+    ],
+    "promote": [
+     27
+    ],
+    "osseointegration": [
+     28
+    ],
+    "and": [
+     29,
+     96,
+     123,
+     142,
+     161,
+     200,
+     242,
+     286,
+     291,
+     315,
+     321,
+     329,
+     376,
+     391,
+     406,
+     414,
+     457,
+     492,
+     546,
+     566,
+     579,
+     587,
+     593,
+     630,
+     649,
+     665,
+     684,
+     706,
+     722,
+     735,
+     741,
+     753,
+     769,
+     811,
+     835,
+     860,
+     863,
+     877,
+     882,
+     917,
+     924,
+     936,
+     941,
+     962,
+     972,
+     986,
+     996,
+     1004,
+     1007,
+     1017,
+     1022,
+     1040,
+     1064,
+     1085,
+     1097,
+     1121,
+     1126,
+     1133,
+     1136,
+     1143,
+     1152,
+     1184,
+     1189,
+     1234,
+     1241,
+     1248,
+     1261,
+     1275,
+     1289,
+     1300
+    ],
+    "reduce": [
+     30,
+     547
+    ],
+    "bacterial": [
+     31
+    ],
+    "colonisation": [
+     32
+    ],
+    "orthopaedic": [
+     34,
+     910
+    ],
+    "implants.": [
+     35,
+     532
+    ],
+    "Luo": [
+     36,
+     61
+    ],
+    "et": [
+     37,
+     62,
+     191,
+     340,
+     953
+    ],
+    "al.": [
+     38,
+     63,
+     192,
+     341
+    ],
+    "extended": [
+     39
+    ],
+    "the": [
+     40,
+     44,
+     47,
+     93,
+     174,
+     230,
+     252,
+     327,
+     336,
+     361,
+     400,
+     410,
+     419,
+     424,
+     437,
+     452,
+     459,
+     503,
+     514,
+     607,
+     621,
+     628,
+     634,
+     638,
+     650,
+     653,
+     679,
+     745,
+     778,
+     885,
+     894,
+     976,
+     1104,
+     1194
+    ],
+    "freedom": [
+     42
+    ],
+    "from": [
+     43,
+     354,
+     1106,
+     1287
+    ],
+    "to": [
+     46,
+     68,
+     158,
+     247,
+     261,
+     272,
+     498,
+     542,
+     627,
+     641,
+     677,
+     738,
+     776,
+     872,
+     928,
+     975,
+     1109,
+     1292
+    ],
+    "whole": [
+     48
+    ],
+    "by": [
+     49,
+     951,
+     1217,
+     1276
+    ],
+    "combining": [
+     50
+    ],
+    "alloys": [
+     51,
+     876
+    ],
+    "with": [
+     52,
+     134,
+     196,
+     211,
+     219,
+     293,
+     502,
+     599,
+     691,
+     730,
+     759,
+     1082,
+     1157,
+     1186,
+     1258
+    ],
+    "additive": [
+     53,
+     561,
+     1008,
+     1127
+    ],
+    "manufacturing": [
+     54,
+     562,
+     1128,
+     1188
+    ],
+    "used": [
+     55,
+     871,
+     950
+    ],
+    "for": [
+     56,
+     80,
+     168,
+     311,
+     378,
+     483,
+     509,
+     520,
+     530,
+     602,
+     681,
+     799,
+     832,
+     889,
+     1201,
+     1297
+    ],
+    "guided": [
+     57
+    ],
+    "bone": [
+     58,
+     217,
+     257,
+     265,
+     604,
+     704,
+     732,
+     1259
+    ],
+    "regeneration": [
+     59
+    ],
+    "(GBR).": [
+     60
+    ],
+    "use": [
+     64
+    ],
+    "selective": [
+     65
+    ],
+    "laser": [
+     66,
+     1000
+    ],
+    "melting": [
+     67
+    ],
+    "fabricate": [
+     69
+    ],
+    "Ti-xCu": [
+     70
+    ],
+    "meshes": [
+     71,
+     167,
+     558,
+     1174
+    ],
+    "(x": [
+     72
+    ],
+    "=": [
+     73
+    ],
+    "0,": [
+     74
+    ],
+    "4,": [
+     75
+    ],
+    "6,": [
+     76
+    ],
+    "8": [
+     77
+    ],
+    "wt%)": [
+     78
+    ],
+    "tailored": [
+     79
+    ],
+    "personalized": [
+     81
+    ],
+    "GBR": [
+     82,
+     1173
+    ],
+    "dental": [
+     84,
+     571,
+     715,
+     1299
+    ],
+    "implantology.": [
+     85
+    ],
+    "Increasing": [
+     86
+    ],
+    "Cu": [
+     87,
+     115
+    ],
+    "content": [
+     88
+    ],
+    "promotes": [
+     89
+    ],
+    "Ti\u2082Cu": [
+     90
+    ],
+    "precipitation": [
+     91
+    ],
+    "\u03b1-Ti": [
+     94
+    ],
+    "matrix": [
+     95
+    ],
+    "increases": [
+     97
+    ],
+    "copper": [
+     98
+    ],
+    "ion": [
+     99,
+     842,
+     1235
+    ],
+    "release,": [
+     100
+    ],
+    "but": [
+     101
+    ],
+    "sacrificing": [
+     103
+    ],
+    "corrosion": [
+     104,
+     493,
+     834,
+     1233
+    ],
+    "resistance": [
+     105
+    ],
+    "physiological": [
+     107
+    ],
+    "media.": [
+     108
+    ],
+    "Alloys": [
+     109
+    ],
+    "containing": [
+     110
+    ],
+    "more": [
+     111,
+     282,
+     984,
+     987,
+     1092
+    ],
+    "than": [
+     112,
+     266,
+     289,
+     467,
+     819
+    ],
+    "4": [
+     113
+    ],
+    "wt%": [
+     114
+    ],
+    "achieve": [
+     116
+    ],
+    "over": [
+     117
+    ],
+    "90%": [
+     118
+    ],
+    "reduction": [
+     119
+    ],
+    "of": [
+     120,
+     139,
+     263,
+     331,
+     470,
+     576,
+     633,
+     668,
+     725,
+     747,
+     847,
+     989,
+     1020,
+     1078,
+     1101,
+     1198,
+     1266
+    ],
+    "S.": [
+     121
+    ],
+    "aureus": [
+     122
+    ],
+    "E.": [
+     124
+    ],
+    "coli,": [
+     125
+    ],
+    "while": [
+     126
+    ],
+    "Ti-6Cu,": [
+     127
+    ],
+    "particular,": [
+     129
+    ],
+    "balances": [
+     130,
+     1255
+    ],
+    "high": [
+     131,
+     666
+    ],
+    "antibacterial": [
+     132,
+     160,
+     565,
+     1171
+    ],
+    "efficacy": [
+     133
+    ],
+    "favourable": [
+     135,
+     283
+    ],
+    "osteoblast": [
+     136
+    ],
+    "proliferation,": [
+     137
+    ],
+    "up-regulation": [
+     138
+    ],
+    "osteogenic": [
+     140
+    ],
+    "genes,": [
+     141
+    ],
+    "an": [
+     143,
+     197,
+     355,
+     618
+    ],
+    "anti-inflammatory": [
+     144
+    ],
+    "shift": [
+     145
+    ],
+    "macrophage-related": [
+     147
+    ],
+    "markers.": [
+     148
+    ],
+    "This": [
+     149
+    ],
+    "work": [
+     150,
+     610,
+     644
+    ],
+    "exemplifies": [
+     151
+    ],
+    "how": [
+     152,
+     205,
+     560,
+     583
+    ],
+    "composition-microstructure": [
+     153
+    ],
+    "be": [
+     156,
+     496,
+     774,
+     870,
+     901,
+     1045,
+     1073,
+     1214
+    ],
+    "leveraged": [
+     157
+    ],
+    "integrate": [
+     159
+    ],
+    "immunomodulatory": [
+     162,
+     567
+    ],
+    "functions": [
+     163
+    ],
+    "into": [
+     164,
+     448,
+     569,
+     784
+    ],
+    "load-bearing": [
+     165,
+     911
+    ],
+    "metallic": [
+     166,
+     333,
+     531,
+     698,
+     1209,
+     1283
+    ],
+    "complex": [
+     169
+    ],
+    "maxillofacial": [
+     170
+    ],
+    "defects.Stress": [
+     171
+    ],
+    "shielding": [
+     172
+    ],
+    "at": [
+     173,
+     399,
+     418
+    ],
+    "bone-implant": [
+     175,
+     544
+    ],
+    "interface": [
+     176
+    ],
+    "remains": [
+     177
+    ],
+    "central": [
+     179,
+     1195
+    ],
+    "concern": [
+     180
+    ],
+    "orthopaedics,": [
+     182
+    ],
+    "especially": [
+     183
+    ],
+    "as": [
+     184,
+     720,
+     814,
+     820,
+     949,
+     992,
+     1031,
+     1068,
+     1167
+    ],
+    "porous,": [
+     185
+    ],
+    "lattice-like": [
+     186
+    ],
+    "designs": [
+     187,
+     748
+    ],
+    "become": [
+     188,
+     1011
+    ],
+    "mainstream.": [
+     189
+    ],
+    "Amadasi": [
+     190
+    ],
+    "address": [
+     193,
+     657
+    ],
+    "this": [
+     194,
+     277,
+     642,
+     782
+    ],
+    "issue": [
+     195
+    ],
+    "integrated": [
+     198,
+     447
+    ],
+    "experimental": [
+     199
+    ],
+    "analytical": [
+     201,
+     245
+    ],
+    "framework": [
+     202
+    ],
+    "that": [
+     203,
+     409,
+     423,
+     451,
+     458,
+     487,
+     612,
+     700,
+     749,
+     756,
+     803,
+     1164,
+     1207,
+     1231,
+     1244,
+     1254
+    ],
+    "quantifies": [
+     204
+    ],
+    "porous": [
+     206,
+     577,
+     1050,
+     1178
+    ],
+    "metal": [
+     207
+    ],
+    "scaffolds": [
+     208,
+     226,
+     255,
+     280,
+     292,
+     581
+    ],
+    "share": [
+     209
+    ],
+    "load": [
+     210,
+     304,
+     591,
+     1256
+    ],
+    "cortical": [
+     212,
+     216,
+     597,
+     922
+    ],
+    "bone.": [
+     213,
+     253
+    ],
+    "Using": [
+     214
+    ],
+    "bovine": [
+     215
+    ],
+    "blocks": [
+     218
+    ],
+    "machined": [
+     220
+    ],
+    "cavities": [
+     221
+    ],
+    "housing": [
+     222
+    ],
+    "CoCrMo": [
+     223,
+     580
+    ],
+    "or": [
+     224,
+     228,
+     914,
+     944,
+     1175,
+     1268
+    ],
+    "Ti6Al4V": [
+     225,
+     279,
+     578
+    ],
+    "(porous": [
+     227
+    ],
+    "full-density),": [
+     229
+    ],
+    "authors": [
+     231,
+     639
+    ],
+    "combine": [
+     232
+    ],
+    "axial": [
+     233
+    ],
+    "compression": [
+     234
+    ],
+    "tests,": [
+     235
+    ],
+    "digital": [
+     236
+    ],
+    "image": [
+     237
+    ],
+    "correlation,": [
+     238
+    ],
+    "finite": [
+     239
+    ],
+    "element": [
+     240
+    ],
+    "analysis,": [
+     241
+    ],
+    "spring-based": [
+     244
+    ],
+    "model": [
+     246
+    ],
+    "resolve": [
+     248
+    ],
+    "strain": [
+     249,
+     258,
+     287,
+     594
+    ],
+    "distributions": [
+     250,
+     734
+    ],
+    "Porous": [
+     254
+    ],
+    "drive": [
+     256
+    ],
+    "patterns": [
+     259,
+     926
+    ],
+    "closer": [
+     260
+    ],
+    "those": [
+     262
+    ],
+    "intact": [
+     264
+    ],
+    "full-density": [
+     267
+    ],
+    "inserts,": [
+     268
+    ],
+    "confirming": [
+     269
+    ],
+    "their": [
+     270,
+     1218
+    ],
+    "potential": [
+     271
+    ],
+    "mitigate": [
+     273
+    ],
+    "stress": [
+     274
+    ],
+    "shielding.": [
+     275
+    ],
+    "Within": [
+     276
+    ],
+    "space,": [
+     278
+    ],
+    "provide": [
+     281,
+     955
+    ],
+    "reaction": [
+     284
+    ],
+    "forces": [
+     285
+    ],
+    "transfer": [
+     288,
+     592,
+     1257
+    ],
+    "CoCrMo,": [
+     290
+    ],
+    "1,000": [
+     294
+    ],
+    "\u03bcm": [
+     295,
+     299
+    ],
+    "pores": [
+     296,
+     300
+    ],
+    "outperform": [
+     297
+    ],
+    "500": [
+     298
+    ],
+    "restoring": [
+     302
+    ],
+    "physiologic": [
+     303
+    ],
+    "transfer.": [
+     305
+    ],
+    "These": [
+     306
+    ],
+    "insights": [
+     307
+    ],
+    "offer": [
+     308
+    ],
+    "practical": [
+     309
+    ],
+    "guidance": [
+     310
+    ],
+    "selecting": [
+     312
+    ],
+    "material": [
+     314
+    ],
+    "pore": [
+     316,
+     584,
+     809,
+     1057
+    ],
+    "architecture": [
+     317,
+     491,
+     810
+    ],
+    "next-generation": [
+     319
+    ],
+    "joint": [
+     320,
+     682,
+     1169
+    ],
+    "spine": [
+     322
+    ],
+    "implants.The": [
+     323
+    ],
+    "Topic": [
+     324,
+     643,
+     783
+    ],
+    "also": [
+     325
+    ],
+    "highlights": [
+     326
+    ],
+    "opportunities": [
+     328
+    ],
+    "pitfalls": [
+     330
+    ],
+    "degradable": [
+     332
+    ],
+    "devices": [
+     334,
+     1224
+    ],
+    "vascular": [
+     337,
+     636
+    ],
+    "system.": [
+     338
+    ],
+    "Oliver": [
+     339,
+     952
+    ],
+    "report": [
+     342
+    ],
+    "brief": [
+     344
+    ],
+    "research": [
+     345,
+     762
+    ],
+    "study": [
+     346,
+     401
+    ],
+    "braided": [
+     348
+    ],
+    "bioresorbable": [
+     349
+    ],
+    "flow": [
+     350,
+     389
+    ],
+    "diverters": [
+     351
+    ],
+    "(BRFDs)": [
+     352
+    ],
+    "fabricated": [
+     353
+    ],
+    "iron-manganese-nitrogen": [
+     356
+    ],
+    "(FeMnN)": [
+     357
+    ],
+    "alloy,": [
+     358
+    ],
+    "evaluated": [
+     359
+    ],
+    "rabbit": [
+     362,
+     368,
+     945
+    ],
+    "elastase-induced": [
+     363,
+     369,
+     946
+    ],
+    "aneurysm": [
+     364,
+     370,
+     420,
+     511,
+     947
+    ],
+    "model.": [
+     365
+    ],
+    "In": [
+     366,
+     694
+    ],
+    "model,": [
+     371,
+     967
+    ],
+    "FeMnN": [
+     372,
+     411,
+     441,
+     608
+    ],
+    "BRFDs": [
+     373
+    ],
+    "are": [
+     374,
+     445,
+     658,
+     675,
+     711,
+     750,
+     931,
+     1146
+    ],
+    "deployed": [
+     375
+    ],
+    "followed": [
+     377
+    ],
+    "3": [
+     379
+    ],
+    "months.": [
+     380
+    ],
+    "Despite": [
+     381
+    ],
+    "earlier": [
+     382
+    ],
+    "benchtop": [
+     383
+    ],
+    "data": [
+     384
+    ],
+    "showing": [
+     385
+    ],
+    "adequate": [
+     386
+    ],
+    "radial": [
+     387
+    ],
+    "strength,": [
+     388,
+     853
+    ],
+    "diversion": [
+     390
+    ],
+    "MRI": [
+     392
+    ],
+    "compatibility,": [
+     393
+    ],
+    "most": [
+     394,
+     886
+    ],
+    "aneurysms": [
+     395
+    ],
+    "remain": [
+     396
+    ],
+    "incompletely": [
+     397
+    ],
+    "occluded": [
+     398
+    ],
+    "endpoint.": [
+     402
+    ],
+    "Angiography,": [
+     403
+    ],
+    "gross": [
+     404
+    ],
+    "inspection": [
+     405
+    ],
+    "histology": [
+     407
+    ],
+    "reveal": [
+     408
+    ],
+    "wires": [
+     412,
+     442
+    ],
+    "resorb": [
+     413
+    ],
+    "fragment": [
+     415
+    ],
+    "too": [
+     416
+    ],
+    "rapidly": [
+     417,
+     873,
+     1137
+    ],
+    "neck,": [
+     421
+    ],
+    "so": [
+     422
+    ],
+    "braid": [
+     425,
+     490
+    ],
+    "loses": [
+     426
+    ],
+    "mechanical": [
+     427,
+     845,
+     1220
+    ],
+    "continuity": [
+     428
+    ],
+    "before": [
+     429
+    ],
+    "stable": [
+     431
+    ],
+    "neointimal": [
+     432
+    ],
+    "layer": [
+     433
+    ],
+    "fully": [
+     435
+    ],
+    "seal": [
+     436
+    ],
+    "aneurysm.": [
+     438
+    ],
+    "Importantly,": [
+     439
+    ],
+    "where": [
+     440,
+     1088
+    ],
+    "persist": [
+     443
+    ],
+    "they": [
+     444,
+     656
+    ],
+    "well": [
+     446
+    ],
+    "neotissue,": [
+     449
+    ],
+    "indicating": [
+     450
+    ],
+    "biologically": [
+     455
+    ],
+    "acceptable": [
+     456
+    ],
+    "limitation": [
+     460
+    ],
+    "primarily": [
+     462
+    ],
+    "resorption-mechanics": [
+     464
+    ],
+    "mismatch": [
+     465
+    ],
+    "rather": [
+     466,
+     818
+    ],
+    "failure": [
+     469
+    ],
+    "tissue": [
+     471
+    ],
+    "healing.": [
+     472,
+     963
+    ],
+    "As": [
+     473
+    ],
+    "such,": [
+     474
+    ],
+    "this\"negative\"in": [
+     475
+    ],
+    "vivo": [
+     476
+    ],
+    "outcome": [
+     477
+    ],
+    "constructive": [
+     480
+    ],
+    "boundary": [
+     481
+    ],
+    "condition": [
+     482
+    ],
+    "future": [
+     484,
+     1223
+    ],
+    "designs,": [
+     485,
+     881
+    ],
+    "emphasising": [
+     486
+    ],
+    "wire": [
+     488
+    ],
+    "diameter,": [
+     489
+    ],
+    "kinetics": [
+     494
+    ],
+    "must": [
+     495,
+     728,
+     1225
+    ],
+    "co-optimised": [
+     497
+    ],
+    "align": [
+     499
+    ],
+    "scaffold": [
+     500
+    ],
+    "persistence": [
+     501
+    ],
+    "6-12-month": [
+     504
+    ],
+    "time": [
+     505
+    ],
+    "window": [
+     506
+    ],
+    "typically": [
+     507
+    ],
+    "required": [
+     508
+    ],
+    "intracranial": [
+     510
+    ],
+    "occlusion.Taken": [
+     512
+    ],
+    "together,": [
+     513
+    ],
+    "four": [
+     515
+    ],
+    "contributions": [
+     516
+    ],
+    "Metallic": [
+     518,
+     1199
+    ],
+    "Biomaterials": [
+     519,
+     1200
+    ],
+    "Medical": [
+     521,
+     1202
+    ],
+    "Applications": [
+     522,
+     1203
+    ],
+    "-Volume": [
+     523,
+     1204
+    ],
+    "II": [
+     524,
+     1205
+    ],
+    "illustrate": [
+     525
+    ],
+    "coherent": [
+     527
+    ],
+    "philosophy": [
+     529
+    ],
+    "engineering": [
+     535
+    ],
+    "offers": [
+     536
+    ],
+    "purely": [
+     538
+    ],
+    "physical,": [
+     539
+    ],
+    "contamination-free": [
+     540
+    ],
+    "route": [
+     541
+    ],
+    "improve": [
+     543
+    ],
+    "integration": [
+     545
+    ],
+    "biofilm": [
+     548,
+     1249
+    ],
+    "formation": [
+     549
+    ],
+    "established": [
+     551
+    ],
+    "titanium": [
+     552,
+     1124
+    ],
+    "alloys.": [
+     553
+    ],
+    "Compositionally": [
+     554
+    ],
+    "tailored,": [
+     555
+    ],
+    "3D-printed": [
+     556
+    ],
+    "Ti-Cu": [
+     557,
+     1172
+    ],
+    "demonstrate": [
+     559
+    ],
+    "encode": [
+     564
+    ],
+    "behaviour": [
+     568,
+     1247
+    ],
+    "patient-specific": [
+     570
+    ],
+    "devices.": [
+     572
+    ],
+    "Mechanically": [
+     573
+    ],
+    "informed": [
+     574
+    ],
+    "studies": [
+     575,
+     899,
+     1096
+    ],
+    "clarify": [
+     582
+    ],
+    "size,": [
+     585
+    ],
+    "porosity": [
+     586,
+     1053,
+     1253
+    ],
+    "stiffness": [
+     589,
+     1070
+    ],
+    "govern": [
+     590
+    ],
+    "fields": [
+     595
+    ],
+    "bone,": [
+     598,
+     930
+    ],
+    "direct": [
+     600
+    ],
+    "implications": [
+     601
+    ],
+    "long-term": [
+     603,
+     1269
+    ],
+    "preservation.": [
+     605
+    ],
+    "Finally,": [
+     606
+    ],
+    "BRFD": [
+     609
+    ],
+    "illustrates": [
+     611
+    ],
+    "degradability": [
+     613
+    ],
+    "per": [
+     614
+    ],
+    "se": [
+     615
+    ],
+    "not": [
+     617
+    ],
+    "advantage": [
+     619
+    ],
+    "unless": [
+     620
+    ],
+    "degradation": [
+     622,
+     836,
+     1086,
+     1267
+    ],
+    "profile": [
+     623
+    ],
+    "carefully": [
+     625
+    ],
+    "matched": [
+     626
+    ],
+    "biomechanics": [
+     629
+    ],
+    "healing": [
+     631
+    ],
+    "timelines": [
+     632
+    ],
+    "target": [
+     635
+    ],
+    "bed.Although": [
+     637
+    ],
+    "contributing": [
+     640
+    ],
+    "Germany,": [
+     646
+    ],
+    "Italy,": [
+     647
+    ],
+    "China": [
+     648
+    ],
+    "United": [
+     651
+    ],
+    "States,": [
+     652
+    ],
+    "clinical": [
+     654,
+     787,
+     978,
+     1110,
+     1281
+    ],
+    "questions": [
+     655
+    ],
+    "truly": [
+     659,
+     1293
+    ],
+    "global.": [
+     660
+    ],
+    "For": [
+     661,
+     909,
+     934,
+     1027,
+     1049
+    ],
+    "example,": [
+     662,
+     833
+    ],
+    "ageing": [
+     663
+    ],
+    "populations": [
+     664
+    ],
+    "rates": [
+     667,
+     837
+    ],
+    "osteoporosis-related": [
+     669
+    ],
+    "fragility": [
+     670
+    ],
+    "fractures": [
+     671
+    ],
+    "Latin": [
+     673,
+     726,
+     770,
+     1144
+    ],
+    "America": [
+     674,
+     727,
+     768,
+     771,
+     1145
+    ],
+    "expected": [
+     676
+    ],
+    "increase": [
+     678
+    ],
+    "demand": [
+     680
+    ],
+    "replacement": [
+     683
+    ],
+    "fracture": [
+     685
+    ],
+    "fixation,": [
+     686
+    ],
+    "often": [
+     687
+    ],
+    "health": [
+     689
+    ],
+    "systems": [
+     690
+    ],
+    "constrained": [
+     692
+    ],
+    "resources.": [
+     693
+    ],
+    "such": [
+     695,
+     719,
+     1030,
+     1158
+    ],
+    "settings,": [
+     696
+    ],
+    "robust": [
+     697
+    ],
+    "implants": [
+     699,
+     1210
+    ],
+    "resist": [
+     701
+    ],
+    "infection,": [
+     702
+    ],
+    "preserve": [
+     703
+    ],
+    "stock": [
+     705
+    ],
+    "avoid": [
+     707
+    ],
+    "costly": [
+     708
+    ],
+    "revision": [
+     709
+    ],
+    "surgery": [
+     710
+    ],
+    "particularly": [
+     712,
+     932
+    ],
+    "valuable.": [
+     713
+    ],
+    "Similarly,": [
+     714
+    ],
+    "implantology": [
+     716
+    ],
+    "regions": [
+     718
+    ],
+    "Brazil": [
+     721
+    ],
+    "other": [
+     723
+    ],
+    "parts": [
+     724
+    ],
+    "contend": [
+     729
+    ],
+    "population-specific": [
+     731
+    ],
+    "density": [
+     733,
+     1063
+    ],
+    "variable": [
+     736
+    ],
+    "access": [
+     737
+    ],
+    "advanced": [
+     739,
+     993
+    ],
+    "imaging": [
+     740
+    ],
+    "customised": [
+     742
+    ],
+    "devices,": [
+     743,
+     912
+    ],
+    "reinforcing": [
+     744
+    ],
+    "importance": [
+     746
+    ],
+    "biofunctional": [
+     752
+    ],
+    "cost-effective.": [
+     754
+    ],
+    "Collaborations": [
+     755
+    ],
+    "link": [
+     757
+    ],
+    "centres": [
+     758
+    ],
+    "strong": [
+     760
+    ],
+    "biomaterials": [
+     761,
+     1284
+    ],
+    "capabilities": [
+     763
+    ],
+    "Europe,": [
+     765
+    ],
+    "Asia,": [
+     766
+    ],
+    "North": [
+     767,
+     1130
+    ],
+    "will": [
+     772,
+     980,
+     1090,
+     1112,
+     1211
+    ],
+    "therefore": [
+     773
+    ],
+    "essential": [
+     775
+    ],
+    "translate": [
+     777
+    ],
+    "concepts": [
+     779
+    ],
+    "showcased": [
+     780
+    ],
+    "widely": [
+     785
+    ],
+    "accessible": [
+     786
+    ],
+    "solutions.Looking": [
+     788
+    ],
+    "ahead,": [
+     789
+    ],
+    "several": [
+     790
+    ],
+    "concrete": [
+     791
+    ],
+    "directions": [
+     792
+    ],
+    "emerge.": [
+     793
+    ],
+    "First,": [
+     794
+    ],
+    "there": [
+     795
+    ],
+    "need": [
+     798
+    ],
+    "multi-objective": [
+     800
+    ],
+    "optimisation": [
+     801
+    ],
+    "frameworks": [
+     802
+    ],
+    "treat": [
+     804
+    ],
+    "composition,": [
+     806
+    ],
+    "processing": [
+     807
+    ],
+    "parameters,": [
+     808
+    ],
+    "state": [
+     813
+    ],
+    "jointly": [
+     815
+    ],
+    "tunable": [
+     816
+    ],
+    "variables": [
+     817
+    ],
+    "independent": [
+     821
+    ],
+    "knobs.": [
+     823
+    ],
+    "Machine-learning": [
+     824
+    ],
+    "models": [
+     825,
+     868,
+     948
+    ],
+    "trained": [
+     826
+    ],
+    "curated": [
+     828
+    ],
+    "datasets": [
+     829,
+     983
+    ],
+    "could": [
+     830,
+     869
+    ],
+    "integrate,": [
+     831
+    ],
+    "simulated": [
+     839
+    ],
+    "body": [
+     840
+    ],
+    "fluids,": [
+     841
+    ],
+    "release": [
+     843
+    ],
+    "profiles,": [
+     844
+    ],
+    "properties": [
+     846
+    ],
+    "lattice": [
+     848,
+     1153
+    ],
+    "libraries": [
+     849
+    ],
+    "(elastic": [
+     850
+    ],
+    "modulus,": [
+     851
+    ],
+    "yield": [
+     852
+    ],
+    "fatigue": [
+     854,
+     1083
+    ],
+    "life),": [
+     855
+    ],
+    "vitro": [
+     857
+    ],
+    "cell": [
+     858,
+     1246
+    ],
+    "viability": [
+     859
+    ],
+    "differentiation": [
+     861
+    ],
+    "metrics,": [
+     862,
+     1080
+    ],
+    "small-animal": [
+     864
+    ],
+    "implantation": [
+     865
+    ],
+    "outcomes.": [
+     866
+    ],
+    "Such": [
+     867
+    ],
+    "screen": [
+     874
+    ],
+    "candidate": [
+     875
+    ],
+    "architectures,": [
+     878
+    ],
+    "identify": [
+     879
+    ],
+    "Pareto-optimal": [
+     880
+    ],
+    "prioritise": [
+     883
+    ],
+    "only": [
+     884
+    ],
+    "promising": [
+     887,
+     1165
+    ],
+    "combinations": [
+     888
+    ],
+    "large-animal": [
+     890
+    ],
+    "studies,": [
+     891
+    ],
+    "thereby": [
+     892
+    ],
+    "reducing": [
+     893
+    ],
+    "overall": [
+     895
+    ],
+    "animal": [
+     896,
+     966
+    ],
+    "burden.Second,": [
+     897
+    ],
+    "translational": [
+     898
+    ],
+    "should": [
+     900,
+     1044,
+     1072
+    ],
+    "conducted": [
+     902
+    ],
+    "clearly": [
+     904
+    ],
+    "defined,": [
+     905
+    ],
+    "clinically": [
+     906
+    ],
+    "relevant": [
+     907
+    ],
+    "environments.": [
+     908
+    ],
+    "ovine": [
+     913
+    ],
+    "caprine": [
+     915
+    ],
+    "long-bone": [
+     916
+    ],
+    "large-joint": [
+     918
+    ],
+    "models,": [
+     919,
+     943
+    ],
+    "reproduce": [
+     921
+    ],
+    "thickness": [
+     923
+    ],
+    "loading": [
+     925,
+     970
+    ],
+    "similar": [
+     927
+    ],
+    "human": [
+     929,
+     990
+    ],
+    "informative.": [
+     933
+    ],
+    "cardiovascular": [
+     935,
+     1301
+    ],
+    "neurovascular": [
+     937
+    ],
+    "implants,": [
+     938
+    ],
+    "porcine": [
+     939
+    ],
+    "coronary": [
+     940
+    ],
+    "carotid": [
+     942
+    ],
+    "al.,": [
+     954
+    ],
+    "complementary": [
+     956
+    ],
+    "information": [
+     957
+    ],
+    "device": [
+     959
+    ],
+    "deployment,": [
+     960
+    ],
+    "haemodynamics": [
+     961
+    ],
+    "Explicitly": [
+     964
+    ],
+    "matching": [
+     965
+    ],
+    "anatomical": [
+     968
+    ],
+    "site,": [
+     969
+    ],
+    "regime": [
+     971
+    ],
+    "follow-up": [
+     973
+    ],
+    "duration": [
+     974
+    ],
+    "intended": [
+     977
+    ],
+    "indication": [
+     979
+    ],
+    "make": [
+     981
+    ],
+    "preclinical": [
+     982
+    ],
+    "comparable": [
+     985
+    ],
+    "predictive": [
+     988
+    ],
+    "outcomes.Third,": [
+     991
+    ],
+    "modification": [
+     995
+    ],
+    "texturing": [
+     997
+    ],
+    "(including": [
+     998
+    ],
+    "UV-LIPSS,": [
+     999
+    ],
+    "remelting,": [
+     1001
+    ],
+    "plasma": [
+     1002
+    ],
+    "treatments": [
+     1003
+    ],
+    "bio-inspired": [
+     1005
+    ],
+    "coatings)": [
+     1006
+    ],
+    "manufacturing/3D": [
+     1009
+    ],
+    "printing": [
+     1010
+    ],
+    "routine": [
+     1012
+    ],
+    "academic": [
+     1015,
+     1118
+    ],
+    "laboratories": [
+     1016
+    ],
+    "industry,": [
+     1018
+    ],
+    "standardisation": [
+     1019
+    ],
+    "descriptors": [
+     1021
+    ],
+    "testing": [
+     1023
+    ],
+    "protocols": [
+     1024
+    ],
+    "becomes": [
+     1025
+    ],
+    "critical.": [
+     1026
+    ],
+    "surfaces,": [
+     1028
+    ],
+    "parameters": [
+     1029
+    ],
+    "arithmetic": [
+     1032
+    ],
+    "roughness": [
+     1033,
+     1036
+    ],
+    "(Ra),": [
+     1034
+    ],
+    "root-mean-square": [
+     1035
+    ],
+    "(Rq),": [
+     1037
+    ],
+    "feature": [
+     1038
+    ],
+    "periodicity": [
+     1039
+    ],
+    "wettability": [
+     1041
+    ],
+    "(contact": [
+     1042
+    ],
+    "angle)": [
+     1043
+    ],
+    "reported": [
+     1046
+    ],
+    "alongside": [
+     1047
+    ],
+    "chemistry.": [
+     1048
+    ],
+    "structures,": [
+     1051
+    ],
+    "global": [
+     1052
+    ],
+    "(e.g.,": [
+     1054
+    ],
+    "60-80": [
+     1055
+    ],
+    "vol%),": [
+     1056
+    ],
+    "size": [
+     1058
+    ],
+    "distributions,": [
+     1059
+    ],
+    "strut": [
+     1060
+    ],
+    "thickness,": [
+     1061
+    ],
+    "connectivity": [
+     1062
+    ],
+    "anisotropy": [
+     1065
+    ],
+    "metrics": [
+     1066
+    ],
+    "(such": [
+     1067
+    ],
+    "directional": [
+     1069
+    ],
+    "ratios)": [
+     1071
+    ],
+    "routinely": [
+     1074
+    ],
+    "quantified.": [
+     1075
+    ],
+    "Harmonised": [
+     1076
+    ],
+    "reporting": [
+     1077
+    ],
+    "together": [
+     1081
+    ],
+    "performance": [
+     1084
+    ],
+    "profiles": [
+     1087
+    ],
+    "applicable,": [
+     1089
+    ],
+    "allow": [
+     1091
+    ],
+    "meaningful": [
+     1093
+    ],
+    "comparison": [
+     1094
+    ],
+    "across": [
+     1095
+    ],
+    "facilitate": [
+     1098
+    ],
+    "regulatory": [
+     1099
+    ],
+    "evaluation": [
+     1100
+    ],
+    "new": [
+     1102
+    ],
+    "devices.Finally,": [
+     1103
+    ],
+    "pathway": [
+     1105
+    ],
+    "laboratory": [
+     1107
+    ],
+    "innovation": [
+     1108
+    ],
+    "impact": [
+     1111
+    ],
+    "require": [
+     1113
+    ],
+    "balanced": [
+     1115
+    ],
+    "dialogue": [
+     1116
+    ],
+    "between": [
+     1117
+    ],
+    "researchers,": [
+     1119
+    ],
+    "clinicians": [
+     1120
+    ],
+    "industry.": [
+     1122
+    ],
+    "European": [
+     1123
+    ],
+    "producers": [
+     1125
+    ],
+    "companies,": [
+     1129
+    ],
+    "American": [
+     1131
+    ],
+    "stent": [
+     1132
+    ],
+    "guidewire": [
+     1134
+    ],
+    "manufacturers,": [
+     1135
+    ],
+    "growing": [
+     1138
+    ],
+    "medtech": [
+     1139
+    ],
+    "sectors": [
+     1140
+    ],
+    "Asia": [
+     1142
+    ],
+    "all": [
+     1147
+    ],
+    "exploring": [
+     1148
+    ],
+    "novel": [
+     1149
+    ],
+    "alloys,": [
+     1150
+    ],
+    "textures": [
+     1151
+    ],
+    "architectures.": [
+     1154
+    ],
+    "Early": [
+     1155
+    ],
+    "engagement": [
+     1156
+    ],
+    "industrial": [
+     1159
+    ],
+    "partners": [
+     1160
+    ],
+    "help": [
+     1162
+    ],
+    "ensure": [
+     1163
+    ],
+    "conceptssuch": [
+     1166
+    ],
+    "UV-LIPSS-textured": [
+     1168
+    ],
+    "components,": [
+     1170
+    ],
+    "functionally": [
+     1176
+    ],
+    "graded": [
+     1177
+    ],
+    "hip": [
+     1179
+    ],
+    "stems-are": [
+     1180
+    ],
+    "scalable,": [
+     1181
+    ],
+    "economically": [
+     1182
+    ],
+    "viable": [
+     1183
+    ],
+    "compatible": [
+     1185
+    ],
+    "existing": [
+     1187
+    ],
+    "quality-assurance": [
+     1190
+    ],
+    "frameworks.From": [
+     1191
+    ],
+    "our": [
+     1192
+    ],
+    "perspective,": [
+     1193
+    ],
+    "take-home": [
+     1196
+    ],
+    "message": [
+     1197
+    ],
+    "successful": [
+     1208
+    ],
+    "no": [
+     1212
+    ],
+    "longer": [
+     1213
+    ],
+    "defined": [
+     1215
+    ],
+    "solely": [
+     1216
+    ],
+    "properties.": [
+     1221
+    ],
+    "Instead,": [
+     1222
+    ],
+    "integrate:": [
+     1226
+    ],
+    "(i)": [
+     1227
+    ],
+    "rational": [
+     1228
+    ],
+    "controls": [
+     1232
+    ],
+    "release;": [
+     1236
+    ],
+    "(ii)": [
+     1237
+    ],
+    "precisely": [
+     1238
+    ],
+    "engineered": [
+     1239
+    ],
+    "interfacial": [
+     1242
+    ],
+    "structures": [
+     1243
+    ],
+    "steer": [
+     1245
+    ],
+    "formation;": [
+     1250
+    ],
+    "(iii)": [
+     1251
+    ],
+    "architected": [
+     1252
+    ],
+    "ingrowth;": [
+     1260
+    ],
+    "(iv)": [
+     1262
+    ],
+    "data-driven,": [
+     1263
+    ],
+    "application-specific": [
+     1264
+    ],
+    "tuning": [
+     1265
+    ],
+    "stability.": [
+     1270
+    ],
+    "By": [
+     1271
+    ],
+    "embracing": [
+     1272
+    ],
+    "principles,": [
+     1274
+    ],
+    "consciously": [
+     1277
+    ],
+    "addressing": [
+     1278
+    ],
+    "diverse": [
+     1279
+    ],
+    "regional": [
+     1280
+    ],
+    "needs,": [
+     1282
+    ],
+    "evolve": [
+     1286
+    ],
+    "\"strong": [
+     1288
+    ],
+    "inert\"": [
+     1290
+    ],
+    "supports": [
+     1291
+    ],
+    "bioactive,": [
+     1294
+    ],
+    "context-aware": [
+     1295
+    ],
+    "technologies": [
+     1296
+    ],
+    "orthopaedic,": [
+     1298
+    ],
+    "care": [
+     1302
+    ],
+    "worldwide.": [
+     1303
+    ]
+   },
+   "cited_by_count": 0,
+   "type": "editorial",
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "gold",
+    "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/materials/articles/10.3389/fmats.2025.1756188/pdf",
+    "any_repository_has_fulltext": false
+   }
+  },
+  {
+   "id": "https://openalex.org/W4390837955",
+   "doi": "https://doi.org/10.31635/renewables.023.202300043",
+   "title": "Designing Electrocatalysts for High-Current-Density Freshwater/Seawater Splitting",
+   "publication_year": 2024,
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5022259781",
+      "display_name": "Madiha Rafiq",
+      "orcid": "https://orcid.org/0009-0006-7816-1025",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-7816-1025"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32574673",
+       "display_name": "Shantou University",
+       "ror": "https://ror.org/01a099706",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Madiha Rafiq",
+     "raw_affiliation_strings": [
+      "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063",
+       "institution_ids": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5014865782",
+      "display_name": "Zanling Huang",
+      "orcid": "https://orcid.org/0009-0008-0660-2252",
+      "observed_orcids": [
+       "https://orcid.org/0009-0008-0660-2252"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32574673",
+       "display_name": "Shantou University",
+       "ror": "https://ror.org/01a099706",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Zanling Huang",
+     "raw_affiliation_strings": [
+      "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063",
+       "institution_ids": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5008558119",
+      "display_name": "Chaoran Pi",
+      "orcid": "https://orcid.org/0000-0003-4652-2106",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-4652-2106"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210138186",
+       "display_name": "Wuhan National Laboratory for Optoelectronics",
+       "ror": "https://ror.org/03c9ncn37",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210138186"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47720641",
+       "display_name": "Huazhong University of Science and Technology",
+       "ror": "https://ror.org/00p991c53",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47720641"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Chaoran Pi",
+     "raw_affiliation_strings": [
+      "Wuhan National Laboratory for Optoelectronics (WNLO), School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Wuhan National Laboratory for Optoelectronics (WNLO), School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074",
+       "institution_ids": [
+        "https://openalex.org/I4210138186",
+        "https://openalex.org/I47720641"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5014924091",
+      "display_name": "Liangsheng Hu",
+      "orcid": "https://orcid.org/0000-0002-4133-2090",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4133-2090"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32574673",
+       "display_name": "Shantou University",
+       "ror": "https://ror.org/01a099706",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Liangsheng Hu",
+     "raw_affiliation_strings": [
+      "Chemistry and Chemical Engineering Guangdong Laboratory, Shantou 515061",
+      "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Chemistry and Chemical Engineering Guangdong Laboratory, Shantou 515061",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063",
+       "institution_ids": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5006499989",
+      "display_name": "Fushen Lu",
+      "orcid": "https://orcid.org/0000-0002-3323-7181",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3323-7181"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I32574673",
+       "display_name": "Shantou University",
+       "ror": "https://ror.org/01a099706",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Fushen Lu",
+     "raw_affiliation_strings": [
+      "Chemistry and Chemical Engineering Guangdong Laboratory, Shantou 515061",
+      "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Chemistry and Chemical Engineering Guangdong Laboratory, Shantou 515061",
+       "institution_ids": []
+      },
+      {
+       "raw_affiliation_string": "Department of Chemistry and Key Laboratory for Preparation and Application of Ordered Structural Materials of Guangdong Province, Shantou University, Shantou 515063",
+       "institution_ids": [
+        "https://openalex.org/I32574673"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5049854878",
+      "display_name": "Kaifu Huo",
+      "orcid": "https://orcid.org/0000-0001-5670-8233",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-5670-8233"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210138186",
+       "display_name": "Wuhan National Laboratory for Optoelectronics",
+       "ror": "https://ror.org/03c9ncn37",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I4210138186"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I47720641",
+       "display_name": "Huazhong University of Science and Technology",
+       "ror": "https://ror.org/00p991c53",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I47720641"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Kaifu Huo",
+     "raw_affiliation_strings": [
+      "Research Institute of Huazhong University of Science and Technology in Shenzhen, Shenzhen 518063",
+      "Wuhan National Laboratory for Optoelectronics (WNLO), School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Research Institute of Huazhong University of Science and Technology in Shenzhen, Shenzhen 518063",
+       "institution_ids": [
+        "https://openalex.org/I47720641"
+       ]
+      },
+      {
+       "raw_affiliation_string": "Wuhan National Laboratory for Optoelectronics (WNLO), School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074",
+       "institution_ids": [
+        "https://openalex.org/I4210138186",
+        "https://openalex.org/I47720641"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5082656873",
+      "display_name": "Paul Kim-Ho Chu",
+      "orcid": "https://orcid.org/0000-0002-5581-4883",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5581-4883"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I168719708",
+       "display_name": "City University of Hong Kong",
+       "ror": "https://ror.org/03q8dnn23",
+       "country_code": "HK",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I168719708"
+       ]
+      }
+     ],
+     "countries": [
+      "HK"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Paul K. Chu",
+     "raw_affiliation_strings": [
+      "Department of Physics, Department of Materials Science and Engineering, and Department of Biomedical Engineering, City University of Hong Kong, Kowloon, Hong Kong"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Physics, Department of Materials Science and Engineering, and Department of Biomedical Engineering, City University of Hong Kong, Kowloon, Hong Kong",
+       "institution_ids": [
+        "https://openalex.org/I168719708"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.31635/renewables.023.202300043",
+    "doi": "https://doi.org/10.31635/renewables.023.202300043",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.31635/renewables.023.202300043",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4387286545",
+     "display_name": "Renewables",
+     "issn_l": "2958-1893",
+     "issn": [
+      "2958-1893"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310311897",
+     "host_organization_name": "Chinese Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311897"
+     ],
+     "host_organization_lineage_names": [
+      "Chinese Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Renewables",
+    "raw_type": "journal-article"
+   },
+   "abstract_inverted_index": {
+    "Open": [
+     0
+    ],
+    "AccessRenewablesREVIEWS20": [
+     1
+    ],
+    "Feb": [
+     2
+    ],
+    "2024Designing": [
+     3
+    ],
+    "Electrocatalysts": [
+     4
+    ],
+    "for": [
+     5,
+     33,
+     57,
+     78,
+     118,
+     164,
+     207,
+     308,
+     348,
+     356,
+     396,
+     461,
+     521,
+     750,
+     805,
+     831,
+     858,
+     878,
+     909,
+     929,
+     1102,
+     1157,
+     1249,
+     1256,
+     1331,
+     1341,
+     1880,
+     1916,
+     2282,
+     2294,
+     2379,
+     2425,
+     2538,
+     2784,
+     2822,
+     2849,
+     2860,
+     3036,
+     3104,
+     3123,
+     3211,
+     3216,
+     3366,
+     3462,
+     3538,
+     3783,
+     3932
+    ],
+    "High-Current-Density": [
+     6
+    ],
+    "Freshwater/Seawater": [
+     7,
+     1268
+    ],
+    "Splitting": [
+     8,
+     1269
+    ],
+    "Madiha": [
+     9,
+     25
+    ],
+    "Rafiq,": [
+     10
+    ],
+    "Zanling": [
+     11,
+     49
+    ],
+    "Huang,": [
+     12
+    ],
+    "Chaoran": [
+     13,
+     73
+    ],
+    "Pi,": [
+     14
+    ],
+    "Liangsheng": [
+     15,
+     96
+    ],
+    "Hu,": [
+     16
+    ],
+    "Fushen": [
+     17,
+     142
+    ],
+    "Lu,": [
+     18
+    ],
+    "Kaifu": [
+     19,
+     188
+    ],
+    "Huo": [
+     20,
+     189
+    ],
+    "and": [
+     21,
+     30,
+     35,
+     54,
+     59,
+     84,
+     91,
+     115,
+     120,
+     134,
+     161,
+     166,
+     180,
+     213,
+     220,
+     231,
+     237,
+     248,
+     250,
+     279,
+     286,
+     326,
+     342,
+     353,
+     358,
+     380,
+     402,
+     420,
+     428,
+     441,
+     447,
+     456,
+     530,
+     554,
+     563,
+     572,
+     586,
+     626,
+     645,
+     659,
+     677,
+     684,
+     698,
+     717,
+     780,
+     935,
+     958,
+     982,
+     1000,
+     1013,
+     1052,
+     1060,
+     1113,
+     1130,
+     1176,
+     1181,
+     1186,
+     1218,
+     1222,
+     1239,
+     1252,
+     1281,
+     1308,
+     1327,
+     1397,
+     1404,
+     1424,
+     1548,
+     1560,
+     1568,
+     1596,
+     1641,
+     1673,
+     1680,
+     1707,
+     1728,
+     1871,
+     1894,
+     1912,
+     1968,
+     1974,
+     2028,
+     2041,
+     2064,
+     2129,
+     2221,
+     2264,
+     2336,
+     2371,
+     2386,
+     2393,
+     2411,
+     2429,
+     2449,
+     2458,
+     2466,
+     2487,
+     2499,
+     2507,
+     2517,
+     2520,
+     2558,
+     2604,
+     2632,
+     2648,
+     2680,
+     2688,
+     2723,
+     2726,
+     2733,
+     2757,
+     2767,
+     2831,
+     2838,
+     2842,
+     2862,
+     2868,
+     2894,
+     2925,
+     2945,
+     2962,
+     2979,
+     3033,
+     3038,
+     3088,
+     3094,
+     3101,
+     3106,
+     3163,
+     3198,
+     3202,
+     3213,
+     3265,
+     3285,
+     3304,
+     3318,
+     3336,
+     3345,
+     3395,
+     3403,
+     3427,
+     3474,
+     3533,
+     3542,
+     3636,
+     3649,
+     3679,
+     3728,
+     3753,
+     3779,
+     3815,
+     3845,
+     3875,
+     3886,
+     3917,
+     3937,
+     3947,
+     3984,
+     4022,
+     4030,
+     4040,
+     4091,
+     4132,
+     4141,
+     4162,
+     4179
+    ],
+    "Paul": [
+     22,
+     238
+    ],
+    "K.": [
+     23,
+     239
+    ],
+    "Chu": [
+     24,
+     240
+    ],
+    "Rafiq": [
+     26
+    ],
+    "Department": [
+     27,
+     51,
+     112,
+     158,
+     241,
+     244,
+     251
+    ],
+    "of": [
+     28,
+     37,
+     41,
+     52,
+     61,
+     65,
+     82,
+     89,
+     113,
+     122,
+     126,
+     159,
+     168,
+     172,
+     211,
+     218,
+     226,
+     229,
+     242,
+     245,
+     252,
+     257,
+     305,
+     329,
+     351,
+     373,
+     423,
+     437,
+     443,
+     493,
+     510,
+     549,
+     570,
+     629,
+     634,
+     656,
+     752,
+     768,
+     786,
+     836,
+     848,
+     873,
+     918,
+     967,
+     977,
+     1031,
+     1043,
+     1068,
+     1081,
+     1099,
+     1127,
+     1141,
+     1155,
+     1172,
+     1204,
+     1212,
+     1227,
+     1236,
+     1254,
+     1266,
+     1295,
+     1305,
+     1352,
+     1399,
+     1657,
+     1688,
+     1704,
+     1709,
+     1864,
+     1876,
+     1896,
+     1904,
+     1929,
+     1959,
+     1972,
+     1978,
+     1990,
+     1998,
+     2023,
+     2035,
+     2087,
+     2095,
+     2101,
+     2106,
+     2202,
+     2219,
+     2223,
+     2333,
+     2338,
+     2349,
+     2357,
+     2382,
+     2402,
+     2505,
+     2523,
+     2544,
+     2567,
+     2667,
+     2677,
+     2696,
+     2704,
+     2718,
+     2741,
+     2815,
+     2829,
+     2836,
+     2880,
+     2899,
+     2917,
+     2923,
+     2964,
+     2976,
+     3007,
+     3014,
+     3030,
+     3084,
+     3099,
+     3208,
+     3223,
+     3233,
+     3236,
+     3261,
+     3269,
+     3278,
+     3283,
+     3299,
+     3306,
+     3342,
+     3348,
+     3405,
+     3413,
+     3424,
+     3434,
+     3445,
+     3472,
+     3485,
+     3492,
+     3504,
+     3564,
+     3591,
+     3609,
+     3658,
+     3694,
+     3702,
+     3725,
+     3743,
+     3756,
+     3772,
+     3777,
+     3789,
+     3797,
+     3849,
+     3880,
+     3899,
+     3944,
+     3972,
+     3981,
+     3990,
+     4042,
+     4070,
+     4080,
+     4118,
+     4134,
+     4166
+    ],
+    "Chemistry": [
+     29,
+     53,
+     114,
+     133,
+     160,
+     179
+    ],
+    "Key": [
+     31,
+     55,
+     116,
+     162
+    ],
+    "Laboratory": [
+     32,
+     56,
+     77,
+     117,
+     163,
+     206
+    ],
+    "Preparation": [
+     34,
+     58,
+     119,
+     165
+    ],
+    "Application": [
+     36,
+     60,
+     121,
+     167
+    ],
+    "Ordered": [
+     38,
+     62,
+     123,
+     169
+    ],
+    "Structural": [
+     39,
+     63,
+     124,
+     170
+    ],
+    "Materials": [
+     40,
+     64,
+     125,
+     171,
+     246
+    ],
+    "Guangdong": [
+     42,
+     66,
+     127,
+     137,
+     173,
+     183
+    ],
+    "Province,": [
+     43,
+     67,
+     128,
+     174
+    ],
+    "Shantou": [
+     44,
+     46,
+     68,
+     70,
+     129,
+     131,
+     139,
+     175,
+     177,
+     185
+    ],
+    "University,": [
+     45,
+     69,
+     130,
+     176
+    ],
+    "515063": [
+     47,
+     71,
+     132,
+     178
+    ],
+    ",": [
+     48,
+     72,
+     95,
+     141,
+     187
+    ],
+    "Huang": [
+     50
+    ],
+    "Pi": [
+     74
+    ],
+    "Wuhan": [
+     75,
+     93,
+     204,
+     222
+    ],
+    "National": [
+     76,
+     205
+    ],
+    "Optoelectronics": [
+     79,
+     208
+    ],
+    "(WNLO),": [
+     80,
+     209
+    ],
+    "School": [
+     81,
+     210
+    ],
+    "Optical": [
+     83,
+     212
+    ],
+    "Electronic": [
+     85,
+     214
+    ],
+    "Information,": [
+     86,
+     215
+    ],
+    "Huazhong": [
+     87,
+     216,
+     227
+    ],
+    "University": [
+     88,
+     217,
+     228,
+     256
+    ],
+    "Science": [
+     90,
+     219,
+     230,
+     247,
+     919
+    ],
+    "Technology,": [
+     92,
+     221
+    ],
+    "430074": [
+     94,
+     223
+    ],
+    "Hu": [
+     97
+    ],
+    "*Corresponding": [
+     98,
+     144,
+     190
+    ],
+    "authors:": [
+     99,
+     145,
+     191
+    ],
+    "E-mail": [
+     100,
+     104,
+     108,
+     146,
+     150,
+     154,
+     192,
+     196,
+     200
+    ],
+    "Address:": [
+     101,
+     105,
+     109,
+     147,
+     151,
+     155,
+     193,
+     197,
+     201
+    ],
+    "[email": [
+     102,
+     106,
+     110,
+     148,
+     152,
+     156,
+     194,
+     198,
+     202
+    ],
+    "protected]": [
+     103,
+     107,
+     111,
+     149,
+     153,
+     157,
+     195,
+     199,
+     203
+    ],
+    "Chemical": [
+     135,
+     181,
+     2912,
+     3253,
+     3965
+    ],
+    "Engineering": [
+     136,
+     182,
+     3732
+    ],
+    "Laboratory,": [
+     138,
+     184
+    ],
+    "515061": [
+     140,
+     186
+    ],
+    "Lu": [
+     143,
+     3496
+    ],
+    "Research": [
+     224
+    ],
+    "Institute": [
+     225
+    ],
+    "Technology": [
+     232
+    ],
+    "in": [
+     233,
+     288,
+     778,
+     788,
+     819,
+     1023,
+     1143,
+     1184,
+     1422,
+     1665,
+     1884,
+     1909,
+     1918,
+     1935,
+     1943,
+     1953,
+     1987,
+     2015,
+     2110,
+     2127,
+     2179,
+     2208,
+     2214,
+     2254,
+     2266,
+     2276,
+     2451,
+     2641,
+     2652,
+     2659,
+     2685,
+     3071,
+     3113,
+     3517,
+     3594,
+     3616,
+     3646,
+     3651,
+     3719,
+     3786,
+     3889,
+     3992,
+     4083,
+     4111
+    ],
+    "Shenzhen,": [
+     234
+    ],
+    "Shenzhen": [
+     235
+    ],
+    "518063": [
+     236
+    ],
+    "Physics,": [
+     243
+    ],
+    "Engineering,": [
+     249,
+     254
+    ],
+    "Biomedical": [
+     253
+    ],
+    "City": [
+     255
+    ],
+    "Hong": [
+     258,
+     261
+    ],
+    "Kong,": [
+     259
+    ],
+    "Kowloon,": [
+     260
+    ],
+    "Kong": [
+     262
+    ],
+    "https://doi.org/10.31635/renewables.023.202300043": [
+     263
+    ],
+    "SectionsAboutAbstractPDF": [
+     264
+    ],
+    "ToolsAdd": [
+     265
+    ],
+    "to": [
+     266,
+     277,
+     323,
+     382,
+     480,
+     539,
+     546,
+     560,
+     565,
+     595,
+     601,
+     653,
+     691,
+     758,
+     774,
+     827,
+     888,
+     954,
+     979,
+     1055,
+     1071,
+     1086,
+     1138,
+     1195,
+     1275,
+     1410,
+     1574,
+     1693,
+     1700,
+     1854,
+     1926,
+     1947,
+     2012,
+     2019,
+     2058,
+     2066,
+     2091,
+     2188,
+     2226,
+     2272,
+     2278,
+     2309,
+     2326,
+     2345,
+     2353,
+     2376,
+     2418,
+     2439,
+     2446,
+     2453,
+     2492,
+     2577,
+     2580,
+     2636,
+     2700,
+     2739,
+     2749,
+     2786,
+     2801,
+     2983,
+     3004,
+     3016,
+     3051,
+     3143,
+     3183,
+     3195,
+     3218,
+     3352,
+     3391,
+     3438,
+     3456,
+     3480,
+     3488,
+     3511,
+     3528,
+     3556,
+     3561,
+     3586,
+     3623,
+     3810,
+     3994
+    ],
+    "favoritesDownload": [
+     267
+    ],
+    "CitationsTrack": [
+     268
+    ],
+    "Citations": [
+     269
+    ],
+    "ShareFacebookTwitterLinked": [
+     270
+    ],
+    "InEmail": [
+     271
+    ],
+    "Electrocatalytic": [
+     272,
+     1267,
+     1270
+    ],
+    "water": [
+     273,
+     465,
+     665,
+     704,
+     753,
+     883,
+     892,
+     931,
+     943,
+     956,
+     970,
+     1047,
+     1077,
+     1104,
+     1145,
+     1174,
+     1271,
+     1343,
+     1666,
+     3618,
+     4052,
+     4065
+    ],
+    "splitting": [
+     274,
+     446,
+     466,
+     666,
+     884,
+     912,
+     930,
+     1048,
+     1090,
+     1105,
+     1175,
+     1272,
+     1344,
+     1945,
+     2275,
+     3464
+    ],
+    "is": [
+     275,
+     304,
+     432,
+     535,
+     558,
+     594,
+     637,
+     687,
+     726,
+     737,
+     754,
+     771,
+     824,
+     961,
+     1007,
+     1040,
+     1049,
+     1207,
+     1242,
+     1273,
+     1336,
+     1345,
+     1382,
+     1534,
+     1660,
+     1670,
+     1878,
+     1887,
+     1924,
+     2056,
+     2103,
+     2246,
+     2270,
+     2415,
+     3121,
+     3374,
+     3411,
+     3436,
+     3476,
+     3582,
+     3603,
+     3901,
+     4096
+    ],
+    "crucial": [
+     276
+    ],
+    "renewable": [
+     278,
+     522,
+     579,
+     599,
+     678
+    ],
+    "clean": [
+     280,
+     689
+    ],
+    "hydrogen": [
+     281,
+     289,
+     311,
+     398,
+     612,
+     636,
+     697,
+     713,
+     724,
+     1535,
+     3784,
+     4071
+    ],
+    "generation.": [
+     282
+    ],
+    "Achieving": [
+     283
+    ],
+    "high": [
+     284,
+     296,
+     620,
+     879,
+     949,
+     2423,
+     2455,
+     2532,
+     2581,
+     2674,
+     2843,
+     3172,
+     3442
+    ],
+    "efficiency": [
+     285,
+     385,
+     1140,
+     2022,
+     2424
+    ],
+    "stability": [
+     287
+    ],
+    "generation": [
+     290,
+     534
+    ],
+    "by": [
+     291,
+     368,
+     416,
+     434,
+     486,
+     498,
+     555,
+     577,
+     640,
+     675,
+     703,
+     728,
+     739,
+     784,
+     997,
+     1106,
+     1164,
+     1209,
+     1554,
+     1617,
+     1891,
+     1901,
+     1950,
+     2004,
+     2039,
+     2051,
+     2313,
+     2730,
+     3049,
+     3092,
+     3398,
+     3606,
+     3627,
+     3759,
+     3903,
+     4009,
+     4014,
+     4048
+    ],
+    "freshwater/seawater": [
+     292,
+     315,
+     374,
+     445,
+     1258
+    ],
+    "electrolysis": [
+     293,
+     316,
+     360,
+     751,
+     960,
+     1920,
+     1923,
+     1928,
+     1937,
+     2018
+    ],
+    "at": [
+     294,
+     361,
+     386,
+     407,
+     844,
+     913,
+     2299,
+     2590,
+     2834,
+     2845,
+     2866,
+     2931,
+     3027,
+     3108,
+     3171,
+     3271,
+     3280,
+     3793,
+     3828,
+     3951,
+     4053,
+     4128
+    ],
+    "a": [
+     295,
+     435,
+     688,
+     763,
+     870,
+     1008,
+     1041,
+     1210,
+     1233,
+     1309,
+     1318,
+     1384,
+     1598,
+     1613,
+     1662,
+     1713,
+     2053,
+     2088,
+     2138,
+     2241,
+     2258,
+     2267,
+     2426,
+     2481,
+     2542,
+     2591,
+     2598,
+     2608,
+     2614,
+     2664,
+     2797,
+     2997,
+     3021,
+     3045,
+     3056,
+     3076,
+     3139,
+     3145,
+     3157,
+     3179,
+     3185,
+     3220,
+     3357,
+     3430,
+     3441,
+     3477,
+     3583,
+     3612,
+     3824,
+     3988,
+     4032,
+     4043,
+     4123,
+     4167
+    ],
+    "current": [
+     297,
+     320,
+     846,
+     880,
+     1193,
+     2301,
+     2310,
+     2456,
+     2675,
+     3025,
+     3149,
+     3173,
+     3221,
+     3273,
+     3833,
+     3954
+    ],
+    "density": [
+     298,
+     321,
+     881,
+     3026,
+     3150,
+     3222,
+     3834,
+     3910
+    ],
+    "(HCD)": [
+     299,
+     882
+    ],
+    "using": [
+     300,
+     941,
+     995,
+     2060
+    ],
+    "low-cost": [
+     301
+    ],
+    "electrode": [
+     302,
+     414,
+     1297,
+     1390,
+     2000,
+     2037,
+     2388,
+     2391,
+     2585,
+     2966,
+     3190,
+     4004
+    ],
+    "materials": [
+     303,
+     2038,
+     2320,
+     4005
+    ],
+    "utmost": [
+     306
+    ],
+    "importance": [
+     307
+    ],
+    "the": [
+     309,
+     330,
+     349,
+     364,
+     370,
+     384,
+     392,
+     397,
+     411,
+     418,
+     424,
+     451,
+     454,
+     487,
+     494,
+     508,
+     536,
+     550,
+     589,
+     627,
+     654,
+     712,
+     718,
+     732,
+     743,
+     746,
+     776,
+     789,
+     797,
+     801,
+     808,
+     829,
+     837,
+     853,
+     855,
+     945,
+     948,
+     968,
+     974,
+     1021,
+     1024,
+     1032,
+     1056,
+     1065,
+     1072,
+     1082,
+     1097,
+     1125,
+     1139,
+     1153,
+     1169,
+     1178,
+     1192,
+     1197,
+     1202,
+     1223,
+     1230,
+     1237,
+     1250,
+     1292,
+     1296,
+     1303,
+     1314,
+     1356,
+     1369,
+     1389,
+     1394,
+     1400,
+     1411,
+     1417,
+     1538,
+     1543,
+     1555,
+     1563,
+     1572,
+     1576,
+     1583,
+     1594,
+     1603,
+     1608,
+     1618,
+     1649,
+     1677,
+     1685,
+     1694,
+     1702,
+     1705,
+     1710,
+     1717,
+     1723,
+     1855,
+     1862,
+     1881,
+     1892,
+     1902,
+     1905,
+     1927,
+     1956,
+     1970,
+     1975,
+     1979,
+     1988,
+     1992,
+     1996,
+     1999,
+     2013,
+     2021,
+     2024,
+     2033,
+     2036,
+     2043,
+     2068,
+     2071,
+     2077,
+     2085,
+     2093,
+     2104,
+     2120,
+     2193,
+     2199,
+     2203,
+     2212,
+     2215,
+     2291,
+     2327,
+     2339,
+     2342,
+     2346,
+     2366,
+     2380,
+     2400,
+     2493,
+     2497,
+     2568,
+     2693,
+     2697,
+     2701,
+     2708,
+     2721,
+     2731,
+     2742,
+     2881,
+     2960,
+     2965,
+     2974,
+     2985,
+     2995,
+     3005,
+     3012,
+     3018,
+     3072,
+     3167,
+     3203,
+     3234,
+     3340,
+     3346,
+     3349,
+     3353,
+     3363,
+     3393,
+     3400,
+     3406,
+     3414,
+     3421,
+     3452,
+     3459,
+     3469,
+     3482,
+     3490,
+     3493,
+     3501,
+     3518,
+     3530,
+     3535,
+     3546,
+     3562,
+     3567,
+     3588,
+     3597,
+     3607,
+     3624,
+     3656,
+     3667,
+     3674,
+     3685,
+     3692,
+     3695,
+     3699,
+     3703,
+     3707,
+     3714,
+     3722,
+     3726,
+     3733,
+     3741,
+     3773,
+     3794,
+     3812,
+     3829,
+     3850,
+     3860,
+     3881,
+     3904,
+     3938,
+     3945,
+     3948,
+     3973,
+     3979,
+     3982,
+     3999,
+     4011,
+     4016,
+     4020,
+     4026,
+     4049,
+     4054,
+     4078,
+     4081,
+     4089,
+     4106,
+     4112,
+     4143,
+     4170
+    ],
+    "future": [
+     310,
+     458,
+     1240
+    ],
+    "economy.": [
+     312
+    ],
+    "However,": [
+     313,
+     762,
+     947,
+     1011,
+     1606,
+     1668,
+     1873,
+     3615,
+     4087
+    ],
+    "conventional": [
+     314
+    ],
+    "suffers": [
+     317
+    ],
+    "from": [
+     318,
+     598,
+     1027,
+     1593,
+     1647,
+     2070,
+     2887,
+     2906,
+     2938,
+     3247,
+     3292,
+     3311,
+     3509,
+     3566,
+     3576,
+     3770,
+     3868,
+     3923,
+     3959,
+     4155
+    ],
+    "low": [
+     319,
+     845,
+     902,
+     2300,
+     2512,
+     2569,
+     2592,
+     3431
+    ],
+    "due": [
+     322,
+     652,
+     1946,
+     2011,
+     2325,
+     2344,
+     2491,
+     3560
+    ],
+    "inefficient": [
+     324
+    ],
+    "electrocatalysts": [
+     325,
+     793,
+     900,
+     1101,
+     1156,
+     1213,
+     1255,
+     2404,
+     2437,
+     2470,
+     2510,
+     2540,
+     3133
+    ],
+    "competitive": [
+     327,
+     1976
+    ],
+    "reactions": [
+     328,
+     415,
+     1180,
+     1183,
+     1360,
+     1408,
+     1421,
+     1725,
+     2117
+    ],
+    "chlorine": [
+     331,
+     2121,
+     2204
+    ],
+    "evolution": [
+     332,
+     399,
+     404,
+     714,
+     720,
+     2122,
+     2205,
+     2234,
+     2348,
+     2461
+    ],
+    "reaction": [
+     333,
+     400,
+     405,
+     715,
+     721,
+     798,
+     810,
+     1288,
+     1551,
+     1651,
+     1857,
+     1982,
+     2123,
+     2329,
+     2582,
+     3328,
+     3370,
+     4038
+    ],
+    "(ClER),": [
+     334
+    ],
+    "consequently": [
+     335,
+     4073
+    ],
+    "hampering": [
+     336
+    ],
+    "its": [
+     337,
+     2183
+    ],
+    "industrial": [
+     338,
+     464,
+     635,
+     856,
+     1158,
+     2314
+    ],
+    "adoption.": [
+     339
+    ],
+    "Advanced": [
+     340,
+     2390
+    ],
+    "surface": [
+     341,
+     969,
+     1584,
+     1997,
+     2369,
+     2485,
+     2489,
+     2710,
+     2743,
+     2769,
+     3078,
+     3347,
+     3401,
+     3557,
+     3577,
+     3589,
+     3861,
+     3980,
+     4079,
+     4182
+    ],
+    "interface": [
+     343,
+     2495
+    ],
+    "engineering": [
+     344,
+     1253,
+     3553,
+     3581,
+     3602
+    ],
+    "techniques": [
+     345
+    ],
+    "are": [
+     346,
+     467,
+     517,
+     650,
+     701,
+     811,
+     1062,
+     1084,
+     1121,
+     1136,
+     1416,
+     1722,
+     2521,
+     2574,
+     3524
+    ],
+    "essential": [
+     347
+    ],
+    "development": [
+     350,
+     1154,
+     2381
+    ],
+    "efficient": [
+     352,
+     462,
+     899,
+     2793,
+     2986
+    ],
+    "long-lasting": [
+     354
+    ],
+    "electrodes": [
+     355,
+     3549
+    ],
+    "freshwater": [
+     357,
+     1033,
+     1046,
+     1185,
+     1944
+    ],
+    "seawater": [
+     359,
+     959,
+     964,
+     978,
+     996,
+     1089,
+     1187,
+     1919,
+     1922,
+     1936,
+     1954,
+     1985,
+     2079,
+     2255,
+     2274,
+     3125,
+     3463
+    ],
+    "HCD.": [
+     362,
+     387,
+     4109,
+     4129
+    ],
+    "In": [
+     363,
+     474,
+     662,
+     694,
+     1118,
+     1147,
+     1427,
+     1480,
+     1731,
+     1793,
+     2076,
+     2137,
+     2159,
+     2529,
+     3381
+    ],
+    "review,": [
+     365,
+     1149
+    ],
+    "we": [
+     366,
+     1150
+    ],
+    "begin": [
+     367,
+     1163
+    ],
+    "discussing": [
+     369,
+     1177
+    ],
+    "fundamental": [
+     371,
+     413,
+     1663,
+     3331,
+     3996
+    ],
+    "aspects": [
+     372,
+     422
+    ],
+    "splitting,": [
+     375,
+     705,
+     893,
+     1078,
+     1986,
+     3619
+    ],
+    "focusing": [
+     376,
+     1107
+    ],
+    "on": [
+     377,
+     731,
+     742,
+     897,
+     916,
+     971,
+     1075,
+     1108,
+     1152,
+     1168,
+     1229,
+     1291,
+     1313,
+     1388,
+     1537,
+     1716,
+     1995,
+     2399,
+     2607,
+     2818,
+     2858,
+     2955,
+     3055,
+     3060,
+     3240,
+     3242,
+     3545,
+     3859,
+     3896,
+     3914,
+     4077,
+     4088
+    ],
+    "recent": [
+     378,
+     820,
+     2530
+    ],
+    "advancements": [
+     379
+    ],
+    "strategies": [
+     381,
+     395,
+     1194,
+     1248
+    ],
+    "increase": [
+     383
+    ],
+    "We": [
+     388,
+     1162,
+     1189,
+     2691
+    ],
+    "then": [
+     389,
+     1190,
+     1888
+    ],
+    "comprehensively": [
+     390
+    ],
+    "discuss": [
+     391
+    ],
+    "rational": [
+     393
+    ],
+    "design": [
+     394,
+     1129,
+     1251,
+     2392
+    ],
+    "(HER)": [
+     401,
+     716
+    ],
+    "oxygen": [
+     403,
+     699,
+     719,
+     735,
+     1333,
+     2224,
+     2233,
+     3514
+    ],
+    "(OER)": [
+     406
+    ],
+    "HCD": [
+     408,
+     444,
+     891,
+     910,
+     914,
+     1087,
+     1103,
+     1144,
+     1173,
+     1228,
+     1257,
+     2284,
+     2431,
+     2588,
+     2835,
+     4003
+    ],
+    "together": [
+     409
+    ],
+    "with": [
+     410,
+     807,
+     901,
+     1214,
+     1368,
+     1580,
+     1588,
+     1861,
+     2084,
+     2190,
+     2237,
+     2442,
+     2511,
+     2541,
+     2619,
+     2656,
+     2737,
+     2885,
+     2904,
+     2936,
+     3081,
+     3134,
+     3192,
+     3245,
+     3290,
+     3309,
+     3383,
+     3465,
+     3670,
+     3823,
+     3862,
+     3866,
+     3883,
+     3921,
+     3957,
+     4051,
+     4153,
+     4169
+    ],
+    "associated": [
+     412
+    ],
+    "considering": [
+     417
+    ],
+    "thermodynamic": [
+     419,
+     2177
+    ],
+    "kinetic": [
+     421,
+     802
+    ],
+    "catalytic": [
+     425,
+     2358,
+     3598
+    ],
+    "efficiency,": [
+     426
+    ],
+    "selectivity,": [
+     427
+    ],
+    "corrosion": [
+     429,
+     1948,
+     2059
+    ],
+    "resistance.": [
+     430
+    ],
+    "It": [
+     431,
+     1206,
+     1392,
+     2286
+    ],
+    "followed": [
+     433,
+     1208,
+     1616,
+     3048
+    ],
+    "discussion": [
+     436
+    ],
+    "some": [
+     438,
+     1624,
+     2005,
+     2361
+    ],
+    "existing": [
+     439
+    ],
+    "issues": [
+     440,
+     452,
+     985,
+     2047,
+     2363
+    ],
+    "limitations": [
+     442
+    ],
+    "viable": [
+     448
+    ],
+    "solutions.": [
+     449
+    ],
+    "Finally,": [
+     450
+    ],
+    "facing": [
+     453
+    ],
+    "field": [
+     455
+    ],
+    "possible": [
+     457
+    ],
+    "research": [
+     459,
+     1061,
+     1066
+    ],
+    "directions": [
+     460
+    ],
+    "large-scale": [
+     463
+    ],
+    "discussed.": [
+     468
+    ],
+    "Download": [
+     469,
+     471,
+     922,
+     924,
+     1260,
+     1262,
+     2947,
+     2949,
+     3320,
+     3322,
+     3967,
+     3969
+    ],
+    "figure": [
+     470,
+     923,
+     1261,
+     2948,
+     3321,
+     3968
+    ],
+    "PowerPoint": [
+     472,
+     925,
+     1263,
+     2950,
+     3323,
+     3970
+    ],
+    "Introduction": [
+     473
+    ],
+    "2018,": [
+     475
+    ],
+    "worldwide": [
+     476
+    ],
+    "energy": [
+     477,
+     495,
+     523,
+     552,
+     615,
+     621,
+     669,
+     999,
+     2359,
+     3677,
+     3782,
+     3906
+    ],
+    "consumption": [
+     478
+    ],
+    "increased": [
+     479
+    ],
+    "9938": [
+     481
+    ],
+    "million": [
+     482
+    ],
+    "tons,": [
+     483
+    ],
+    "as": [
+     484,
+     507,
+     526,
+     611,
+     681,
+     944,
+     963,
+     1374,
+     1542,
+     1630,
+     1676,
+     2119,
+     2135,
+     2365,
+     2613,
+     3458,
+     3706,
+     4105
+    ],
+    "reported": [
+     485,
+     838,
+     2289,
+     2537,
+     3130,
+     3287,
+     3805
+    ],
+    "International": [
+     488
+    ],
+    "Energy": [
+     489
+    ],
+    "Agency.": [
+     490
+    ],
+    "Around": [
+     491
+    ],
+    "70%": [
+     492
+    ],
+    "was": [
+     496
+    ],
+    "generated": [
+     497,
+     639,
+     702,
+     738,
+     783,
+     2010
+    ],
+    "fossil": [
+     499
+    ],
+    "fuels,": [
+     500
+    ],
+    "which": [
+     501,
+     649,
+     706,
+     1283,
+     1575,
+     1648,
+     2112,
+     2501,
+     3165,
+     3338,
+     3373,
+     3593,
+     3683,
+     3718
+    ],
+    "has": [
+     502,
+     616,
+     816,
+     875,
+     1317,
+     1712,
+     2287,
+     2535,
+     3986
+    ],
+    "caused": [
+     503,
+     1949
+    ],
+    "environmental": [
+     504
+    ],
+    "concerns": [
+     505
+    ],
+    "such": [
+     506,
+     525,
+     610,
+     680,
+     1629,
+     2118,
+     2364
+    ],
+    "release": [
+     509,
+     628
+    ],
+    "carbon": [
+     511
+    ],
+    "dioxide": [
+     512
+    ],
+    "exceeding": [
+     513
+    ],
+    "33": [
+     514
+    ],
+    "gigatons.1": [
+     515
+    ],
+    "Researchers": [
+     516
+    ],
+    "thus": [
+     518
+    ],
+    "actively": [
+     519
+    ],
+    "looking": [
+     520
+    ],
+    "alternatives": [
+     524
+    ],
+    "wind,": [
+     527,
+     683
+    ],
+    "solar,": [
+     528
+    ],
+    "tidal,": [
+     529
+    ],
+    "hydroelectric": [
+     531
+    ],
+    "energies.": [
+     532
+    ],
+    "Electricity": [
+     533
+    ],
+    "principal": [
+     537
+    ],
+    "method": [
+     538
+    ],
+    "utilize": [
+     540
+    ],
+    "these": [
+     541,
+     578,
+     1134,
+     2231,
+     2319,
+     2435,
+     2661
+    ],
+    "sources.2": [
+     542
+    ],
+    "Presently,": [
+     543
+    ],
+    "electricity": [
+     544,
+     575,
+     597,
+     1022
+    ],
+    "contributes": [
+     545
+    ],
+    "approximately": [
+     547
+    ],
+    "20%": [
+     548
+    ],
+    "world's": [
+     551
+    ],
+    "consumption,": [
+     553
+    ],
+    "2040,": [
+     556
+    ],
+    "it": [
+     557,
+     1006,
+     1378,
+     1601,
+     2187,
+     2414
+    ],
+    "projected": [
+     559
+    ],
+    "surpass": [
+     561
+    ],
+    "oil": [
+     562
+    ],
+    "coal": [
+     564,
+     643
+    ],
+    "reach": [
+     566,
+     3144
+    ],
+    ">30%.1": [
+     567
+    ],
+    "Unfortunately,": [
+     568,
+     632
+    ],
+    "because": [
+     569
+    ],
+    "technical": [
+     571
+    ],
+    "geographic": [
+     573
+    ],
+    "constraints,": [
+     574
+    ],
+    "produced": [
+     576,
+     1889,
+     2729
+    ],
+    "methods": [
+     580,
+     679,
+     3387
+    ],
+    "may": [
+     581,
+     3738
+    ],
+    "not": [
+     582,
+     2197
+    ],
+    "be": [
+     583,
+     608,
+     987,
+     992,
+     1004,
+     1036,
+     1654,
+     1691,
+     2002,
+     2049,
+     2082,
+     2133,
+     2377,
+     2440,
+     4007,
+     4046
+    ],
+    "easily": [
+     584
+    ],
+    "accessible": [
+     585
+    ],
+    "integrated": [
+     587
+    ],
+    "into": [
+     588,
+     2341,
+     2525,
+     3526,
+     4098
+    ],
+    "electric": [
+     590
+    ],
+    "grid.3": [
+     591
+    ],
+    "One": [
+     592
+    ],
+    "solution": [
+     593,
+     2090,
+     2343
+    ],
+    "use": [
+     596,
+     655,
+     2086
+    ],
+    "sources": [
+     600,
+     658
+    ],
+    "produce": [
+     602
+    ],
+    "stable": [
+     603
+    ],
+    "chemical": [
+     604,
+     2516,
+     3760
+    ],
+    "products": [
+     605,
+     1405,
+     3371
+    ],
+    "that": [
+     606,
+     794,
+     1017,
+     1045,
+     1200,
+     1322,
+     1335,
+     2055,
+     2290,
+     2421,
+     2611,
+     2626,
+     3429,
+     3500,
+     3642,
+     3666,
+     4062
+    ],
+    "can": [
+     607,
+     795,
+     952,
+     991,
+     1003,
+     1366,
+     1653,
+     1690,
+     2048,
+     2081,
+     2132,
+     2672,
+     2958,
+     4006,
+     4045
+    ],
+    "transported,": [
+     609
+    ],
+    "gas.4": [
+     613
+    ],
+    "Hydrogen": [
+     614,
+     3894
+    ],
+    "many": [
+     617,
+     2571
+    ],
+    "advantages": [
+     618,
+     2473,
+     2479,
+     2975
+    ],
+    "including": [
+     619,
+     1963,
+     2546
+    ],
+    "density,": [
+     622
+    ],
+    "abundant": [
+     623
+    ],
+    "natural": [
+     624,
+     3124
+    ],
+    "availability,": [
+     625
+    ],
+    "only": [
+     630,
+     841,
+     869,
+     1029,
+     1079,
+     1874,
+     2298,
+     2629,
+     2795,
+     3116
+    ],
+    "water.5\u20139": [
+     631
+    ],
+    "96%": [
+     633
+    ],
+    "currently": [
+     638
+    ],
+    "methanol": [
+     641
+    ],
+    "reforming,": [
+     642,
+     648
+    ],
+    "gasification,": [
+     644
+    ],
+    "steam": [
+     646
+    ],
+    "methane": [
+     647
+    ],
+    "untenable": [
+     651
+    ],
+    "nonrenewable": [
+     657
+    ],
+    "CO2": [
+     660
+    ],
+    "emission.10,11": [
+     661
+    ],
+    "this": [
+     663,
+     1148,
+     2670,
+     3384
+    ],
+    "respect,": [
+     664
+    ],
+    "(2H2O": [
+     667
+    ],
+    "+": [
+     668,
+     672,
+     1349,
+     1436,
+     1438,
+     1444,
+     1453,
+     1456,
+     1462,
+     1465,
+     1476,
+     1489,
+     1490,
+     1492,
+     1498,
+     1506,
+     1507,
+     1510,
+     1516,
+     1527,
+     1591,
+     1736,
+     1742,
+     1748,
+     1754,
+     1759,
+     1765,
+     1771,
+     1777,
+     1782,
+     1785,
+     1788,
+     1798,
+     1805,
+     1807,
+     1808,
+     1817,
+     1819,
+     1820,
+     1826,
+     1833,
+     1835,
+     1836,
+     1846,
+     1848,
+     1849,
+     2143,
+     2150,
+     2154,
+     2169
+    ],
+    "\u2192": [
+     670,
+     1347,
+     1441,
+     1459,
+     1473,
+     1495,
+     1513,
+     1524,
+     1739,
+     1751,
+     1768,
+     1780,
+     1802,
+     1814,
+     1830,
+     1842,
+     2147,
+     2166
+    ],
+    "2H2": [
+     671
+    ],
+    "O2)": [
+     673
+    ],
+    "powered": [
+     674
+    ],
+    "green": [
+     676,
+     998
+    ],
+    "sun,": [
+     682
+    ],
+    "tidal": [
+     685
+    ],
+    "waves": [
+     686
+    ],
+    "approach": [
+     690
+    ],
+    "generate": [
+     692,
+     2984,
+     3219
+    ],
+    "hydrogen.12\u201314": [
+     693
+    ],
+    "general,": [
+     695
+    ],
+    "analytical-grade": [
+     696
+    ],
+    "gasses": [
+     700
+    ],
+    "involves": [
+     707,
+     1393
+    ],
+    "two": [
+     708,
+     1277,
+     1306,
+     1609,
+     1897
+    ],
+    "separate": [
+     709
+    ],
+    "half-cell": [
+     710
+    ],
+    "reactions:": [
+     711
+    ],
+    "(OER).15": [
+     722
+    ],
+    "Molecular": [
+     723
+    ],
+    "(H2)": [
+     725
+    ],
+    "formed": [
+     727
+    ],
+    "releasing": [
+     729
+    ],
+    "electrons": [
+     730,
+     741,
+     1307,
+     2719,
+     3565
+    ],
+    "cathode,": [
+     733
+    ],
+    "whereas": [
+     734,
+     3115
+    ],
+    "(O2)": [
+     736
+    ],
+    "accepting": [
+     740
+    ],
+    "anode.": [
+     744
+    ],
+    "Theoretically,": [
+     745
+    ],
+    "ideal": [
+     747
+    ],
+    "potential": [
+     748,
+     2201,
+     2260,
+     2800
+    ],
+    "required": [
+     749,
+     773,
+     2312,
+     3122
+    ],
+    "1.23": [
+     755
+    ],
+    "V": [
+     756,
+     770,
+     2799
+    ],
+    "corresponding": [
+     757,
+     1224,
+     4171
+    ],
+    "237.1": [
+     759
+    ],
+    "kJ": [
+     760
+    ],
+    "mol\u22121.16,17": [
+     761
+    ],
+    "substantially": [
+     764
+    ],
+    "greater": [
+     765,
+     2243
+    ],
+    "operational": [
+     766
+    ],
+    "voltage": [
+     767,
+     2216,
+     2666
+    ],
+    "1.8\u20132.0": [
+     769
+    ],
+    "usually": [
+     772
+    ],
+    "overcome": [
+     775
+    ],
+    "overpotentials": [
+     777,
+     2635,
+     2828,
+     3029,
+     3098
+    ],
+    "HER/OER": [
+     779,
+     1917,
+     2295,
+     2403
+    ],
+    "ohmic": [
+     781
+    ],
+    "resistance": [
+     782
+    ],
+    "transportation": [
+     785,
+     2504
+    ],
+    "ions": [
+     787,
+     1962,
+     2073,
+     3523,
+     4076
+    ],
+    "electrolytic": [
+     790
+    ],
+    "cell.18,19": [
+     791
+    ],
+    "Therefore,": [
+     792,
+     887,
+     1038,
+     2240,
+     2352
+    ],
+    "promote": [
+     796
+    ],
+    "kinetics": [
+     799,
+     1687,
+     2185,
+     3814
+    ],
+    "despite": [
+     800
+    ],
+    "barrier,": [
+     803
+    ],
+    "especially": [
+     804
+    ],
+    "OER": [
+     806,
+     1658,
+     1659,
+     1669,
+     1689,
+     1718,
+     1859,
+     2102,
+     2263,
+     2921,
+     3105,
+     3199,
+     3217,
+     3650
+    ],
+    "four-electron": [
+     809
+    ],
+    "necessary.": [
+     812
+    ],
+    "Although": [
+     813
+    ],
+    "significant": [
+     814
+    ],
+    "progress": [
+     815
+    ],
+    "been": [
+     817,
+     842,
+     876,
+     2288,
+     2536,
+     3389
+    ],
+    "made": [
+     818,
+     993,
+     2575
+    ],
+    "years,": [
+     821,
+     2531
+    ],
+    "their": [
+     822,
+     2447,
+     2475
+    ],
+    "efficacy": [
+     823,
+     1098,
+     2961
+    ],
+    "still": [
+     825,
+     1050,
+     2235,
+     2416
+    ],
+    "insufficient": [
+     826
+    ],
+    "meet": [
+     828
+    ],
+    "demand": [
+     830,
+     951
+    ],
+    "industrial-scale": [
+     832,
+     890
+    ],
+    "implementation.": [
+     833
+    ],
+    "Furthermore,": [
+     834,
+     3691,
+     4110
+    ],
+    "most": [
+     835,
+     1418,
+     2098,
+     3415
+    ],
+    "catalysts": [
+     839,
+     874,
+     1142,
+     1933,
+     2293,
+     2420,
+     3882
+    ],
+    "have": [
+     840,
+     895,
+     1015,
+     1095,
+     2397,
+     2471,
+     3362,
+     3388
+    ],
+    "tested": [
+     843
+    ],
+    "densities": [
+     847,
+     2302,
+     2311,
+     2457,
+     2676
+    ],
+    "10\u2013100": [
+     849
+    ],
+    "mA": [
+     850,
+     863,
+     2304,
+     2317,
+     2639,
+     2650,
+     2682,
+     2804,
+     2840,
+     2847,
+     2864,
+     2933,
+     3023,
+     3110,
+     3119,
+     3147,
+     3225,
+     3791,
+     3831
+    ],
+    "cm\u22122.20\u201323": [
+     851
+    ],
+    "On": [
+     852
+    ],
+    "contrary,": [
+     854
+    ],
+    "standard": [
+     857,
+     1625
+    ],
+    "H2/O2": [
+     859,
+     2350
+    ],
+    "production": [
+     860,
+     2094,
+     2222
+    ],
+    "exceeds": [
+     861
+    ],
+    "1000": [
+     862,
+     2681,
+     2839,
+     2846,
+     2863,
+     2932,
+     3022,
+     3146,
+     3224
+    ],
+    "cm\u22122": [
+     864,
+     2640,
+     2651,
+     2865,
+     3024,
+     3120,
+     3148,
+     3792,
+     3832
+    ],
+    "while": [
+     865,
+     1311,
+     2462,
+     3001,
+     3440,
+     4067
+    ],
+    "maintaining": [
+     866,
+     4031
+    ],
+    "stability,": [
+     867
+    ],
+    "but": [
+     868,
+     2207,
+     2413,
+     2753
+    ],
+    "small": [
+     871,
+     2827,
+     3028
+    ],
+    "number": [
+     872
+    ],
+    "documented": [
+     877
+    ],
+    "(Figure": [
+     885,
+     1091,
+     1160,
+     2562,
+     2789,
+     2873,
+     3065,
+     3151,
+     3200,
+     3689,
+     3800,
+     3835,
+     4035
+    ],
+    "1).": [
+     886,
+     1092
+    ],
+    "accomplish": [
+     889
+    ],
+    "researchers": [
+     894
+    ],
+    "focused": [
+     896
+    ],
+    "developing": [
+     898,
+     2250
+    ],
+    "overpotentials.": [
+     903
+    ],
+    "Figure": [
+     904,
+     1244,
+     2875,
+     3227,
+     3837,
+     4146
+    ],
+    "1": [
+     905,
+     1547,
+     2642,
+     2645
+    ],
+    "|": [
+     906,
+     1246,
+     2877,
+     3229,
+     3839,
+     4148
+    ],
+    "Electrochemical": [
+     907
+    ],
+    "approaches": [
+     908
+    ],
+    "fresh/seawater": [
+     911
+    ],
+    "based": [
+     915,
+     1290
+    ],
+    "Web": [
+     917
+    ],
+    "search": [
+     920
+    ],
+    "results.": [
+     921
+    ],
+    "Currently,": [
+     926
+    ],
+    "electrolysis-based": [
+     927
+    ],
+    "technologies": [
+     928
+    ],
+    "include": [
+     932,
+     2480,
+     3339
+    ],
+    "alkaline": [
+     933,
+     1423,
+     1429,
+     1733,
+     2210,
+     4085
+    ],
+    "electrolyzers": [
+     934,
+     940
+    ],
+    "proton": [
+     936
+    ],
+    "exchange": [
+     937,
+     3858
+    ],
+    "membrane": [
+     938,
+     2063
+    ],
+    "(PEM)": [
+     939
+    ],
+    "fresh/DI": [
+     942
+    ],
+    "source.7": [
+     946
+    ],
+    "global": [
+     950
+    ],
+    "lead": [
+     953
+    ],
+    "fresh": [
+     955,
+     1930
+    ],
+    "shortage,24": [
+     957
+    ],
+    "appealing": [
+     962
+    ],
+    "constitutes": [
+     965
+    ],
+    "96.5%": [
+     966
+    ],
+    "earth.25": [
+     972
+    ],
+    "Nonetheless,": [
+     973
+    ],
+    "shipping": [
+     975
+    ],
+    "cost": [
+     976
+    ],
+    "inland": [
+     980
+    ],
+    "regions": [
+     981
+    ],
+    "other": [
+     983,
+     1315
+    ],
+    "logistic": [
+     984
+    ],
+    "must": [
+     986,
+     3361
+    ],
+    "addressed.": [
+     988
+    ],
+    "If": [
+     989,
+     1582
+    ],
+    "H2": [
+     990,
+     1348,
+     1599,
+     1614,
+     4099
+    ],
+    "locally": [
+     994
+    ],
+    "long-term": [
+     1001
+    ],
+    "storage": [
+     1002
+    ],
+    "realized,": [
+     1005
+    ],
+    "desirable": [
+     1009
+    ],
+    "technique.": [
+     1010
+    ],
+    "Hausmann": [
+     1012
+    ],
+    "colleagues26": [
+     1014
+    ],
+    "hypothesized": [
+     1016
+    ],
+    "even": [
+     1018,
+     1132,
+     3170
+    ],
+    "if": [
+     1019
+    ],
+    "all": [
+     1020,
+     2660
+    ],
+    "world": [
+     1025
+    ],
+    "comes": [
+     1026
+    ],
+    "hydrogen,": [
+     1028
+    ],
+    "0.4%": [
+     1030
+    ],
+    "resource": [
+     1034
+    ],
+    "will": [
+     1035,
+     2001
+    ],
+    "used.": [
+     1037
+    ],
+    "there": [
+     1039,
+     1120
+    ],
+    "school": [
+     1042
+    ],
+    "thought": [
+     1044
+    ],
+    "practical": [
+     1051
+    ],
+    "inexpensive.": [
+     1053
+    ],
+    "Owing": [
+     1054
+    ],
+    "controversy,": [
+     1057
+    ],
+    "more": [
+     1058,
+     1357,
+     1671,
+     1678,
+     1939,
+     2764,
+     2768
+    ],
+    "data": [
+     1059,
+     1074
+    ],
+    "needed.": [
+     1063
+    ],
+    "From": [
+     1064
+    ],
+    "point": [
+     1067
+    ],
+    "view,": [
+     1069
+    ],
+    "according": [
+     1070,
+     1409
+    ],
+    "published": [
+     1073
+    ],
+    "electrocatalytic": [
+     1076,
+     1088,
+     2533
+    ],
+    "6%": [
+     1080
+    ],
+    "papers": [
+     1083
+    ],
+    "related": [
+     1085
+    ],
+    "Many": [
+     1093
+    ],
+    "reviews": [
+     1094,
+     1123
+    ],
+    "discussed": [
+     1096
+    ],
+    "various": [
+     1100,
+     1179,
+     1287,
+     2515
+    ],
+    "noble": [
+     1109,
+     2251
+    ],
+    "metals,": [
+     1110,
+     1112
+    ],
+    "transition": [
+     1111
+    ],
+    "non-noble": [
+     1114
+    ],
+    "or": [
+     1115,
+     1562,
+     1900,
+     2007,
+     2074,
+     3369,
+     3611,
+     3736
+    ],
+    "metal-free": [
+     1116,
+     2252
+    ],
+    "catalysts.": [
+     1117,
+     1205,
+     3288,
+     3744
+    ],
+    "comparison,": [
+     1119
+    ],
+    "fewer": [
+     1122
+    ],
+    "addressing": [
+     1124
+    ],
+    "specifics": [
+     1126
+    ],
+    "catalyst": [
+     1128,
+     1412,
+     1539,
+     1577,
+     1706,
+     2044,
+     2054,
+     2069,
+     2340,
+     2367,
+     2372,
+     2498,
+     2618,
+     2671,
+     2698,
+     2724,
+     2957,
+     2996,
+     3019,
+     3074,
+     3204,
+     3360,
+     3669,
+     3730,
+     3983,
+     4044,
+     4082
+    ],
+    "morphology,": [
+     1131
+    ],
+    "though": [
+     1133,
+     1377
+    ],
+    "factors": [
+     1135
+    ],
+    "key": [
+     1137,
+     2706
+    ],
+    "splitting.": [
+     1146,
+     1259,
+     1667
+    ],
+    "focus": [
+     1151
+    ],
+    "applications": [
+     1159,
+     2315,
+     2356
+    ],
+    "2).": [
+     1161
+    ],
+    "providing": [
+     1165
+    ],
+    "an": [
+     1166,
+     1428,
+     1481,
+     1732,
+     1794,
+     2061,
+     2160,
+     2180,
+     2209,
+     3082,
+     3206,
+     3787,
+     4084
+    ],
+    "overview": [
+     1167
+    ],
+    "basic": [
+     1170,
+     1727,
+     1913,
+     2128,
+     2139,
+     2268
+    ],
+    "principles": [
+     1171
+    ],
+    "side": [
+     1182,
+     2116
+    ],
+    "electrolysis.": [
+     1188
+    ],
+    "summarize": [
+     1191
+    ],
+    "optimize": [
+     1196,
+     3740
+    ],
+    "structural": [
+     1198
+    ],
+    "features": [
+     1199,
+     3404
+    ],
+    "impact": [
+     1201,
+     3657
+    ],
+    "performance": [
+     1203,
+     2324,
+     2922,
+     3822,
+     3943
+    ],
+    "description": [
+     1211
+    ],
+    "ultrahigh": [
+     1215
+    ],
+    "HER,": [
+     1216,
+     1701,
+     1991,
+     3439
+    ],
+    "OER,": [
+     1217,
+     1282,
+     1312,
+     3039
+    ],
+    "overall": [
+     1219,
+     1342
+    ],
+    "water-splitting": [
+     1220
+    ],
+    "activity": [
+     1221,
+     2297,
+     2490,
+     2534,
+     2695,
+     3491,
+     4041
+    ],
+    "detrimental": [
+     1225,
+     1957
+    ],
+    "effects": [
+     1226,
+     2703,
+     2728,
+     3090
+    ],
+    "electrocatalysts.": [
+     1231
+    ],
+    "Last,": [
+     1232
+    ],
+    "brief": [
+     1234
+    ],
+    "assessment": [
+     1235
+    ],
+    "obstacles": [
+     1238
+    ],
+    "prospects": [
+     1241
+    ],
+    "presented.": [
+     1243
+    ],
+    "2": [
+     1245,
+     1434,
+     1451,
+     1461,
+     1470,
+     1475,
+     1477,
+     1500,
+     1515,
+     1521,
+     1526,
+     1528,
+     1559,
+     1756,
+     1784,
+     1790,
+     1800,
+     1828,
+     1844,
+     2144,
+     2152,
+     2155,
+     2163,
+     2168,
+     2170
+    ],
+    "Typical": [
+     1247
+    ],
+    "Fundamental": [
+     1264
+    ],
+    "Principles": [
+     1265
+    ],
+    "known": [
+     1274,
+     1373,
+     1541
+    ],
+    "involve": [
+     1276
+    ],
+    "distinct": [
+     1278
+    ],
+    "reactions,": [
+     1279
+    ],
+    "HER": [
+     1280,
+     1300,
+     1353,
+     1381,
+     1650,
+     2621,
+     3037,
+     3107,
+     3136,
+     3197,
+     3212,
+     3648,
+     3821,
+     3942
+    ],
+    "take": [
+     1284
+    ],
+    "place": [
+     1285
+    ],
+    "along": [
+     1286,
+     3080,
+     3698
+    ],
+    "routes": [
+     1289
+    ],
+    "electrochemical": [
+     1293,
+     1359,
+     1371,
+     3327
+    ],
+    "characteristics": [
+     1294,
+     3402
+    ],
+    "surface.": [
+     1298,
+     1391
+    ],
+    "The": [
+     1299,
+     1338,
+     1414,
+     1531,
+     1550,
+     1720,
+     2097,
+     2125,
+     2791,
+     3067,
+     3153,
+     3326,
+     3765,
+     3976,
+     4037
+    ],
+    "process": [
+     1301,
+     1372,
+     1387,
+     2206,
+     3503,
+     4127
+    ],
+    "includes": [
+     1302
+    ],
+    "interaction": [
+     1304
+    ],
+    "proton,": [
+     1310
+    ],
+    "hand,": [
+     1316
+    ],
+    "multielectron": [
+     1319
+    ],
+    "transfer": [
+     1320,
+     1697,
+     2717,
+     3563,
+     4028,
+     4114,
+     4126,
+     4140
+    ],
+    "mechanism": [
+     1321,
+     1652,
+     4039
+    ],
+    "sequentially": [
+     1323
+    ],
+    "forms": [
+     1324,
+     1597
+    ],
+    "intermediate": [
+     1325,
+     1866,
+     4107
+    ],
+    "species": [
+     1326,
+     1867,
+     1899,
+     1908,
+     3487
+    ],
+    "removes": [
+     1328
+    ],
+    "four": [
+     1329,
+     1695
+    ],
+    "protons": [
+     1330
+    ],
+    "each": [
+     1332
+    ],
+    "molecule": [
+     1334,
+     1615
+    ],
+    "evolved.": [
+     1337
+    ],
+    "general": [
+     1339
+    ],
+    "equation": [
+     1340
+    ],
+    "2H2O": [
+     1346
+    ],
+    "O2.": [
+     1350
+    ],
+    "Mechanism": [
+     1351,
+     1656
+    ],
+    "To": [
+     1354,
+     2433,
+     3654
+    ],
+    "explore": [
+     1355
+    ],
+    "complex": [
+     1358,
+     2115
+    ],
+    "involving": [
+     1361
+    ],
+    "several": [
+     1362,
+     2472,
+     3386
+    ],
+    "electron\u2013proton": [
+     1363,
+     1696
+    ],
+    "transfers,": [
+     1364
+    ],
+    "one": [
+     1365,
+     2956,
+     3412
+    ],
+    "start": [
+     1367
+    ],
+    "simplest": [
+     1370
+    ],
+    "HER.": [
+     1375,
+     2823
+    ],
+    "Even": [
+     1376,
+     2229
+    ],
+    "seems": [
+     1379
+    ],
+    "simple,": [
+     1380
+    ],
+    "actually": [
+     1383
+    ],
+    "complex,": [
+     1385
+    ],
+    "multistep": [
+     1386
+    ],
+    "adsorption,": [
+     1395,
+     3334
+    ],
+    "reduction,": [
+     1396
+    ],
+    "desorption": [
+     1398,
+     3396,
+     4117
+    ],
+    "reactants,": [
+     1401
+    ],
+    "intermediates": [
+     1402,
+     3727,
+     4021
+    ],
+    "species,": [
+     1403
+    ],
+    "through": [
+     1406,
+     2405
+    ],
+    "different": [
+     1407,
+     2781,
+     2882,
+     2952,
+     3272,
+     3571,
+     3884,
+     3897
+    ],
+    "properties.": [
+     1413
+    ],
+    "following": [
+     1415,
+     1721
+    ],
+    "commonly": [
+     1419,
+     2247
+    ],
+    "accepted": [
+     1420
+    ],
+    "acidic": [
+     1425,
+     1482,
+     1729,
+     1795,
+     1911,
+     2130,
+     2161,
+     2181,
+     2279,
+     2689
+    ],
+    "environments.": [
+     1426,
+     1914
+    ],
+    "environment:": [
+     1430,
+     1483,
+     1734,
+     1796
+    ],
+    "Volmer": [
+     1431,
+     1484,
+     1544
+    ],
+    "step:": [
+     1432,
+     1485
+    ],
+    "H": [
+     1433,
+     1442,
+     1450,
+     1457,
+     1460,
+     1471,
+     1474,
+     1486,
+     1496,
+     1499,
+     1505,
+     1511,
+     1514,
+     1522,
+     1525,
+     1755,
+     1789,
+     1799,
+     1806,
+     1818,
+     1827,
+     1834,
+     1847,
+     2151,
+     3912,
+     4095
+    ],
+    "O": [
+     1435,
+     1452,
+     1488,
+     1501,
+     1752,
+     1757,
+     1763,
+     1783,
+     1791,
+     1801,
+     1815,
+     1824,
+     1829,
+     1843,
+     2153
+    ],
+    "*": [
+     1437,
+     1443,
+     1458,
+     1466,
+     1472,
+     1478,
+     1491,
+     1497,
+     1512,
+     1517,
+     1523,
+     1529,
+     1735,
+     1741,
+     1747,
+     1753,
+     1758,
+     1764,
+     1770,
+     1776,
+     1781,
+     1797,
+     1804,
+     1813,
+     1816,
+     1825,
+     1832,
+     1841,
+     1845
+    ],
+    "e": [
+     1439,
+     1454,
+     1493,
+     1508,
+     1743,
+     1760,
+     1772,
+     1786,
+     1809,
+     1821,
+     1837,
+     1850,
+     2156,
+     2171
+    ],
+    "\u2212": [
+     1440,
+     1446,
+     1455,
+     1464,
+     1494,
+     1509,
+     1738,
+     1744,
+     1750,
+     1761,
+     1767,
+     1773,
+     1779,
+     1787,
+     1810,
+     1822,
+     1838,
+     1851,
+     2142,
+     2146,
+     2149,
+     2157,
+     2165,
+     2172
+    ],
+    "OH": [
+     1445,
+     1463,
+     1737,
+     1740,
+     1746,
+     1749,
+     1766,
+     1778,
+     1803,
+     2145,
+     3543
+    ],
+    "(1)": [
+     1447
+    ],
+    "Heyrovsky": [
+     1448,
+     1503,
+     1556,
+     1604
+    ],
+    "reaction:": [
+     1449,
+     1469,
+     1504,
+     1520
+    ],
+    "(2)": [
+     1467
+    ],
+    "Tafel": [
+     1468,
+     1519,
+     1564,
+     1619,
+     1627
+    ],
+    "(3)": [
+     1479
+    ],
+    "3": [
+     1487,
+     1567,
+     2876
+    ],
+    "(4)": [
+     1502
+    ],
+    "(5)": [
+     1518
+    ],
+    "(6)": [
+     1530
+    ],
+    "initial": [
+     1532
+    ],
+    "step": [
+     1533,
+     1545,
+     1557,
+     1565,
+     1664
+    ],
+    "adsorption": [
+     1536,
+     1863,
+     1875,
+     3368,
+     3394,
+     3544,
+     3723,
+     3895,
+     4066,
+     4069
+    ],
+    "site,": [
+     1540
+    ],
+    "(eqs": [
+     1546,
+     1558,
+     1566
+    ],
+    "4).": [
+     1549
+    ],
+    "proceeds": [
+     1552
+    ],
+    "either": [
+     1553,
+     1890
+    ],
+    "5)": [
+     1561
+    ],
+    "6),": [
+     1569
+    ],
+    "depending": [
+     1570
+    ],
+    "upon": [
+     1571
+    ],
+    "extent": [
+     1573
+    ],
+    "surfaces": [
+     1578
+    ],
+    "interact": [
+     1579
+    ],
+    "protons.": [
+     1581
+    ],
+    "adsorbed": [
+     1585,
+     1610,
+     1906,
+     3913,
+     4094
+    ],
+    "H*": [
+     1586
+    ],
+    "couples": [
+     1587
+    ],
+    "another": [
+     1589
+    ],
+    "H+": [
+     1590
+    ],
+    "e\u2212": [
+     1592
+    ],
+    "electrolyte": [
+     1595,
+     1711,
+     2373,
+     3985
+    ],
+    "molecule,": [
+     1600
+    ],
+    "follows": [
+     1602
+    ],
+    "step.": [
+     1605
+    ],
+    "combining": [
+     1607
+    ],
+    "H\u066d": [
+     1611
+    ],
+    "generates": [
+     1612
+    ],
+    "route.": [
+     1620
+    ],
+    "These": [
+     1621,
+     2046,
+     2478
+    ],
+    "steps": [
+     1622
+    ],
+    "show": [
+     1623,
+     2296,
+     2625
+    ],
+    "theoretical": [
+     1626
+    ],
+    "slopes": [
+     1628
+    ],
+    "120": [
+     1631
+    ],
+    "mV": [
+     1632,
+     1637,
+     1643,
+     2634,
+     2833,
+     2870,
+     3032,
+     3035,
+     3103,
+     3141,
+     3210,
+     3215,
+     3282,
+     3799,
+     3826
+    ],
+    "dec\u22121": [
+     1633,
+     1638,
+     1644
+    ],
+    "(Heyrovsky": [
+     1634
+    ],
+    "step),": [
+     1635,
+     1640,
+     1646
+    ],
+    "40": [
+     1636
+    ],
+    "(Volmer": [
+     1639
+    ],
+    "30": [
+     1642
+    ],
+    "(Tafel": [
+     1645
+    ],
+    "determined.27,28": [
+     1655
+    ],
+    "considered": [
+     1661,
+     1879,
+     2378
+    ],
+    "sluggish": [
+     1672
+    ],
+    "often": [
+     1674,
+     2747
+    ],
+    "regarded": [
+     1675
+    ],
+    "kinetically": [
+     1679
+    ],
+    "thermodynamically": [
+     1681
+    ],
+    "challenging": [
+     1682,
+     2417
+    ],
+    "reaction.29": [
+     1683
+    ],
+    "Specifically,": [
+     1684
+    ],
+    "slower": [
+     1686
+    ],
+    "attributed": [
+     1692
+    ],
+    "mechanism.30": [
+     1698
+    ],
+    "Similar": [
+     1699
+    ],
+    "morphology": [
+     1703,
+     2448
+    ],
+    "pH": [
+     1708,
+     2016,
+     2080,
+     2194,
+     2242,
+     4034
+    ],
+    "major": [
+     1714
+    ],
+    "effect": [
+     1715,
+     3537
+    ],
+    "mechanism.31": [
+     1719
+    ],
+    "four-step": [
+     1724
+    ],
+    "under": [
+     1726,
+     2230,
+     2430,
+     2587,
+     2780,
+     4108
+    ],
+    "conditions:32": [
+     1730
+    ],
+    "(7)": [
+     1745
+    ],
+    "(8)": [
+     1762
+    ],
+    "OOH": [
+     1769,
+     1775,
+     1812,
+     1831,
+     1840
+    ],
+    "(9)": [
+     1774
+    ],
+    "(10)": [
+     1792
+    ],
+    "(11)": [
+     1811
+    ],
+    "(12)": [
+     1823
+    ],
+    "(13)": [
+     1839
+    ],
+    "(14)": [
+     1852
+    ],
+    "According": [
+     1853,
+     3351
+    ],
+    "above-mentioned": [
+     1856
+    ],
+    "step,": [
+     1858
+    ],
+    "starts": [
+     1860
+    ],
+    "multiple": [
+     1865
+    ],
+    "(i.e.,": [
+     1868
+    ],
+    "O*,": [
+     1869
+    ],
+    "OH*,": [
+     1870
+    ],
+    "OOH*).": [
+     1872
+    ],
+    "OH*": [
+     1877
+    ],
+    "first": [
+     1882
+    ],
+    "stage": [
+     1883
+    ],
+    "OER.": [
+     1885,
+     3448,
+     3551
+    ],
+    "Oxygen": [
+     1886
+    ],
+    "diffusion": [
+     1893
+    ],
+    "interactions": [
+     1895,
+     3569,
+     4050
+    ],
+    "O*": [
+     1898
+    ],
+    "decomposition": [
+     1903
+    ],
+    "OOH*": [
+     1907
+    ],
+    "both": [
+     1910,
+     3647
+    ],
+    "Challenges": [
+     1915
+    ],
+    "Natural": [
+     1921
+    ],
+    "similar": [
+     1925
+    ],
+    "water.": [
+     1931
+    ],
+    "Nevertheless,": [
+     1932,
+     2192,
+     2306,
+     4130
+    ],
+    "used": [
+     1934,
+     3044,
+     3178,
+     3390
+    ],
+    "encounter": [
+     1938
+    ],
+    "complications": [
+     1940
+    ],
+    "than": [
+     1941,
+     2244,
+     4102
+    ],
+    "those": [
+     1942
+    ],
+    "local": [
+     1951
+    ],
+    "changes": [
+     1952
+    ],
+    "pH,": [
+     1955
+    ],
+    "impacts": [
+     1958
+    ],
+    "dissolved": [
+     1960
+    ],
+    "impurity": [
+     1961
+    ],
+    "Na+,": [
+     1964
+    ],
+    "Ca2+,": [
+     1965
+    ],
+    "Br\u2212,": [
+     1966
+    ],
+    "Mg2+,": [
+     1967
+    ],
+    "I\u2212,": [
+     1969
+    ],
+    "existence": [
+     1971
+    ],
+    "microbes/bacteria,": [
+     1973
+    ],
+    "nature": [
+     1977
+    ],
+    "chloride": [
+     1980,
+     2220
+    ],
+    "oxidation": [
+     1981,
+     2218
+    ],
+    "(ClER).33": [
+     1983
+    ],
+    "During": [
+     1984
+    ],
+    "case": [
+     1989
+    ],
+    "active": [
+     1993,
+     2334,
+     2484,
+     2572,
+     3086,
+     3132,
+     3573,
+     3939,
+     4001,
+     4023,
+     4144
+    ],
+    "center": [
+     1994,
+     3705
+    ],
+    "covered": [
+     2003
+    ],
+    "precipitates": [
+     2006
+    ],
+    "calcium/magnesium": [
+     2008
+    ],
+    "hydroxide": [
+     2009,
+     2813,
+     3168
+    ],
+    "variation": [
+     2014,
+     2195
+    ],
+    "during": [
+     2017,
+     3550
+    ],
+    "lower": [
+     2020
+    ],
+    "catalyst.": [
+     2025,
+     2991,
+     3350,
+     3407,
+     3495
+    ],
+    "Moreover,": [
+     2026,
+     3521
+    ],
+    "bacteria/microorganisms": [
+     2027
+    ],
+    "tiny": [
+     2029
+    ],
+    "particles": [
+     2030
+    ],
+    "severely": [
+     2031
+    ],
+    "affect": [
+     2032,
+     2198
+    ],
+    "robustness": [
+     2034,
+     2963
+    ],
+    "degrading": [
+     2040
+    ],
+    "poisoning": [
+     2042
+    ],
+    "surface.2": [
+     2045
+    ],
+    "addressed": [
+     2050
+    ],
+    "creating": [
+     2052
+    ],
+    "resistant": [
+     2057
+    ],
+    "appropriate": [
+     2062,
+     3364
+    ],
+    "electrolyzer": [
+     2065
+    ],
+    "isolate": [
+     2067
+    ],
+    "interfering": [
+     2072
+    ],
+    "contaminants.": [
+     2075
+    ],
+    "meantime,": [
+     2078
+    ],
+    "adjusted": [
+     2083
+    ],
+    "buffer": [
+     2089
+    ],
+    "prevent": [
+     2092
+    ],
+    "precipitates.34": [
+     2096
+    ],
+    "problematic": [
+     2099
+    ],
+    "aspect": [
+     2100
+    ],
+    "influence": [
+     2105
+    ],
+    "Cl\u2212": [
+     2107
+    ],
+    "(chloride": [
+     2108
+    ],
+    "ions)": [
+     2109
+    ],
+    "seawater,": [
+     2111
+    ],
+    "invariably": [
+     2113
+    ],
+    "produces": [
+     2114
+    ],
+    "(ClER).": [
+     2124
+    ],
+    "ClER": [
+     2126,
+     2175,
+     2265
+    ],
+    "conditions": [
+     2131,
+     2589
+    ],
+    "expressed": [
+     2134
+    ],
+    "follows.35": [
+     2136
+    ],
+    "condition:": [
+     2140,
+     2162
+    ],
+    "Cl": [
+     2141,
+     2164,
+     2167
+    ],
+    "ClO": [
+     2148
+    ],
+    "(15)": [
+     2158
+    ],
+    "(16)": [
+     2173
+    ],
+    "While": [
+     2174
+    ],
+    "faces": [
+     2176
+    ],
+    "challenges": [
+     2178
+    ],
+    "medium,": [
+     2182
+    ],
+    "faster": [
+     2184
+    ],
+    "allow": [
+     2186
+    ],
+    "compete": [
+     2189
+    ],
+    "OER.36": [
+     2191
+    ],
+    "does": [
+     2196
+    ],
+    "equilibrium": [
+     2200
+    ],
+    "environment,": [
+     2211
+    ],
+    "difference": [
+     2213,
+     2261
+    ],
+    "between": [
+     2217,
+     2262,
+     2496,
+     2720,
+     3161,
+     3570,
+     3842,
+     3911,
+     3934,
+     3978,
+     4019
+    ],
+    "increases": [
+     2225,
+     3513
+    ],
+    "480": [
+     2227,
+     2869
+    ],
+    "mV.": [
+     2228
+    ],
+    "conditions,": [
+     2232
+    ],
+    "competes": [
+     2236
+    ],
+    "hypochlorite": [
+     2238
+    ],
+    "formation.": [
+     2239
+    ],
+    "7.5": [
+     2245
+    ],
+    "utilized": [
+     2248
+    ],
+    "when": [
+     2249,
+     2307
+    ],
+    "setups": [
+     2253
+    ],
+    "electrolysis.37,38": [
+     2256
+    ],
+    "Consequently,": [
+     2257
+    ],
+    "higher": [
+     2259
+    ],
+    "medium": [
+     2269
+    ],
+    "advantageous": [
+     2271,
+     3437
+    ],
+    "selective": [
+     2273
+    ],
+    "comparison": [
+     2277
+    ],
+    "electrolytes.": [
+     2280
+    ],
+    "Strategies": [
+     2281
+    ],
+    "Designing": [
+     2283
+    ],
+    "Systems": [
+     2285
+    ],
+    "promising": [
+     2292
+    ],
+    "(\u2264200": [
+     2303
+    ],
+    "cm\u22122).": [
+     2305
+    ],
+    "subjected": [
+     2308
+    ],
+    "(\u2265200": [
+     2316
+    ],
+    "cm\u22122),": [
+     2318
+    ],
+    "typically": [
+     2321,
+     3621
+    ],
+    "deliver": [
+     2322
+    ],
+    "poor": [
+     2323
+    ],
+    "slow": [
+     2328
+    ],
+    "kinetics,": [
+     2330
+    ],
+    "inadequate": [
+     2331
+    ],
+    "exposure": [
+     2332
+    ],
+    "sites,": [
+     2335,
+     2766,
+     4024
+    ],
+    "leaching": [
+     2337
+    ],
+    "rapid": [
+     2347,
+     2464,
+     2716
+    ],
+    "bubbles.39": [
+     2351
+    ],
+    "foster": [
+     2354
+    ],
+    "commercial": [
+     2355
+    ],
+    "conversion,": [
+     2360
+    ],
+    "important": [
+     2362
+    ],
+    "dimensionality/morphology,": [
+     2368
+    ],
+    "chemistry,": [
+     2370
+    ],
+    "interplay,": [
+     2374
+    ],
+    "need": [
+     2375,
+     2438
+    ],
+    "highly": [
+     2383,
+     2615,
+     2792,
+     3131,
+     3358
+    ],
+    "efficient,": [
+     2384
+    ],
+    "durable,": [
+     2385
+    ],
+    "economical": [
+     2387
+    ],
+    "materials.": [
+     2389
+    ],
+    "structures": [
+     2394
+    ],
+    "Past": [
+     2395
+    ],
+    "studies": [
+     2396
+    ],
+    "concentrated": [
+     2398
+    ],
+    "enhancement": [
+     2401
+    ],
+    "heterostructure": [
+     2406
+    ],
+    "formation,": [
+     2407
+    ],
+    "coupling,": [
+     2408
+    ],
+    "defect": [
+     2409
+    ],
+    "engineering,": [
+     2410
+    ],
+    "doping,16": [
+     2412
+    ],
+    "build": [
+     2419
+    ],
+    "achieve": [
+     2422,
+     2802
+    ],
+    "long": [
+     2427
+    ],
+    "time": [
+     2428
+    ],
+    "conditions.": [
+     2432
+    ],
+    "tackle": [
+     2434
+    ],
+    "challenges,": [
+     2436
+    ],
+    "designed": [
+     2441
+    ],
+    "careful": [
+     2443
+    ],
+    "consideration": [
+     2444
+    ],
+    "given": [
+     2445
+    ],
+    "architecture": [
+     2450
+    ],
+    "order": [
+     2452,
+     3993
+    ],
+    "support": [
+     2454,
+     2610,
+     2722
+    ],
+    "robust": [
+     2459,
+     2775,
+     4116
+    ],
+    "gas": [
+     2460,
+     4119,
+     4135
+    ],
+    "allowing": [
+     2463
+    ],
+    "ion": [
+     2465
+    ],
+    "charge": [
+     2467,
+     3422,
+     3432,
+     3443,
+     3483,
+     3507,
+     3558,
+     3578,
+     3813
+    ],
+    "transfer.": [
+     2468
+    ],
+    "Low-dimensional": [
+     2469
+    ],
+    "over": [
+     2474
+    ],
+    "bulk": [
+     2476,
+     3847
+    ],
+    "counterparts.40": [
+     2477
+    ],
+    "vastly": [
+     2482
+    ],
+    "enlarged": [
+     2483
+    ],
+    "area": [
+     2486,
+     2586,
+     3079
+    ],
+    "improved": [
+     2488,
+     3539
+    ],
+    "modified": [
+     2494,
+     4047
+    ],
+    "electrolyte,": [
+     2500
+    ],
+    "allows": [
+     2502,
+     3451
+    ],
+    "effective": [
+     2503,
+     2616
+    ],
+    "electrons/ions": [
+     2506
+    ],
+    "products.": [
+     2508
+    ],
+    "Additionally,": [
+     2509
+    ],
+    "dimensionality": [
+     2513
+    ],
+    "possess": [
+     2514
+    ],
+    "physical": [
+     2518
+    ],
+    "properties": [
+     2519,
+     3137,
+     3645
+    ],
+    "capable": [
+     2522
+    ],
+    "assembling": [
+     2524
+    ],
+    "hierarchical": [
+     2526,
+     3057,
+     3068
+    ],
+    "3D": [
+     2527,
+     2977,
+     2987,
+     2998,
+     3180
+    ],
+    "structures.": [
+     2528
+    ],
+    "nano": [
+     2539
+    ],
+    "variety": [
+     2543
+    ],
+    "structures,": [
+     2545
+    ],
+    "zero-dimensional": [
+     2547
+    ],
+    "(0D)": [
+     2548
+    ],
+    "nanoparticles": [
+     2549
+    ],
+    "(NPs),": [
+     2550
+    ],
+    "quantum": [
+     2551
+    ],
+    "dots,": [
+     2552
+    ],
+    "nanospheres,": [
+     2553
+    ],
+    "one-dimensional": [
+     2554
+    ],
+    "(1D)": [
+     2555
+    ],
+    "nanorods,": [
+     2556,
+     2755
+    ],
+    "nanowires,": [
+     2557,
+     2756
+    ],
+    "two-dimensional": [
+     2559
+    ],
+    "(2D)": [
+     2560
+    ],
+    "nanosheets": [
+     2561,
+     2759,
+     2814
+    ],
+    "3a).41": [
+     2563
+    ],
+    "By": [
+     2564,
+     3010
+    ],
+    "taking": [
+     2565
+    ],
+    "advantage": [
+     2566
+    ],
+    "dimensionality,": [
+     2570
+    ],
+    "sites": [
+     2573,
+     3087
+    ],
+    "available": [
+     2576
+    ],
+    "reactants": [
+     2578
+    ],
+    "leading": [
+     2579
+    ],
+    "rates": [
+     2583
+    ],
+    "per": [
+     2584
+    ],
+    "overpotential.": [
+     2593
+    ],
+    "Li": [
+     2594
+    ],
+    "et": [
+     2595,
+     2772,
+     2807,
+     2853,
+     2971,
+     3042,
+     3128,
+     3176,
+     3418,
+     3497,
+     3633,
+     3748,
+     3803,
+     4059
+    ],
+    "al.42": [
+     2596
+    ],
+    "demonstrated": [
+     2597
+    ],
+    "Co2P/Ni2P": [
+     2599,
+     2627
+    ],
+    "nanohybrid": [
+     2600
+    ],
+    "comprising": [
+     2601
+    ],
+    "interconnected": [
+     2602
+    ],
+    "Co2P": [
+     2603,
+     2732
+    ],
+    "Ni2P": [
+     2605,
+     2734
+    ],
+    "NPs": [
+     2606,
+     3054,
+     3238
+    ],
+    "CoNi": [
+     2609
+    ],
+    "acts": [
+     2612
+    ],
+    "pH-universal": [
+     2617
+    ],
+    "good": [
+     2620,
+     2657,
+     3135,
+     3466,
+     3820
+    ],
+    "performance.": [
+     2622,
+     3467
+    ],
+    "Experimental": [
+     2623
+    ],
+    "investigations": [
+     2624
+    ],
+    "requires": [
+     2628,
+     3097,
+     3205
+    ],
+    "51,": [
+     2630
+    ],
+    "65.7,": [
+     2631
+    ],
+    "46": [
+     2633
+    ],
+    "yield": [
+     2637
+    ],
+    "10": [
+     2638
+    ],
+    "M": [
+     2643,
+     2646,
+     2654,
+     3891
+    ],
+    "KOH,": [
+     2644,
+     3114
+    ],
+    "PBS,": [
+     2647
+    ],
+    "20": [
+     2649
+    ],
+    "0.5": [
+     2653,
+     3890
+    ],
+    "H2SO4": [
+     2655
+    ],
+    "durability": [
+     2658
+    ],
+    "media.": [
+     2662,
+     2690,
+     3653
+    ],
+    "At": [
+     2663
+    ],
+    "cell": [
+     2665
+    ],
+    "0.2": [
+     2668
+    ],
+    "V,": [
+     2669
+    ],
+    "attain": [
+     2673
+    ],
+    "177,": [
+     2678
+    ],
+    "1700,": [
+     2679
+    ],
+    "cm\u22122,": [
+     2683,
+     3111
+    ],
+    "respectively,": [
+     2684,
+     3112
+    ],
+    "neutral,": [
+     2686
+    ],
+    "alkaline,": [
+     2687
+    ],
+    "attribute": [
+     2692
+    ],
+    "notable": [
+     2694
+    ],
+    "primarily": [
+     2699,
+     3604
+    ],
+    "collaborative": [
+     2702
+    ],
+    "three": [
+     2705,
+     3330
+    ],
+    "factors:": [
+     2707
+    ],
+    "large": [
+     2709,
+     3077
+    ],
+    "area,": [
+     2711
+    ],
+    "rigorous": [
+     2712
+    ],
+    "electrical": [
+     2713,
+     3687
+    ],
+    "connections": [
+     2714
+    ],
+    "enabling": [
+     2715
+    ],
+    "surface,": [
+     2725
+    ],
+    "synergistic": [
+     2727,
+     3089,
+     3159,
+     3536
+    ],
+    "NPs.": [
+     2735
+    ],
+    "Generally,": [
+     2736,
+     3600
+    ],
+    "regard": [
+     2738
+    ],
+    "minimization": [
+     2740
+    ],
+    "energy,": [
+     2744
+    ],
+    "metal": [
+     2745
+    ],
+    "atoms": [
+     2746
+    ],
+    "prefer": [
+     2748
+    ],
+    "form": [
+     2750
+    ],
+    "0D": [
+     2751
+    ],
+    "NPs,": [
+     2752
+    ],
+    "1D": [
+     2754,
+     2777
+    ],
+    "2D": [
+     2758,
+     2810,
+     2980,
+     3008
+    ],
+    "offer": [
+     2760
+    ],
+    "superior": [
+     2761
+    ],
+    "electron": [
+     2762,
+     3540
+    ],
+    "mobility,": [
+     2763
+    ],
+    "surface-active": [
+     2765
+    ],
+    "areas.": [
+     2770
+    ],
+    "Qian": [
+     2771
+    ],
+    "al.43": [
+     2773
+    ],
+    "developed": [
+     2774
+    ],
+    "Co9S8/Ni3S2": [
+     2776
+    ],
+    "nanowire": [
+     2778
+    ],
+    "arrays": [
+     2779
+    ],
+    "applied": [
+     2782
+    ],
+    "potentials": [
+     2783
+    ],
+    "up": [
+     2785
+    ],
+    "1440": [
+     2787
+    ],
+    "h": [
+     2788
+    ],
+    "3b).": [
+     2790
+    ],
+    "electrocatalyst": [
+     2794,
+     3155,
+     3455,
+     3461
+    ],
+    "needs": [
+     2796
+    ],
+    "1.88": [
+     2798
+    ],
+    "200": [
+     2803
+    ],
+    "cm\u22122.43": [
+     2805
+    ],
+    "Wu": [
+     2806
+    ],
+    "al.44": [
+     2808
+    ],
+    "grown": [
+     2809
+    ],
+    "layer": [
+     2811
+    ],
+    "double": [
+     2812
+    ],
+    "boron-doped": [
+     2816
+    ],
+    "NiCo": [
+     2817
+    ],
+    "nickel": [
+     2819
+    ],
+    "foam": [
+     2820
+    ],
+    "(NF)": [
+     2821
+    ],
+    "A-NiCo": [
+     2824
+    ],
+    "LDH/NF": [
+     2825
+    ],
+    "shows": [
+     2826,
+     3156,
+     3673
+    ],
+    "286": [
+     2830
+    ],
+    "381": [
+     2832
+    ],
+    "500": [
+     2837,
+     2861
+    ],
+    "cm\u20132": [
+     2841,
+     2848
+    ],
+    "sustainability": [
+     2844
+    ],
+    "72": [
+     2850
+    ],
+    "h.44": [
+     2851
+    ],
+    "Zou": [
+     2852
+    ],
+    "al.45": [
+     2854
+    ],
+    "created": [
+     2855,
+     3637
+    ],
+    "Ni-Fe-OH": [
+     2856
+    ],
+    "nanoflakes": [
+     2857
+    ],
+    "Ni3S2/NF": [
+     2859
+    ],
+    "369": [
+     2867
+    ],
+    "overpotentials,": [
+     2871
+    ],
+    "respectively": [
+     2872
+    ],
+    "3c\u2013e).": [
+     2874
+    ],
+    "(a)": [
+     2878,
+     3230,
+     3840,
+     4149
+    ],
+    "Summary": [
+     2879
+    ],
+    "configurations.": [
+     2883
+    ],
+    "Reproduced": [
+     2884,
+     2903,
+     2935,
+     3244,
+     3289,
+     3308,
+     3865,
+     3920,
+     3956,
+     4152
+    ],
+    "permission": [
+     2886,
+     2905,
+     2937,
+     3246,
+     3291,
+     3310,
+     3867,
+     3922,
+     3958,
+     4154
+    ],
+    "ref": [
+     2888,
+     2907,
+     2939,
+     3248,
+     3293,
+     3312,
+     3869,
+     3924,
+     3960,
+     4156
+    ],
+    "41.": [
+     2889
+    ],
+    "Copyright": [
+     2890,
+     2909,
+     2941,
+     3250,
+     3295,
+     3314,
+     3871,
+     3926,
+     3962,
+     4158
+    ],
+    "2021": [
+     2891,
+     3296,
+     3963
+    ],
+    "John": [
+     2892,
+     2943,
+     3316,
+     3873,
+     4160
+    ],
+    "Wiley": [
+     2893,
+     2944,
+     3317,
+     3874,
+     4161
+    ],
+    "Sons.": [
+     2895,
+     2946,
+     3319,
+     3876,
+     4163
+    ],
+    "(b)": [
+     2896,
+     3255,
+     3853,
+     4164
+    ],
+    "Schematic": [
+     2897,
+     2915,
+     3231
+    ],
+    "depiction": [
+     2898
+    ],
+    "uniform": [
+     2900
+    ],
+    "FeOOH/Co9S8/Ni3S2": [
+     2901
+    ],
+    "synthesis.": [
+     2902,
+     2919
+    ],
+    "43.": [
+     2908
+    ],
+    "2023": [
+     2910,
+     3251
+    ],
+    "American": [
+     2911,
+     3252,
+     3964
+    ],
+    "Society.": [
+     2913,
+     3254,
+     3966
+    ],
+    "(c)": [
+     2914,
+     3267,
+     3856,
+     4176
+    ],
+    "presentation": [
+     2916
+    ],
+    "Ni-Fe-OH@Ni3S2/NF": [
+     2918,
+     2924
+    ],
+    "(d)": [
+     2920,
+     3275,
+     3877,
+     4180
+    ],
+    "control": [
+     2926,
+     3949
+    ],
+    "samples.": [
+     2927,
+     3852
+    ],
+    "(e)": [
+     2928,
+     3301,
+     3893
+    ],
+    "Stability": [
+     2929
+    ],
+    "test": [
+     2930
+    ],
+    "cm\u22122.": [
+     2934,
+     3226
+    ],
+    "45.": [
+     2940
+    ],
+    "2017": [
+     2942
+    ],
+    "Combining": [
+     2951
+    ],
+    "dimensional": [
+     2953
+    ],
+    "morphologies": [
+     2954
+    ],
+    "boost": [
+     2959
+    ],
+    "materials.46": [
+     2967
+    ],
+    "For": [
+     2968,
+     3630,
+     3745,
+     4056
+    ],
+    "instance,": [
+     2969,
+     3631
+    ],
+    "Wang": [
+     2970,
+     3632
+    ],
+    "al.47": [
+     2972
+    ],
+    "combined": [
+     2973
+    ],
+    "spherical": [
+     2978
+    ],
+    "film": [
+     2981
+    ],
+    "nanostructures": [
+     2982
+    ],
+    "porous": [
+     2988
+    ],
+    "nanoflower": [
+     2989
+    ],
+    "Co6Ni4P/NF": [
+     2990
+    ],
+    "Incorporating": [
+     2992
+    ],
+    "Ni": [
+     2993,
+     3015,
+     3162,
+     3263
+    ],
+    "gives": [
+     2994
+    ],
+    "nanosphere": [
+     2999
+    ],
+    "shape,": [
+     3000
+    ],
+    "Co": [
+     3002,
+     3473,
+     3486
+    ],
+    "leads": [
+     3003,
+     3555
+    ],
+    "growth": [
+     3006
+    ],
+    "nanofilms.": [
+     3009
+    ],
+    "tuning": [
+     3011,
+     3559
+    ],
+    "ratio": [
+     3013,
+     3471
+    ],
+    "Co,": [
+     3017
+    ],
+    "achieves": [
+     3020
+    ],
+    "336": [
+     3031
+    ],
+    "373": [
+     3034
+    ],
+    "respectively.": [
+     3040
+    ],
+    "Yoo": [
+     3041
+    ],
+    "al.48": [
+     3043
+    ],
+    "hydrothermal": [
+     3046
+    ],
+    "strategy": [
+     3047,
+     3585
+    ],
+    "calcination": [
+     3050
+    ],
+    "load": [
+     3052
+    ],
+    "IrO2": [
+     3053,
+     3085,
+     3093,
+     3237
+    ],
+    "MnO2": [
+     3058,
+     3241,
+     3519,
+     3527
+    ],
+    "NS": [
+     3059
+    ],
+    "reduced": [
+     3061
+    ],
+    "graphene": [
+     3062
+    ],
+    "oxide": [
+     3063
+    ],
+    "(IrO2@MnO2/rGO)": [
+     3064
+    ],
+    "4a).": [
+     3066
+    ],
+    "MnO2/rGO": [
+     3069
+    ],
+    "structure": [
+     3070,
+     3169,
+     3532
+    ]
+   },
+   "cited_by_count": 47,
+   "type": "article",
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   }
+  }
+ ]
+}
