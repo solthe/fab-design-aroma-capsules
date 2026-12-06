@@ -41,7 +41,11 @@ class Problem:
         self.loss_hard = jax.jit(lambda p: L(DS.hard(p)))
         self.batch_hard = jax.jit(jax.vmap(lambda p: L(DS.hard(p))))
         self.vg = jax.jit(jax.value_and_grad(L), static_argnums=())
-        self.sim_j = jax.jit(lambda p: self.sim(p, beta))
+        # evaluation of a FINISHED design: no design filter (the filter is part of the optimiser's
+        # model, not of the fabricated part); see EXPERIMENTS.md E3 note
+        import dataclasses
+        self.sim_eval, _ = A.make_simulator(dataclasses.replace(self.cfg, filter_radius=0.0))
+        self.sim_j = jax.jit(lambda p: self.sim_eval(p, beta))
 
     def metrics(self, p):
         """Metrics of the HARD (fabricated) design."""

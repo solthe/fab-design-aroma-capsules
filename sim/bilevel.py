@@ -168,3 +168,36 @@ def optimize_shells_bilevel(prob, K=6, steps=150, seed=0, lr=0.08, t_min=0.5, lo
     return dict(th=thh, masses=np.asarray(m), params=dict(mat_logits=ml, aroma_logits=al),
                 loss=float(O.curve_loss(sim(dict(mat_logits=ml, aroma_logits=al), 8.0)["C"], prob.Ct, prob.dt)),
                 hist=hist)
+
+
+# ------------------------------------------------------------------ gradient-free outer + exact inner
+def make_vec_eval_bl(prob, K, t_min=0.5):
+    """x in [0,1]^(K-1+3K) -> loss of the shell design with OPTIMAL graded aroma placement.
+    One call = one erosion simulation (aroma-independent) + one small convex QP per aroma."""
+    cfg0 = dataclasses.replace(prob.cfg, filter_radius=0.0)
+    grid = prob.grid
+    amounts = jnp.asarray(prob.cfg.amounts)
+
+    def design(x):
+        t = (x[:K - 1] - 0.5) * 6.0
+        m = jax.nn.one_hot(jnp.argmax(x[K - 1:].reshape(K, 3), 1), 3)
+        th = dict(t=t, m=m)
+        reg = shells_regions(th, grid, prob.cfg.R_cap, prob.cfg.dx, t_min)
+        reg = jax.nn.one_hot(jnp.argmax(reg, 0), K, axis=0)          # hard shell membership
+        ml = jnp.einsum("knz,kc->cnz", reg, jnp.log(jnp.clip(m, 1e-6, 1.0))) / 8.0
+        return th, reg, ml
+
+    def f(x):
+        th, reg, ml = design(x)
+        G, _, _ = response(ml, reg, cfg0, grid)
+        m, l = place_aroma(G, prob.Ct, prob.dt, amounts, iters=300)
+        return l, m
+
+    fb = jax.jit(jax.vmap(f))
+
+    def params_of(x):
+        th, reg, ml = design(jnp.asarray(x))
+        _, m = jax.jit(f)(jnp.asarray(x))
+        return dict(mat_logits=ml, aroma_logits=aroma_logits_from_masses(m, reg, grid)), th, m
+
+    return fb, params_of

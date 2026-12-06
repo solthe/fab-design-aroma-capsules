@@ -27,6 +27,7 @@ RATIO = 5.8
 class VecEval:
     def __init__(self, prob, K):
         self.prob, self.K, self.n, self.hist = prob, K, 0, []
+        self.d = DS.vec_dim(K)
         cfg, grid = prob.cfg, prob.grid
         mk = lambda x: DS.shells_params(DS.vec_to_shells(x, K), grid, cfg.R_cap, cfg.dx)
         self.f = jax.jit(jax.vmap(lambda x: O.curve_loss(prob.sim(DS.hard(mk(x)), 8.0)["C"], prob.Ct, prob.dt)))
@@ -45,6 +46,25 @@ class VecEval:
         return L
 
 
+class VecEvalBL:
+    """Shell thickness + material search; aroma placed by the exact convex QP (1 FSE per design)."""
+    def __init__(self, prob, K):
+        self.prob, self.K, self.n, self.hist = prob, K, 0, []
+        self.d = (K - 1) + 3 * K
+        self.fb, self.params_of = BL.make_vec_eval_bl(prob, K)
+
+    def __call__(self, X, bs=64):
+        X = np.clip(np.atleast_2d(np.asarray(X, np.float32)), 0, 1)
+        out = []
+        for i in range(0, len(X), bs):
+            xb = X[i:i + bs]; pad = bs - len(xb)
+            xb2 = np.concatenate([xb, np.repeat(xb[-1:], pad, 0)]) if pad else xb
+            out.append(np.asarray(self.fb(jnp.asarray(xb2))[0])[:len(xb)])
+        L = np.concatenate(out).astype(np.float64)
+        self.n += len(X); self.hist += L.tolist()
+        return L
+
+
 def best_trace(h):
     return np.minimum.accumulate(np.asarray(h)).tolist()
 
@@ -52,14 +72,14 @@ def best_trace(h):
 # ------------------------------------------------------------------ gradient-free
 def m_random(ev, budget, seed, x0=None):
     rng = np.random.default_rng(seed)
-    X = rng.random((budget, DS.vec_dim(ev.K)))
+    X = rng.random((budget, ev.d))
     L = ev(X)
     return X[int(np.argmin(L))]
 
 
 def m_cmaes(ev, budget, seed, x0=None, sigma0=0.3):
     import cma
-    d = DS.vec_dim(ev.K)
+    d = ev.d
     rng = np.random.default_rng(seed)
     best_x, best_l = None, np.inf
     first = True
@@ -86,7 +106,7 @@ def m_cmaes(ev, budget, seed, x0=None, sigma0=0.3):
     return best_x
 
 
-def m_bo(ev, budget, seed, x0=None, n_init=64, q=32, keep=512):
+def m_bo(ev, budget, seed, x0=None, n_init=64, q=16, keep=384):
     import torch
     from botorch.models import SingleTaskGP
     from botorch.fit import fit_gpytorch_mll
@@ -95,7 +115,7 @@ def m_bo(ev, budget, seed, x0=None, n_init=64, q=32, keep=512):
     from botorch.optim import optimize_acqf
     from torch.quasirandom import SobolEngine
     torch.manual_seed(seed)
-    d = DS.vec_dim(ev.K)
+    d = ev.d
     X = SobolEngine(d, scramble=True, seed=seed).draw(n_init).double()
     if x0 is not None:
         X[:len(x0)] = torch.tensor(np.asarray(x0), dtype=torch.double)
@@ -111,7 +131,7 @@ def m_bo(ev, budget, seed, x0=None, n_init=64, q=32, keep=512):
             pass
         acq = qLogExpectedImprovement(gp, best_f=Yt.max())
         qq = min(q, budget - ev.n)
-        cand, _ = optimize_acqf(acq, bounds, q=qq, num_restarts=4, raw_samples=256)
+        cand, _ = optimize_acqf(acq, bounds, q=qq, num_restarts=4, raw_samples=256, sequential=True)
         cand = cand.detach()
         Yn = torch.tensor(ev(cand.numpy())).double()
         X, Y = torch.cat([X, cand]), torch.cat([Y, Yn])
@@ -121,7 +141,7 @@ def m_bo(ev, budget, seed, x0=None, n_init=64, q=32, keep=512):
 def m_surrogate(ev, budget, seed, x0=None, n_init=512, per_round=128, n_models=5):
     import torch, cma
     torch.manual_seed(seed); rng = np.random.default_rng(seed)
-    d = DS.vec_dim(ev.K)
+    d = ev.d
     X = rng.random((n_init, d))
     if x0 is not None:
         X[:len(x0)] = x0
@@ -200,6 +220,14 @@ def run(method, target, seed, budget, K, llm=None, outdir="runs/v2/bench"):
         used, trace = ev.n, best_trace(ev.hist)
         extra["design"] = DS.describe_shells(DS.vec_to_shells(jnp.asarray(x), K), prob.cfg.R_cap)
         m = prob.metrics(params)
+    elif method in ("cmaes_bl", "random_bl"):
+        ev = VecEvalBL(prob, K)
+        x = METHODS_VEC[method[:-3]](ev, budget, seed)
+        params, th, mass = ev.params_of(x)
+        used, trace = ev.n, best_trace(ev.hist)
+        m = metrics_from_out(prob, prob.sim_j(params))
+        extra["design"] = DS.describe_shells(th, prob.cfg.R_cap, masses=np.asarray(mass))
+        extra["qp_loss"] = float(min(ev.hist))
     elif method == "topo":
         params, used, _ = m_topo(prob, budget, seed); trace = None
         m = prob.metrics(params)
@@ -212,7 +240,8 @@ def run(method, target, seed, budget, K, llm=None, outdir="runs/v2/bench"):
     rec = dict(method=method, target=target, seed=seed, K=K, budget=budget, fse_used=float(used),
                wall_s=time.time() - t0, trace=trace, **m, **extra)
     os.makedirs(outdir, exist_ok=True)
-    np.savez_compressed(f"{outdir}/{method}_K{K}_{target}_s{seed}.npz",
+    suffix = "" if budget == 3500 else f"_B{budget}"
+    np.savez_compressed(f"{outdir}/{method}_K{K}_{target}_s{seed}{suffix}.npz",
                         **{k: np.asarray(v) for k, v in params.items()})
     return rec
 
