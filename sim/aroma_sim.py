@@ -51,6 +51,9 @@ class Config:
     V_mouth: float = 1.0                     # normalisation volume for C
     beta: float = 8.0                        # softmax sharpness of the design logits
     filter_radius: float = 0.0               # mm, density filter on logits (0 = off)
+    # --- v2 additions (defaults keep the v1 behaviour) ---
+    chew: tuple = None                       # per-material speed factor after the bite (overrides chew_boost)
+    kappa: tuple = None                      # per-material (lime, lavender) fraction of released aroma reaching mouth air
 
     @property
     def n_mat(self):
@@ -105,10 +108,12 @@ def design_fields(params, cfg: Config, grid, beta=None):
     a = jax.nn.softmax(beta * _filter(params["aroma_logits"], cfg), axis=0)
     v = jnp.tensordot(jnp.asarray(cfg.speeds), m, axes=1)
     lk = jnp.tensordot(jnp.asarray(cfg.leak), m, axes=1)
+    chew = jnp.tensordot(jnp.asarray(cfg.chew), m, axes=1) if cfg.chew is not None else None
+    kap = (jnp.tensordot(jnp.asarray(cfg.kappa).T, m, axes=1) if cfg.kappa is not None else None)  # (2, nr, nz)
     p = a[1:]                                                    # (2, nr, nz)
     mass = (p * (grid["phi0"] * grid["Vw"])).sum((1, 2)) + 1e-12
     q = jnp.asarray(cfg.amounts)[:, None, None] * p / mass[:, None, None]
-    return v, lk, q
+    return v, lk, q, chew, kap
 
 
 def erosion_gradient(phi, dx):
@@ -129,11 +134,16 @@ def make_simulator(cfg: Config):
     Vw, dx = grid["Vw"], cfg.dx
 
     def simulate(params, beta=None):
-        v, lk, q0 = design_fields(params, cfg, grid, beta)
+        v, lk, q0, chew_m, kap = design_fields(params, cfg, grid, beta)
+        kap = jnp.ones((N_AROMA,) + v.shape) if kap is None else kap
 
         def step(state, t):
             phi, q, M, C = state
-            chew = 1.0 + (cfg.chew_boost - 1.0) * jax.nn.sigmoid((t - cfg.t_bite) / cfg.chew_width)
+            s_b = jax.nn.sigmoid((t - cfg.t_bite) / cfg.chew_width)
+            if chew_m is None:
+                chew = 1.0 + (cfg.chew_boost - 1.0) * s_b
+            else:
+                chew = 1.0 + (chew_m - 1.0) * s_b
             g = erosion_gradient(phi, dx)
             dphi = jnp.minimum(dt * chew * v * g, phi)                  # volume fraction dissolved
             s = jnp.minimum(1.0, dx * g)                                # exposure indicator
@@ -142,7 +152,8 @@ def make_simulator(cfg: Config):
             q2 = q * (1.0 - kl)
             rel_diss = q2 * dphi * Vw
             dM = (rel_leak + rel_diss).sum((1, 2))
-            C2 = C * jnp.exp(-cfg.lam * dt) + dM / cfg.V_mouth
+            dMair = ((rel_leak + rel_diss) * kap).sum((1, 2))
+            C2 = C * jnp.exp(-cfg.lam * dt) + dMair / cfg.V_mouth
             return (phi - dphi, q2, M + dM, C2), None
 
         @jax.checkpoint
@@ -185,3 +196,20 @@ def overlap(sim):
 def pulse(t, t0, width, amp=1.0):
     """Target release-rate pulse: a Gaussian bump at t0."""
     return amp * jnp.exp(-0.5 * ((t - t0) / width) ** 2)
+
+
+# ---------------------------------------------------------------- v2: literature parameters
+def literature_config(**kw):
+    """Literature-grounded values replacing the placeholders (see PARAMS.md for sources and ranges).
+
+    speeds: recession while sucking (mm/s): isomalt 0.005, gelatin 0.080, cocoa butter 0.015
+    chew:   factor after the first bite at t_bite = 3 s: isomalt x10 (shatters, least certain),
+            gelatin x1.25 (digimouth), cocoa butter x2.5
+    kappa:  fraction of released aroma reaching mouth air (lime, lavender); fat retains limonene ~5x,
+            linalool ~1.5x (log Kow 4.57 / 2.97)
+    lam:    mouth-air clearance 0.2 /s (time constant 5 s)
+    """
+    base = dict(speeds=(0.005, 0.080, 0.015), chew=(10.0, 1.25, 2.5),
+                kappa=((1.0, 1.0), (1.0, 1.0), (0.2, 0.67)), t_bite=3.0, chew_width=0.25, lam=0.2)
+    base.update(kw)
+    return Config(**base)
