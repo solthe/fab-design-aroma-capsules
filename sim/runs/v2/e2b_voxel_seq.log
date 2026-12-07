@@ -1,0 +1,6 @@
+{"rep": "voxel", "target": "sequential", "seed": 0, "start_built": 0.0333, "best_step": 210, "wall_s": 61.4612, "loss": 0.0226}
+{"rep": "voxel", "target": "sequential", "seed": 1, "start_built": 0.0333, "best_step": 220, "wall_s": 74.3925, "loss": 0.0226}
+{"rep": "voxel", "target": "sequential", "seed": 2, "start_built": 0.0333, "best_step": 200, "wall_s": 72.6997, "loss": 0.0226}
+{"rep": "voxel", "target": "lavender_first", "seed": 0, "start_built": 0.0218, "best_step": 130, "wall_s": 67.3741, "loss": 0.0158}
+{"rep": "voxel", "target": "lavender_first", "seed": 1, "start_built": 0.0223, "best_step": 200, "wall_s": 72.7573, "loss": 0.0178}
+{"rep": "voxel", "target": "lavender_first", "seed": 2, "start_built": 0.0271, "best_step": 130, "wall_s": 64.7828, "loss": 0.0158}

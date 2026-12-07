@@ -73,6 +73,25 @@ re-simulated without the filter. Run on CPU (about 1 min per run). Medians over 
   design. Refinement therefore needs a final check of the built design, keeping the start if it
   is worse (not done in this run).
 
+
+**E2b, the fix (`e2b_ladder.py`)**: the last 30% of the steps simulate the HARD design without the
+filter (straight-through gradient), and every 10 steps the built design is simulated and the best kept,
+starting with the snapped warm start, so refinement can no longer make the built part worse.
+
+| representation (from best coats, 3 seeds) | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| snapped start (one aroma per cell, full load) | 0.028 | 0.937 | 0.080 | 0.534 |
+| bead grid 0.8 mm, safe refinement | 0.024 | 0.017 | 0.030 | 0.036 |
+| bead grid 1.2 mm, safe refinement | 0.025 | 0.018 | 0.033 | 0.037 |
+| free voxels, safe refinement | 0.023 | 0.016 | 0.033 (was 0.968) | 0.041 (was 0.083) |
+
+- The collapse is gone. Free voxels end up no better than the 0.8 mm printable bead grid, so a
+  real printer loses nothing against unconstrained voxels here.
+- Finding: snapping the graded-dose coat design to one aroma per cell at full load ruins it
+  (lavender first 0.020 -> 0.937): the exact QP puts a DILUTED dose in a coat, and full-strength
+  aroma in the same cells overdoses. A bead printer should therefore carry dilution inks (or a
+  concentration level per ink); refinement then has to rediscover the dilution through geometry.
+
 ## E3. Matched budget, 5 seeds (`bench.py`)
 Budget 3500 FSE = cost of checkpoint method E (3 starts x 200 steps x 5.8). BO and the surrogate
 also run at 1000 because their own overhead (GP refits, ensemble training) dominates.
@@ -235,3 +254,128 @@ delay coat, 0.37 mm outer gelatin coat with 2 mg lime. The isomalt timer is the 
 lag layer of pulsatile pharma capsules (Bussemer & Bodmeier 2003), found by the optimiser rather
 than designed. `bead_gcode()` writes multi-tool ring G-code for bead-grid designs (two hemispheres
 printed flat side down, then joined).
+
+## E9. Designing for the f2 pass rate (`chance.py`)
+f2 >= 50 <=> X = msd / 99 <= 1, where msd is the mean squared deviation (in % of the total) of the
+cumulative release at 5 s steps. With the coats fixed X is a convex quadratic in the doses, so
+risk-aware dosing stays an exact convex program. Tried, all at dip-coating resolution (t_min = 0.3 mm),
+CMA-ES over 6 coats, budget 1500, 3 seeds, judged on the same 64 held-out draws as E5:
+
+| objective (inner dosing; outer CMA-ES ranks by the same unless noted) | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| checkpoint loss at nominal parameters | 0.28 | 0.28 | 0.09 | 0.22 |
+| f2 deviation at nominal (+ loss) | 0.28 | 0.28 | 0.11 | 0.26 |
+| mean loss over 8 draws (E5 robust) | 0.27 | 0.25 | 0.12 | 0.02 |
+| entropic risk of X over 8 draws, tau 0.25 (first try, t_min 0.5) | 0.06 | 0.00 | 0.03 | 0.00 |
+| hinge E[(X-1)+] inside, outer ranks by pass share of 16 draws | 0.12 | 0.15 | 0.04 | 0.03 |
+
+(held-out share of draws where BOTH aromas pass f2). Held-out median loss, same order:
+0.074 / 0.081 / 0.126 / 0.097 (nominal), 0.059 / 0.064 / 0.094 / 0.086 (mean over draws).
+
+- Optimising f2 at nominal gives the same designs as the checkpoint loss: the loss was already aligned.
+- The robust mean-loss design lowers the held-out median and 90th percentile by 15-25% on every
+  target, but no objective lifts the pass rate above about 28%.
+- Risk measures that chase the pass line do WORSE: the entropic risk is dominated by draws in which no
+  design can pass; the pass-count search over 16 draws overfits them (training pass share high,
+  held-out low). With literature-wide ranges, about 70% of eaters get a curve too early or too late
+  whatever the design: robustness cannot replace information. This motivates E10-E11.
+
+## E10. Which parameter to measure first (`e10_sensitivity.py`)
+Best nominal design per target (cmaes_bl seed 0), 1024 log-uniform draws over the `robust.RANGES`;
+first-order Sobol index of log(loss) per parameter by the given-data (binning) estimator, 16 bins,
+bootstrap 5-95% in brackets. The estimator's noise floor is about 0.015 (16 bins / 1024 draws).
+
+| parameter | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| v_iso | 0.01 [0.01, 0.04] | 0.01 [0.01, 0.04] | 0.04 [0.03, 0.07] | 0.01 [0.02, 0.05] |
+| v_gel | 0.29 [0.26, 0.33] | 0.33 [0.31, 0.37] | 0.05 [0.04, 0.08] | 0.37 [0.34, 0.40] |
+| v_cb | 0.02 [0.01, 0.05] | 0.02 [0.02, 0.05] | 0.02 [0.02, 0.05] | 0.01 [0.02, 0.04] |
+| c_iso | 0.02 [0.01, 0.04] | 0.02 [0.01, 0.04] | 0.06 [0.05, 0.09] | 0.02 [0.01, 0.04] |
+| c_gel | 0.02 [0.03, 0.06] | 0.02 [0.02, 0.07] | 0.02 [0.02, 0.06] | 0.02 [0.03, 0.06] |
+| c_cb | 0.01 [0.01, 0.04] | 0.01 [0.02, 0.04] | 0.01 [0.02, 0.04] | 0.01 [0.02, 0.05] |
+| k_lime | 0.01 [0.02, 0.04] | 0.01 [0.02, 0.05] | 0.02 [0.02, 0.05] | 0.01 [0.02, 0.05] |
+| k_lav | 0.02 [0.01, 0.04] | 0.02 [0.02, 0.05] | 0.01 [0.01, 0.04] | 0.02 [0.02, 0.05] |
+| lam | 0.08 [0.07, 0.12] | 0.03 [0.03, 0.06] | 0.08 [0.06, 0.12] | 0.02 [0.02, 0.05] |
+| t_bite | 0.02 [0.01, 0.05] | 0.02 [0.01, 0.05] | 0.02 [0.02, 0.06] | 0.02 [0.02, 0.05] |
+
+Held-out f2 pass share of these designs: 0.14 / 0.18 / 0.07 / 0.18.
+- The sucking (dissolution) speed of gelatin alone explains 29-37% of the variance on three targets;
+  clearance is second on sequential and burst. Every other parameter is at the noise floor.
+  Practical reading: the first lab experiment is a gelatin disc dissolving in artificial saliva.
+- Burst has no dominant parameter (isomalt chew factor, clearance, both speeds): its design relies
+  on the bite, and the first-order indices sum to 0.3 only, so interactions dominate.
+
+## E11. Measure what matters: a virtual lab (`e11_measure.py`)
+16 hidden "true" parameter vectors per target (drawn from the literature ranges). One experiment
+measures one parameter with 10% log-normal error; measured parameters are narrowed to the reading,
+the rest stay at the literature range; the capsule is redesigned (robust mean loss over 8 draws of
+this narrowed uncertainty, 6 coats at 0.3 mm, budget 800) and tested AT the hidden truth.
+
+| plan | k experiments | sequential: median loss at truth | pass | lavender first: median loss | pass |
+|---|---|---|---|---|---|
+| literature only | 0 | 0.077 | 0.06 | 0.076 | 0.06 |
+| measure top-k by E10 | 1 | 0.056 | 0.38 | 0.067 | 0.19 |
+| measure k random | 1 | 0.081 | 0.06 | 0.065 | 0.06 |
+| measure top-k by E10 | 2 | 0.057 | 0.19 | 0.048 | 0.38 |
+| measure k random | 2 | 0.070 | 0.25 | 0.058 | 0.31 |
+| measure top-k by E10 | 4 | 0.051 | 0.25 | 0.039 | 0.44 |
+| measure k random | 4 | 0.062 | 0.19 | 0.063 | 0.19 |
+| measure everything | 10 | 0.044 | 0.31 | 0.041 | 0.44 |
+
+Paired over truths: sequential: k=1 sensitivity better in 56% of truths (Wilcoxon p=0.33), k=2 sensitivity better in 56% of truths (Wilcoxon p=0.56), k=4 sensitivity better in 75% of truths (Wilcoxon p=0.01); lavender first: k=1 sensitivity better in 50% of truths (Wilcoxon p=0.59), k=2 sensitivity better in 62% of truths (Wilcoxon p=0.82), k=4 sensitivity better in 81% of truths (Wilcoxon p=0.00).
+
+- **Targeted measurement beats random measurement, significantly from 4 experiments on**: with 4
+  experiments chosen by E10 the loss at the truth is lower than with 4 random ones in 75% (sequential,
+  Wilcoxon p = 0.01) and 81% (lavender first, p < 0.01) of truths, and reaches the measure-everything
+  level (0.046 vs 0.045 mean on sequential; 0.039 vs 0.041 median on lavender first).
+- With 1-2 experiments the medians favour the targeted choice (sequential: measuring the gelatin speed
+  alone gives median 0.056 vs 0.081 random and 0.077 with no measurement), but the paired difference is
+  not significant (p = 0.33-0.82 over 16 truths). We claim the 4-experiment result only.
+- Pass shares rest on 16 truths each (one truth = 0.06), so differences under about 0.2 are noise;
+  the median loss is the more reliable read.
+- Even measuring everything, a capsule passes f2 for only 31-44% of hidden truths: the remaining gap
+  is the process resolution at 0.3 mm (E4) for eaters with extreme parameters, plus 10% measurement error.
+
+## E12. Designing for what is smelled (`e12_perception.py`)
+Perception model (flavour-science forms, parameters approximate): adaptation a' = (C - a)/tau,
+perceived P = max(C - beta a, 0)^n with n = 0.5, tau = 20 s, beta = 0.6. It is exactly invertible, so
+a sketched PERCEIVED target can be turned into the mouth-air target that produces it ("perceptual
+pre-compensation", as gamma correction does for displays) and the exact convex dosing reused.
+Round-trip error 1e-14. cmaes_bl, 3500 designs, 3 seeds; perceived curves compared after
+rescaling to the target's area (perceived units are arbitrary).
+
+| target | design for raw target: perceived loss | design for pre-compensated target: perceived loss |
+|---|---|---|
+| sequential | 0.030 | 0.032-0.040 |
+| lavender first | 0.021 | 0.025 |
+| burst | 0.047-0.050 | 0.055-0.058 |
+| alternating | 0.040 | 0.038-0.040 |
+
+- **Negative result**: pre-compensation does not help. Inverting a compressive power law squares the
+  target, i.e. demands sharper pulses than coats can make (the l/v resolution limit of E4); and to be
+  PERCEIVED as constant, the "sustain" of burst needs a concentration still rising at 42 s, which a
+  dissolving capsule cannot deliver.
+- The compression also forgives: designs for the raw target already have perceived losses equal to
+  their concentration losses (e.g. 0.030 vs 0.033 on sequential). Within this model, designing in
+  concentration space is good enough; a perception panel would be needed to say more.
+
+## E13. A capsule size chart (`e13_sizes.py`)
+Mass customisation: B variants, each designed robustly (mean loss over 8 draws, 6 coats at 0.3 mm,
+budget 1500) for one equiprobable band of the gelatin sucking speed (E10's top parameter); each of the
+64 held-out eaters gets the variant of the band their MEASURED speed falls in (a calibration with 10%
+error). 3 seeds, means.
+
+| variants B | sequential: median / p90 / pass | lavender first | alternating |
+|---|---|---|---|
+| 1 | 0.061 / 0.154 / 0.24 | 0.070 / 0.207 / 0.26 | 0.089 / 0.202 / 0.03 |
+| 2 | 0.052 / 0.135 / 0.27 | 0.058 / 0.165 / 0.23 | 0.074 / 0.195 / 0.18 |
+| 3 | 0.051 / 0.112 / 0.31 | 0.051 / 0.151 / 0.29 | 0.075 / 0.168 / 0.12 |
+| 4 | 0.048 / 0.115 / 0.35 | 0.052 / 0.130 / 0.31 | 0.066 / 0.149 / 0.19 |
+
+- Four variants instead of one cut the median held-out loss by 21-26% and the 90th percentile by
+  25-37% on all three targets; the pass share rises by 5-16 points. Most of the gain comes with
+  2-3 variants.
+- The remaining spread is from the parameters that are not banded (clearance, bite time, ...) and the
+  0.3 mm resolution: a size chart in one variable cannot reach the measure-everything level of E11.
+- Product reading: sell 3 variants ("slow / medium / fast dissolver") with a 1-minute calibration
+  sweet; this is cheaper than one fully personalised capsule and captures most of the gain.

@@ -1,0 +1,1 @@
+{"target": "sequential", "seed": 0, "kind": "f2risk", "train_obj": 7.7518, "nominal_loss": 0.05, "nominal_f2": [46.12199401855469, 51.662261962890625], "test_mean": 0.0934, "test_p50": 0.0884, "test_p90": 0.1508, "f2_pass": 0.0625, "f2_pass_each": [0.5, 0.1875], "wall_s": 131.6512}

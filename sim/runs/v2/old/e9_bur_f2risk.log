@@ -1,0 +1,1 @@
+{"target": "burst_then_sustain", "seed": 0, "kind": "f2risk", "train_obj": 9.3607, "nominal_loss": 0.0708, "nominal_f2": [37.699440002441406, 55.17878723144531], "test_mean": 0.1312, "test_p50": 0.1105, "test_p90": 0.2223, "f2_pass": 0.0312, "f2_pass_each": [0.1875, 0.203125], "wall_s": 130.9165}

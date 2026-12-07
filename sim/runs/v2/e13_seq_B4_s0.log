@@ -1,0 +1,1 @@
+{"target": "sequential", "B": 4, "seed": 0, "test_mean": 0.0589, "test_p50": 0.0467, "test_p90": 0.1223, "f2_pass": 0.3281, "wall_s": 688.2918}

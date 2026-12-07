@@ -31,7 +31,15 @@ The v1 results below used placeholder rates and are kept for the record.
 5. Gradient refinement in a printable bead grid, started from the best coats, gains another 10-36% (E2);
    started from random layers it stays 10x worse.
 6. Designs hold up in two independent solvers; gel diffusion costs 0.01-0.04 (E8). Recipes with
-   per-coat doses are in `runs/v2/recipes/` (E7).
+   per-coat doses are in `runs/v2/recipes/` (E7). Safe refinement (simulate the built design, keep
+   the best) removes the snap collapse of plain refinement (E2b).
+7. No objective, including two built on an exact convex reformulation of the FDA f2 test, lifts the
+   held-out f2 pass rate above about 28% under literature ranges (E9): robustness cannot replace
+   information. The gelatin dissolution speed explains 29-37% of the error (E10). In a virtual lab,
+   4 measurements chosen by sensitivity beat 4 random ones in 75-81% of hidden truths (p <= 0.01) and
+   come close to measuring everything (E11). A 3-4 variant "size chart" by gelatin speed cuts the
+   held-out median loss by 21-26% (E13). Designing for perceived intensity (exact inversion of a
+   power-law + adaptation model) did not help (E12).
 
 ![matched budget](runs/v2/figs/bench.png)
 ![curves](runs/v2/figs/curves.png)
@@ -50,6 +58,11 @@ The v1 results below used placeholder rates and are kept for the record.
 | `llm_zero_shot.py`, `llm_round2.py` | LLM designs scored as-is, and a second round with simulator feedback. |
 | `e1_checkpoint_lit.py`, `e2_ladder.py`, `e4_resolution.py`, `e6_pareto.py`, `robust.py` | Experiments E1, E2, E4, E6, E5. |
 | `check_independent.py`, `indep/` | E8: eikonal and cellular-automaton + gel-diffusion solvers. |
+| `e2b_ladder.py` | E2b: refinement that simulates the built design and keeps the best. |
+| `chance.py` | E9: f2-aware convex dosing (entropic risk, hinge + pass-share search) and the E5 objectives at any t_min. |
+| `e10_sensitivity.py`, `e11_measure.py`, `e13_sizes.py` | E10 sensitivity (given-data first-order Sobol), E11 virtual lab, E13 size chart. |
+| `e12_perception.py` | E12: perception model (power law + adaptation), exact inversion, pre-compensated design. |
+| `export_page_data.py` | Data for the interactive report in `../page/`. |
 | `fabricate.py` | E7: coating recipe with per-coat aroma doses; multi-tool ring G-code for bead designs. |
 | `scores.py` | A small language for aroma scores (pulse / hold / ramp / decay) that compiles to target curves. |
 | `export_curves.py`, `make_figs_v2.py` | Curves for the figures and page; figures in `runs/v2/figs/`. |

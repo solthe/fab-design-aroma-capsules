@@ -1,0 +1,6 @@
+{"rep": "voxel", "target": "burst_then_sustain", "seed": 0, "start_built": 0.1701, "best_step": 80, "wall_s": 66.4351, "loss": 0.0327}
+{"rep": "voxel", "target": "burst_then_sustain", "seed": 1, "start_built": 0.1829, "best_step": 60, "wall_s": 69.9272, "loss": 0.0326}
+{"rep": "voxel", "target": "burst_then_sustain", "seed": 2, "start_built": 0.2078, "best_step": 230, "wall_s": 71.2838, "loss": 0.0465}
+{"rep": "voxel", "target": "alternating", "seed": 0, "start_built": 0.2094, "best_step": 50, "wall_s": 76.7085, "loss": 0.0406}
+{"rep": "voxel", "target": "alternating", "seed": 1, "start_built": 0.1743, "best_step": 60, "wall_s": 76.8646, "loss": 0.0433}
+{"rep": "voxel", "target": "alternating", "seed": 2, "start_built": 0.1884, "best_step": 50, "wall_s": 69.5432, "loss": 0.0405}

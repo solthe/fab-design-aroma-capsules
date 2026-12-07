@@ -1,0 +1,6 @@
+{"rep": "bead08", "target": "burst_then_sustain", "seed": 0, "start_built": 0.0758, "best_step": 120, "wall_s": 69.4802, "loss": 0.03}
+{"rep": "bead08", "target": "burst_then_sustain", "seed": 1, "start_built": 0.0801, "best_step": 180, "wall_s": 75.9161, "loss": 0.0303}
+{"rep": "bead08", "target": "burst_then_sustain", "seed": 2, "start_built": 0.1404, "best_step": 160, "wall_s": 76.5474, "loss": 0.028}
+{"rep": "bead08", "target": "alternating", "seed": 0, "start_built": 0.5341, "best_step": 140, "wall_s": 66.4879, "loss": 0.0359}
+{"rep": "bead08", "target": "alternating", "seed": 1, "start_built": 0.1705, "best_step": 130, "wall_s": 79.923, "loss": 0.0352}
+{"rep": "bead08", "target": "alternating", "seed": 2, "start_built": 0.5341, "best_step": 210, "wall_s": 87.8782, "loss": 0.0359}

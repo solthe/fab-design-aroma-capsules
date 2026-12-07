@@ -1,0 +1,6 @@
+{"rep": "bead12", "target": "sequential", "seed": 0, "start_built": 0.0278, "best_step": 80, "wall_s": 67.1786, "loss": 0.025}
+{"rep": "bead12", "target": "sequential", "seed": 1, "start_built": 0.0278, "best_step": 80, "wall_s": 69.326, "loss": 0.025}
+{"rep": "bead12", "target": "sequential", "seed": 2, "start_built": 0.0284, "best_step": 80, "wall_s": 66.5684, "loss": 0.025}
+{"rep": "bead12", "target": "lavender_first", "seed": 0, "start_built": 0.9372, "best_step": 110, "wall_s": 74.2344, "loss": 0.018}
+{"rep": "bead12", "target": "lavender_first", "seed": 1, "start_built": 0.0252, "best_step": 30, "wall_s": 71.2528, "loss": 0.0219}
+{"rep": "bead12", "target": "lavender_first", "seed": 2, "start_built": 0.9372, "best_step": 110, "wall_s": 72.8099, "loss": 0.018}

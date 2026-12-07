@@ -1,0 +1,1 @@
+{"target": "lavender_first", "seed": 0, "kind": "f2risk", "train_obj": 7.181, "nominal_loss": 0.0532, "nominal_f2": [45.20364761352539, 53.15261459350586], "test_mean": 0.0959, "test_p50": 0.0799, "test_p90": 0.1588, "f2_pass": 0.0, "f2_pass_each": [0.0, 0.671875], "wall_s": 130.2529}

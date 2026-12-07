@@ -1,0 +1,6 @@
+{"target": "alternating", "seed": 0, "design": "raw target", "conc_loss": 0.0386, "perc_loss": 0.0402}
+{"target": "alternating", "seed": 0, "design": "pre-compensated", "conc_loss": 0.069, "perc_loss": 0.039}
+{"target": "alternating", "seed": 1, "design": "raw target", "conc_loss": 0.0371, "perc_loss": 0.0401}
+{"target": "alternating", "seed": 1, "design": "pre-compensated", "conc_loss": 0.0687, "perc_loss": 0.0397}
+{"target": "alternating", "seed": 2, "design": "raw target", "conc_loss": 0.0386, "perc_loss": 0.0402}
+{"target": "alternating", "seed": 2, "design": "pre-compensated", "conc_loss": 0.0681, "perc_loss": 0.0383}

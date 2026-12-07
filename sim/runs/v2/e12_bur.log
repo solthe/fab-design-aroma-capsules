@@ -1,0 +1,6 @@
+{"target": "burst_then_sustain", "seed": 0, "design": "raw target", "conc_loss": 0.0467, "perc_loss": 0.0504}
+{"target": "burst_then_sustain", "seed": 0, "design": "pre-compensated", "conc_loss": 0.12, "perc_loss": 0.0553}
+{"target": "burst_then_sustain", "seed": 1, "design": "raw target", "conc_loss": 0.0468, "perc_loss": 0.05}
+{"target": "burst_then_sustain", "seed": 1, "design": "pre-compensated", "conc_loss": 0.1224, "perc_loss": 0.0581}
+{"target": "burst_then_sustain", "seed": 2, "design": "raw target", "conc_loss": 0.0451, "perc_loss": 0.0467}
+{"target": "burst_then_sustain", "seed": 2, "design": "pre-compensated", "conc_loss": 0.124, "perc_loss": 0.0574}

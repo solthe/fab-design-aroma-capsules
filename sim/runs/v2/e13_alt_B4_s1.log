@@ -1,0 +1,1 @@
+{"target": "alternating", "B": 4, "seed": 1, "test_mean": 0.0785, "test_p50": 0.066, "test_p90": 0.1305, "f2_pass": 0.1562, "wall_s": 708.5296}

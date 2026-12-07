@@ -1,0 +1,4 @@
+sequential pass 0.141 {'v_iso': 0.009, 'v_gel': 0.286, 'v_cb': 0.016, 'c_iso': 0.018, 'c_gel': 0.025, 'c_cb': 0.011, 'k_lime': 0.013, 'k_lav': 0.017, 'lam': 0.08, 't_bite': 0.016}
+lavender_first pass 0.179 {'v_iso': 0.011, 'v_gel': 0.331, 'v_cb': 0.015, 'c_iso': 0.016, 'c_gel': 0.023, 'c_cb': 0.012, 'k_lime': 0.014, 'k_lav': 0.019, 'lam': 0.029, 't_bite': 0.018}
+burst_then_sustain pass 0.066 {'v_iso': 0.041, 'v_gel': 0.048, 'v_cb': 0.017, 'c_iso': 0.055, 'c_gel': 0.02, 'c_cb': 0.012, 'k_lime': 0.015, 'k_lav': 0.013, 'lam': 0.077, 't_bite': 0.022}
+alternating pass 0.181 {'v_iso': 0.015, 'v_gel': 0.365, 'v_cb': 0.014, 'c_iso': 0.017, 'c_gel': 0.022, 'c_cb': 0.014, 'k_lime': 0.014, 'k_lav': 0.017, 'lam': 0.021, 't_bite': 0.02}

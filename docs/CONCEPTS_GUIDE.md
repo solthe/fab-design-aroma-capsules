@@ -238,6 +238,18 @@ The speeds come from papers on other foods. The ×10 chewing factor for isomalt 
 
 **What E5 found (a mostly negative result, reported as such).** **Parameter uncertainty dominates design quality**: every design's held-out median loss was 2–5× its nominal loss (lavender first: 0.020 at nominal, 0.093 held-out median). The robust design traded nominal fit for a better worst-case tail (lower 90th percentile on all 4 targets), but its f2 pass rate got *worse* on 3 of 4 targets: averaging the loss flattens the curves, and f2 punishes a flat curve everywhere. The practical conclusion: until the speeds are measured, a better optimizer buys little.
 
+**What came after E5 (E9-E13).** We tried to design for the pass rate itself. The f2 test has a neat
+property: it passes when a single number X (the average squared miss of the cumulative curve, divided
+by 99) is at most 1, and X is a convex bowl in the aroma doses, so even "risk-aware" dosing stays an
+exact convex problem. It still did not help: no objective lifted the held-out pass rate above about
+28% (E9). The spread between eaters is simply too wide for one capsule. So the question became which
+uncertainty to remove. A **sensitivity analysis** (E10: how much of the loss's variation each
+parameter explains on its own) found one dominant knob, the gelatin dissolution speed. A **virtual lab**
+(E11: hidden "true" parameters, simulated noisy measurements, redesign, test at the truth) showed that 4
+measurements chosen by that ranking beat 4 random ones, significantly, and come close to measuring
+everything. Finally, a **size chart** (E13): make 3-4 variants of the capsule for slow, medium and fast
+dissolvers and pick one per person with a quick calibration; this cuts the typical miss by about a quarter.
+
 ---
 
 ## 9. Metrics (`fab/sim/common.py`)

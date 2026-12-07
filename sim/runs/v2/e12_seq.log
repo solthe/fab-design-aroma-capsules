@@ -1,0 +1,6 @@
+{"target": "sequential", "seed": 0, "design": "raw target", "conc_loss": 0.0333, "perc_loss": 0.0304}
+{"target": "sequential", "seed": 0, "design": "pre-compensated", "conc_loss": 0.1198, "perc_loss": 0.0315}
+{"target": "sequential", "seed": 1, "design": "raw target", "conc_loss": 0.0333, "perc_loss": 0.0304}
+{"target": "sequential", "seed": 1, "design": "pre-compensated", "conc_loss": 0.1191, "perc_loss": 0.0404}
+{"target": "sequential", "seed": 2, "design": "raw target", "conc_loss": 0.0333, "perc_loss": 0.0304}
+{"target": "sequential", "seed": 2, "design": "pre-compensated", "conc_loss": 0.12, "perc_loss": 0.0319}

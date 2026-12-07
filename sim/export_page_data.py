@@ -69,6 +69,20 @@ D["llm"] = {k: {tn: [r3(x["loss"]) for x in v] for tn, v in json.load(open(f)).i
 # E7 recipes
 D["recipes"] = {tn: json.load(open(f"runs/v2/recipes/{tn}_K5.json")) for tn in T}
 
+# E2b safe refinement, E9 objectives, E10 sensitivity, E11 virtual lab, E12 perception, E13 size chart
+D["e2b"] = [dict(rep=r["rep"], target=r["target"], seed=r["seed"], loss=r3(r["loss"]), start=r3(r["start_built"]))
+            for f in glob.glob("runs/v2/e2b_*.json") for r in json.load(open(f))]
+D["e9"] = [dict(kind=r["kind"], target=r["target"], seed=r["seed"], nominal=r3(r["nominal_loss"]), p50=r3(r["test_p50"]),
+                p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"])) for f in glob.glob("runs/v2/e9t03_*.json") for r in json.load(open(f))]
+_s = json.load(open("runs/v2/e10_sensitivity.json"))
+D["e10"] = {tn: {k: [r3(x) for x in v] for k, v in _s[tn]["S"].items()} for tn in T}
+D["e11"] = [dict(target=r["target"], truth=r["truth"], policy=r["policy"], k=r["k"], loss=r3(r["loss_at_truth"]),
+                 passed=r["passed"], measured=r["measured"]) for f in glob.glob("runs/v2/e11_*.json") for r in json.load(open(f))]
+D["e12"] = [dict(target=r["target"], seed=r["seed"], design=r["design"], conc=r3(r["conc_loss"]), perc=r3(r["perc_loss"]))
+            for f in glob.glob("runs/v2/e12_perception_*.json") for r in json.load(open(f))["rows"]]
+D["e13"] = [dict(target=r["target"], B=r["B"], seed=r["seed"], p50=r3(r["test_p50"]), p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"]))
+            for r in (json.load(open(f)) for f in glob.glob("runs/v2/e13_*.json"))]
+
 s = json.dumps(D, separators=(",", ":"), default=str)
 open("../page/data.js", "w").write("window.DATA=" + s + ";\n")
 print(len(s) // 1024, "KB")

@@ -1,0 +1,6 @@
+{"target": "lavender_first", "seed": 0, "design": "raw target", "conc_loss": 0.0198, "perc_loss": 0.0214}
+{"target": "lavender_first", "seed": 0, "design": "pre-compensated", "conc_loss": 0.1013, "perc_loss": 0.0251}
+{"target": "lavender_first", "seed": 1, "design": "raw target", "conc_loss": 0.0221, "perc_loss": 0.0215}
+{"target": "lavender_first", "seed": 1, "design": "pre-compensated", "conc_loss": 0.1008, "perc_loss": 0.025}
+{"target": "lavender_first", "seed": 2, "design": "raw target", "conc_loss": 0.0198, "perc_loss": 0.0214}
+{"target": "lavender_first", "seed": 2, "design": "pre-compensated", "conc_loss": 0.1007, "perc_loss": 0.025}
