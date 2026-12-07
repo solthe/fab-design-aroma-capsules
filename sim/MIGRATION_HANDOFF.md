@@ -150,3 +150,19 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
 - **Seed spread (E16 baselines):** sequential K5 t_min 0.5 gives 0.033 for four seeds and 0.052 for
   one; alternating K5 t_min 0.3 gives 0.038-0.045. Correct the "seeds agree to < 0.001" claims in
   E4/E6. At K6 t_min 0.5 (the E3 setting) seeds agree to about 0.002.
+
+## RELAUNCHED on rosetta21 (2026-12-07 18:07, `resume_rosetta21.sh`)
+- **Checked first:** the 15 finished BO runs each have one record, a design `.npz` and a clean log. The
+  18 E22 results reproduce the table above. All summaries parse. No jobs were running on either machine.
+- **Stopped logs** were moved to `runs/v2/stopped_1700_rosetta22/` (14 BO, 16 E16, 3 E18, 4 E19);
+  the E16 baseline losses from them are tabulated in `runs/v2/e16_e17_HANDOFF.md`.
+- **Running:**
+  - 14 BO on GPUs 1, 5, 7, 0, 4;
+  - 3 E18 evaluations;
+  - 4 E19 optimisations;
+  - E16: 16 configurations through an `xargs -P 8` queue (`runs/v2/e16_queue.log`).
+- All jobs have 4 threads each, are detached with `setsid nohup`, and write to the same log names as
+  before. The script skips anything whose result file already exists, so rerunning it only relaunches
+  missing jobs.
+- rosetta21 is shared (128 cores; load about 140 after the launch). Other processes under the same
+  account (`dispatch.py` and jobs pinned to GPU UUIDs) belong to another project; do not touch them.

@@ -1,0 +1,5 @@
+cmaes_bl seed 0 0.038 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+cmaes_bl seed 1 0.0451 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'cocoa_butter']
+cmaes_bl seed 2 0.038 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+cmaes_bl seed 3 0.038 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+cmaes_bl seed 4 0.038 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']

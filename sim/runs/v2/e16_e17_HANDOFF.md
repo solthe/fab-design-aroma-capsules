@@ -100,3 +100,26 @@ e17_heldout.json.]
 
 ### E16. Optimality gap of cmaes_bl by enumeration (`e16_optimality.py`)
 [Fill in from the JSON summaries. Setup as described above. Note the K = 5 seed spread seen in the baselines.]
+
+## UPDATE (after handoff): all 16 E16 jobs were STOPPED in stage 1 by the scheduled 17:00 stop on rosetta22 (`stop_rosetta22_1700.sh`, see `runs/v2/stop_1700.log`), not crashed. No e16_*.json exists. Partial logs are in `runs/v2/stopped_1700_rosetta22/`; relaunched on rosetta21.
+Restart each with the same command (independent; ~200k designs each for K=6). To reduce memory/CPU contention run <= 8 at a time.
+cmaes_bl baselines (rescored loss, seeds 0-4) recovered from the logs:
+
+| config | seeds 0-4 | best | median |
+|---|---|---|---|
+| e16_alt_K5_t0.3 | 0.0380 0.0451 0.0380 0.0380 0.0380 | 0.0380 | 0.0380 |
+| e16_alt_K5_t0.5 | 0.0426 0.0406 0.0406 0.0459 0.0406 | 0.0406 | 0.0406 |
+| e16_alt_K6_t0.3 | 0.0350 0.0369 0.0354 0.0359 0.0353 | 0.0350 | 0.0354 |
+| e16_alt_K6_t0.5 | 0.0386 0.0373 0.0386 0.0371 0.0374 | 0.0371 | 0.0374 |
+| e16_bur_K5_t0.3 | 0.0383 0.0366 0.0371 0.0377 0.0396 | 0.0366 | 0.0377 |
+| e16_bur_K5_t0.5 | 0.0487 0.0499 0.0483 0.0494 0.0483 | 0.0483 | 0.0487 |
+| e16_bur_K6_t0.3 | 0.0328 0.0366 0.0345 0.0350 0.0341 | 0.0328 | 0.0345 |
+| e16_bur_K6_t0.5 | 0.0467 0.0467 0.0451 0.0467 0.0467 | 0.0451 | 0.0467 |
+| e16_lav_K5_t0.3 | 0.0160 0.0162 0.0161 0.0160 0.0165 | 0.0160 | 0.0161 |
+| e16_lav_K5_t0.5 | 0.0210 0.0208 0.0198 0.0198 0.0205 | 0.0198 | 0.0205 |
+| e16_lav_K6_t0.3 | 0.0160 0.0160 0.0160 0.0160 0.0159 | 0.0159 | 0.0160 |
+| e16_lav_K6_t0.5 | 0.0198 0.0221 0.0198 0.0202 0.0198 | 0.0198 | 0.0198 |
+| e16_seq_K5_t0.3 | 0.0285 0.0291 0.0248 0.0254 0.0263 | 0.0248 | 0.0263 |
+| e16_seq_K5_t0.5 | 0.0333 0.0333 0.0333 0.0333 0.0522 | 0.0333 | 0.0333 |
+| e16_seq_K6_t0.3 | 0.0244 0.0255 0.0244 0.0244 0.0244 | 0.0244 | 0.0244 |
+| e16_seq_K6_t0.5 | 0.0333 0.0333 0.0333 0.0333 0.0333 | 0.0333 | 0.0333 |
