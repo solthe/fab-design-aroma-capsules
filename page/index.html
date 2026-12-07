@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Timed Aroma Capsules v2</title>
+<meta name="claude:search" content="Interactive research report on designing edible capsules that release lime and lavender aroma at chosen times in the mouth. Pick a target and a design method to see the capsule cross-section and its simulated release curves, then read matched-budget benchmarks, the cost of fabricability, robustness, solver cross-checks, a coating recipe and the next-step proposal. Like a lab notebook figure plate with charts and tables.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research write-up for a course team and supervisor, conclusion first
+   IDEA a confectioner's cut-open sweet beside a lab plate: the capsule sectioned, its curves next to it
+   PICTURE live half-section of the capsule (materials left, aroma right) + release curves vs target
+   COLOUR white ground, ink; lime green and lavender purple are the two aromas; orange marks our method
+   TYPE Literata display + Inter text
+   LAYOUT title across the top, explorer full width below (section | curves), sections as bands; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#14161a,#ecebe6);--mut:light-dark(#5d6168,#a5a8ad);--rule:light-dark(#e4e4e0,#2c2e33);--pan:light-dark(#f6f6f3,#1b1c20);--lime:light-dark(#008a17,#3fbf55);--lav:light-dark(#6a4ce2,#a08cff);--ours:light-dark(#d9480f,#ff8a3d);--gray:light-dark(#9a9a9a,#6f7278);--iso:#a9cdf5;--gel:#f6cf73;--coc:#8d5b3a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(26px,3.6vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px);border-top:1px solid var(--rule)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Literata,Georgia,serif;font-weight:650;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.2vw,48px);max-width:24ch}
+h2{font-size:clamp(23px,2.6vw,32px);max-width:34ch}
+h3{font-size:17px;margin:0 0 .4em}
+p{margin:0 0 .9em;max-width:70ch}
+.lede{font-size:18px;color:var(--ink);max-width:66ch}
+.hd{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 40px;align-items:end;margin-bottom:12px}
+@media(max-width:900px){.hd{grid-template-columns:minmax(0,1fr)}}
+.mut{color:var(--mut)}.sm{font-size:14px}
+.nav{display:flex;gap:6px 18px;overflow-x:auto;padding:10px max(5vw,16px);border-top:1px solid var(--rule);font-size:14px;white-space:nowrap}
+.nav a{color:var(--mut);text-decoration:none;flex:none}.nav a:hover{color:var(--ink)}
+@media(min-width:900px){.nav{position:sticky;top:0;background:var(--bg);z-index:5}}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:8px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:focus-visible{outline:2px solid var(--ours);outline-offset:2px}
+.ex{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:18px;margin-top:14px}
+.panel{background:var(--pan);border-radius:12px;padding:14px}
+.fig{position:relative;min-height:340px}.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px;margin-top:12px}
+.stat b{display:block;font:600 clamp(22px,2.4vw,30px)/1.1 Literata,serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.strip{display:grid;grid-template-columns:minmax(9em,15em) minmax(0,1fr) 4.2em;align-items:center;gap:4px 10px;font-size:14px}
+.track{position:relative;height:28px;border-bottom:1px solid var(--rule)}
+.dot{position:absolute;top:9px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:var(--gray);opacity:.85}
+.dot.o{background:var(--ours)}
+.med{position:absolute;top:4px;width:2px;height:20px;background:var(--ink);margin-left:-1px}
+.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.axis{position:relative;height:20px;font-size:13px;color:var(--mut)}
+.axis span{position:absolute;transform:translateX(-50%)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:600;font-size:14px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.best{color:var(--ours);font-weight:600}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+ul{margin:0 0 1em;padding-left:1.2em;max-width:72ch}li{margin:.25em 0}
+svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut);margin-top:8px}
+.foot{font-size:14px;color:var(--mut)}
+@media(max-width:820px){.ex,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.strip{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3.6em;font-size:13px}table{font-size:13px}th,td{padding:6px 4px}.fig.sec{min-height:300px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.dot,.med{transition:left .35s ease}}
+</style></head>
+<body>
+<header class="band" style="border-top:0">
+<div class="in">
+<div class="hd"><h1>Five dip coats with exactly dosed aroma follow the target 5–10× better than the checkpoint's voxel optimiser</h1>
+<div><p class="lede">Under literature dissolution rates, the per-voxel design from the checkpoint loses to every baseline. Searching over a few coats and placing the aroma by an exact convex solve wins on all four targets, with 5 seeds at equal budget, and turns directly into a coating recipe. The open problem is no longer the optimiser: uncertainty in the rates is. We propose to measure the rates next.</p>
+<p class="sm mut">6.4420 aroma capsules, simulator v2 (branch sim-v2). All numbers are simulated; nothing has been made or tasted yet.</p></div></div>
+<div class="seg" id="tseg" role="group" aria-label="Target"></div>
+<div class="seg" id="mseg" role="group" aria-label="Design method"></div>
+<div class="ex">
+ <div class="panel"><h3 id="sech">Capsule half-section</h3><div class="fig sec"><canvas id="cv"></canvas></div>
+  <div class="key"><span><i class="sw" style="background:var(--iso)"></i>isomalt</span><span><i class="sw" style="background:var(--gel)"></i>gelatin</span><span><i class="sw" style="background:var(--coc)"></i>cocoa butter</span><span><i class="sw" style="background:var(--lime)"></i>lime</span><span><i class="sw" style="background:var(--lav)"></i>lavender</span></div></div>
+ <div class="panel"><h3 id="curh">Aroma in mouth air</h3><div class="fig"><svg id="cs"></svg></div>
+  <div class="stats" id="stats"></div></div>
+</div>
+</div></header>
+<nav class="nav scroll" aria-label="Sections"><a href="#bench">Matched budget</a><a href="#price">Price of fabricability</a><a href="#refine">Refinement</a><a href="#robust">Robustness</a><a href="#check">Solver check</a><a href="#llm">LLM designer</a><a href="#recipe">Recipe</a><a href="#proposal">Proposal</a><a href="#feedback">Feedback map</a></nav>
+
+<section class="band" id="bench"><div class="in">
+<h2>Exact aroma dosing matters more than which search algorithm you use</h2>
+<p>Every method got 3500 forward simulations (one gradient step counts as 5.8), five seeds, and was scored on the design as it would be built. With the coats fixed, the aroma in the mouth is linear in the dose of each coat, so dosing is a small convex problem solved exactly inside the search. Even random search with exact dosing beats CMA-ES, Bayesian optimisation and the neural surrogate without it.</p>
+<div class="seg" id="tseg2" role="group" aria-label="Target for benchmark"></div>
+<div class="strip" id="strip"></div>
+<p class="sm mut" style="margin-top:10px">Dots are seeds, the black bar is the median, value at right is the median loss (log scale; lower is better). Bayesian optimisation ran at 500 designs: its GP costs about 12 s per design against 2 ms for the simulator.</p>
+<h3 style="margin-top:22px">Best loss after only 500 designs</h3>
+<div class="scroll"><table id="t500"></table></div>
+<p class="sm mut" style="margin-top:8px">BO is the most sample-efficient black-box method: at 500 designs it matches CMA-ES at 3500. That makes it the right tool when each evaluation is a lab batch, not a 2 ms simulation.</p>
+</div></section>
+
+<section class="band" id="price"><div class="in">
+<h2>Coarser processes cannot play sharp aroma notes, and five coats is enough</h2>
+<div class="two">
+<div><p>A coat of thickness ℓ eroding at speed v releases its aroma over ℓ/v seconds, so the thinnest coat a process can make sets the sharpest pulse it can play. The loss roughly doubles per process step.</p><div class="fig" style="min-height:300px"><svg id="e4"></svg></div></div>
+<div><p>Each coat is a manufacturing step. At dip-coating resolution (0.3 mm) the gain flattens after 4–5 coats on every target.</p><div class="fig" style="min-height:300px"><svg id="e6"></svg></div></div>
+</div>
+<p class="sm mut">Same optimiser everywhere (CMA-ES + exact dosing), 3 seeds per point; seeds agree to under 0.001. Both aromas pass the FDA similarity test (f2 ≥ 50) at t_min ≤ 0.3 mm on three targets; the sharp lime burst never does.</p>
+</div></section>
+
+<section class="band" id="refine"><div class="in">
+<h2>Global search first, gradients second: the checkpoint's optimiser only works from a good start</h2>
+<p>We refined the best 6-coat design with Adam in freer representations: a printable bead grid and free voxels. Started from coats, a printable bead grid gains another 10–36%. Started from the checkpoint's random layers, the same optimiser stays 10× worse, because a gradient cannot switch a cell from one material to another.</p>
+<div class="scroll"><table id="te2"></table></div>
+<p class="sm mut" id="e2note" style="margin-top:8px"></p>
+</div></section>
+
+<section class="band" id="robust"><div class="in">
+<h2>Uncertainty in the dissolution rates swamps design quality</h2>
+<p>We drew the uncertain parameters (dissolution speeds, chewing factors, fat retention, clearance, bite time) across their literature ranges and scored designs on 64 held-out draws. Every design's typical loss is 2–5× its nominal loss. A design optimised over 8 draws improves the bad tail but passes the f2 test <em>less</em> often, because averaging flattens the curves. We report this as a negative result.</p>
+<div class="scroll"><table id="te5" class="stack"></table></div>
+</div></section>
+
+<section class="band" id="check"><div class="in">
+<div class="two">
+<div><h2>Two independent solvers agree; gel diffusion blurs the pulses</h2>
+<p>The final designs were re-simulated with solvers that share no code with the main one: an eikonal arrival-time solver (same physics, different numerics, as in Shape from Release) and a cellular automaton that adds aroma diffusion inside wet gelatin. The eikonal solver gives the same or lower loss. Diffusion costs 0.01–0.04, and the method ranking holds on 3 of 4 targets.</p>
+<p class="sm mut">On burst, our sharp graded lime pulse is what diffusion smears most, so CMA-ES's design edges ahead (0.079 vs 0.084). Optimising with diffusion is the next step for the simulator.</p></div>
+<div class="scroll"><table id="te8"></table></div>
+</div></div></section>
+
+<section class="band" id="llm"><div class="in">
+<div class="two">
+<div><h2>The LLM is a good prior and a poor bookkeeper</h2>
+<p>With no tools, an LLM proposed 4 coat designs per target. Given the simulated results of its first round, it proposed a second. Feedback helped where one physical knob was wrong (a longer lavender coat to lower an overshooting peak: −40% on burst). It hurt where two effects had to be traded off. Used as a warm start for CMA-ES, it gives the best black-box result on lavender first.</p></div>
+<div class="scroll"><table id="tllm"></table></div>
+</div></div></section>
+
+<section class="band" id="recipe"><div class="in">
+<h2 id="rech">From design to recipe</h2>
+<p id="recp"></p>
+<div class="seg" id="tseg3" role="group" aria-label="Target for recipe"></div>
+<div class="scroll"><table id="trec" class="stack"></table></div>
+<p class="sm mut" style="margin-top:8px">Inside-out order; masses from approximate densities, aroma dose 2 mg of each per capsule. Isomalt: add aroma below 130 °C (limonene boils at 176 °C). Gelatin: 10–25% solution at 40–50 °C, chill to gel. The thick isomalt coat is a timer, like the lag layer of pulsatile drug capsules (Bussemer & Bodmeier 2003). The optimiser found it; we did not design it.</p>
+</div></section>
+
+<section class="band" id="proposal"><div class="in">
+<h2>Proposal for the final phase: measure, then design robustly, then make five-coat capsules</h2>
+<div class="two">
+<div>
+<h3>What is new</h3>
+<ul>
+<li><b>Bilevel design with exact dosing.</b> Discrete coats are searched globally; aroma doses come from an exact convex solve. This is cheaper and better than any single-level method we tried.</li>
+<li><b>An explicit price of fabricability.</b> Loss as a function of the thinnest coat a process can make (panning, dipping, printing, moulding), explained by the ℓ/v rule. This answers "how much does fabricability cost".</li>
+<li><b>A recipe compiler.</b> Design to coat-by-coat recipe with doses; G-code for printed bead designs.</li>
+<li><b>An aroma-score language.</b> Pulse, hold, ramp and decay notes with units compile to target curves and are checked against the process resolution.</li>
+</ul>
+<h3>Limits we know about</h3>
+<ul>
+<li>All results are simulated. Rates are from the literature, with wide ranges (E5).</li>
+<li>Mouth air is one well-mixed volume; there is no retronasal transport, perception model or saliva flow.</li>
+<li>Diffusion in gelatin is ignored by the optimiser (E8).</li>
+<li>The robust objective is the mean; it should be the f2 pass rate.</li>
+</ul></div>
+<div>
+<h3>Plan</h3>
+<ol style="padding-left:1.2em;max-width:72ch">
+<li><b>Measure rates.</b> Dissolve single-material discs in artificial saliva with mild agitation and weigh at fixed times; 3 materials × 3 replicates. Use Bayesian optimisation to choose which experiment to run next, since it is the most sample-efficient method we tested.</li>
+<li><b>Narrow the ranges and redesign.</b> Repeat E5 with the measured ranges, using a chance-constrained objective (the probability that f2 ≥ 50).</li>
+<li><b>Make the sequential capsule.</b> Use the 5-coat recipe at 0.3 mm: a gelatin core, an isomalt timer and three gelatin coats.</li>
+<li><b>Check release.</b> Collect headspace at timed intervals in a chewing simulator, or with a simple sniff-panel timeline; compare onset times with the simulation.</li>
+<li><b>If time allows:</b> add diffusion to the optimiser, and try a printed bead design for a pattern that coats cannot make.</li>
+</ol>
+<p class="sm mut">Full experiment log with every failure: sim/EXPERIMENTS.md. Pharma background: docs/RELATED_PHARMA.md. Plain-language guide: docs/CONCEPTS_GUIDE.md.</p>
+</div></div>
+</div></section>
+
+<section class="band" id="feedback"><div class="in">
+<h2>Where each piece of feedback was answered</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Feedback</th><th>What we did</th><th>Result</th></tr></thead><tbody>
+<tr><td>Look at pharma computational design</td><td>Shape from Release, PILL-CoDe, pulsatile lag-layer capsules, QbD and robust design, f2 similarity</td><td>Lag-layer idea reappears as the isomalt timer; f2 used as a pass test; robust design tested (E5)</td></tr>
+<tr><td>Matched budget, several seeds</td><td>3500 simulations each, 5 seeds, scored as built</td><td>Ours best on all 4 targets (E3)</td></tr>
+<tr><td>Literature rates, not placeholders</td><td>Sourced rates, bite factors, fat retention</td><td>The checkpoint's winner now loses to a hand-made coated particle (E1)</td></tr>
+<tr><td>Layer constraint, fabricability</td><td>Coats with minimum thickness, printable bead grid, recipe and G-code output</td><td>Loss doubles per process step; 5 coats is the knee (E4, E6, E7)</td></tr>
+<tr><td>Surrogate, BO, LLM from class</td><td>MLP ensemble, BoTorch GP + qLogEI, LLM warm starts and a feedback round</td><td>BO is most sample-efficient; the LLM is a useful prior (E3)</td></tr>
+</tbody></table></div>
+<p class="foot" style="margin-top:18px">Simulator: axisymmetric level-set erosion in JAX, mouth-air clearance 0.2 /s, bite at 3 s. Loss = normalised cumulative mismatch + 0.5 × pointwise mismatch.</p>
+</div></section>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.DATA;
+const T = ["sequential","lavender_first","burst_then_sustain","alternating"];
+const TN = {sequential:"Sequential",lavender_first:"Lavender first",burst_then_sustain:"Burst, then sustain",alternating:"Alternating"};
+const MN = {topo:"Checkpoint E (voxels)",cmaes:"CMA-ES, 6 coats",cmaes_bl:"Ours: coats + exact dosing"};
+const st = {t:"sequential", m:"cmaes_bl"};
+try{const s=JSON.parse(localStorage.getItem("aroma-v2")||"{}"); if(T.includes(s.t)) st.t=s.t; if(MN[s.m]) st.m=s.m;}catch(e){}
+const probe = document.createElement("i"); probe.style.display = "none"; document.body.appendChild(probe);
+const css = n => { probe.style.color = `var(${n})`; return getComputedStyle(probe).color; };
+const rgb = s => (s.match(/[\d.]+/g) || [0,0,0]).slice(0,3).map(Number);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f3 = x => x==null ? "–" : x.toFixed(3);
+const med = a => {const b=[...a].sort((x,y)=>x-y), n=b.length; return n ? (n%2 ? b[(n-1)/2] : (b[n/2-1]+b[n/2])/2) : null;};
+
+function seg(el, items, key, labels){
+  el.innerHTML = items.map(k => `<button type="button" data-k="${k}" aria-pressed="${st[key]===k}">${esc(labels[k])}</button>`).join("");
+}
+function bindSeg(){
+  document.querySelectorAll("#tseg,#tseg2,#tseg3").forEach(el => seg(el, T, "t", TN));
+  seg(document.getElementById("mseg"), Object.keys(MN), "m", MN);
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest(".seg button"); if(!b) return;
+  const key = b.parentElement.id === "mseg" ? "m" : "t";
+  st[key] = b.dataset.k;
+  try{localStorage.setItem("aroma-v2", JSON.stringify(st));}catch(err){}
+  render();
+});
+
+/* capsule half-section: materials on the left, aroma on the right */
+const cv = document.getElementById("cv");
+function drawSection(){
+  const m = D.curves[st.t].m[st.m], W = cv.clientWidth, H = cv.clientHeight, dpr = devicePixelRatio || 1;
+  cv.width = W*dpr; cv.height = H*dpr; const g = cv.getContext("2d"); g.scale(dpr,dpr); g.clearRect(0,0,W,H);
+  const dx = 0.15, R = 6, nr = m.nr, nz = m.nz, zc = nz*dx/2;
+  const s = Math.min((W-20)/(2*R), (H-56)/(2*R)), cx = W/2, cy = H/2 + 2;
+  const MC = [css("--iso"), css("--gel"), css("--coc")], LI = css("--lime"), LA = css("--lav"), BG = css("--bg");
+  const mix = (a,b,t) => `rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(",")})`;
+  const bg = rgb(BG), li = rgb(LI), la = rgb(LA);
+  const px = dx*s + 0.6;
+  for(let j=0;j<nz;j++) for(let i=0;i<nr;i++){
+    const r = (i+0.5)*dx, z = (j+0.5)*dx - zc; if(r*r+z*z > R*R) continue;
+    const k = j*nr+i, y = cy - z*s - px/2;
+    g.fillStyle = MC[+m.mat[k]]; g.fillRect(cx - r*s - px/2, y, px, px);
+    const a = +m.lime[k]/9, b = +m.lav[k]/9;
+    g.fillStyle = a>=b ? mix(bg, li, a) : mix(bg, la, b); g.fillRect(cx + r*s - px/2, y, px, px);
+  }
+  g.strokeStyle = css("--ink"); g.lineWidth = 1; g.beginPath(); g.moveTo(cx, cy-R*s-4); g.lineTo(cx, cy+R*s+4); g.stroke();
+  g.font = "13px Inter, sans-serif"; g.fillStyle = css("--mut"); g.textAlign = "center";
+  g.fillText("made of", cx - R*s/2, cy + R*s + 22); g.fillText("aroma", cx + R*s/2, cy + R*s + 22);
+  g.fillText("12 mm across", cx, cy - R*s - 12);
+}
+
+/* release curves */
+const cs = document.getElementById("cs");
+function drawCurves(){
+  const c = D.curves[st.t], m = c.m[st.m], W = cs.clientWidth, H = cs.clientHeight;
+  const L = 44, Rm = 76, Tp = 12, B = 34, t = c.t;
+  const ymax = Math.max(...c.target.flat(), ...m.C.flat()) * 1.08;
+  const X = v => L + (v - t[0]) / (t[t.length-1] - t[0]) * (W - L - Rm), Y = v => Tp + (1 - v/ymax) * (H - Tp - B);
+  const path = (k, arr) => arr.map((r,i) => (i?"L":"M") + X(t[i]).toFixed(1) + " " + Y(r[k]).toFixed(1)).join("");
+  const col = ["var(--lime)", "var(--lav)"], nm = ["lime","lavender"];
+  let o = "";
+  const tick = W < 520 ? 20 : 10;
+  for(let v=0; v<=60; v+=tick) o += `<line x1="${X(Math.max(v,t[0]))}" x2="${X(Math.max(v,t[0]))}" y1="${Tp}" y2="${H-B}" stroke="var(--rule)"/><text x="${X(Math.max(v,t[0]))}" y="${H-B+18}" text-anchor="middle">${v}</text>`;
+  o += `<text x="${W-Rm}" y="${H-4}" text-anchor="end">seconds in the mouth</text>`;
+  o += `<line x1="${L}" x2="${W-Rm}" y1="${H-B}" y2="${H-B}" stroke="var(--mut)"/>`;
+  for(let k=0;k<2;k++){
+    o += `<path d="${path(k,c.target)}" fill="none" stroke="${col[k]}" stroke-width="1.6" stroke-dasharray="5 4" opacity=".9"/>`;
+    o += `<path d="${path(k,m.C)}" fill="none" stroke="${col[k]}" stroke-width="2.6"/>`;
+    const last = m.C[m.C.length-1][k], pk = m.C.reduce((a,r,i)=> r[k]>m.C[a][k]?i:a, 0);
+    o += `<text x="${X(t[pk])+6}" y="${Y(m.C[pk][k])-8}" style="fill:${col[k]}">${nm[k]}</text>`;
+  }
+  o += `<text x="${W-Rm+6}" y="${Tp+12}">dashed:</text><text x="${W-Rm+6}" y="${Tp+28}">target</text><text x="${W-Rm+6}" y="${Tp+50}">solid:</text><text x="${W-Rm+6}" y="${Tp+66}">as built</text>`;
+  cs.innerHTML = o;
+  document.getElementById("curh").textContent = `${TN[st.t]}: ${MN[st.m]}`;
+  document.getElementById("sech").textContent = st.m === "topo" ? "Capsule half-section (free voxels, not buildable as is)" : "Capsule half-section (concentric coats)";
+  const s = [["loss", f3(m.loss)], ["f2 lime", m.f2[0].toFixed(0)], ["f2 lavender", m.f2[1].toFixed(0)], ["lavender onset error", m.onset_err[1].toFixed(1)+" s"]];
+  const best = Math.min(...Object.values(c.m).map(x=>x.loss));
+  document.getElementById("stats").innerHTML = s.map(([k,v],i) => `<div class="stat"><b${i===0&&m.loss===best?' class="best"':''}>${v}</b><span>${k}</span></div>`).join("");
+}
+
+/* E3 strip */
+const BL = [["topo|6|_B3500","Checkpoint E: voxel topology"],["random|6|_B3500","Random search, 6 coats"],["cmaes|6|_B3500","CMA-ES, 6 coats"],["surrogate|6|_B3500","MLP-ensemble surrogate"],["bo|6|_B500","Bayesian opt. (500 designs)"],["llm_cmaes|4|_B3500","LLM warm start + CMA-ES"],["llm_bo|4|_B500","LLM warm start + BO (500)"],["random_bl|6|_B3500","Random + exact dosing (ours)"],["cmaes_bl|6|_B3500","CMA-ES + exact dosing (ours)"]];
+function drawStrip(){
+  const lo = Math.log(0.012), hi = Math.log(0.5), P = v => (Math.log(Math.min(Math.max(v,0.012),0.5)) - lo) / (hi - lo) * 100;
+  let o = "";
+  for(const [k,lab] of BL){
+    const rows = (D.bench[k]||[]).filter(r => r[0]===st.t), L = rows.map(r=>r[2]); if(!L.length) continue;
+    const ours = k.includes("_bl"), md = med(L);
+    o += `<div>${esc(lab)}</div><div class="track">${L.map(v=>`<i class="dot${ours?" o":""}" style="left:${P(v)}%"></i>`).join("")}<i class="med" style="left:${P(md)}%"></i></div><div class="v${ours?" best":""}">${f3(md)}</div>`;
+  }
+  o += `<div></div><div class="axis">${[0.02,0.05,0.1,0.2,0.4].map(v=>`<span style="left:${P(v)}%">${v}</span>`).join("")}</div><div></div>`;
+  document.getElementById("strip").innerHTML = o;
+}
+function t500(){
+  const R = [["random|6","Random, 6 coats","1 ms"],["cmaes|6","CMA-ES, 6 coats","2 ms"],["bo|6","Bayesian optimisation","12 s"],["llm_bo|4","LLM warm start + BO","11 s"],["cmaes_bl|6","Ours (inner-solve loss)","3 ms"]];
+  let o = `<thead><tr><th>Method</th>${T.map(t=>`<th class="n">${TN[t]}</th>`).join("")}<th class="n">Time per design</th></tr></thead><tbody>`;
+  for(const [k,lab,tm] of R){
+    o += `<tr><td>${lab}</td>${T.map(t=>{const L=(D.at500[k]||[]).filter(r=>r[0]===t).map(r=>r[2]); return `<td class="n${k==="cmaes_bl|6"?" best":""}">${L.length?f3(med(L)):"–"}</td>`;}).join("")}<td class="n">${tm}</td></tr>`;
+  }
+  document.getElementById("t500").innerHTML = o + "</tbody>";
+}
+
+/* E4 / E6 line charts */
+function lines(svg, pts, xs, xlab, marks){
+  const W = svg.clientWidth, H = svg.clientHeight, L = 44, Rm = W < 520 ? 12 : 140, Tp = 10, B = 40;
+  const all = pts.flatMap(p=>p.ys), ymax = Math.max(...all)*1.1;
+  const xmin = Math.min(...xs), xmax = Math.max(...xs);
+  const X = v => L + (v - xmin)/(xmax - xmin) * (W - L - Rm), Y = v => Tp + (1 - v/ymax) * (H - Tp - B);
+  let o = "";
+  for(let v=0; v<=ymax; v+=0.02) o += `<line x1="${L}" x2="${W-Rm}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(2)}</text>`;
+  for(const [x,lab] of marks) o += `<text x="${X(x)}" y="${H-B+18}" text-anchor="middle">${lab}</text>`;
+  o += `<text x="${W-Rm}" y="${H-4}" text-anchor="end">${xlab}</text>`;
+  const dash = ["", "6 4", "2 3", "8 3 2 3"];
+  const ends = [];
+  pts.forEach((p,i) => {
+    const on = p.t === st.t, c = on ? "var(--ours)" : "var(--gray)";
+    o += `<path d="${p.xs.map((x,j)=>(j?"L":"M")+X(x)+" "+Y(p.ys[j])).join("")}" fill="none" stroke="${c}" stroke-width="${on?3:1.6}" stroke-dasharray="${dash[i]}"/>`;
+    p.xs.forEach((x,j) => o += `<circle cx="${X(x)}" cy="${Y(p.ys[j])}" r="${on?3.6:2.4}" fill="${c}"/>`);
+    ends.push({y: Y(p.ys[p.ys.length-1]), t: p.t, on});
+  });
+  if(W >= 520){
+    ends.sort((a,b)=>a.y-b.y); for(let i=1;i<ends.length;i++) if(ends[i].y - ends[i-1].y < 15) ends[i].y = ends[i-1].y + 15;
+    for(const e of ends) o += `<text x="${W-Rm+8}" y="${e.y+4}" style="${e.on?"fill:var(--ours);font-weight:600":""}">${TN[e.t]}</text>`;
+  }
+  svg.innerHTML = o;
+}
+function drawE4(){
+  const g = {}; D.e4.forEach(([tm,t,s,l]) => ((g[t] ??= {})[tm] ??= []).push(l));
+  const xs = [...new Set(D.e4.map(r=>r[0]))].sort((a,b)=>a-b);
+  lines(document.getElementById("e4"), T.map(t => ({t, xs, ys: xs.map(x => med(g[t][x]))})), xs, "thinnest coat, t_min (mm)",
+    [[0.1,"0.1 pan"],[0.3,"0.3 dip"],[0.5,"0.5"],[0.8,"0.8 print"],[1.2,"1.2 mould"]]);
+}
+function drawE6(){
+  const g = {}; D.e6.forEach(([K,t,s,l]) => ((g[t] ??= {})[K] ??= []).push(l));
+  const xs = [...new Set(D.e6.map(r=>r[0]))].sort((a,b)=>a-b);
+  lines(document.getElementById("e6"), T.map(t => ({t, xs, ys: xs.map(x => med(g[t][x]))})), xs, "number of coats", xs.map(x=>[x,String(x)]));
+}
+
+/* tables */
+function tables(){
+  // E2
+  const reps = [["bead08","Printable bead grid 0.8 mm"],["bead12","Printable bead grid 1.2 mm"],["voxel","Free voxels (not buildable)"]];
+  const start = {};
+  (D.bench["cmaes_bl|6|_B3500"]||[]).forEach(r => {if(r[1]<=2) (start[r[0]] ??= []).push(r[2]);});
+  let o = `<thead><tr><th>Representation</th><th>Start</th>${T.map(t=>`<th class="n">${TN[t]}</th>`).join("")}</tr></thead><tbody>`;
+  o += `<tr><td>6 coats (starting design)</td><td>CMA-ES + exact dosing</td>${T.map(t=>`<td class="n">${start[t]?f3(med(start[t])):"–"}</td>`).join("")}</tr>`;
+  let n = 0;
+  for(const [r,lab] of reps) for(const [ini,il] of [["warm_shells","from best coats"],["cold_layers","from random layers"]]){
+    o += `<tr><td>${lab}</td><td>${il}</td>${T.map(t=>{const L=D.e2.filter(x=>x.rep===r&&x.init===ini&&x.target===t).map(x=>x.loss); n+=L.length; const v = L.length ? med(L) : null, good = v!=null && start[t] && v < med(start[t]); return `<td class="n${good?" best":""}">${v==null?"–":f3(v)}</td>`;}).join("")}</tr>`;
+  }
+  document.getElementById("te2").innerHTML = o + "</tbody>";
+  document.getElementById("e2note").textContent = `Median over seeds; 300 Adam steps, every final design snapped to one material and one aroma per cell and re-simulated. ${n < 72 ? `${n} of 72 runs finished when this page was built; dashes are still running.` : "3 seeds per cell."} Orange marks an improvement on the starting design. Snapping the optimised (soft) design to a buildable one can collapse it: free voxels on burst in 2 of 3 seeds, and one bead-grid seed on alternating. Free voxels are worst because they also optimise a blurred design. A final check of the built design, keeping the start when refinement makes it worse, fixes this.`;
+  // E5
+  o = `<thead><tr><th>Target</th><th>Design</th><th class="n">Nominal loss</th><th class="n">Held-out median</th><th class="n">Held-out 90th pct</th><th class="n">f2 pass rate</th></tr></thead><tbody>`;
+  for(const t of T) for(const k of ["nominal","robust"]){
+    const R = D.e5.filter(r=>r.target===t&&r.kind===k), av = f => R.reduce((a,r)=>a+r[f],0)/R.length;
+    o += `<tr><td>${k==="nominal"?TN[t]:""}</td><td>${k==="nominal"?"Optimised at nominal rates":"Optimised over 8 draws"}</td><td class="n">${f3(av("nominal"))}</td><td class="n">${f3(av("p50"))}</td><td class="n">${f3(av("p90"))}</td><td class="n">${Math.round(av("f2pass")*100)}%</td></tr>`;
+  }
+  document.getElementById("te5").innerHTML = o + "</tbody>";
+  // E8
+  o = `<thead><tr><th>Target</th><th>Design</th><th class="n">Main</th><th class="n">Eikonal</th><th class="n">With diffusion</th></tr></thead><tbody>`;
+  for(const t of T) for(const k of ["cmaes_bl","cmaes"]){
+    const R = D.e8.filter(r=>r.target===t&&r.method===k), m = f => med(R.map(r=>r[f]));
+    if(R.length) o += `<tr><td>${k==="cmaes_bl"?TN[t]:""}</td><td>${k==="cmaes_bl"?"Ours":"CMA-ES"}</td><td class="n">${f3(m("main"))}</td><td class="n">${f3(m("eik"))}</td><td class="n">${f3(m("ca"))}</td></tr>`;
+  }
+  document.getElementById("te8").innerHTML = o + "</tbody>";
+  // LLM
+  const mn = a => Math.min(...a);
+  o = `<thead><tr><th>Target</th><th class="n">Round 1</th><th class="n">Round 2</th><th class="n">LLM + CMA-ES</th><th class="n">Ours</th></tr></thead><tbody>`;
+  for(const t of T){
+    const lc = (D.bench["llm_cmaes|4|_B3500"]||[]).filter(r=>r[0]===t).map(r=>r[2]), ou = (D.bench["cmaes_bl|6|_B3500"]||[]).filter(r=>r[0]===t).map(r=>r[2]);
+    o += `<tr><td>${TN[t]}</td><td class="n">${f3(mn(D.llm.r1[t]))}</td><td class="n">${f3(mn(D.llm.r2[t]))}</td><td class="n">${f3(med(lc))}</td><td class="n best">${f3(med(ou))}</td></tr>`;
+  }
+  document.getElementById("tllm").innerHTML = o + `</tbody><caption class="sm mut" style="caption-side:bottom;text-align:left;padding-top:8px">Rounds: best of 4 designs, no search. Last two columns: median of 5 seeds.</caption>`;
+}
+function recipe(){
+  const r = D.recipes[st.t];
+  document.getElementById("rech").textContent = `From design to recipe: ${TN[st.t].toLowerCase()} in five dip coats`;
+  document.getElementById("recp").textContent = `The recommended operating point (5 coats at 0.3 mm) for this target, compiled by fabricate.py into inside-out steps. Simulated loss ${f3(r.loss)}; f2 ${r.f2.map(x=>Math.round(x)).join(" / ")} for lime / lavender.`;
+  let o = `<thead><tr><th class="n">Step</th><th>Operation</th><th>Material</th><th class="n">Outer Ø mm</th><th class="n">Thickness mm</th><th class="n">Lime mg</th><th class="n">Lavender mg</th></tr></thead><tbody>`;
+  for(const s of r.steps) o += `<tr><td class="n">${s.step}</td><td>${esc(s.operation.replace(" (repeat dips to build thickness) or a two-part shell mould",", repeated"))}</td><td><i class="sw" style="background:var(--${{isomalt:"iso",gelatin:"gel",cocoa_butter:"coc"}[s.material]})"></i>${esc(s.material.replace("_"," "))}</td><td class="n">${s.outer_diameter_mm}</td><td class="n">${s.thickness_mm}</td><td class="n">${s.lime_mg}</td><td class="n">${s.lavender_mg}</td></tr>`;
+  document.getElementById("trec").innerHTML = o + "</tbody>";
+}
+
+function render(){ bindSeg(); drawSection(); drawCurves(); drawStrip(); drawE4(); drawE6(); recipe(); }
+tables(); t500(); render();
+const ro = new ResizeObserver(() => { drawSection(); drawCurves(); drawE4(); drawE6(); });
+[cv, cs, document.getElementById("e4"), document.getElementById("e6")].forEach(el => ro.observe(el));
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", render);
+new MutationObserver(render).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body></html>

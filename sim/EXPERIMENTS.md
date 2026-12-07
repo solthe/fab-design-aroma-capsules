@@ -49,6 +49,30 @@ moves (5 um/s) and the voxel optimiser with 200 steps gets stuck in poor local m
   0.049**. Material choice is discrete; gradients cannot switch it. -> L9 recipe: global search for
   the discrete part, exact/convex solve for the aroma, gradients only for refinement.
 
+## E2. Refinement in freer representations (`e2_ladder.py`)
+Start from the best 6-coat cmaes_bl design (seeds 0-2), or from the checkpoint's random layers, and
+refine with 300 Adam steps (beta 1 -> 8) in a printable bead grid (0.8 x 0.4 or 1.2 x 0.6 mm) or in
+free voxels (0.45 mm filter). Every final design is snapped to one material and one aroma per cell and
+re-simulated without the filter. Run on CPU (about 1 min per run). Medians over 3 seeds:
+
+| representation | start | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|---|
+| 6 coats (start) | cmaes_bl | 0.033 | 0.020 | 0.047 | 0.039 |
+| bead grid 0.8 mm | from coats | **0.023** | **0.017** | **0.030** | **0.036** |
+| | random layers | 0.289 | 0.371 | 0.245 | 0.379 |
+| bead grid 1.2 mm | from coats | 0.025 | 0.018 | 0.033 | 0.037 (one seed 0.684) |
+| | random layers | 0.280 | 0.365 | 0.287 | 0.408 |
+| free voxels | from coats | 0.023 | 0.016 | 0.968 (2 of 3 seeds collapse) | 0.083 |
+| | random layers | 0.360 | 0.426 | 0.284 | 0.356 |
+
+- **Global then local works**: printable beads refined from coats improve every target (burst
+  0.047 -> 0.030, -36%), and the 0.8 mm printable grid is as good as free voxels where both work.
+- From random layers the same optimiser stays 10x worse: gradients cannot change a cell's material.
+- Snapping the soft design to a buildable one can collapse it (voxel burst 0.97, one bead-1.2 seed
+  0.68). The soft-to-hard gap is worst for free voxels, which also optimise a blurred (filtered)
+  design. Refinement therefore needs a final check of the built design, keeping the start if it
+  is worse (not done in this run).
+
 ## E3. Matched budget, 5 seeds (`bench.py`)
 Budget 3500 FSE = cost of checkpoint method E (3 starts x 200 steps x 5.8). BO and the surrogate
 also run at 1000 because their own overhead (GP refits, ensemble training) dominates.

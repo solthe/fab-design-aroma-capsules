@@ -8,3 +8,17 @@
 {"rep": "bead08", "init": "cold_layers", "target": "lavender_first", "seed": 0, "wall_s": 58.4849, "loss": 0.371, "onset_err": [11.273267049252986, 0.0]}
 {"rep": "bead08", "init": "warm_shells", "target": "lavender_first", "seed": 1, "wall_s": 57.4302, "loss": 0.0195, "onset_err": [1.0890541273177554, 0.0]}
 {"rep": "bead08", "init": "cold_layers", "target": "lavender_first", "seed": 1, "wall_s": 56.8749, "loss": 0.3984, "onset_err": [13.25412780444255, 0.0]}
+{"rep": "bead08", "init": "warm_shells", "target": "lavender_first", "seed": 2, "wall_s": 52.3416, "loss": 0.0166, "onset_err": [1.5931081521636372, 0.0]}
+{"rep": "bead08", "init": "cold_layers", "target": "lavender_first", "seed": 2, "wall_s": 56.2025, "loss": 0.1883, "onset_err": [4.57071720741277, 0.0]}
+{"rep": "bead08", "init": "warm_shells", "target": "burst_then_sustain", "seed": 0, "wall_s": 51.8554, "loss": 0.0298, "onset_err": [0.0, 1.2905762358149975]}
+{"rep": "bead08", "init": "cold_layers", "target": "burst_then_sustain", "seed": 0, "wall_s": 51.6131, "loss": 0.3238, "onset_err": [0.0, 7.062296753438099]}
+{"rep": "bead08", "init": "warm_shells", "target": "burst_then_sustain", "seed": 1, "wall_s": 58.0243, "loss": 0.0301, "onset_err": [0.0, 1.399322709998632]}
+{"rep": "bead08", "init": "cold_layers", "target": "burst_then_sustain", "seed": 1, "wall_s": 56.6093, "loss": 0.2451, "onset_err": [0.0, 3.872761417049224]}
+{"rep": "bead08", "init": "warm_shells", "target": "burst_then_sustain", "seed": 2, "wall_s": 54.5012, "loss": 0.028, "onset_err": [0.0, 1.0599205103735052]}
+{"rep": "bead08", "init": "cold_layers", "target": "burst_then_sustain", "seed": 2, "wall_s": 54.3386, "loss": 0.0895, "onset_err": [0.0, 2.2555689974812445]}
+{"rep": "bead08", "init": "warm_shells", "target": "alternating", "seed": 0, "wall_s": 55.0737, "loss": 0.0359, "onset_err": [1.6690081568905377, 5.193204970233001]}
+{"rep": "bead08", "init": "cold_layers", "target": "alternating", "seed": 0, "wall_s": 56.8199, "loss": 0.4326, "onset_err": [0.47505968109560115, 6.167764919748217]}
+{"rep": "bead08", "init": "warm_shells", "target": "alternating", "seed": 1, "wall_s": 51.6993, "loss": 0.0352, "onset_err": [1.6690081568905377, 4.776158498852038]}
+{"rep": "bead08", "init": "cold_layers", "target": "alternating", "seed": 1, "wall_s": 51.5945, "loss": 0.3788, "onset_err": [0.39441232990514585, 5.045075773020729]}
+{"rep": "bead08", "init": "warm_shells", "target": "alternating", "seed": 2, "wall_s": 52.9553, "loss": 0.0362, "onset_err": [1.6690081568905377, 5.193204970233001]}
+{"rep": "bead08", "init": "cold_layers", "target": "alternating", "seed": 2, "wall_s": 51.2214, "loss": 0.287, "onset_err": [0.3841733569879544, 4.127285924771334]}

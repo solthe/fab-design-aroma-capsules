@@ -28,7 +28,9 @@ The v1 results below used placeholder rates and are kept for the record.
    seconds (E4). Five coats is the knee of the fit-vs-steps trade-off (E6).
 4. Literature uncertainty in the rates makes held-out losses 2-5x the nominal ones. Robust design
    helps the tail but not the f2 pass rate (E5), so measuring the rates comes before more optimisation.
-5. Designs hold up in two independent solvers; gel diffusion costs 0.01-0.04 (E8). Recipes with
+5. Gradient refinement in a printable bead grid, started from the best coats, gains another 10-36% (E2);
+   started from random layers it stays 10x worse.
+6. Designs hold up in two independent solvers; gel diffusion costs 0.01-0.04 (E8). Recipes with
    per-coat doses are in `runs/v2/recipes/` (E7).
 
 ![matched budget](runs/v2/figs/bench.png)
