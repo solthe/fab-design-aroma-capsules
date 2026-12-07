@@ -13,7 +13,24 @@
 - **Page:** artifact slug `570e2d50-563a-4d92-ae2d-be24dc315285`, live version `1796671622-9c46`,
   read = owner. It does not yet include E15b-E23.
 
-## Will the jobs survive closing the old session? Yes (checked)
+## 17:00 STOP on rosetta22 (user instruction: jobs must not run on rosetta22 after 5 pm)
+- `stop_rosetta22_1700.sh` was started detached (`setsid nohup`, pid 3945948) at 16:37. At 17:00 EST it:
+  - writes the last log line of every job to `runs/v2/stop_1700.log`;
+  - sends SIGTERM, then SIGKILL after 60 s, to the remaining jobs.
+- It targets only this user's processes with cwd = `fab/sim` that run one of our experiment scripts, so
+  it also catches jobs started later.
+- **After 17:00, all unfinished jobs below are DEAD, and none of them checkpoints mid-run:**
+  - BO and E16 write results only at the end;
+  - E22 restarts from round 0;
+  - E19 has only the log lines (best objective per 12 evals).
+- Anything finished before 17:00 keeps its result file.
+- **Next step:** check `runs/v2/stop_1700.log`, see what finished, then rerun the unfinished ones on a
+  machine where they may run (rosetta21 or a cluster), using the restart commands below. All paths are
+  on shared NFS.
+- To cancel the stop before 17:00: `ssh rosetta22 'pkill -f stop_rosetta22_1700'`, as a separate
+  command.
+
+## Will the jobs survive closing the old session? Yes (checked; they stop at 17:00, see above)
 Every compute job:
 - was started with `nohup ... &`;
 - has been re-parented to PID 1, with its own session and process group (none shares the `claude`
@@ -42,7 +59,7 @@ ls runs/v2/bo2/*.jsonl | wc -l          # 29 when all BO runs are done
 ls runs/v2/e22/*.json | wc -l           # 18 when E22 is done
 ```
 
-## Restart instructions (ONLY for a job that died, e.g. after a reboot; check the log for a Traceback first)
+## Restart instructions (for jobs stopped at 17:00 or that died; NOT on rosetta22 after 5 pm; check the log for a Traceback first)
 - **BO**, one job (skip if its `.jsonl` exists; the GPU index is free to choose):
   `CUDA_VISIBLE_DEVICES=<g> JAX_PLATFORMS=cpu OMP_NUM_THREADS=8 nohup $PY bench.py --methods <bo|llm_bo> --targets <T> --seeds <S> --budget 500 --K <K> --out runs/v2/bo2/<m>_K<K>_<T>_s<S>.jsonl > runs/v2/bo2/<m>_K<K>_<T>_s<S>.log 2>&1 &`
 - **E22:** `JAX_PLATFORMS=cpu OMP_NUM_THREADS=8 nohup $PY e22_lloyd.py <T> <S> <mode> > runs/v2/e22_<t3>_<mode>_s<S>.log 2>&1 &`.
