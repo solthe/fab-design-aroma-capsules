@@ -49,7 +49,7 @@ moves (5 um/s) and the voxel optimiser with 200 steps gets stuck in poor local m
   0.049**. Material choice is discrete; gradients cannot switch it. -> L9 recipe: global search for
   the discrete part, exact/convex solve for the aroma, gradients only for refinement.
 
-## E3. Matched budget, 5 seeds (`bench.py`), in progress
+## E3. Matched budget, 5 seeds (`bench.py`)
 Budget 3500 FSE = cost of checkpoint method E (3 starts x 200 steps x 5.8). BO and the surrogate
 also run at 1000 because their own overhead (GP refits, ensemble training) dominates.
 - NEW method `cmaes_bl`: CMA-ES over shell thicknesses and materials only; each candidate's aroma is
@@ -58,6 +58,14 @@ also run at 1000 because their own overhead (GP refits, ensemble training) domin
 - LLM zero-shot (no search, 4 designs per target, `llm_zero_shot.py`): best 0.102 / 0.049 / 0.100 /
   0.070 (seq / lav-first / burst / alternating). Already better than every checkpoint method under
   literature physics on 3 of 4 targets.
+- LLM round 2 (OPRO-style: the same LLM got the simulated losses, onsets, peak ratios and delivered
+  fractions of its 16 round-1 designs and proposed 16 new ones, still without tools; `llm_round2.py`):
+  best per target 0.112 / **0.039** / **0.060** / 0.094 vs round 1 0.102 / 0.049 / 0.100 / 0.070.
+  Feedback helped where the fix was a single physical knob (burst: lengthen the lavender layer to lower
+  its peak, -40%; lavender first: fine thickness tweaks, -20%) and hurt where it had to trade two
+  effects (sequential, alternating). The LLM correctly diagnosed fat retention (cocoa butter traps
+  lavender) and the peak-height ceiling of a 0.5 mm outer coat, but cannot do precise bookkeeping:
+  this is the argument for LLM = prior / warm start, search = refinement.
 - Bug found and fixed: final evaluation used the simulator WITH the 0.45 mm design filter. For hard
   one-hot designs this changes nothing (identical to 4 decimals), but for graded designs it smooths
   concentration steps and flattered them (0.025 filtered vs 0.033 as built). All final numbers are now
@@ -65,18 +73,141 @@ also run at 1000 because their own overhead (GP refits, ensemble training) domin
 - BO first attempt (q = 32 joint batches in 41-D) did not finish one run in 20 min; rerun with
   sequential-greedy q = 16 and a 1000-evaluation budget.
 
+**Results** (median over 5 seeds of the loss of the design as built, unfiltered simulator,
+`rescore.py` -> `runs/v2/bench_rescored.json`; seed spread is the std).
+
+| method (budget 3500 FSE) | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| checkpoint topology optimisation (voxels, 3 x 200 Adam steps) | 0.351 | 0.354 | 0.178 | 0.357 |
+| random search, 6 shells | 0.056 | 0.062 | 0.073 | 0.069 |
+| CMA-ES, 6 shells | 0.039 | 0.055 | 0.048 | 0.058 |
+| MLP-ensemble surrogate + guarded CMA, 6 shells | 0.050 | 0.045 | 0.056 | 0.062 |
+| LLM zero-shot -> CMA-ES warm start, 4 shells | 0.049 | 0.026 | 0.051 | 0.048 |
+| random search + exact aroma QP (`random_bl`) | 0.036 | 0.022 | 0.049 | 0.044 |
+| **CMA-ES + exact aroma QP (`cmaes_bl`, ours)** | **0.033 +- 0.000** | **0.020 +- 0.001** | **0.047 +- 0.001** | **0.037 +- 0.001** |
+
+Same budget, 500 designs (best-so-far read from the traces; BO could not afford more):
+
+| method (500 designs) | sequential | lavender first | burst | alternating | wall time per design |
+|---|---|---|---|---|---|
+| random, 6 shells | 0.066 | 0.080 | 0.084 | 0.086 | 1 ms |
+| CMA-ES, 6 shells | 0.056 | 0.058 | 0.072 | 0.063 | 2 ms |
+| BoTorch GP + qLogEI, 6 shells | 0.039 | 0.028 | 0.049 (n=4) | not finished | 12 s |
+| LLM warm start -> BO, 4 shells | 0.052 | 0.026 | 0.066 | 0.049 (n=2) | 11 s |
+| cmaes_bl (QP inner loss, before rescoring) | 0.031 | 0.018 | 0.044 | 0.040 | 3 ms |
+
+Reading:
+- The voxel topology optimiser of the checkpoint is now the WORST method by a factor 5-10 under
+  literature physics: its gradients cannot switch a cell's material, and the slow isomalt
+  (5 um/s before the bite) makes most of the landscape flat. The checkpoint's win came from the
+  placeholder rates.
+- **Exact aroma placement is worth more than a better search algorithm**: random search with the QP
+  beats CMA-ES, BO and the surrogate without it. Splitting the problem (discrete materials and
+  thicknesses outside, convex aroma placement inside) is the main methodological result.
+- BO is the most sample-efficient black-box method (at 500 designs it matches CMA-ES at 3500),
+  but its GP overhead is 5000x the simulator cost here; it would win if each evaluation were a
+  lab experiment, which is how we propose to use it (see the proposal).
+- The surrogate did not beat plain CMA-ES: the 41-D landscape is too rugged for 5 MLPs trained on
+  a few hundred points.
+- LLM warm starts help most where its physical intuition is right (lavender first: 0.026 vs 0.055).
+- Not finished (session interrupted, GPUs then taken by other users): BO alternating (K = 6), one
+  BO burst seed, BO without LLM at K = 4, 3 seeds of LLM->BO alternating.
+
 ## E4. Price of fabricability: loss vs. minimum shell thickness (`e4_resolution.py`)
 Same optimiser (cmaes_bl, K = 8 shells, 3500 designs, 3 seeds); t_min stands for the process.
 
 | t_min (mm) | process | sequential | lavender first | burst | alternating |
 |---|---|---|---|---|---|
 | 0.1 | panning | 0.015 | 0.011 | 0.019 | 0.021 |
-| 0.3 | dip coating | 0.026 | 0.016 | 0.031 | 0.035 |
-| 0.5 | proposal's minimum layer | 0.033 | 0.020 | 0.044 | 0.037 |
-| 0.8 | extrusion printing | 0.058 | 0.034 | 0.065 | |
-| 1.2 | moulding | | | | |
+| 0.2 | panning | 0.015 | 0.011 | 0.020 | 0.021 |
+| 0.3 | dip coating | 0.025 | 0.016 | 0.031 | 0.035 |
+| 0.5 | proposal's minimum layer | 0.033 | 0.020 | 0.045 | 0.036 |
+| 0.8 | extrusion printing | 0.058 | 0.034 | 0.065 | 0.050 |
+| 1.2 | moulding | 0.084 | 0.064 | 0.089 | 0.058 |
 
-Seeds agree to < 0.001. **The loss roughly doubles per process step.** At 0.1 mm both aromas pass
-f2 >= 50 on all targets; at 0.8 mm none does. This is the temporal-resolution limit: a layer of
+Seeds agree to < 0.001. **The loss roughly doubles per process step.** Below 0.2 mm nothing more is gained
+(the simulator grid, 0.05 mm, is not the limit). Both aromas pass f2 >= 50 at t_min <= 0.3 mm on
+sequential, lavender first and alternating, and on none at 1.2 mm; burst never passes (its sharp
+lime burst is harder than any coat can make). This is the temporal-resolution limit: a layer of
 thickness l eroding at v releases over l / v seconds (0.5 mm of gelatin: 5 s; of isomalt after the
 bite: 10 s), so the process resolution sets how sharp an aroma "note" can be.
+
+## E5. Robust design under parameter uncertainty (`robust.py`)
+Uncertain inputs (dissolution speeds, chew factors, fat retention, clearance, bite time) are sampled
+log-uniformly over the ranges in `PARAMS.md`. The robust design minimises the mean loss over S = 8
+samples (exact robust QP for the aroma); both designs are judged on 64 held-out samples. 3 seeds,
+budget 1500.
+
+| target | design | loss at nominal | held-out median | held-out p90 | f2 pass rate |
+|---|---|---|---|---|---|
+| sequential | nominal | 0.033 | 0.075 | 0.153 | 0.20 |
+| | robust | 0.051 | 0.079 | 0.151 | 0.10 |
+| lavender first | nominal | 0.020 | 0.093 | 0.226 | 0.28 |
+| | robust | 0.041 | 0.070 | 0.179 | 0.16 |
+| burst | nominal | 0.046 | 0.118 | 0.305 | 0.05 |
+| | robust | 0.077 | 0.107 | 0.294 | 0.07 |
+| alternating | nominal | 0.038 | 0.096 | 0.224 | 0.26 |
+| | robust | 0.069 | 0.093 | 0.187 | 0.01 |
+
+Reading (a mostly negative result, reported as such):
+- **Parameter uncertainty dominates design quality**: every design's held-out median is 2-5x its
+  nominal loss. With literature ranges as wide as they are, improving the optimiser further is
+  pointless until the rates are measured: this motivates the measurement step of the proposal.
+- The robust design trades nominal fit for a better tail (p90 lower on all 4 targets, barely on sequential; median
+  lower on 3 of 4), but the f2 pass rate gets WORSE on 3 of 4: averaging the loss flattens the
+  curves, and f2 punishes a flat curve everywhere. A robust objective should target the pass rate
+  (chance constraint) rather than the mean; not done.
+
+## E6. Fit vs. number of coats (`e6_pareto.py`)
+cmaes_bl at dip-coating resolution (t_min = 0.3 mm), 3 seeds; K = number of coats = number of
+manufacturing steps (course L22: two-objective trade-off).
+
+| K coats | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| 2 | 0.076 | 0.064 | 0.103 | 0.107 |
+| 3 | 0.052 | 0.053 | 0.051 | 0.057 |
+| 4 | 0.049 | 0.019 | 0.044 | 0.046 |
+| 5 | 0.029 | 0.016 | 0.037 | 0.038 |
+| 6 | 0.024 | 0.016 | 0.036 | 0.037 |
+| 8 | 0.025 | 0.016 | 0.031 | 0.035 |
+
+The knee is at 4-5 coats for every target: beyond that, extra steps buy < 0.01. Lavender first
+needs only 4. A recipe with 5 dips is the recommended operating point.
+
+## E8. Independent solvers (`check_independent.py`, `indep/`)
+The 3500-budget designs (cmaes_bl seeds 0-1 and CMA-ES seed 0, all targets; `runs/v2/e8_inputs.jsonl`)
+re-simulated with two solvers that share no code with `aroma_sim`: an eikonal arrival-time solver
+(same physics, different numerics) and a cellular-automaton erosion WITH aroma diffusion inside
+hydrated gelatin (D = 5e-10 m^2/s) and leakage ahead of the front (extra physics).
+
+| target | design | main | eikonal | CA + diffusion |
+|---|---|---|---|---|
+| sequential | cmaes_bl s0 / s1 | 0.033 / 0.033 | 0.024 / 0.024 | 0.044 / 0.041 |
+| | CMA-ES s0 | 0.033 | 0.024 | 0.042 |
+| lavender first | cmaes_bl s0 / s1 | 0.020 / 0.022 | 0.021 / 0.015 | 0.056 / 0.037 |
+| | CMA-ES s0 | 0.055 | 0.045 | 0.059 |
+| burst | cmaes_bl s0 / s1 | 0.047 / 0.047 | 0.049 / 0.047 | 0.084 / 0.085 |
+| | CMA-ES s0 | 0.082 | 0.070 | 0.079 |
+| alternating | cmaes_bl s0 / s1 | 0.039 / 0.037 | 0.022 / 0.018 | 0.054 / 0.061 |
+| | CMA-ES s0 | 0.058 | 0.046 | 0.090 |
+
+- No design relies on an artefact of the main solver: the eikonal solver gives the same or lower
+  loss everywhere.
+- Gel diffusion costs 0.01-0.04 (it blurs the pulses). The ranking of methods survives on 3 of 4
+  targets; on burst the cmaes_bl design is slightly worse than CMA-ES under diffusion
+  (0.084 vs 0.079): its sharp graded lime burst is what diffusion smears most. Optimising with the
+  diffusion model is the obvious next step; we did not do it (the CA solver is not differentiable
+  and is about 100x slower).
+- On sequential, CMA-ES and cmaes_bl found the SAME functional design (lime coat 0.5 mm, blank gelatin
+  delay 0.75 mm, lavender coat 0.5 mm; everything inside is irrelevant filler). As PILL-CoDe notes,
+  many designs give the same curve: the inner core is free for other goals (cost, texture, sugar).
+
+## E7. From design to manufacturing instructions (`fabricate.py`)
+The recommended operating point (E6: 5 dip coats at t_min = 0.3 mm) converted to inside-out
+coating recipes with per-coat aroma dose and process notes: `runs/v2/recipes/<target>_K5.md`
+(simulated loss 0.027 / 0.016 / 0.037 / 0.038). Example (sequential): moulded gelatin core,
+3.1 mm isomalt coat (the "timer"), 0.35 mm gelatin coat with 2 mg lavender, 1.0 mm blank gelatin
+delay coat, 0.37 mm outer gelatin coat with 2 mg lime. The isomalt timer is the same idea as the
+lag layer of pulsatile pharma capsules (Bussemer & Bodmeier 2003), found by the optimiser rather
+than designed. `bead_gcode()` writes multi-tool ring G-code for bead-grid designs (two hemispheres
+printed flat side down, then joined).

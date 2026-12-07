@@ -1,4 +1,13 @@
-# Timed aroma capsules: prior-art database
+# Timed aroma capsules
+
+| Folder | What |
+|---|---|
+| `sim/` | Simulator, optimisers and all experiments. Start at [`sim/README.md`](sim/README.md) (v2 results) and [`sim/EXPERIMENTS.md`](sim/EXPERIMENTS.md). |
+| `docs/` | [`CONCEPTS_GUIDE.md`](docs/CONCEPTS_GUIDE.md) (plain-language guide), [`RELATED_PHARMA.md`](docs/RELATED_PHARMA.md) (pharma computational design and what we took from it). |
+| `checkpoint/`, `proposal/` | Course deliverables. |
+| this folder | Prior-art database (below). |
+
+## Prior-art database
 
 Step 1 of the 6.4420 project. A searchable database of prior work, plus a coverage matrix
 that shows which parts of the project each paper already covers. The matrix is slide 2

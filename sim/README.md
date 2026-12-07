@@ -1,9 +1,68 @@
-# Timed aroma capsules: simulator and topology optimizer
+# Timed aroma capsules: simulator and optimizers
 
 Differentiable 2D (axisymmetric) dissolution simulator in JAX, a topology optimizer that turns two sketched
 release curves into a capsule map, five-way baseline comparison, and a sensitivity test.
 
-## Scope decisions (2026-11-17)
+## v2 (branch `sim-v2`): answers to the checkpoint feedback
+
+Everything tried after the checkpoint, including what failed, is logged in
+[`EXPERIMENTS.md`](EXPERIMENTS.md); related pharma work is in [`../docs/RELATED_PHARMA.md`](../docs/RELATED_PHARMA.md),
+and a plain-language guide in [`../docs/CONCEPTS_GUIDE.md`](../docs/CONCEPTS_GUIDE.md).
+The v1 results below used placeholder rates and are kept for the record.
+
+**Headline results** (literature parameters, as-built designs, 5 seeds, equal budget of 3500 simulations):
+
+| | sequential | lavender first | burst | alternating |
+|---|---|---|---|---|
+| checkpoint E (voxel topology optimisation) | 0.351 | 0.354 | 0.178 | 0.357 |
+| best black-box baseline (CMA-ES / BO / surrogate / LLM warm start) | 0.039 | 0.026 | 0.048 | 0.048 |
+| **ours: CMA-ES over coats + exact convex aroma placement** | **0.033** | **0.020** | **0.047** | **0.037** |
+| ours at dip-coating resolution, 5 coats (the recipe we would make) | 0.027 | 0.016 | 0.037 | 0.038 |
+
+1. With literature rates the checkpoint's voxel optimiser loses to everything (E1, E3). Its win came
+   from the placeholder rates.
+2. With the coats fixed, the mouth-air curve is linear in the aroma doses, so dosing is an exact
+   convex problem (`bilevel.py`). Doing it exactly is worth more than the choice of search algorithm (E3).
+3. Price of fabricability: the loss roughly doubles per process step (panning 0.1 mm -> dip 0.3 ->
+   extrusion 0.8 -> moulding 1.2 mm) because a coat of thickness l eroding at v releases over l/v
+   seconds (E4). Five coats is the knee of the fit-vs-steps trade-off (E6).
+4. Literature uncertainty in the rates makes held-out losses 2-5x the nominal ones. Robust design
+   helps the tail but not the f2 pass rate (E5), so measuring the rates comes before more optimisation.
+5. Designs hold up in two independent solvers; gel diffusion costs 0.01-0.04 (E8). Recipes with
+   per-coat doses are in `runs/v2/recipes/` (E7).
+
+![matched budget](runs/v2/figs/bench.png)
+![curves](runs/v2/figs/curves.png)
+![resolution](runs/v2/figs/resolution.png) ![coats](runs/v2/figs/pareto.png)
+
+**New files**
+
+| File | What |
+|---|---|
+| `aroma_sim.py` (extended) | `chew` (per-material bite factors after t_bite) and `kappa` (fat retention) in `Config`; `literature_config()`. Defaults reproduce v1. |
+| `PARAMS.md` | Parameter sources and uncertainty ranges. |
+| `common.py` | Targets, `Problem`, metrics (loss, onset, overlap, FDA f2, peak ratio). |
+| `designspaces.py` | Fabricability ladder: voxels -> printable bead grid -> K concentric coats (min thickness). (The 4-layer checkpoint structure is in `baselines.py`.) |
+| `bilevel.py` | Exact aroma placement (FISTA on a simplex) and the bilevel optimiser. |
+| `bench.py`, `rescore.py` | Matched-budget benchmark (random, CMA-ES, BoTorch BO, MLP surrogate, topology, LLM warm starts, ours). |
+| `llm_zero_shot.py`, `llm_round2.py` | LLM designs scored as-is, and a second round with simulator feedback. |
+| `e1_checkpoint_lit.py`, `e2_ladder.py`, `e4_resolution.py`, `e6_pareto.py`, `robust.py` | Experiments E1, E2, E4, E6, E5. |
+| `check_independent.py`, `indep/` | E8: eikonal and cellular-automaton + gel-diffusion solvers. |
+| `fabricate.py` | E7: coating recipe with per-coat aroma doses; multi-tool ring G-code for bead designs. |
+| `scores.py` | A small language for aroma scores (pulse / hold / ramp / decay) that compiles to target curves. |
+| `export_curves.py`, `make_figs_v2.py` | Curves for the figures and page; figures in `runs/v2/figs/`. |
+
+Run (GPU optional; set `JAX_PLATFORMS=cpu` without one, and `XLA_PYTHON_CLIENT_PREALLOCATE=false` when torch shares the GPU):
+
+```bash
+python bench.py --methods cmaes_bl cmaes random --K 6 --out runs/v2/bench_fast6.jsonl
+```
+
+```bash
+python rescore.py && python export_curves.py && python make_figs_v2.py
+```
+
+## v1 scope decisions (2026-11-17; superseded in v2: bite model and literature rates are now on, see above)
 
 - **No bite model for now.** `Config.chew_boost` defaults to 1.0 (off). The earlier 3x speed-up at 3 s had no
   source; it was a placeholder. The code path stays (`chew_boost`, `t_bite`) so the sensitivity test can switch it

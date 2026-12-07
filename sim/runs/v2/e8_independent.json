@@ -1,0 +1,110 @@
+[
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "sequential",
+  "seed": 0,
+  "main": 0.03326786309480667,
+  "eikonal": 0.023643091320991516,
+  "ca_diffusion": 0.04391857981681824
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "sequential",
+  "seed": 1,
+  "main": 0.03326782211661339,
+  "eikonal": 0.02375590056180954,
+  "ca_diffusion": 0.04121009260416031
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "lavender_first",
+  "seed": 0,
+  "main": 0.019823933020234108,
+  "eikonal": 0.021156422793865204,
+  "ca_diffusion": 0.055666059255599976
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "lavender_first",
+  "seed": 1,
+  "main": 0.02208537608385086,
+  "eikonal": 0.014869929291307926,
+  "ca_diffusion": 0.03703813999891281
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "burst_then_sustain",
+  "seed": 0,
+  "main": 0.046666983515024185,
+  "eikonal": 0.04938524216413498,
+  "ca_diffusion": 0.08347287774085999
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "burst_then_sustain",
+  "seed": 1,
+  "main": 0.04675488919019699,
+  "eikonal": 0.04666020721197128,
+  "ca_diffusion": 0.08482466638088226
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "alternating",
+  "seed": 0,
+  "main": 0.03862781077623367,
+  "eikonal": 0.0217755027115345,
+  "ca_diffusion": 0.05427214503288269
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes_bl",
+  "target": "alternating",
+  "seed": 1,
+  "main": 0.03711323440074921,
+  "eikonal": 0.017982950434088707,
+  "ca_diffusion": 0.061209164559841156
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes",
+  "target": "sequential",
+  "seed": 0,
+  "main": 0.03332909569144249,
+  "eikonal": 0.024076828733086586,
+  "ca_diffusion": 0.0422833114862442
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes",
+  "target": "lavender_first",
+  "seed": 0,
+  "main": 0.055270589888095856,
+  "eikonal": 0.044984545558691025,
+  "ca_diffusion": 0.059342462569475174
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes",
+  "target": "burst_then_sustain",
+  "seed": 0,
+  "main": 0.08185650408267975,
+  "eikonal": 0.06952571868896484,
+  "ca_diffusion": 0.07872770726680756
+ },
+ {
+  "source": "runs/v2/e8_inputs.jsonl",
+  "method": "cmaes",
+  "target": "alternating",
+  "seed": 0,
+  "main": 0.057697996497154236,
+  "eikonal": 0.046264901757240295,
+  "ca_diffusion": 0.09025253355503082
+ }
+]

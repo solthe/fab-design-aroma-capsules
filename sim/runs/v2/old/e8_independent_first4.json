@@ -1,0 +1,38 @@
+[
+ {
+  "source": "/tmp/claude-28846/s/491449766718/scratchpad/two.jsonl",
+  "method": "random_bl",
+  "target": "sequential",
+  "seed": 0,
+  "main": 0.025165719911456108,
+  "eikonal": 0.023415757343173027,
+  "ca_diffusion": 0.039663881063461304
+ },
+ {
+  "source": "/tmp/claude-28846/s/491449766718/scratchpad/two.jsonl",
+  "method": "random_bl",
+  "target": "sequential",
+  "seed": 1,
+  "main": 0.026788311079144478,
+  "eikonal": 0.022247638553380966,
+  "ca_diffusion": 0.0322466716170311
+ },
+ {
+  "source": "/tmp/claude-28846/s/491449766718/scratchpad/two.jsonl",
+  "method": "cmaes_bl",
+  "target": "sequential",
+  "seed": 0,
+  "main": 0.025346118956804276,
+  "eikonal": 0.02364283986389637,
+  "ca_diffusion": 0.04368928074836731
+ },
+ {
+  "source": "/tmp/claude-28846/s/491449766718/scratchpad/two.jsonl",
+  "method": "cmaes_bl",
+  "target": "sequential",
+  "seed": 1,
+  "main": 0.02500005066394806,
+  "eikonal": 0.02375587821006775,
+  "ca_diffusion": 0.04121008142828941
+ }
+]

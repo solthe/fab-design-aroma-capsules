@@ -1,0 +1,8 @@
+{"rep": "voxel", "init": "warm_shells", "target": "sequential", "seed": 0, "wall_s": 71.0496, "loss": 0.0227, "onset_err": [0.0, 2.2054876741301435]}
+{"rep": "voxel", "init": "cold_layers", "target": "sequential", "seed": 0, "wall_s": 66.6588, "loss": 0.4187, "onset_err": [0.0, 14.933077574588216]}
+{"rep": "voxel", "init": "warm_shells", "target": "sequential", "seed": 1, "wall_s": 69.6596, "loss": 0.0226, "onset_err": [0.0, 2.2140071218185486]}
+{"rep": "voxel", "init": "cold_layers", "target": "sequential", "seed": 1, "wall_s": 61.3487, "loss": 0.3601, "onset_err": [0.0, 11.527374308193489]}
+{"rep": "voxel", "init": "warm_shells", "target": "sequential", "seed": 2, "wall_s": 62.5966, "loss": 0.0226, "onset_err": [0.0, 2.2140071218185486]}
+{"rep": "voxel", "init": "cold_layers", "target": "sequential", "seed": 2, "wall_s": 68.7832, "loss": 0.3463, "onset_err": [0.0, 10.290825989375572]}
+{"rep": "voxel", "init": "warm_shells", "target": "lavender_first", "seed": 0, "wall_s": 62.8502, "loss": 0.0159, "onset_err": [1.2399423582327351, 0.0]}
+{"rep": "voxel", "init": "cold_layers", "target": "lavender_first", "seed": 0, "wall_s": 67.6432, "loss": 0.4394, "onset_err": [15.08959917749796, 0.0]}

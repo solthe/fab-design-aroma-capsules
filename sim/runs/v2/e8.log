@@ -1,0 +1,12 @@
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "sequential", "seed": 0, "main": 0.0333, "eikonal": 0.0236, "ca_diffusion": 0.0439}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "sequential", "seed": 1, "main": 0.0333, "eikonal": 0.0238, "ca_diffusion": 0.0412}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "lavender_first", "seed": 0, "main": 0.0198, "eikonal": 0.0212, "ca_diffusion": 0.0557}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "lavender_first", "seed": 1, "main": 0.0221, "eikonal": 0.0149, "ca_diffusion": 0.037}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "burst_then_sustain", "seed": 0, "main": 0.0467, "eikonal": 0.0494, "ca_diffusion": 0.0835}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "burst_then_sustain", "seed": 1, "main": 0.0468, "eikonal": 0.0467, "ca_diffusion": 0.0848}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "alternating", "seed": 0, "main": 0.0386, "eikonal": 0.0218, "ca_diffusion": 0.0543}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes_bl", "target": "alternating", "seed": 1, "main": 0.0371, "eikonal": 0.018, "ca_diffusion": 0.0612}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes", "target": "sequential", "seed": 0, "main": 0.0333, "eikonal": 0.0241, "ca_diffusion": 0.0423}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes", "target": "lavender_first", "seed": 0, "main": 0.0553, "eikonal": 0.045, "ca_diffusion": 0.0593}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes", "target": "burst_then_sustain", "seed": 0, "main": 0.0819, "eikonal": 0.0695, "ca_diffusion": 0.0787}
+{"source": "runs/v2/e8_inputs.jsonl", "method": "cmaes", "target": "alternating", "seed": 0, "main": 0.0577, "eikonal": 0.0463, "ca_diffusion": 0.0903}

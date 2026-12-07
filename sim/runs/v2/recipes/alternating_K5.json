@@ -1,0 +1,137 @@
+{
+ "target": "alternating",
+ "loss": 0.03800898417830467,
+ "f2": [
+  55.797855377197266,
+  55.370521545410156
+ ],
+ "design": [
+  {
+   "depth_mm": [
+    0.0,
+    0.437
+   ],
+   "thickness_mm": 0.437,
+   "material": "gelatin",
+   "lime_mass": 0.5241,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.437,
+    1.5
+   ],
+   "thickness_mm": 1.063,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    1.5,
+    1.938
+   ],
+   "thickness_mm": 0.438,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 1.0
+  },
+  {
+   "depth_mm": [
+    1.938,
+    2.954
+   ],
+   "thickness_mm": 1.016,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    2.954,
+    6.0
+   ],
+   "thickness_mm": 3.046,
+   "material": "gelatin",
+   "lime_mass": 0.4759,
+   "lavender_mass": 0.0
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "operation": "mould a sphere",
+   "material": "gelatin",
+   "outer_diameter_mm": 6.09,
+   "thickness_mm": 3.046,
+   "layer_mass_mg": 148.0,
+   "lime_mg": 0.952,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.643,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 2,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 8.12,
+   "thickness_mm": 1.016,
+   "layer_mass_mg": 203.0,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 3,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 9.0,
+   "thickness_mm": 0.438,
+   "layer_mass_mg": 126.2,
+   "lime_mg": 0.0,
+   "lavender_mg": 2.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    1.585
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 4,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 11.13,
+   "thickness_mm": 1.063,
+   "layer_mass_mg": 424.3,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 5,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 12.0,
+   "thickness_mm": 0.437,
+   "layer_mass_mg": 229.6,
+   "lime_mg": 1.048,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.457,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  }
+ ]
+}

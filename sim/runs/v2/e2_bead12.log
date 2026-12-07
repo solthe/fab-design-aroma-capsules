@@ -1,0 +1,9 @@
+{"rep": "bead12", "init": "warm_shells", "target": "sequential", "seed": 0, "wall_s": 69.6397, "loss": 0.025, "onset_err": [0.0, 2.900457329776369]}
+{"rep": "bead12", "init": "cold_layers", "target": "sequential", "seed": 0, "wall_s": 61.784, "loss": 0.288, "onset_err": [0.0, 7.6810148565410845]}
+{"rep": "bead12", "init": "warm_shells", "target": "sequential", "seed": 1, "wall_s": 59.7172, "loss": 0.025, "onset_err": [0.0, 2.900457329776369]}
+{"rep": "bead12", "init": "cold_layers", "target": "sequential", "seed": 1, "wall_s": 62.3479, "loss": 0.2804, "onset_err": [0.0, 7.147612661668012]}
+{"rep": "bead12", "init": "warm_shells", "target": "sequential", "seed": 2, "wall_s": 58.0067, "loss": 0.025, "onset_err": [0.0, 2.900457329776369]}
+{"rep": "bead12", "init": "cold_layers", "target": "sequential", "seed": 2, "wall_s": 62.6985, "loss": 0.2282, "onset_err": [0.0, 6.0349506565910165]}
+{"rep": "bead12", "init": "warm_shells", "target": "lavender_first", "seed": 0, "wall_s": 63.503, "loss": 0.0179, "onset_err": [1.708187965894524, 0.0]}
+{"rep": "bead12", "init": "cold_layers", "target": "lavender_first", "seed": 0, "wall_s": 55.2441, "loss": 0.365, "onset_err": [10.312943732039503, 0.0]}
+{"rep": "bead12", "init": "warm_shells", "target": "lavender_first", "seed": 1, "wall_s": 59.2272, "loss": 0.0277, "onset_err": [1.4456271452863945, 0.0]}

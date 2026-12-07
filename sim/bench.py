@@ -106,7 +106,8 @@ def m_cmaes(ev, budget, seed, x0=None, sigma0=0.3):
     return best_x
 
 
-def m_bo(ev, budget, seed, x0=None, n_init=64, q=16, keep=384):
+def m_bo(ev, budget, seed, x0=None, n_init=48, q=16, keep=256):
+    """BoTorch GP + qLogEI (sequential greedy batches), on the GPU. GP cost is NOT counted in FSE."""
     import torch
     from botorch.models import SingleTaskGP
     from botorch.fit import fit_gpytorch_mll
@@ -115,15 +116,16 @@ def m_bo(ev, budget, seed, x0=None, n_init=64, q=16, keep=384):
     from botorch.optim import optimize_acqf
     from torch.quasirandom import SobolEngine
     torch.manual_seed(seed)
+    dev = torch.device("cuda")
     d = ev.d
     X = SobolEngine(d, scramble=True, seed=seed).draw(n_init).double()
     if x0 is not None:
         X[:len(x0)] = torch.tensor(np.asarray(x0), dtype=torch.double)
     Y = torch.tensor(ev(X.numpy())).double()
-    bounds = torch.stack([torch.zeros(d), torch.ones(d)]).double()
+    bounds = torch.stack([torch.zeros(d), torch.ones(d)]).double().to(dev)
     while ev.n < budget:
         idx = torch.argsort(Y)[:keep]                      # best points (bounded GP cost)
-        Xt, Yt = X[idx], (-torch.log(Y[idx])).unsqueeze(-1)
+        Xt, Yt = X[idx].to(dev), (-torch.log(Y[idx])).unsqueeze(-1).to(dev)
         gp = SingleTaskGP(Xt, Yt)
         try:
             fit_gpytorch_mll(ExactMarginalLogLikelihood(gp.likelihood, gp))
@@ -132,7 +134,7 @@ def m_bo(ev, budget, seed, x0=None, n_init=64, q=16, keep=384):
         acq = qLogExpectedImprovement(gp, best_f=Yt.max())
         qq = min(q, budget - ev.n)
         cand, _ = optimize_acqf(acq, bounds, q=qq, num_restarts=4, raw_samples=256, sequential=True)
-        cand = cand.detach()
+        cand = cand.detach().cpu()
         Yn = torch.tensor(ev(cand.numpy())).double()
         X, Y = torch.cat([X, cand]), torch.cat([Y, Yn])
     return X[int(torch.argmin(Y))].numpy()

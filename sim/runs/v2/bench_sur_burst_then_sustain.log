@@ -1,0 +1,5 @@
+{"method": "surrogate", "target": "burst_then_sustain", "seed": 0, "fse_used": 3500.0, "wall_s": 164.9158, "loss": 0.0489, "onset_err": [0.0, 1.8410149958921949], "f2": [37.69959259033203, 76.22257232666016]}
+{"method": "surrogate", "target": "burst_then_sustain", "seed": 1, "fse_used": 3500.0, "wall_s": 233.857, "loss": 0.0489, "onset_err": [0.0, 1.7915909355682018], "f2": [37.69959259033203, 77.31888580322266]}
+{"method": "surrogate", "target": "burst_then_sustain", "seed": 2, "fse_used": 3500.0, "wall_s": 317.46, "loss": 0.0759, "onset_err": [0.0, 7.76037319438449], "f2": [37.69959259033203, 55.97202682495117]}
+{"method": "surrogate", "target": "burst_then_sustain", "seed": 3, "fse_used": 3500.0, "wall_s": 340.9519, "loss": 0.0726, "onset_err": [0.0, 1.4662271078367404], "f2": [33.4498176574707, 70.0360107421875]}
+{"method": "surrogate", "target": "burst_then_sustain", "seed": 4, "fse_used": 3500.0, "wall_s": 343.744, "loss": 0.0559, "onset_err": [0.0, 1.717593877408234], "f2": [37.69959259033203, 60.64359664916992]}

@@ -1,0 +1,5 @@
+{"method": "surrogate", "target": "lavender_first", "seed": 0, "fse_used": 3500.0, "wall_s": 201.828, "loss": 0.0446, "onset_err": [9.134747050826686, 0.0], "f2": [50.70632553100586, 53.30373764038086]}
+{"method": "surrogate", "target": "lavender_first", "seed": 1, "fse_used": 3500.0, "wall_s": 295.9237, "loss": 0.0609, "onset_err": [8.906309658024476, 0.0], "f2": [47.245582580566406, 48.94776916503906]}
+{"method": "surrogate", "target": "lavender_first", "seed": 2, "fse_used": 3500.0, "wall_s": 318.78, "loss": 0.0276, "onset_err": [3.8571069707150407, 0.0], "f2": [61.19561767578125, 52.79668045043945]}
+{"method": "surrogate", "target": "lavender_first", "seed": 3, "fse_used": 3500.0, "wall_s": 328.3718, "loss": 0.0598, "onset_err": [8.640468764165279, 0.0], "f2": [48.153175354003906, 47.97431564331055]}
+{"method": "surrogate", "target": "lavender_first", "seed": 4, "fse_used": 3500.0, "wall_s": 336.7335, "loss": 0.032, "onset_err": [4.554892644204726, 0.0], "f2": [58.89380645751953, 52.04153060913086]}

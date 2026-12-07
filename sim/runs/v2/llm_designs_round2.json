@@ -1,0 +1,24 @@
+{"sequential": [
+[{"t":0.5,"m":"gelatin","a":"lime"},{"t":0.8,"m":"gelatin","a":"none"},{"t":2.8,"m":"gelatin","a":"lavender"},{"t":1.9,"m":"isomalt","a":"none"}],
+[{"t":0.5,"m":"gelatin","a":"lime"},{"t":0.8,"m":"gelatin","a":"none"},{"t":2.2,"m":"gelatin","a":"lavender"},{"t":2.5,"m":"isomalt","a":"lavender"}],
+[{"t":0.5,"m":"gelatin","a":"lime"},{"t":0.7,"m":"gelatin","a":"none"},{"t":0.5,"m":"isomalt","a":"lavender"},{"t":4.3,"m":"gelatin","a":"lavender"}],
+[{"t":0.5,"m":"gelatin","a":"lime"},{"t":0.8,"m":"gelatin","a":"none"},{"t":2.5,"m":"gelatin","a":"lavender"},{"t":2.2,"m":"cocoa_butter","a":"none"}]
+],
+ "lavender_first": [
+[{"t":0.7,"m":"gelatin","a":"lavender"},{"t":1.15,"m":"gelatin","a":"none"},{"t":0.9,"m":"gelatin","a":"lime"},{"t":3.25,"m":"isomalt","a":"none"}],
+[{"t":0.6,"m":"gelatin","a":"lavender"},{"t":1.2,"m":"gelatin","a":"none"},{"t":1.0,"m":"gelatin","a":"lime"},{"t":3.2,"m":"isomalt","a":"none"}],
+[{"t":0.7,"m":"gelatin","a":"lavender"},{"t":1.2,"m":"gelatin","a":"none"},{"t":0.8,"m":"gelatin","a":"lime"},{"t":3.3,"m":"isomalt","a":"none"}],
+[{"t":0.7,"m":"gelatin","a":"lavender"},{"t":1.1,"m":"gelatin","a":"none"},{"t":1.0,"m":"gelatin","a":"lime"},{"t":3.2,"m":"cocoa_butter","a":"none"}]
+],
+ "burst_then_sustain": [
+[{"t":0.6,"m":"gelatin","a":"lime"},{"t":0.9,"m":"gelatin","a":"none"},{"t":0.8,"m":"isomalt","a":"lavender"},{"t":3.7,"m":"cocoa_butter","a":"none"}],
+[{"t":0.6,"m":"gelatin","a":"lime"},{"t":0.9,"m":"gelatin","a":"none"},{"t":1.0,"m":"isomalt","a":"lavender"},{"t":3.5,"m":"isomalt","a":"none"}],
+[{"t":0.6,"m":"gelatin","a":"lime"},{"t":0.8,"m":"gelatin","a":"none"},{"t":2.0,"m":"gelatin","a":"lavender"},{"t":2.6,"m":"isomalt","a":"none"}],
+[{"t":0.6,"m":"gelatin","a":"lime"},{"t":0.9,"m":"gelatin","a":"none"},{"t":0.7,"m":"isomalt","a":"lavender"},{"t":3.8,"m":"isomalt","a":"none"}]
+],
+ "alternating": [
+[{"t":0.7,"m":"gelatin","a":"lime"},{"t":1.2,"m":"gelatin","a":"none"},{"t":0.8,"m":"gelatin","a":"lavender"},{"t":3.3,"m":"isomalt","a":"lime"}],
+[{"t":0.7,"m":"gelatin","a":"lime"},{"t":1.1,"m":"gelatin","a":"none"},{"t":0.6,"m":"isomalt","a":"lavender"},{"t":3.6,"m":"gelatin","a":"lime"}],
+[{"t":0.8,"m":"gelatin","a":"lime"},{"t":1.1,"m":"gelatin","a":"none"},{"t":0.8,"m":"gelatin","a":"lavender"},{"t":3.3,"m":"isomalt","a":"lime"}],
+[{"t":0.7,"m":"gelatin","a":"lime"},{"t":1.2,"m":"gelatin","a":"none"},{"t":0.5,"m":"isomalt","a":"lavender"},{"t":3.6,"m":"gelatin","a":"lime"}]
+]}

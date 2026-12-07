@@ -1,0 +1,5 @@
+{"method": "surrogate", "target": "sequential", "seed": 0, "fse_used": 3500.0, "wall_s": 167.7994, "loss": 0.0518, "onset_err": [0.0, 6.829179565791315], "f2": [46.122222900390625, 51.66164779663086]}
+{"method": "surrogate", "target": "sequential", "seed": 1, "fse_used": 3500.0, "wall_s": 222.2011, "loss": 0.0471, "onset_err": [0.0, 6.531198661030469], "f2": [46.122222900390625, 53.8656120300293]}
+{"method": "surrogate", "target": "sequential", "seed": 2, "fse_used": 3500.0, "wall_s": 303.3279, "loss": 0.0519, "onset_err": [0.0, 7.115558412014924], "f2": [46.122222900390625, 51.60072326660156]}
+{"method": "surrogate", "target": "sequential", "seed": 3, "fse_used": 3500.0, "wall_s": 319.0383, "loss": 0.0501, "onset_err": [0.0, 6.333036147864842], "f2": [44.54943084716797, 53.56249237060547]}
+{"method": "surrogate", "target": "sequential", "seed": 4, "fse_used": 3500.0, "wall_s": 326.059, "loss": 0.036, "onset_err": [0.0, 3.4114682288519926], "f2": [46.122222900390625, 62.26766586303711]}

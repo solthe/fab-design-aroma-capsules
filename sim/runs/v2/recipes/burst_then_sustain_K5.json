@@ -1,0 +1,137 @@
+{
+ "target": "burst_then_sustain",
+ "loss": 0.03664306178689003,
+ "f2": [
+  41.99128341674805,
+  76.75581359863281
+ ],
+ "design": [
+  {
+   "depth_mm": [
+    0.0,
+    0.306
+   ],
+   "thickness_mm": 0.306,
+   "material": "gelatin",
+   "lime_mass": 1.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.306,
+    0.96
+   ],
+   "thickness_mm": 0.654,
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.96,
+    3.456
+   ],
+   "thickness_mm": 2.496,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 1.0
+  },
+  {
+   "depth_mm": [
+    3.456,
+    5.58
+   ],
+   "thickness_mm": 2.124,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    5.58,
+    6.0
+   ],
+   "thickness_mm": 0.42,
+   "material": "cocoa_butter",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "operation": "mould a sphere",
+   "material": "cocoa_butter",
+   "outer_diameter_mm": 0.84,
+   "thickness_mm": 0.42,
+   "layer_mass_mg": 0.3,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.0
+   ],
+   "notes": "temper cocoa butter (melt 45 C, cool 27 C, rework 31-32 C); aroma dissolved in the fat; dip or spray, set at 15-18 C"
+  },
+  {
+   "step": 2,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 5.09,
+   "thickness_mm": 2.124,
+   "layer_mass_mg": 85.8,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 3,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 10.08,
+   "thickness_mm": 2.496,
+   "layer_mass_mg": 584.1,
+   "lime_mg": 0.0,
+   "lavender_mg": 2.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.342
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  },
+  {
+   "step": 4,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "isomalt",
+   "outer_diameter_mm": 11.39,
+   "thickness_mm": 0.654,
+   "layer_mass_mg": 343.7,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    0.0,
+    0.0
+   ],
+   "notes": "melt isomalt at 160 C, cool to ~120-130 C BEFORE adding aroma (limonene boils at 176 C, linalool at 198 C; volatile loss rises with temperature); pan or dip, cool to set"
+  },
+  {
+   "step": 5,
+   "operation": "dip coating (repeat dips to build thickness) or a two-part shell mould",
+   "material": "gelatin",
+   "outer_diameter_mm": 12.0,
+   "thickness_mm": 0.306,
+   "layer_mass_mg": 164.4,
+   "lime_mg": 2.0,
+   "lavender_mg": 0.0,
+   "aroma_conc_pct_w_w": [
+    1.217,
+    0.0
+   ],
+   "notes": "10-25% gelatin solution at 40-50 C with aroma emulsified; dip, chill at 4-10 C to gel"
+  }
+ ]
+}

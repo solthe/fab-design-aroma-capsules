@@ -1,0 +1,19 @@
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+{"method": "llm_bo", "target": "sequential", "seed": 0, "fse_used": 500.0, "wall_s": 7344.9405, "loss": 0.0519, "onset_err": [0.0, 7.115558412014924], "f2": [46.122222900390625, 51.60072326660156]}
+{"method": "llm_bo", "target": "sequential", "seed": 1, "fse_used": 500.0, "wall_s": 4806.0344, "loss": 0.0519, "onset_err": [0.0, 7.117773797506881], "f2": [46.122222900390625, 51.4627571105957]}
+{"method": "llm_bo", "target": "sequential", "seed": 2, "fse_used": 500.0, "wall_s": 5083.1736, "loss": 0.0523, "onset_err": [0.0, 6.8351534987799605], "f2": [45.06697082519531, 52.43691635131836]}
+{"method": "llm_bo", "target": "sequential", "seed": 3, "fse_used": 500.0, "wall_s": 6496.3349, "loss": 0.0485, "onset_err": [0.0, 1.3560545715023586], "f2": [41.91432189941406, 54.2442626953125]}
+{"method": "llm_bo", "target": "sequential", "seed": 4, "fse_used": 500.0, "wall_s": 6942.9439, "loss": 0.0485, "onset_err": [0.0, 1.3560545715023586], "f2": [41.91432189941406, 54.2442626953125]}
+{"method": "llm_bo", "target": "lavender_first", "seed": 0, "fse_used": 500.0, "wall_s": 5443.7886, "loss": 0.0261, "onset_err": [1.7175346950965409, 0.0], "f2": [68.64816284179688, 48.94776916503906]}
+{"method": "llm_bo", "target": "lavender_first", "seed": 1, "fse_used": 500.0, "wall_s": 2585.8215, "loss": 0.0283, "onset_err": [1.9477096023451939, 0.0], "f2": [62.55109786987305, 49.4091682434082]}
+{"method": "llm_bo", "target": "lavender_first", "seed": 2, "fse_used": 500.0, "wall_s": 4069.6679, "loss": 0.026, "onset_err": [1.608203268753405, 0.0], "f2": [68.46125793457031, 48.94776916503906]}
+{"method": "llm_bo", "target": "lavender_first", "seed": 3, "fse_used": 500.0, "wall_s": 3977.4511, "loss": 0.0264, "onset_err": [2.066617552468969, 0.0], "f2": [70.05134582519531, 48.94776916503906]}
+{"method": "llm_bo", "target": "lavender_first", "seed": 4, "fse_used": 500.0, "wall_s": 5742.2112, "loss": 0.0355, "onset_err": [3.4133761431743377, 0.0], "f2": [59.54894256591797, 48.507198333740234]}
+{"method": "llm_bo", "target": "burst_then_sustain", "seed": 0, "fse_used": 500.0, "wall_s": 7465.0401, "loss": 0.0929, "onset_err": [0.0, 3.202007174152989], "f2": [29.666296005249023, 68.44005584716797]}
+{"method": "llm_bo", "target": "burst_then_sustain", "seed": 1, "fse_used": 500.0, "wall_s": 7072.0032, "loss": 0.0585, "onset_err": [0.0, 2.1776189147815757], "f2": [35.53962707519531, 71.73897552490234]}
+{"method": "llm_bo", "target": "burst_then_sustain", "seed": 2, "fse_used": 500.0, "wall_s": 5786.301, "loss": 0.0584, "onset_err": [0.0, 2.1831012699759107], "f2": [35.53962707519531, 72.90921020507812]}
+{"method": "llm_bo", "target": "burst_then_sustain", "seed": 3, "fse_used": 500.0, "wall_s": 5860.6515, "loss": 0.0665, "onset_err": [0.0, 1.407727656591307], "f2": [34.834774017333984, 68.01258087158203]}
+{"method": "llm_bo", "target": "burst_then_sustain", "seed": 4, "fse_used": 500.0, "wall_s": 5603.0922, "loss": 0.0926, "onset_err": [0.0, 5.748927753484442], "f2": [32.83654022216797, 58.229793548583984]}
+{"method": "llm_bo", "target": "alternating", "seed": 0, "fse_used": 500.0, "wall_s": 3192.753, "loss": 0.0482, "onset_err": [1.6690081568905377, 5.01441545243126], "f2": [48.96163558959961, 54.1280517578125]}
+{"method": "llm_bo", "target": "alternating", "seed": 1, "fse_used": 500.0, "wall_s": 2806.8139, "loss": 0.0495, "onset_err": [1.6690081568905377, 5.482121116203107], "f2": [48.32135009765625, 54.83784484863281]}
