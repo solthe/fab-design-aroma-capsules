@@ -236,11 +236,10 @@ hydrated gelatin (D = 5e-10 m^2/s) and leakage ahead of the front (extra physics
 
 - No design relies on an artefact of the main solver: the eikonal solver gives the same or lower
   loss everywhere.
-- Gel diffusion costs 0.01-0.04 (it blurs the pulses). The ranking of methods survives on 3 of 4
-  targets; on burst the cmaes_bl design is slightly worse than CMA-ES under diffusion
-  (0.084 vs 0.079): its sharp graded lime burst is what diffusion smears most. Optimising with the
-  diffusion model is the obvious next step; we did not do it (the CA solver is not differentiable
-  and is about 100x slower).
+- The CA solver gives losses 0.01-0.04 higher, and on burst it ranks the cmaes_bl design slightly
+  behind CMA-ES (0.084 vs 0.079). **Correction (E14):** we first attributed this to gel diffusion. It is
+  not: switching diffusion off inside the CA changes its losses by at most 0.004. The gap comes
+  from the CA's erosion rule, whose front runs 10-15% ahead of the analytic solution (see E14).
 - On sequential, CMA-ES and cmaes_bl found the SAME functional design (lime coat 0.5 mm, blank gelatin
   delay 0.75 mm, lavender coat 0.5 mm; everything inside is irrelevant filler). As PILL-CoDe notes,
   many designs give the same curve: the inner core is free for other goals (cost, texture, sugar).
@@ -379,3 +378,66 @@ error). 3 seeds, means.
   0.3 mm resolution: a size chart in one variable cannot reach the measure-everything level of E11.
 - Product reading: sell 3 variants ("slow / medium / fast dissolver") with a 1-minute calibration
   sweet; this is cheaper than one fully personalised capsule and captures most of the gain.
+
+## E14. Diffusion-aware exact dosing, and a correction to E8 (`diffusion.py`, `e14_attrib.py`)
+Gel diffusion is linear in the aroma field, so the mouth-air curve stays linear in the per-coat doses
+even with diffusion: `diffusion.py` simulates erosion exactly as `aroma_sim` plus per-material
+diffusion in the intact solid (D as in the CA solver; cells under 20% solid act as sinks, which keeps
+the explicit scheme stable), one unit-dose channel per coat, so the exact convex dosing applies
+unchanged (`make_vec_eval_bld`). Check: with D = 0 it reproduces aroma_sim to 1e-6.
+
+Before optimising with it, we measured how much diffusion matters (the 12 E8 designs):
+
+| solver | loss change from switching diffusion on (median, range) |
+|---|---|
+| ours (`diffusion.py`) | -0.0025 (-0.0046 to -0.0004): a slight improvement |
+| independent CA (`indep/hifi_ca.py`) | -0.0005 (-0.0036 to +0.0007): none |
+
+So diffusion is negligible on the 60 s timescale in BOTH solvers (L^2/D: 0.3 mm of gelatin takes
+about 3 minutes), as the first version of RELATED_PHARMA.md had said. The 0.01-0.04 gap of the CA in
+E8 is numerical: on a uniform gelatin sphere (analytic released fraction 1 - ((R - d(t))/R)^3) the
+CA releases 0.456 at 10 s and 0.764 at 20 s versus 0.400 and 0.690 analytic, i.e. its front runs
+10-15% fast (its diagonal-exposure rule); aroma_sim gives 0.395 and 0.681 (within 1.5%). A 10-15%
+faster front is equivalent to a faster eater, which E5 shows costs this much.
+Consequences: we did not run the diffusion-aware optimisation (expected gain < 0.005); E8's
+conclusion is that two independent discretisations agree (main, eikonal) and the third (CA) is off by
+a known front-speed artefact; earlier statements that "diffusion costs 0.01-0.04" are withdrawn.
+
+## E15. Design space in the QbD sense (`e15_design_space.py`, `runs/v2/figs/design_space.png`)
+Where does each capsule meet the spec (f2 >= 50, both aromas)? 20 x 20 log grid over the two
+parameters that matter most (E10), gelatin sucking speed (0.05-0.15 mm/s) x mouth clearance
+(0.1-0.5 /s), all other parameters nominal; designs at 0.3 mm coats.
+
+| share of the map that passes | sequential | lavender first | alternating |
+|---|---|---|---|
+| nominal 5-coat recipe (E7) | 19% | 20% | 15% |
+| robust, mean loss over 8 draws (E9) | 30% | 30% | 7% |
+| 3-variant size chart by gelatin speed (E13) | 47% | 44% | 34% |
+| 6-variant chart, 3 speed x 2 clearance bands (E13b) | 44% | 52% | 41% |
+
+- The pass region is a diagonal band: a faster dissolver is compensated by a faster clearance (both
+  shorten the time the aroma spends before and in the mouth air). A design is a band, not a point.
+- Slow clearance (below about 0.15 /s, a mouth-air time constant of 7 s or more) is almost out of
+  reach: 0-11% of those cells pass for any design. The mouth itself blurs the pulses, consistent with
+  E4's resolution argument. We have not proved it is a hard limit.
+- The size charts more than double the pass region, but they have a hole at the typical eater (the
+  grid cell nearest nominal fails for every chart on all three targets, losses 0.042-0.073). We guessed
+  this came from randomising clearance inside each variant's training draws. E13b tested that and the
+  guess was wrong: banding on clearance too leaves the hole. The likelier cause is that each variant is
+  trained with the OTHER 8 rates randomised, while the map holds them at nominal, so the typical eater
+  is not where any variant is centred. Fix (not run): include the nominal eater in every variant's
+  training draws.
+
+## E13b. A 2D size chart: gelatin speed x clearance (`e13_sizes.py --B 3 --Blam 2`)
+Six variants (3 gelatin-speed bands x 2 clearance bands, each measured with 10% error), otherwise as
+E13. 3 seeds, the same 64 held-out eaters. Means over seeds:
+
+| | sequential p50 / p90 / pass | lavender first | alternating |
+|---|---|---|---|
+| 3 variants (E13) | 0.051 / 0.112 / 31% | 0.051 / 0.151 / 29% | 0.075 / 0.168 / 12% |
+| 6 variants (3 x 2) | 0.049 / 0.092 / 32% | 0.053 / 0.099 / 28% | 0.068 / 0.130 / 17% |
+
+The second axis does little for the median or the pass share, but it cuts the 90th percentile by 18%,
+34% and 23%. Its value is for the worst-served eaters (fast or slow clearance), which E15 also shows.
+It costs a second calibration (clearance, e.g. from a breath measurement of a single puff) and twice
+as many variants.

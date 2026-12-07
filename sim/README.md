@@ -30,7 +30,8 @@ The v1 results below used placeholder rates and are kept for the record.
    helps the tail but not the f2 pass rate (E5), so measuring the rates comes before more optimisation.
 5. Gradient refinement in a printable bead grid, started from the best coats, gains another 10-36% (E2);
    started from random layers it stays 10x worse.
-6. Designs hold up in two independent solvers; gel diffusion costs 0.01-0.04 (E8). Recipes with
+6. Designs hold up in an independent eikonal solver; a cellular-automaton solver is 0.01-0.04 worse,
+   traced to its front running 10-15% fast (E14); gel diffusion is negligible (< 0.004) (E8, E14). Recipes with
    per-coat doses are in `runs/v2/recipes/` (E7). Safe refinement (simulate the built design, keep
    the best) removes the snap collapse of plain refinement (E2b).
 7. No objective, including two built on an exact convex reformulation of the FDA f2 test, lifts the
@@ -38,11 +39,16 @@ The v1 results below used placeholder rates and are kept for the record.
    information. The gelatin dissolution speed explains 29-37% of the error (E10). In a virtual lab,
    4 measurements chosen by sensitivity beat 4 random ones in 75-81% of hidden truths (p <= 0.01) and
    come close to measuring everything (E11). A 3-4 variant "size chart" by gelatin speed cuts the
-   held-out median loss by 21-26% (E13). Designing for perceived intensity (exact inversion of a
+   held-out median loss by 21-26% (E13); adding a clearance axis (6 variants) cuts the 90th
+   percentile by a further 18-34% (E13b). Designing for perceived intensity (exact inversion of a
    power-law + adaptation model) did not help (E12).
+8. Design space in the Quality-by-Design sense (E15): each capsule passes in a diagonal band of
+   (gelatin speed, clearance); size charts more than double the band, slow clearance (< 0.15 /s) is
+   almost out of reach, and the charts leave a hole at the typical eater (open fix in EXPERIMENTS.md).
 
 ![matched budget](runs/v2/figs/bench.png)
 ![curves](runs/v2/figs/curves.png)
+![design space](runs/v2/figs/design_space.png)
 ![resolution](runs/v2/figs/resolution.png) ![coats](runs/v2/figs/pareto.png)
 
 **New files**
@@ -60,8 +66,10 @@ The v1 results below used placeholder rates and are kept for the record.
 | `check_independent.py`, `indep/` | E8: eikonal and cellular-automaton + gel-diffusion solvers. |
 | `e2b_ladder.py` | E2b: refinement that simulates the built design and keeps the best. |
 | `chance.py` | E9: f2-aware convex dosing (entropic risk, hinge + pass-share search) and the E5 objectives at any t_min. |
-| `e10_sensitivity.py`, `e11_measure.py`, `e13_sizes.py` | E10 sensitivity (given-data first-order Sobol), E11 virtual lab, E13 size chart. |
+| `e10_sensitivity.py`, `e11_measure.py`, `e13_sizes.py` | E10 sensitivity (given-data first-order Sobol), E11 virtual lab, E13 size chart (`--Blam 2`: 2D chart, E13b). |
+| `e15_design_space.py` | E15: pass/fail maps over gelatin speed x clearance for each design and chart. |
 | `e12_perception.py` | E12: perception model (power law + adaptation), exact inversion, pre-compensated design. |
+| `diffusion.py`, `e14_attrib.py` | E14: diffusion-aware transport (exact dosing still applies) and the diffusion/erosion attribution. |
 | `export_page_data.py` | Data for the interactive report in `../page/`. |
 | `fabricate.py` | E7: coating recipe with per-coat aroma doses; multi-tool ring G-code for bead designs. |
 | `scores.py` | A small language for aroma scores (pulse / hold / ramp / decay) that compiles to target curves. |

@@ -65,6 +65,8 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 @media(max-width:600px){.strip{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3.6em;font-size:13px}table{font-size:13px}th,td{padding:6px 4px}.fig.sec{min-height:300px}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.dot,.med{transition:left .35s ease}}
+.dsgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:12px}
+.dsgrid figure{margin:0}.dsgrid figcaption{min-height:2.9em}.dsgrid svg{width:100%;height:auto;display:block}.dsgrid .ax{font-size:9px;fill:var(--mut)}
 </style></head>
 <body>
 <header class="band" style="border-top:0">
@@ -128,16 +130,19 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <div class="two" style="margin-top:24px">
 <div><h3>Virtual lab: measure k rates, redesign, test at the hidden truth</h3><div class="scroll"><table id="te11"></table></div>
 <p class="sm mut" style="margin-top:8px">16 hidden truths per target; each experiment reads one rate with 10% error. Median loss at the truth, with the share passing f2 in brackets. With 4 experiments, targeted beats random in 75–81% of truths (Wilcoxon p ≤ 0.01). With 1–2 the medians favour targeting, but the difference is not significant.</p></div>
-<div><h3>A size chart: B variants by gelatin speed</h3><div class="scroll"><table id="te13"></table></div>
-<p class="sm mut" style="margin-top:8px">Each held-out eater gets the variant for their measured gelatin speed (10% error). Held-out median loss, with pass share in brackets. Three or four variants cut the median by 21–26% and the 90th percentile by 25–37%.</p></div>
+<div><h3>A size chart: variants by gelatin speed</h3><div class="scroll"><table id="te13"></table></div>
+<p class="sm mut" style="margin-top:8px">Each held-out eater gets the variant for their measured gelatin speed (10% error). Held-out median loss, with pass share in brackets. Three or four variants cut the median by 21–26% and the 90th percentile by 25–37%. Sorting by clearance too (3 × 2 = 6 variants, a second calibration) leaves the median alone but cuts the 90th percentile by another 18–34%.</p></div>
 </div>
+<h3 style="margin-top:24px">Design space: which eaters each capsule serves</h3>
+<p class="sm">In Quality by Design, a product comes with the region of conditions where it meets its spec. Each map spans the literature ranges of the two rates that matter most; orange cells pass f2 for both aromas, the dot is the typical eater. <span id="dsnote"></span></p>
+<div id="ds" class="dsgrid"></div>
 </div></section>
 
 <section class="band" id="check"><div class="in">
 <div class="two">
-<div><h2>Two independent solvers agree; gel diffusion blurs the pulses</h2>
-<p>The final designs were re-simulated with solvers that share no code with the main one: an eikonal arrival-time solver (same physics, different numerics, as in Shape from Release) and a cellular automaton that adds aroma diffusion inside wet gelatin. The eikonal solver gives the same or lower loss. Diffusion costs 0.01–0.04, and the method ranking holds on 3 of 4 targets.</p>
-<p class="sm mut">On burst, our sharp graded lime pulse is what diffusion smears most, so CMA-ES's design edges ahead (0.079 vs 0.084). Optimising with diffusion is the next step for the simulator.</p></div>
+<div><h2>An independent solver agrees; a second one was wrong, and we found out why</h2>
+<p>The final designs were re-simulated with solvers that share no code with the main one: an eikonal arrival-time solver (same physics, different numerics, as in Shape from Release) and a cellular automaton that adds aroma diffusion inside wet gelatin. The eikonal solver gives the same or lower loss. The automaton is 0.01–0.04 worse. We first blamed diffusion, but switching diffusion off changes its losses by at most 0.004. On a dissolving sphere with an exact answer, its front runs 10–15% fast, while our simulator is within 1.5%.</p>
+<p class="sm mut">Diffusion is linear in the aroma, so we also built a diffusion-aware version of the exact dosing. With diffusion off it matches the simulator to 1e-6; with it on, losses change by less than 0.005, so optimising with it was not worth running.</p></div>
 <div class="scroll"><table id="te8"></table></div>
 </div></div></section>
 
@@ -181,7 +186,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <ul>
 <li>All results are simulated. Rates are from the literature, with wide ranges (E5).</li>
 <li>Mouth air is one well-mixed volume; there is no retronasal transport or saliva flow.</li>
-<li>Diffusion in gelatin is ignored by the optimiser (E8).</li>
+<li>Gel diffusion is negligible at this timescale (E14), but swelling and saliva flow are not modelled.</li>
 <li>No robust objective raised the f2 pass rate above about 28% under literature ranges (E9). Perceptual pre-compensation did not help (E12).</li>
 <li>The perception model has literature-typical, unfitted parameters.</li>
 </ul></div>
@@ -193,7 +198,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <li><b>Three sizes.</b> Make slow, medium and fast variants, and a gelatin calibration sweet that picks one for each taster.</li>
 <li><b>Make the sequential capsule.</b> Use the 5-coat recipe at 0.3 mm: a gelatin core, an isomalt timer and three gelatin coats.</li>
 <li><b>Check release.</b> Collect headspace at timed intervals in a chewing simulator, or with a simple sniff-panel timeline; compare onset times with the simulation.</li>
-<li><b>If time allows:</b> add diffusion to the optimiser, and try a printed bead design for a pattern that coats cannot make.</li>
+<li><b>If time allows:</b> try a printed bead design, with dilution inks, for a pattern that coats cannot make.</li>
 </ol>
 <p class="sm mut">Full experiment log with every failure: sim/EXPERIMENTS.md. Pharma background: docs/RELATED_PHARMA.md. Plain-language guide: docs/CONCEPTS_GUIDE.md.</p>
 </div></div>
@@ -375,7 +380,7 @@ function tables(){
   }
   document.getElementById("te5").innerHTML = o + "</tbody>";
   // E8
-  o = `<thead><tr><th>Target</th><th>Design</th><th class="n">Main</th><th class="n">Eikonal</th><th class="n">With diffusion</th></tr></thead><tbody>`;
+  o = `<thead><tr><th>Target</th><th>Design</th><th class="n">Main</th><th class="n">Eikonal</th><th class="n">Automaton</th></tr></thead><tbody>`;
   for(const t of T) for(const k of ["cmaes_bl","cmaes"]){
     const R = D.e8.filter(r=>r.target===t&&r.method===k), m = f => med(R.map(r=>r[f]));
     if(R.length) o += `<tr><td>${k==="cmaes_bl"?TN[t]:""}</td><td>${k==="cmaes_bl"?"Ours":"CMA-ES"}</td><td class="n">${f3(m("main"))}</td><td class="n">${f3(m("eik"))}</td><td class="n">${f3(m("ca"))}</td></tr>`;
@@ -420,7 +425,8 @@ function tablesNew(){
   document.getElementById("te11").innerHTML = o + `</tbody>`;
   // E13
   o = `<thead><tr><th>Variants</th>${TT.map(t=>`<th class="n">${TN[t]}</th>`).join("")}</tr></thead><tbody>`;
-  for(const B of [1,2,3,4]) o += `<tr><td>${B}</td>${TT.map(t=>{const R=D.e13.filter(r=>r.target===t&&r.B===B); if(!R.length) return `<td class="n">–</td>`; const v=R.reduce((a,r)=>a+r.p50,0)/R.length, ps=Math.round(100*R.reduce((a,r)=>a+r.f2pass,0)/R.length); return `<td class="n${B>1?" best":""}">${f3(v)} (${ps}%)</td>`;}).join("")}</tr>`;
+  for(const B of [1,2,3,4]) o += `<tr><td>${B}</td>${TT.map(t=>{const R=D.e13.filter(r=>r.target===t&&r.B===B&&r.Blam===1); if(!R.length) return `<td class="n">–</td>`; const v=R.reduce((a,r)=>a+r.p50,0)/R.length, ps=Math.round(100*R.reduce((a,r)=>a+r.f2pass,0)/R.length); return `<td class="n${B>1?" best":""}">${f3(v)} (${ps}%)</td>`;}).join("")}</tr>`;
+  o += `<tr><td>3 × 2 (also by clearance)</td>${TT.map(t=>{const R=D.e13.filter(r=>r.target===t&&r.B===3&&r.Blam===2); if(!R.length) return `<td class="n">–</td>`; const v=R.reduce((a,r)=>a+r.p50,0)/R.length, ps=Math.round(100*R.reduce((a,r)=>a+r.f2pass,0)/R.length); return `<td class="n best">${f3(v)} (${ps}%)</td>`;}).join("")}</tr>`;
   document.getElementById("te13").innerHTML = o + `</tbody>`;
   // E12
   o = `<thead><tr><th>Target</th><th class="n">Design for raw target</th><th class="n">Pre-compensated</th></tr></thead><tbody>`;
@@ -428,7 +434,18 @@ function tablesNew(){
     o += `<tr><td>${TN[t]}</td><td class="n best">${f3(med(a))}</td><td class="n">${f3(med(b))}</td></tr>`; }
   document.getElementById("te12").innerHTML = o + `</tbody><caption class="sm mut" style="caption-side:bottom;text-align:left;padding-top:8px">Perceived-curve loss, median of 3 seeds (lower is better).</caption>`;
 }
-function render(){ bindSeg(); drawSection(); drawCurves(); drawStrip(); drawE4(); drawE6(); recipe(); drawSens(); }
+function drawDS(){
+  const k = st.t.slice(0,3), E = D.e15 && D.e15[k], el = document.getElementById("ds");
+  if(!E){ el.innerHTML = `<p class="sm mut">Not computed for this target (burst); pick another target in the explorer.</p>`; document.getElementById("dsnote").textContent=""; return; }
+  const LB = {nominal:"One capsule, typical eater",robust:"One robust capsule",sizes3:"3 sizes by gelatin speed",sizes3x2:"6 sizes: speed × clearance"};
+  const N = E.v_gel.length, c = 9, W = N*c, lv = Math.log, x0 = lv(E.v_gel[0]), x1 = lv(E.v_gel[N-1]), y0 = lv(E.lam[0]), y1 = lv(E.lam[N-1]);
+  const px = v => (lv(v)-x0)/(x1-x0)*(W-c)+c/2, py = l => W-((lv(l)-y0)/(y1-y0)*(W-c)+c/2);
+  el.innerHTML = Object.keys(LB).filter(n=>E.maps[n]).map(n=>{ const P = E.maps[n].passed; let cells="", np=0;
+    for(let i=0;i<N;i++) for(let j=0;j<N;j++){ if(P[i][j]) np++; cells += `<rect x="${j*c}" y="${W-(i+1)*c}" width="${c}" height="${c}" style="fill:${P[i][j]?"var(--ours)":"var(--rule)"}"/>`; }
+    return `<figure><figcaption class="sm"><b>${LB[n]}</b> · passes ${Math.round(100*np/(N*N))}%</figcaption><svg viewBox="-34 -4 ${W+40} ${W+30}" role="img" aria-label="${LB[n]} pass map">${cells}<circle cx="${px(E.nominal_point[0])}" cy="${py(E.nominal_point[1])}" r="4" style="fill:var(--ink);stroke:var(--bg);stroke-width:1.5"/><text x="${W/2}" y="${W+20}" text-anchor="middle" class="ax">gelatin speed 0.05–0.15 mm/s →</text><text transform="translate(-10 ${W/2}) rotate(-90)" text-anchor="middle" class="ax">clearance 0.1–0.5 /s →</text></svg></figure>`; }).join("");
+  document.getElementById("dsnote").textContent = "Slow clearance (bottom rows) is almost out of reach: the mouth itself blurs the pulses. The size charts more than double the region but miss the typical eater, because each variant was trained with the other eight rates randomised; the fix is to include the typical eater in every variant's training draws.";
+}
+function render(){ bindSeg(); drawDS(); drawSection(); drawCurves(); drawStrip(); drawE4(); drawE6(); recipe(); drawSens(); }
 tables(); t500(); tablesNew(); render();
 const ro = new ResizeObserver(() => { drawSection(); drawCurves(); drawE4(); drawE6(); });
 [cv, cs, document.getElementById("e4"), document.getElementById("e6")].forEach(el => ro.observe(el));

@@ -50,7 +50,7 @@ For diffusion, the rule of thumb is **t ≈ L²/D**. Here *L* is the distance th
 
 A chew lasts about 60 s, so leaking through a layer is far too slow to set the schedule. Diffusion through glassy isomalt or solid fat is slower still. The timing therefore has to come from **the dissolving front reaching the aroma**, helped along by the bite. This is why the main simulator leaves diffusion out (its optional surface `leak` is off by default).
 
-"Too slow to set the schedule" is not the same as "zero". The independent cellular-automaton check (section 4) puts gel diffusion back in. In E8 it raised the loss of the final designs by about 0.01–0.02, because a little aroma leaks ahead of the front and blurs the pulses. The designs still work, but this is a real effect the optimizer ignores.
+"Too slow to set the schedule" is not the same as "zero". The independent cellular-automaton check (section 4) puts gel diffusion back in. We first read E8 as "diffusion raises the loss by 0.01–0.02", but that was wrong. Switching diffusion off inside that solver changes its losses by at most 0.004 (E14). The difference came from the cellular automaton's erosion front, which runs 10–15% faster than the exact answer for a dissolving sphere. Diffusion really is too slow to matter here.
 
 ---
 
@@ -125,7 +125,7 @@ One lesson from E0: gradient checks must run in double precision (float64). In s
 - **The eikonal solver** (`indep/eikonal.py`) computes *the same physics in a different way*. Instead of stepping through time, it computes for every cell one number, the **arrival time T(x)**: the moment the dissolving front first reaches point *x*. The equation is the **eikonal equation**, **v·|∇T| = 1**: moving a small distance *d* deeper costs *d / v* seconds (1/*v* is called the **slowness**). T is the fastest route in from the surface measured in time, not distance, which is exactly how the wildfire behaves. The code finds it like a shortest-path search on a map, with 16 neighbours per cell (including "knight moves") so fronts can bend smoothly, and with the speeds switched at the bite. This is the formulation of *Shape from Release* (Panetta et al., SIGGRAPH Asia 2022), our closest numerical relative. Here it is only a check: another way to compute the same thing, so we are not fooled by our own solver.
 - **The cellular automaton with gel diffusion** (`indep/hifi_ca.py`) erodes cells one by one with explicit time steps, like pharma voxel-erosion models, and adds physics the design model leaves out: aroma **diffusion** inside hydrated gelatin, leaking ahead of the front, and optional random cell-to-cell variation in speed.
 
-If an optimized design only worked in the simulator it was optimized against, it would have found a loophole, and these checks would expose it. In E8 (first four sequential designs) the main simulator gave losses of 0.025–0.027, the eikonal solver 0.022–0.024 (agreement: same physics, different numerics), and the cellular automaton with diffusion 0.032–0.044 (the diffusion effect from section 2).
+If an optimized design only worked in the simulator it was optimized against, it would have found a loophole, and these checks would expose it. In E8 (first four sequential designs) the main simulator gave losses of 0.025–0.027, the eikonal solver 0.022–0.024 (agreement: same physics, different numerics), and the cellular automaton 0.032–0.044. That last gap is the automaton's own error, not physics: its front moves 10–15% too fast when tested against the exact sphere solution (E14). A check solver has to be checked too.
 
 **The sim-to-real gap** (L18) is the difference between what any simulator predicts and what a real capsule does in a real mouth. Speeds measured on other foods, the chewing factors, saliva flow and human variation all contribute. Verification can make it smaller but never remove it. Only lab measurements can measure it: a chewing or retronasal-aroma simulator with PTR-MS or GC-MS, then in-nose measurements on eaters (`RELATED_PHARMA.md`, "In-vitro validation route").
 
@@ -238,7 +238,7 @@ The speeds come from papers on other foods. The ×10 chewing factor for isomalt 
 
 **What E5 found (a mostly negative result, reported as such).** **Parameter uncertainty dominates design quality**: every design's held-out median loss was 2–5× its nominal loss (lavender first: 0.020 at nominal, 0.093 held-out median). The robust design traded nominal fit for a better worst-case tail (lower 90th percentile on all 4 targets), but its f2 pass rate got *worse* on 3 of 4 targets: averaging the loss flattens the curves, and f2 punishes a flat curve everywhere. The practical conclusion: until the speeds are measured, a better optimizer buys little.
 
-**What came after E5 (E9-E13).** We tried to design for the pass rate itself. The f2 test has a neat
+**What came after E5 (E9-E15).** We tried to design for the pass rate itself. The f2 test has a neat
 property: it passes when a single number X (the average squared miss of the cumulative curve, divided
 by 99) is at most 1, and X is a convex bowl in the aroma doses, so even "risk-aware" dosing stays an
 exact convex problem. It still did not help: no objective lifted the held-out pass rate above about
@@ -249,6 +249,11 @@ parameter explains on its own) found one dominant knob, the gelatin dissolution 
 measurements chosen by that ranking beat 4 random ones, significantly, and come close to measuring
 everything. Finally, a **size chart** (E13): make 3-4 variants of the capsule for slow, medium and fast
 dissolvers and pick one per person with a quick calibration; this cuts the typical miss by about a quarter.
+Also sorting people by how fast their mouth clears the air (6 variants, E13b) mainly helps the worst-served
+tenth. Pharma calls the region of conditions where a product meets its spec its **design space**. Drawing it
+(E15: pass or fail over a grid of gelatin speed and clearance) shows each capsule works in a diagonal band:
+a fast dissolver can be offset by fast clearance. The size charts more than double the band. Very slow
+clearance stays out of reach, because the mouth itself then blurs the pulses.
 
 ---
 
@@ -368,7 +373,7 @@ Parts combine with `+`, and the optional `w` sets their relative weight. The pip
 - **"Passing the independent checks means the physics is right."** It only shows the result does not depend on one solver's quirks. All solvers share the same literature speeds.
 - **"A robust design is better on every measure."** In E5 it improved the worst cases but lowered the f2 pass rate on 3 of 4 targets. What you average and what you test must match.
 - **"Thinner layers always help."** Below what the process can make (and, in E4, below about 0.2 mm), extra detail cannot be built or cannot be tasted. See the resolution rule.
-- **"Aroma leaks out gradually through the layers."** On a 60 s timescale it barely leaks (L²/D ≈ minutes). Timing comes from dissolving and biting; diffusion only blurs the pulses a little (E8).
+- **"Aroma leaks out gradually through the layers."** On a 60 s timescale it barely leaks (L²/D ≈ minutes). Timing comes from dissolving and biting; diffusion changes the curves by less than 0.004 in loss (E14).
 - **"Released means smelled."** Fat holds back lime strongly, and breathing washes aroma out within seconds. We model release into the mouth air, not human perception.
 
 ### Related work in one line each (details in `fab/docs/RELATED_PHARMA.md`)

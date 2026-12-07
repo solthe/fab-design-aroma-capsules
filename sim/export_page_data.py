@@ -76,11 +76,16 @@ D["e9"] = [dict(kind=r["kind"], target=r["target"], seed=r["seed"], nominal=r3(r
                 p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"])) for f in glob.glob("runs/v2/e9t03_*.json") for r in json.load(open(f))]
 _s = json.load(open("runs/v2/e10_sensitivity.json"))
 D["e10"] = {tn: {k: [r3(x) for x in v] for k, v in _s[tn]["S"].items()} for tn in T}
+D["e15"] = {t[:3]: json.load(open(f"runs/v2/e15_design_space_{t[:3]}.json")) for t in T
+            if __import__("os").path.exists(f"runs/v2/e15_design_space_{t[:3]}.json")}
+for _v in D["e15"].values():
+    for _m in _v["maps"].values():
+        _m["loss"] = [[r3(x) for x in row] for row in _m["loss"]]
 D["e11"] = [dict(target=r["target"], truth=r["truth"], policy=r["policy"], k=r["k"], loss=r3(r["loss_at_truth"]),
                  passed=r["passed"], measured=r["measured"]) for f in glob.glob("runs/v2/e11_*.json") for r in json.load(open(f))]
 D["e12"] = [dict(target=r["target"], seed=r["seed"], design=r["design"], conc=r3(r["conc_loss"]), perc=r3(r["perc_loss"]))
             for f in glob.glob("runs/v2/e12_perception_*.json") for r in json.load(open(f))["rows"]]
-D["e13"] = [dict(target=r["target"], B=r["B"], seed=r["seed"], p50=r3(r["test_p50"]), p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"]))
+D["e13"] = [dict(target=r["target"], B=r["B"], Blam=r.get("Blam", 1), seed=r["seed"], p50=r3(r["test_p50"]), p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"]))
             for r in (json.load(open(f)) for f in glob.glob("runs/v2/e13_*.json"))]
 
 s = json.dumps(D, separators=(",", ":"), default=str)
