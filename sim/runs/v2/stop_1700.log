@@ -1,0 +1,111 @@
+Mon Dec  7 16:37:33 EST 2026 stopper started (pid 3945948), will act at Mon Dec  7 17:00:00 EST 2026
+== Mon Dec  7 17:00:01 EST 2026 stopping jobs
+TERM 3631945 bench.py --methods bo --targets alternating --seeds 0 --budget 500 --K 6 --out runs/v2/bo2/bo_K6_alternating_s0.jsonl 
+TERM 3631946 bench.py --methods bo --targets alternating --seeds 1 --budget 500 --K 6 --out runs/v2/bo2/bo_K6_alternating_s1.jsonl 
+TERM 3631948 bench.py --methods bo --targets alternating --seeds 3 --budget 500 --K 6 --out runs/v2/bo2/bo_K6_alternating_s3.jsonl 
+TERM 3631954 bench.py --methods bo --targets sequential --seeds 0 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_sequential_s0.jsonl 
+TERM 3631956 bench.py --methods bo --targets sequential --seeds 2 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_sequential_s2.jsonl 
+TERM 3631959 bench.py --methods bo --targets lavender_first --seeds 0 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_lavender_first_s0.jsonl 
+TERM 3631961 bench.py --methods bo --targets lavender_first --seeds 2 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_lavender_first_s2.jsonl 
+TERM 3631962 bench.py --methods bo --targets lavender_first --seeds 3 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_lavender_first_s3.jsonl 
+TERM 3631964 bench.py --methods bo --targets burst_then_sustain --seeds 0 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_burst_then_sustain_s0.jsonl 
+TERM 3631966 bench.py --methods bo --targets burst_then_sustain --seeds 2 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_burst_then_sustain_s2.jsonl 
+TERM 3631967 bench.py --methods bo --targets burst_then_sustain --seeds 3 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_burst_then_sustain_s3.jsonl 
+TERM 3631969 bench.py --methods bo --targets alternating --seeds 0 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_alternating_s0.jsonl 
+TERM 3631971 bench.py --methods bo --targets alternating --seeds 2 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_alternating_s2.jsonl 
+TERM 3631973 bench.py --methods bo --targets alternating --seeds 4 --budget 500 --K 4 --out runs/v2/bo2/bo_K4_alternating_s4.jsonl 
+TERM 3799592 e18_evppi.py eval --target sequential 
+TERM 3799593 e18_evppi.py eval --target lavender_first 
+TERM 3799594 e18_evppi.py eval --target alternating 
+TERM 3842252 e16_optimality.py --target sequential --K 5 --tmin 0.3 
+TERM 3842253 e16_optimality.py --target sequential --K 5 --tmin 0.5 
+TERM 3842254 e16_optimality.py --target sequential --K 6 --tmin 0.3 
+TERM 3842255 e16_optimality.py --target sequential --K 6 --tmin 0.5 
+TERM 3842256 e16_optimality.py --target lavender_first --K 5 --tmin 0.3 
+TERM 3842257 e16_optimality.py --target lavender_first --K 5 --tmin 0.5 
+TERM 3842258 e16_optimality.py --target lavender_first --K 6 --tmin 0.3 
+TERM 3842259 e16_optimality.py --target lavender_first --K 6 --tmin 0.5 
+TERM 3842260 e16_optimality.py --target burst_then_sustain --K 5 --tmin 0.3 
+TERM 3842261 e16_optimality.py --target burst_then_sustain --K 5 --tmin 0.5 
+TERM 3842262 e16_optimality.py --target burst_then_sustain --K 6 --tmin 0.3 
+TERM 3842263 e16_optimality.py --target burst_then_sustain --K 6 --tmin 0.5 
+TERM 3842264 e16_optimality.py --target alternating --K 5 --tmin 0.3 
+TERM 3842265 e16_optimality.py --target alternating --K 5 --tmin 0.5 
+TERM 3842266 e16_optimality.py --target alternating --K 6 --tmin 0.3 
+TERM 3842267 e16_optimality.py --target alternating --K 6 --tmin 0.5 
+TERM 3865892 e19_probe.py opt --seed 0 --bank 1024 --evals 180 
+TERM 3865893 e19_probe.py opt --seed 1 --bank 1024 --evals 180 
+TERM 3865894 e19_probe.py opt --seed 2 --bank 1024 --evals 180 
+TERM 3865895 e19_probe.py opt --seed 3 --bank 1024 --evals 180 
+-- last log lines before stop
+bo_K4_alternating_s0.log: 
+bo_K4_alternating_s1.log: {"method": "bo", "target": "alternating", "seed": 1, "fse_used": 500.0, "wall_s": 5331.7691, "loss": 0.062, "onset_err": [1.6690081568905377, 5.4821216178898595
+bo_K4_alternating_s2.log: 
+bo_K4_alternating_s3.log: {"method": "bo", "target": "alternating", "seed": 3, "fse_used": 500.0, "wall_s": 7929.5391, "loss": 0.0602, "onset_err": [1.6690081568905377, 7.264971182162334
+bo_K4_alternating_s4.log: 
+bo_K4_burst_then_sustain_s0.log: 
+bo_K4_burst_then_sustain_s1.log: {"method": "bo", "target": "burst_then_sustain", "seed": 1, "fse_used": 500.0, "wall_s": 7105.1273, "loss": 0.0636, "onset_err": [0.0, 0.5819329242009008], "f2"
+bo_K4_burst_then_sustain_s2.log: 
+bo_K4_burst_then_sustain_s3.log: 
+bo_K4_burst_then_sustain_s4.log: {"method": "bo", "target": "burst_then_sustain", "seed": 4, "fse_used": 500.0, "wall_s": 6986.7488, "loss": 0.0999, "onset_err": [0.0, 7.896678073448324], "f2":
+bo_K4_lavender_first_s0.log: 
+bo_K4_lavender_first_s1.log: {"method": "bo", "target": "lavender_first", "seed": 1, "fse_used": 500.0, "wall_s": 6448.3088, "loss": 0.0603, "onset_err": [8.353797600691031, 0.0], "f2": [47
+bo_K4_lavender_first_s2.log: 
+bo_K4_lavender_first_s3.log: 
+bo_K4_lavender_first_s4.log: {"method": "bo", "target": "lavender_first", "seed": 4, "fse_used": 500.0, "wall_s": 7626.5627, "loss": 0.0475, "onset_err": [8.253395707869334, 0.0], "f2": [52
+bo_K4_sequential_s0.log: 
+bo_K4_sequential_s1.log: {"method": "bo", "target": "sequential", "seed": 1, "fse_used": 500.0, "wall_s": 7865.466, "loss": 0.0519, "onset_err": [0.0, 7.11777484835708], "f2": [46.12220
+bo_K4_sequential_s2.log: 
+bo_K4_sequential_s3.log: {"method": "bo", "target": "sequential", "seed": 3, "fse_used": 500.0, "wall_s": 8136.7342, "loss": 0.053, "onset_err": [0.0, 6.856022288920801], "f2": [45.7098
+bo_K4_sequential_s4.log: {"method": "bo", "target": "sequential", "seed": 4, "fse_used": 500.0, "wall_s": 7481.3851, "loss": 0.0519, "onset_err": [0.0, 7.113392789309873], "f2": [46.122
+bo_K6_alternating_s0.log: 
+bo_K6_alternating_s1.log: 
+bo_K6_alternating_s2.log: {"method": "bo", "target": "alternating", "seed": 2, "fse_used": 500.0, "wall_s": 7447.9078, "loss": 0.0504, "onset_err": [1.6690081568905377, 7.471115279471673
+bo_K6_alternating_s3.log: 
+bo_K6_alternating_s4.log: {"method": "bo", "target": "alternating", "seed": 4, "fse_used": 500.0, "wall_s": 8244.3327, "loss": 0.058, "onset_err": [1.6690081568905377, 9.809218701882896]
+bo_K6_burst_then_sustain_s4.log: {"method": "bo", "target": "burst_then_sustain", "seed": 4, "fse_used": 500.0, "wall_s": 6670.03, "loss": 0.0489, "onset_err": [0.0, 1.8426657490897735], "f2": 
+llm_bo_K4_alternating_s2.log: {"method": "llm_bo", "target": "alternating", "seed": 2, "fse_used": 500.0, "wall_s": 8030.3217, "loss": 0.0511, "onset_err": [1.6690081568905377, 5.34495776334
+llm_bo_K4_alternating_s3.log: {"method": "llm_bo", "target": "alternating", "seed": 3, "fse_used": 500.0, "wall_s": 7420.9453, "loss": 0.0483, "onset_err": [1.6690081568905377, 5.29488410783
+llm_bo_K4_alternating_s4.log: {"method": "llm_bo", "target": "alternating", "seed": 4, "fse_used": 500.0, "wall_s": 5679.6613, "loss": 0.0488, "onset_err": [1.6690081568905377, 5.29540931125
+e16_alt_K5_t0.3.log: cmaes_bl seed 4 0.038 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_alt_K5_t0.5.log: cmaes_bl seed 4 0.0406 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_alt_K6_t0.3.log: cmaes_bl seed 4 0.0353 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt']
+e16_alt_K6_t0.5.log: cmaes_bl seed 4 0.0374 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt']
+e16_bur_K5_t0.3.log: cmaes_bl seed 4 0.0396 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_bur_K5_t0.5.log: cmaes_bl seed 4 0.0483 ['gelatin', 'isomalt', 'gelatin', 'gelatin', 'cocoa_butter']
+e16_bur_K6_t0.3.log: cmaes_bl seed 4 0.0341 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
+e16_bur_K6_t0.5.log: cmaes_bl seed 4 0.0467 ['gelatin', 'isomalt', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
+e16_lav_K5_t0.3.log: cmaes_bl seed 4 0.0165 ['gelatin', 'gelatin', 'gelatin', 'cocoa_butter', 'gelatin']
+e16_lav_K5_t0.5.log: cmaes_bl seed 4 0.0205 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_lav_K6_t0.3.log: cmaes_bl seed 4 0.0159 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
+e16_lav_K6_t0.5.log: cmaes_bl seed 4 0.0198 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'cocoa_butter', 'cocoa_butter']
+e16_seq_K5_t0.3.log: cmaes_bl seed 4 0.0263 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_seq_K5_t0.5.log: cmaes_bl seed 4 0.0522 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+e16_seq_K6_t0.3.log: cmaes_bl seed 4 0.0244 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt', 'cocoa_butter']
+e16_seq_K6_t0.5.log: cmaes_bl seed 4 0.0333 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
+e18_eval_alt.log: 
+e18_eval_lav.log: 
+e18_eval_seq.log: 
+e19_opt_s0.log: 60 2.5656 0.1482 0.1214
+e19_opt_s1.log: 72 6.0989 0.195 0.3032
+e19_opt_s2.log: 60 4.6608 0.2009 0.1582
+e19_opt_s3.log: 72 2.6155 0.1416 0.1562
+e22_alt_lloyd3_s0.log: {"target": "alternating", "seed": 0, "mode": "lloyd3", "test_p50": 0.06254040449857712, "test_p90": 0.14058509469032288, "pass_all": 0.17578125, "pass_fda": 0.0
+e22_alt_lloyd3_s1.log: {"target": "alternating", "seed": 1, "mode": "lloyd3", "test_p50": 0.07210332155227661, "test_p90": 0.15417201071977615, "pass_all": 0.1640625, "pass_fda": 0.0,
+e22_alt_lloyd3_s2.log: {"target": "alternating", "seed": 2, "mode": "lloyd3", "test_p50": 0.07011837512254715, "test_p90": 0.14763600379228592, "pass_all": 0.15625, "pass_fda": 0.0585
+e22_alt_lloyd3std_s0.log: {"target": "alternating", "seed": 0, "mode": "lloyd3std", "test_p50": 0.06232355535030365, "test_p90": 0.14927701652050018, "pass_all": 0.29296875, "pass_fda": 
+e22_alt_lloyd3std_s1.log: {"target": "alternating", "seed": 1, "mode": "lloyd3std", "test_p50": 0.061105890199542046, "test_p90": 0.13039065897464752, "pass_all": 0.23046875, "pass_fda":
+e22_alt_lloyd3std_s2.log: {"target": "alternating", "seed": 2, "mode": "lloyd3std", "test_p50": 0.06516672298312187, "test_p90": 0.12875807285308838, "pass_all": 0.2421875, "pass_fda": 0
+e22_lav_lloyd3_s0.log: {"target": "lavender_first", "seed": 0, "mode": "lloyd3", "test_p50": 0.039383769035339355, "test_p90": 0.1260698400437832, "pass_all": 0.44140625, "pass_fda": 
+e22_lav_lloyd3_s1.log: {"target": "lavender_first", "seed": 1, "mode": "lloyd3", "test_p50": 0.05476718954741955, "test_p90": 0.1244071014225483, "pass_all": 0.3203125, "pass_fda": 0.
+e22_lav_lloyd3_s2.log: {"target": "lavender_first", "seed": 2, "mode": "lloyd3", "test_p50": 0.046569548547267914, "test_p90": 0.11200474202632904, "pass_all": 0.3515625, "pass_fda": 
+e22_lav_lloyd3std_s0.log: {"target": "lavender_first", "seed": 0, "mode": "lloyd3std", "test_p50": 0.04296831227838993, "test_p90": 0.12064618244767189, "pass_all": 0.40234375, "pass_fda
+e22_lav_lloyd3std_s1.log: {"target": "lavender_first", "seed": 1, "mode": "lloyd3std", "test_p50": 0.05086956545710564, "test_p90": 0.11924861744046211, "pass_all": 0.30859375, "pass_fda
+e22_lav_lloyd3std_s2.log: {"target": "lavender_first", "seed": 2, "mode": "lloyd3std", "test_p50": 0.04516727663576603, "test_p90": 0.10916658490896225, "pass_all": 0.36328125, "pass_fda
+e22_seq_lloyd3_s0.log: {"target": "sequential", "seed": 0, "mode": "lloyd3", "test_p50": 0.04675889201462269, "test_p90": 0.10943924263119698, "pass_all": 0.35546875, "pass_fda": 0.09
+e22_seq_lloyd3_s1.log: {"target": "sequential", "seed": 1, "mode": "lloyd3", "test_p50": 0.047898443415760994, "test_p90": 0.10110132768750191, "pass_all": 0.3203125, "pass_fda": 0.06
+e22_seq_lloyd3_s2.log: {"target": "sequential", "seed": 2, "mode": "lloyd3", "test_p50": 0.050281696021556854, "test_p90": 0.11222750693559647, "pass_all": 0.31640625, "pass_fda": 0.0
+e22_seq_lloyd3std_s0.log: {"target": "sequential", "seed": 0, "mode": "lloyd3std", "test_p50": 0.04400852508842945, "test_p90": 0.11258430778980255, "pass_all": 0.375, "pass_fda": 0.0703
+e22_seq_lloyd3std_s1.log: {"target": "sequential", "seed": 1, "mode": "lloyd3std", "test_p50": 0.04788549616932869, "test_p90": 0.10581586882472038, "pass_all": 0.34765625, "pass_fda": 0
+e22_seq_lloyd3std_s2.log: {"target": "sequential", "seed": 2, "mode": "lloyd3std", "test_p50": 0.04387608729302883, "test_p90": 0.09536921605467796, "pass_all": 0.34765625, "pass_fda": 0
+Mon Dec  7 17:01:11 EST 2026 done; remaining matching jobs: 0

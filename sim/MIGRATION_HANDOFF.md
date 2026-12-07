@@ -116,3 +116,37 @@ ls runs/v2/e22/*.json | wc -l           # 18 when E22 is done
      with `PLAYWRIGHT_BROWSERS_PATH=/data/rbg/users/pblascof/.cache/ms-playwright`), then republish
      the artifact.
 7. **Commit, then push `sim-v2`** only when all of the above are finished, per the user's instructions.
+
+## FINAL STATUS after the 17:00 stop (2026-12-07 17:01, see runs/v2/stop_1700.log)
+At 17:00:01 the stopper sent SIGTERM to 37 jobs. None needed SIGKILL, and no experiment jobs remain on
+rosetta22. Note: E16/E18/E19 logs end without a traceback because they were STOPPED at 17:00, not
+crashed. The E16 fork's report ("killed externally, maybe memory") is wrong about the cause.
+- **E22: all 18 runs finished** (committed). Fresh-eater means over 3 seeds, median loss / pass share
+  (all points):
+
+  | | sequential | lavender first | alternating |
+  |---|---|---|---|
+  | lloyd3 | 0.048 / 33% | 0.047 / 37% | 0.068 / 17% |
+  | lloyd3std (4 variants) | 0.045 / 36% | 0.046 / 36% | 0.063 / 26% |
+
+  The E20 reference numbers are: 3 variants 0.047 / 34%, 0.048 / 33%, 0.071 / 17%; 4 variants
+  0.047 / 35%, 0.048 / 33%, 0.065 / 24%; 3 x 2 variants 0.045 / 38%, 0.043 / 39%, 0.062 / 26%.
+
+  First reading: joint optimisation alone is about as good as the fixed bands. Adding the standard
+  variant matches the 4-variant / 3 x 2 charts, and the 3 x 2 chart is still the best.
+  Write this up as E22 after paired bootstrap tests.
+- **BO: 15 of 29 finished** (committed). The 14 runs that were STOPPED have to be rerun elsewhere:
+  - bo K6 alternating s0, s1, s3
+  - bo K4 sequential s0, s2
+  - bo K4 lavender_first s0, s2, s3
+  - bo K4 burst_then_sustain s0, s2, s3
+  - bo K4 alternating s0, s2, s4
+- **STOPPED, no results, rerun elsewhere:**
+  - E16: all 16 runs (5-seed cmaes_bl baselines are in the logs only);
+  - E18 evaluation: 3 runs (the pool is done);
+  - E19 optimisation: 4 runs (partial best objectives are in the logs).
+- **E17: finished.** Bound table: lime f2 can reach at most 56.2 (instant release), 51.5 (0.2 mm layer),
+  47.4 (0.3 mm), 43.6 (0.4 mm); burst needs a lime layer of 0.22 mm or thinner.
+- **Seed spread (E16 baselines):** sequential K5 t_min 0.5 gives 0.033 for four seeds and 0.052 for
+  one; alternating K5 t_min 0.3 gives 0.038-0.045. Correct the "seeds agree to < 0.001" claims in
+  E4/E6. At K6 t_min 0.5 (the E3 setting) seeds agree to about 0.002.

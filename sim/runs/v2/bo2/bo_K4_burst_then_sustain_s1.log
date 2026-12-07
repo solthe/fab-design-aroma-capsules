@@ -1,0 +1,5 @@
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+{"method": "bo", "target": "burst_then_sustain", "seed": 1, "fse_used": 500.0, "wall_s": 7105.1273, "loss": 0.0636, "onset_err": [0.0, 0.5819329242009008], "f2": [36.71244430541992, 55.63723373413086]}
