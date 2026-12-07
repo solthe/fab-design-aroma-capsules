@@ -75,7 +75,13 @@ D["e2b"] = [dict(rep=r["rep"], target=r["target"], seed=r["seed"], loss=r3(r["lo
 D["e9"] = [dict(kind=r["kind"], target=r["target"], seed=r["seed"], nominal=r3(r["nominal_loss"]), p50=r3(r["test_p50"]),
                 p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"])) for f in glob.glob("runs/v2/e9t03_*.json") for r in json.load(open(f))]
 _s = json.load(open("runs/v2/e10_sensitivity.json"))
-D["e10"] = {tn: {k: [r3(x) for x in v] for k, v in _s[tn]["S"].items()} for tn in T}
+_c = json.load(open("runs/v2/e10_ci.json"))                      # bias-corrected (e10_ci.py)
+D["e10"] = {tn: {k: [r3(max(v["S_bc"], 0.0)), r3(v["ci"][0]), r3(v["ci"][1]), int(v["distinguishable"])]
+                 for k, v in _c[tn].items()} for tn in T}
+_f = json.load(open("runs/v2/e20_fresh_summary.json"))
+D["e20"] = {tn: {n: dict(p50=r3(o["p50"]), p90=r3(o["p90"]), pa=r3(o["pass_all"]), pf=r3(o["pass_fda"]),
+                         lo=[r3(x) for x in o["ci_lo"]], hi=[r3(x) for x in o["ci_hi"]])
+                 for n, o in _f[tn]["products"].items()} for tn in T}
 D["e15"] = {t[:3]: json.load(open(f"runs/v2/e15_design_space_{t[:3]}.json")) for t in T
             if __import__("os").path.exists(f"runs/v2/e15_design_space_{t[:3]}.json")}
 for _v in D["e15"].values():

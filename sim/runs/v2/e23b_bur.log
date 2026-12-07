@@ -1,0 +1,4 @@
+burst_then_sustain swell+ {'v_factor': 1.417, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.065, 'tau_calibrated_vs_truth_shape': 0.882, 'median_shape_loss_truth': 0.077, 'median_shape_loss_calibrated': 0.079}
+burst_then_sustain swell- {'v_factor': 0.75, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.378, 'tau_calibrated_vs_truth_shape': 0.791, 'median_shape_loss_truth': 0.086, 'median_shape_loss_calibrated': 0.102}
+burst_then_sustain saliva {'v_factor': 1.0, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': 0.744, 'tau_calibrated_vs_truth_shape': 0.98, 'median_shape_loss_truth': 0.035, 'median_shape_loss_calibrated': 0.037}
+burst_then_sustain swell+ & saliva {'v_factor': 1.417, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': -0.177, 'tau_calibrated_vs_truth_shape': 0.965, 'median_shape_loss_truth': 0.098, 'median_shape_loss_calibrated': 0.108}

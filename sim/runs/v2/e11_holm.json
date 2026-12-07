@@ -1,0 +1,50 @@
+[
+ {
+  "target": "seq",
+  "k": 1,
+  "n": 16,
+  "share_targeted_better": 0.562,
+  "p": 0.1653,
+  "p_holm": 0.6611
+ },
+ {
+  "target": "seq",
+  "k": 2,
+  "n": 16,
+  "share_targeted_better": 0.562,
+  "p": 0.2809,
+  "p_holm": 0.8428
+ },
+ {
+  "target": "seq",
+  "k": 4,
+  "n": 16,
+  "share_targeted_better": 0.75,
+  "p": 0.0065,
+  "p_holm": 0.0327
+ },
+ {
+  "target": "lav",
+  "k": 1,
+  "n": 16,
+  "share_targeted_better": 0.5,
+  "p": 0.2968,
+  "p_holm": 0.8428
+ },
+ {
+  "target": "lav",
+  "k": 2,
+  "n": 16,
+  "share_targeted_better": 0.625,
+  "p": 0.4104,
+  "p_holm": 0.8428
+ },
+ {
+  "target": "lav",
+  "k": 4,
+  "n": 16,
+  "share_targeted_better": 0.812,
+  "p": 0.0013,
+  "p_holm": 0.0081
+ }
+]

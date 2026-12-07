@@ -425,8 +425,7 @@ parameters that matter most (E10), gelatin sucking speed (0.05-0.15 mm/s) x mout
   this came from randomising clearance inside each variant's training draws. E13b tested that and the
   guess was wrong: banding on clearance too leaves the hole. The likelier cause is that each variant is
   trained with the OTHER 8 rates randomised, while the map holds them at nominal, so the typical eater
-  is not where any variant is centred. Fix (not run): include the nominal eater in every variant's
-  training draws.
+  is not where any variant is centred. E15b tests the obvious fix below; it only partly works.
 
 ## E13b. A 2D size chart: gelatin speed x clearance (`e13_sizes.py --B 3 --Blam 2`)
 Six variants (3 gelatin-speed bands x 2 clearance bands, each measured with 10% error), otherwise as
@@ -441,3 +440,146 @@ The second axis does little for the median or the pass share, but it cuts the 90
 34% and 23%. Its value is for the worst-served eaters (fast or slow clearance), which E15 also shows.
 It costs a second calibration (clearance, e.g. from a breath measurement of a single puff) and twice
 as many variants.
+
+## E15b. Anchoring the typical eater in each size variant (`e13_sizes.py --anchor 1`)
+Same as the 3-variant chart (E13, B = 3), but 1 of each variant's 8 training draws is the typical
+eater: nominal rates, with gelatin speed at the band centre. 3 seeds per target.
+
+| | sequential | lavender first | alternating |
+|---|---|---|---|
+| held-out p50 / p90 / pass, E13 | 0.051 / 0.112 / 31% | 0.051 / 0.151 / 29% | 0.075 / 0.168 / 12% |
+| held-out p50 / p90 / pass, anchored | 0.051 / 0.108 / 31% | 0.052 / 0.141 / 29% | 0.072 / 0.164 / 18% |
+| loss at the typical-eater cell of the map (seed 0), E13 -> anchored | 0.042 -> 0.038 | 0.049 -> 0.040 | 0.067 -> 0.078 |
+| map pass share (seed 0), E13 -> anchored | 47% -> 50% | 44% -> 48% | 34% -> 34% |
+
+Partial: the loss at the typical eater falls on two targets but still fails f2, and held-out results
+barely move. One draw in eight is too little weight against the other seven, which all randomise the
+remaining rates. A cheaper practical fix is to keep the nominal 5-coat recipe as a fourth "standard"
+variant. It passes at the typical eater on lavender first and alternating (E15 maps). We have not run
+that, or a higher weight on the anchor.
+
+## Statistical clean-up after an independent review (E20, E10 fix, E11 Holm, E21)
+A review by a separate agent pointed out three problems:
+- the 64 held-out eaters (seed 777) were used both to choose between objectives and charts and to
+  report them;
+- the E10 intervals could exclude their own estimates;
+- E11 ran six tests without correction.
+All three are addressed below. The review's fourth claim, that the dosing step used a different time
+grid from the score, was wrong (E21).
+
+### E20. Every final design re-tested on 256 fresh eaters (`e20_fresh.py`, `e20_analyse.py`)
+256 new eaters (seed 2027) with fresh calibration noise; every design frozen. Two f2 versions:
+- "all points": as before, every 5 s from t = 0;
+- "FDA rule": t = 0 dropped and at most one point after both curves pass 85%, as in the FDA
+  dissolution guidance.
+
+Reconstruction of the designs from their saved descriptions reproduces the stored losses exactly. Each
+cell is median loss / pass share (all points) [95% bootstrap CI over eaters] / pass share (FDA rule),
+averaged over the 3 seeds (1 for the recipe):
+
+| design | sequential | lavender_first | burst_then_sustain | alternating |
+|---|---|---|---|---|
+| 5-coat recipe, nominal (E7) | 0.072 / 18% [13-22] / 3% | 0.092 / 20% [16-25] / 4% | 0.102 / 12% [8-16] / 2% | 0.105 / 18% [13-22] / 5% |
+| E9 loss at nominal | 0.071 / 18% [14-23] / 4% | 0.084 / 23% [18-27] / 4% | 0.127 / 8% [6-10] / 0% | 0.106 / 15% [11-19] / 5% |
+| E9 f2 deviation at nominal | 0.072 / 17% [12-21] / 5% | 0.094 / 20% [16-25] / 3% | 0.130 / 8% [6-10] / 0% | 0.110 / 17% [12-21] / 5% |
+| E9 mean loss over 8 draws | 0.063 / 19% [16-22] / 2% | 0.074 / 20% [17-23] / 4% | 0.098 / 12% [9-14] / 1% | 0.093 / 2% [1-3] / 0% |
+| E9 pass share over 16 draws | 0.072 / 14% [11-16] / 0% | 0.081 / 13% [10-15] / 1% | 0.117 / 4% [3-6] / 0% | 0.095 / 2% [1-3] / 0% |
+| E13 one robust variant | 0.056 / 26% [22-31] / 2% | 0.061 / 24% [19-27] / 5% | – | 0.080 / 4% [2-5] / 0% |
+| E13 2 variants | 0.049 / 33% [29-38] / 9% | 0.049 / 36% [31-40] / 7% | – | 0.069 / 18% [15-21] / 3% |
+| E13 3 variants | 0.047 / 34% [29-38] / 10% | 0.048 / 33% [29-37] / 9% | – | 0.071 / 17% [14-20] / 2% |
+| E13 4 variants | 0.047 / 35% [30-39] / 9% | 0.048 / 33% [28-38] / 9% | – | 0.065 / 24% [20-27] / 5% |
+| E13b 3 x 2 variants | 0.045 / 38% [33-43] / 12% | 0.043 / 39% [35-43] / 12% | – | 0.062 / 26% [21-30] / 7% |
+| E15b 3 variants, anchored | 0.046 / 35% [31-40] / 10% | 0.049 / 33% [29-37] / 9% | – | 0.066 / 21% [18-25] / 3% |
+
+Paired bootstrap differences on the same eaters (`runs/v2/e20_fresh_summary.json`), * = 95% CI
+excludes 0:
+
+| comparison | sequential | lavender first | alternating |
+|---|---|---|---|
+| 3 variants - 1 variant, pass | +8 pts* | +9 pts* | +13 pts* |
+| 3 variants - 1 variant, median loss | -0.009* (-16%) | -0.013* (-21%) | -0.009* (-11%) |
+| 3 x 2 - 3 variants, pass | +4 pts* | +6 pts* | +9 pts* |
+| 3 x 2 - 3 variants, p90 loss | -0.019* (-17%) | -0.024* (-18%) | -0.018* (-12%) |
+| anchored - plain 3 variants, pass | +1 pt | +1 pt | +4 pts* |
+| E9 pass-share objective - mean-loss objective, pass | -5 pts* | -7 pts* | +1 pt (burst -7*) |
+
+Corrections to earlier sections:
+- **E9's "cap near 28%" was optimistic.** Fresh eaters give 2-23% for any single design under the
+  same ranges. The robust mean-loss objective lowers the median and p90 loss (significant on all 4
+  targets) but does not raise the pass share; on alternating it lowers it (15% -> 2%). Optimising
+  the pass share directly is significantly WORSE on 3 of 4 targets: selection on 16 draws overfits.
+- **E13's gains hold but are smaller.** The median falls by 11-21% with 3 variants (not 21-26%). The
+  pass share rises by 8-13 points, all significant.
+- **E13b does help the pass share.** On 64 eaters it looked flat; here 6 variants add 4-9 points
+  (significant on all 3 targets) and cut p90 by 12-18%. The best product overall is the 3 x 2 chart.
+- **f2 rule:** under the FDA rule almost nothing passes: at most 12% for the 6-variant chart and at
+  most 5% for single designs. The plateau after 85% release inflated our "all points" f2. Our score
+  should be called "f2-style"; the regulatory-style version is much stricter.
+
+### E10 fix: bias-corrected sensitivity indices (`e10_ci.py`, `runs/v2/e10_ci.json`)
+The binning estimator reads about 0.015 for a parameter with no effect, and the percentile bootstrap
+added more bias, so several old intervals excluded their own point estimates. From the saved draws (no
+new simulations): index minus its mean under 500 permutations of the parameter, basic-bootstrap
+intervals, and a permutation test.
+
+| target | distinguishable from zero (bias-corrected index) |
+|---|---|
+| sequential | gelatin speed 0.27, clearance 0.07 |
+| lavender first | gelatin speed 0.32, clearance 0.02, gelatin chew 0.01 |
+| burst | clearance 0.06, isomalt chew 0.04, gelatin speed 0.03, isomalt speed 0.03 |
+| alternating | gelatin speed 0.35 |
+
+Everything else is indistinguishable from zero. The conclusion of E10 stands: measure gelatin speed
+first, then clearance. Burst is the exception, with no dominant rate.
+
+### E11 with Holm correction (`runs/v2/e11_holm.json`)
+Six one-sided Wilcoxon tests (targeted vs random, k = 1, 2, 4, two targets):
+- k = 4 survives the correction: sequential p = 0.033, lavender first p = 0.008.
+- k = 1 and k = 2 do not (adjusted p ≥ 0.66).
+
+### E21. Dosing operator time resolution (`e21_sub.py`, `runs/v2/e21_summary.json`)
+The review suggested the dosing QP is scored on a 4x finer grid than the simulator. It is not:
+`bilevel.response` simulates 4x finer only to integrate the clearance filter, then samples the scored
+grid. That integration is the source of the QP's slight optimism: on random designs, sub = 4
+underestimates the simulated loss by 1-14%, while sub = 16 matches it to < 0.001. Rerunning cmaes_bl
+(3 seeds x 4 targets) with sub = 16 brings the QP loss to within 1% of the rescored loss. The final
+designs change by -2.6% to +0.9%, so the benchmark conclusions are unaffected.
+
+## E23. Model-form check: swelling and saliva flow (`e23_modelform.py`, `e23b_calib.py`)
+Two mechanisms the simulator leaves out, added to a copy of its erosion step that reproduces it exactly
+when both are off:
+- **swelling:** gelatin speed x (1 + a(1 - e^(-t/10 s))), with a = +0.5 (it softens) or -0.3 (a
+  swollen skin forms);
+- **saliva:** clearance x (1 + b sigmoid(t - t_bite)), with b = 1 (doubles after the bite).
+
+All 45 benchmark designs per target were re-scored. We asked whether design rankings survive (Kendall τ
+against the base model, criterion ≥ 0.8). Then we asked whether a lab calibration of CONSTANT effective
+rates (time-averaged speed and clearance, i.e. what fitting the base model to data would return) restores
+the ranking. Shape-only loss: the target is rescaled to the design's area, because faster clearance lowers
+all concentrations.
+
+| τ vs truth, shape loss | base model | calibrated base model |
+|---|---|---|
+| saliva (b = 1) | 0.63-0.81 | **0.96-0.98** |
+| swelling a = +0.5 | 0.07-0.65 | 0.60-0.90 |
+| swelling a = -0.3 | 0.10-0.38 | 0.74-0.79 |
+| swelling + saliva | -0.18-0.42 | 0.76-0.97 |
+
+- **Saliva flow is absorbed by calibration.** A measured effective clearance gives almost the same
+  ranking, and shape losses barely change.
+- **Swelling is not fully absorbed** (τ 0.60-0.90). Without calibration it reshuffles designs badly. A
+  time-varying gelatin speed is a real model-form risk, so the lab protocol (`docs/LAB_PROTOCOL.md`,
+  stage A) measures gelatin speed in two time windows to detect it.
+- Method ranking (mean over seeds, raw loss): cmaes_bl stays first or second under saliva flow on all
+  four targets. Under swelling (uncalibrated) it drops to third on lavender first (slower gel) and
+  burst (both swelling types), and to sixth on alternating (slower gel). The method that wins under the
+  nominal model is tuned to the nominal gelatin speed, so its advantage relies on calibration.
+
+## Lab protocol (`docs/LAB_PROTOCOL.md`)
+A pre-registered plan for the first real data:
+- **A:** gelatin discs, with an early/late rate ratio as a swelling test.
+- **B:** clearance from a single-puff headspace decay.
+- **C:** build the sequential 5-coat capsule.
+
+It fixes the predictions in advance: lavender onset 9.4 s at nominal rates, 5.6-11.9 s across eaters,
+and 12.1 s / 7.8 s at 0.75x / 1.25x gelatin speed. It also fixes the failure criteria.

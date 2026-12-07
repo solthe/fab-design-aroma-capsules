@@ -8,6 +8,7 @@ nominal. Spec: f2 >= 50 for both aromas. Designs (sequential target, 0.3 mm coat
   robust    mean loss over 8 draws (E9, seed 0)
   sizes3    the 3-variant size chart (E13 B = 3, seed 0): each eater gets the variant of their v_gel band
   sizes3x2  the 6-variant 2D chart (E13b: 3 gelatin-speed x 2 clearance bands), if it has been run
+  sizes3a   the 3-variant chart with the typical eater anchored in every variant's draws (E15b)
 """
 import dataclasses, json, sys
 import numpy as np, jax.numpy as jnp
@@ -62,16 +63,17 @@ if __name__ == "__main__":
                                  bands=[d["band"] for d in sizes])
     print("sizes3 pass share on map", round(float(Ps.mean()), 3))
     import os
-    f2d = f"runs/v2/e13_{t3}_B3x2_s0.json"
-    if os.path.exists(f2d):                                           # E13b: bands on v_gel AND clearance
+    for tag, key in (("B3x2", "sizes3x2"), ("B3a", "sizes3a")):
+      f2d = f"runs/v2/e13_{t3}_{tag}_s0.json"
+      if os.path.exists(f2d):                                           # E13b: bands on v_gel AND clearance
         Ls, Ps = np.zeros(N * N), np.zeros(N * N, bool)
         for d in json.load(open(f2d))["designs"]:
-            (lo, hi), (llo, lhi) = d["band"], d["lam_band"]
+            (lo, hi), (llo, lhi) = d["band"], d.get("lam_band", (0.0, 1e9))
             idx = [i for i, c in enumerate(cfgs) if lo <= c.speeds[1] <= hi * (1 + 1e-9) and llo <= c.lam <= lhi * (1 + 1e-9)]
             if not idx:
                 continue
             L, F = RB.evaluate([desc_to_params(d["design"], grid)], tn, [cfgs[i] for i in idx])
             Ls[idx] = L[0]; Ps[idx] = (F[0] >= 50).all(-1)
-        out["maps"]["sizes3x2"] = dict(loss=Ls.reshape(N, N).tolist(), passed=Ps.reshape(N, N).tolist())
-        print("sizes3x2 pass share on map", round(float(Ps.mean()), 3))
+        out["maps"][key] = dict(loss=Ls.reshape(N, N).tolist(), passed=Ps.reshape(N, N).tolist())
+        print(key, "pass share on map", round(float(Ps.mean()), 3))
     json.dump(out, open(f"runs/v2/e15_design_space_{t3}.json", "w"))

@@ -1,0 +1,117 @@
+{
+ "target": "lavender_first",
+ "validation_max_abs_err": 7.450580596923828e-09,
+ "n_designs": 45,
+ "forms": {
+  "base": {
+   "tau_designs": 1.0,
+   "method_mean": {
+    "cmaes": 0.04858462680131197,
+    "cmaes_bl": 0.02028103657066822,
+    "llm_cmaes": 0.025982997566461562,
+    "random": 0.05748031102120876,
+    "random_bl": 0.022842925786972047,
+    "surrogate": 0.04496709108352661,
+    "topo": 0.3519706964492798
+   },
+   "method_rank": [
+    "cmaes_bl",
+    "random_bl",
+    "llm_cmaes",
+    "surrogate",
+    "cmaes",
+    "random",
+    "topo"
+   ],
+   "median_loss": 0.04940662905573845
+  },
+  "swell+": {
+   "tau_designs": 0.46897253306205494,
+   "method_mean": {
+    "cmaes": 0.05728868804872036,
+    "cmaes_bl": 0.050067470967769624,
+    "llm_cmaes": 0.05653089880943298,
+    "random": 0.05739727020263672,
+    "random_bl": 0.04499964118003845,
+    "surrogate": 0.05484874099493027,
+    "topo": 0.22435470223426818
+   },
+   "method_rank": [
+    "random_bl",
+    "cmaes_bl",
+    "surrogate",
+    "llm_cmaes",
+    "cmaes",
+    "random",
+    "topo"
+   ],
+   "median_loss": 0.05514968931674957
+  },
+  "swell-": {
+   "tau_designs": 0.3123092573753815,
+   "method_mean": {
+    "cmaes": 0.05848514623939991,
+    "cmaes_bl": 0.06455747932195663,
+    "llm_cmaes": 0.06694271117448806,
+    "random": 0.07932755686342716,
+    "random_bl": 0.07521284371614456,
+    "surrogate": 0.0628226414322853,
+    "topo": 0.45555164813995364
+   },
+   "method_rank": [
+    "cmaes",
+    "surrogate",
+    "cmaes_bl",
+    "llm_cmaes",
+    "random_bl",
+    "random",
+    "topo"
+   ],
+   "median_loss": 0.06716807186603546
+  },
+  "saliva": {
+   "tau_designs": 0.8494404883011192,
+   "method_mean": {
+    "cmaes": 0.37151081264019015,
+    "cmaes_bl": 0.341280871629715,
+    "llm_cmaes": 0.3540027022361755,
+    "random": 0.3882534086704254,
+    "random_bl": 0.3458309531211853,
+    "surrogate": 0.3689595341682434,
+    "topo": 0.6271566152572632
+   },
+   "method_rank": [
+    "cmaes_bl",
+    "random_bl",
+    "llm_cmaes",
+    "surrogate",
+    "cmaes",
+    "random",
+    "topo"
+   ],
+   "median_loss": 0.37316346168518066
+  },
+  "swell+ & saliva": {
+   "tau_designs": 0.6683621566632757,
+   "method_mean": {
+    "cmaes": 0.36878356635570525,
+    "cmaes_bl": 0.3502377152442932,
+    "llm_cmaes": 0.3625855803489685,
+    "random": 0.37200835049152375,
+    "random_bl": 0.3498607337474823,
+    "surrogate": 0.36032243967056277,
+    "topo": 0.5226450502872467
+   },
+   "method_rank": [
+    "random_bl",
+    "cmaes_bl",
+    "surrogate",
+    "llm_cmaes",
+    "cmaes",
+    "random",
+    "topo"
+   ],
+   "median_loss": 0.3625030517578125
+  }
+ }
+}

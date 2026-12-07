@@ -1,0 +1,4 @@
+alternating swell+ {'v_factor': 1.417, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.548, 'tau_calibrated_vs_truth_shape': 0.902, 'median_shape_loss_truth': 0.08, 'median_shape_loss_calibrated': 0.105}
+alternating swell- {'v_factor': 0.75, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.1, 'tau_calibrated_vs_truth_shape': 0.793, 'median_shape_loss_truth': 0.073, 'median_shape_loss_calibrated': 0.092}
+alternating saliva {'v_factor': 1.0, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': 0.814, 'tau_calibrated_vs_truth_shape': 0.966, 'median_shape_loss_truth': 0.06, 'median_shape_loss_calibrated': 0.059}
+alternating swell+ & saliva {'v_factor': 1.417, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': 0.422, 'tau_calibrated_vs_truth_shape': 0.957, 'median_shape_loss_truth': 0.118, 'median_shape_loss_calibrated': 0.156}

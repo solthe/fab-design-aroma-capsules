@@ -1,0 +1,4 @@
+sequential swell+ {'v_factor': 1.417, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.648, 'tau_calibrated_vs_truth_shape': 0.599, 'median_shape_loss_truth': 0.05, 'median_shape_loss_calibrated': 0.061}
+sequential swell- {'v_factor': 0.75, 'lam_factor': 1.0, 'tau_base_vs_truth_shape': 0.295, 'tau_calibrated_vs_truth_shape': 0.738, 'median_shape_loss_truth': 0.061, 'median_shape_loss_calibrated': 0.089}
+sequential saliva {'v_factor': 1.0, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': 0.63, 'tau_calibrated_vs_truth_shape': 0.96, 'median_shape_loss_truth': 0.037, 'median_shape_loss_calibrated': 0.039}
+sequential swell+ & saliva {'v_factor': 1.417, 'lam_factor': 1.949, 'tau_base_vs_truth_shape': 0.258, 'tau_calibrated_vs_truth_shape': 0.93, 'median_shape_loss_truth': 0.063, 'median_shape_loss_calibrated': 0.101}

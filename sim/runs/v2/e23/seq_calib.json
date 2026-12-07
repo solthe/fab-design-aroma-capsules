@@ -1,0 +1,34 @@
+{
+ "swell+": {
+  "v_factor": 1.416845311587553,
+  "lam_factor": 1.0,
+  "tau_base_vs_truth_shape": 0.6482054691416909,
+  "tau_calibrated_vs_truth_shape": 0.5989746740170054,
+  "median_shape_loss_truth": 0.04961378127336502,
+  "median_shape_loss_calibrated": 0.061219289898872375
+ },
+ "swell-": {
+  "v_factor": 0.7498928130474682,
+  "lam_factor": 1.0,
+  "tau_base_vs_truth_shape": 0.29508196721311475,
+  "tau_calibrated_vs_truth_shape": 0.7377049180327869,
+  "median_shape_loss_truth": 0.061204247176647186,
+  "median_shape_loss_calibrated": 0.0886048674583435
+ },
+ "saliva": {
+  "v_factor": 1.0,
+  "lam_factor": 1.9491193034714285,
+  "tau_base_vs_truth_shape": 0.6297439209699339,
+  "tau_calibrated_vs_truth_shape": 0.9600005049313649,
+  "median_shape_loss_truth": 0.03715168684720993,
+  "median_shape_loss_calibrated": 0.038589321076869965
+ },
+ "swell+ & saliva": {
+  "v_factor": 1.416845311587553,
+  "lam_factor": 1.9491193034714285,
+  "tau_base_vs_truth_shape": 0.2581967213114754,
+  "tau_calibrated_vs_truth_shape": 0.9303278688524591,
+  "median_shape_loss_truth": 0.06264401227235794,
+  "median_shape_loss_calibrated": 0.10072627663612366
+ }
+}

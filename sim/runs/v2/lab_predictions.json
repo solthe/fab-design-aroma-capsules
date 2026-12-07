@@ -1,0 +1,7 @@
+{
+ "_note": "Recorded from the interactive run of 2026-12-07 (same code as lab_predictions.py, before it was saved as a script); rerun lab_predictions.py to regenerate. Times in s; [lime, lavender].",
+ "nominal": {"onset_s": [1.0, 9.389], "peak_s": [5.0, 19.0]},
+ "target_onset_s": [1.0, 11.366],
+ "eaters_p10_p50_p90": {"onset_lime": [1.0, 1.0, 1.0], "onset_lav": [5.6, 7.5, 11.9], "peak_lime": [3.0, 4.0, 5.0], "peak_lav": [10.0, 15.0, 24.0]},
+ "vs_v_gel": {"0.75": {"onset_s": [1.0, 12.072], "peak_s": [5.0, 24.0]}, "1.0": {"onset_s": [1.0, 9.389], "peak_s": [5.0, 19.0]}, "1.25": {"onset_s": [1.0, 7.764], "peak_s": [4.0, 16.0]}}
+}

@@ -1,0 +1,101 @@
+# Migration handoff, 2026-12-07 (Claude Code session moved from rosetta22 to rosetta21)
+
+## Where things run
+- **Compute jobs run on rosetta22.csail.mit.edu.** The repo is on shared NFS
+  (`/data/rbg/users/pblascof/compfab/fab`), so logs and results are visible from rosetta21. PIDs are
+  only visible on rosetta22: use `ssh rosetta22 'pgrep -af "<pattern>"'`.
+- **Environment:**
+  - Python: `/data/rbg/users/pblascof/envs/aroma/bin/python`.
+  - Run from `fab/sim` with `JAX_PLATFORMS=cpu`. BO jobs use a GPU only for the GP, through
+    `CUDA_VISIBLE_DEVICES`. The GPUs are shared with another user.
+- **Git:** branch `sim-v2`. The last pushed commit is 651e63a (E14-E15). The migration commit made
+  after it is NOT pushed.
+- **Page:** artifact slug `570e2d50-563a-4d92-ae2d-be24dc315285`, live version `1796671622-9c46`,
+  read = owner. It does not yet include E15b-E23.
+
+## Will the jobs survive closing the old session? Yes (checked)
+Every compute job:
+- was started with `nohup ... &`;
+- has been re-parented to PID 1, with its own session and process group (none shares the `claude`
+  session 3380133, and every group leader has already exited);
+- writes stdout/stderr to log files under `runs/v2/` (no pipes to Claude).
+
+`KillUserProcesses` is at its default (no), and Claude ran inside tmux. What is lost on exit:
+- the two fork agents (their post-processing steps are written down in their handoffs, below);
+- harness "waiter" shells that only poll with `sleep`, e.g. task bzuu00spj and bw0jo6xuq.
+
+Losing them is harmless.
+
+## Running jobs (as of about 16:30, 2026-12-07; do not restart while they run)
+| experiment | PIDs | command (from `fab/sim`) | logs / outputs | status |
+|---|---|---|---|---|
+| BO baselines, missing E3 runs (26 left of 29) | 3631945-3631973 | `bench.py --methods {bo,llm_bo} --targets T --seeds S --budget 500 --K {4,6} --out runs/v2/bo2/<m>_K<K>_<T>_s<S>.jsonl` | `runs/v2/bo2/*.log`; result rows in `runs/v2/bo2/*.jsonl`; designs in `runs/v2/bench/<m>_K<K>_<T>_s<S>_B500.npz` | 3 done (bo K4 alt s1, bo K4 lav s1, llm_bo K4 alt s4); about 2.5 h+ each under load |
+| E16 optimality gap (fork) | 3842252-3842267 | `e16_optimality.py --target T --K {5,6} --tmin {0.3,0.5}` | `runs/v2/e16_<t3>_K<K>_t<tmin>.log`, JSON summaries | baselines done, enumeration stage 1 running |
+| E18 EVPPI pool evaluation (fork) | 3799592-3799594 | `e18_evppi.py eval --target {sequential,lavender_first,alternating}` | `runs/v2/e18_eval_<t3>.log` -> `runs/v2/e18_eval_<t3>.npz` | pool of 144 designs done; evaluation on 1024 draws running |
+| E19 calibration-probe design (fork) | 3865892-3865895 | `e19_probe.py opt --seed {0..3} --bank 1024 --evals 180` | `runs/v2/e19_opt_s<seed>.log` (n_evals, obj, sd_v, sd_lam) -> `runs/v2/e19_opt_s<seed>.json` | about 36/180 evals after 40 min |
+| E22 jointly optimised size chart | 3870535-3870552 | `e22_lloyd.py T S {lloyd3,lloyd3std}` (T in seq/lav/alt, S in 0-2) | `runs/v2/e22_<t3>_<mode>_s<S>.log` -> `runs/v2/e22/<t3>_<mode>_s<S>.json` | rounds 2-3 of 4 (round 0 + 3 redesigns), then fresh test |
+
+Check progress:
+```
+ssh rosetta22 'pgrep -fc "bench.py --methods"; pgrep -fc e16_optimality; pgrep -fc "e18_evppi.py eval"; pgrep -fc "e19_probe.py opt"; pgrep -fc e22_lloyd'
+ls runs/v2/bo2/*.jsonl | wc -l          # 29 when all BO runs are done
+ls runs/v2/e22/*.json | wc -l           # 18 when E22 is done
+```
+
+## Restart instructions (ONLY for a job that died, e.g. after a reboot; check the log for a Traceback first)
+- **BO**, one job (skip if its `.jsonl` exists; the GPU index is free to choose):
+  `CUDA_VISIBLE_DEVICES=<g> JAX_PLATFORMS=cpu OMP_NUM_THREADS=8 nohup $PY bench.py --methods <bo|llm_bo> --targets <T> --seeds <S> --budget 500 --K <K> --out runs/v2/bo2/<m>_K<K>_<T>_s<S>.jsonl > runs/v2/bo2/<m>_K<K>_<T>_s<S>.log 2>&1 &`
+- **E22:** `JAX_PLATFORMS=cpu OMP_NUM_THREADS=8 nohup $PY e22_lloyd.py <T> <S> <mode> > runs/v2/e22_<t3>_<mode>_s<S>.log 2>&1 &`.
+  It has no mid-run checkpoint, so a restart starts again from round 0.
+- **E16-E19:** see `runs/v2/e16_e17_HANDOFF.md` and `runs/v2/e18_e19_HANDOFF.md`, which give the exact
+  commands, the post-processing steps and the draft EXPERIMENTS.md text.
+- **Never call `bench.run(...)` without `outdir=`.** Its default writes to `runs/v2/bench` and would
+  overwrite benchmark designs.
+
+## Completed this session (committed; see sim/EXPERIMENTS.md)
+- **E14:** gel diffusion is negligible. E8's 0.01-0.04 gap came from the CA solver's front running
+  10-15% fast (correction made everywhere).
+- **E13b:** 3 x 2 size chart (gelatin speed x clearance).
+- **E15:** QbD design-space maps.
+- **E15b:** anchoring the typical eater only partly works.
+- **E20:** every design re-tested on 256 fresh eaters, with CIs and an FDA-rule f2. Main corrections:
+  - single designs pass 2-23% (not "about 28%");
+  - the pass-share objective is significantly worse;
+  - size charts give +8-13 pts and 3 x 2 gives +4-9 pts (significant);
+  - the FDA-rule f2 passes at most 12%.
+- **E10:** bias-corrected Sobol indices with permutation tests.
+- **E11:** Holm correction; k = 4 survives.
+- **E21:** a finer dosing operator; design changes ≤ 2.6%.
+- **E23:** model form. Saliva flow is absorbed by calibration; swelling only partly (τ 0.60-0.90).
+- **Lab protocol:** `docs/LAB_PROTOCOL.md` (pre-registered predictions in `runs/v2/lab_predictions.json`,
+  from `lab_predictions.py`).
+- **E17 (fork, finished):** dilution-ink bead designs do not make burst pass. An exact bound shows
+  burst needs lime layers ≤ 0.22 mm. Not yet written into EXPERIMENTS.md: the draft is in
+  `runs/v2/e16_e17_HANDOFF.md`.
+
+## Pending (in order)
+1. **When E22 finishes:** summarise it against E13 B3/B4/B3x2 on the same fresh eaters (in
+   `runs/v2/e20_fresh_summary.json`), using p50/p90/pass_all/pass_fda. Then add an E22 section.
+2. **When E16 finishes:** build the gap table (handoff commands).
+   - Also correct "seeds agree to < 0.001" in E4/E6: at K5 with t_min 0.5 on sequential, the
+     cmaes_bl seeds range 0.033-0.052.
+3. **E18/E19 when finished:**
+   - run `e18_evppi.py analyze` for each target;
+   - run `vlab` only if the EVPPI ranking differs from Sobol;
+   - run `e19_probe.py rescore --bank 8192`, and report only the rescored numbers;
+   - E19 baselines: a gelatin disc reads gelatin speed to 23% (fails the 10% that E13 assumes); a
+     naive 2-coat probe gets 15% / 9%.
+4. **When BO finishes:** fill the "500 designs" table in E3 and remove "not finished".
+5. **Docs:** add E17-E22 to EXPERIMENTS.md. Then update:
+   - `sim/README.md` headline items 7-8 (28% -> 2-23% fresh; FDA rule; 3x2 is the best product);
+   - `docs/CONCEPTS_GUIDE.md` (same corrections);
+   - the page.
+6. **Page:**
+   - `export_page_data.py` already exports the corrected E10 (`[S_bc, lo, hi, distinguishable]`) and E20.
+   - Rerun it, then update `page/index.html`: the sensitivity caption ("Bars below about 0.015 are
+     noise" is now bias-corrected), the 28% claims in the inform section, the E13 caption numbers
+     (median -11-21%), and add E20/E23 and the lab protocol.
+   - Check with Playwright (`scratchpad/shot.py`: the env is `/data/rbg/users/pblascof/envs/inverse`,
+     with `PLAYWRIGHT_BROWSERS_PATH=/data/rbg/users/pblascof/.cache/ms-playwright`), then republish
+     the artifact.
+7. **Commit, then push `sim-v2`** only when all of the above are finished, per the user's instructions.
