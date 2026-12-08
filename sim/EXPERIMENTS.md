@@ -676,3 +676,38 @@ Off-nominal, eaters with fast clearance do pass, and small beads pass more often
 6-coat designs (1-6%). The 5-coat recipe is about as good, though, and no paired test was run. The
 conclusion stands: burst needs either a thinner lime layer than dip coating can make, or eaters with
 fast clearance. A size chart (E13) is the realistic route.
+
+## E26. Can the shop certify its pass rate? Learn-then-Test on the size chart (`e26_certify.py`)
+Idea (from conformal risk control, Angelopoulos et al. 2021, arXiv 2110.01052): sell only to eaters the
+calibration predicts will pass, and certify "at least 1 - alpha of the eaters we serve pass f2" with
+probability 1 - delta (delta = 0.1).
+
+**Setup.** E20's 256 fresh eaters, the same measurement noise, and their f2 per eater under each frozen
+product; no new simulation. Each of 200 random splits divides the eaters into train, calibration and
+test thirds:
+- the score is the pass share of the 15 nearest training eaters in (measured gelatin speed, measured
+  clearance);
+- the selling threshold is chosen on the calibration third by fixed-sequence binomial tests;
+- the test third reports the share served and the realised pass share among them.
+
+**Result: nothing useful can be certified.** Across all targets and products, certifying >= 40% serves at
+most 4% of eaters, >= 50% serves <= 0.4%, and >= 60% serves nobody. The base pass share is 17-39%.
+
+Why: pass/fail is only partly predictable from the two calibrations.
+
+| product | pass share | AUC of the measured-rate score (seq / lav / alt) | pass share in the top quarter by score |
+|---|---|---|---|
+| 5-coat recipe | 18-20% | 0.84 / 0.82 / 0.81 | 43-46% |
+| 3 variants (E13) | 17-37% | 0.72 / 0.66 / 0.60 | 25-51% |
+| 3 x 2 chart (E13b) | 26-41% | 0.69 / 0.60 / 0.58 | 35-50% |
+
+The chart has already used most of what the calibration knows: AUC falls from about 0.83 to about 0.6
+once eaters get their variant. Even the most promising quarter of eaters passes only about half the
+time, because the remaining failures come from the 8 unmeasured rates. A kNN on all 10 TRUE rates does no
+better (AUC 0.61-0.76): with 256 eaters, kNN in 10 dimensions is data-starved, so this is not an upper bound.
+Sample size also hurts. About 85 calibration eaters per split make the binomial tests weak: certifying
+50% needs roughly 20 served eaters at a true pass share of 70% or more.
+
+**Consequences.** A certificate needs a better predictor (E19's designed calibration sweet, or measuring
+more rates, E11) and more calibration eaters (about 1000). It is a falsifiable target for the lab study:
+with 2 calibrations, a guarantee cannot be sold.

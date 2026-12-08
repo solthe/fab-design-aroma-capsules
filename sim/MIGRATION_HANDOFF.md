@@ -190,3 +190,6 @@ settings (`THREADS`, `E16_P`), because the 4-thread / 8-wide defaults oversubscr
 Verified after launch: the 15 finished BO runs were skipped; 14 BO running (GPUs 0-3: 4/4/3/3), including
 `bo_K6_alternating_s1` (the run that crashed on rosetta21); E16 6 running + 10 queued; 3 E18 eval; 6 E19
 opt (s0-s3, s10n, s11n); waiters `e18_after.sh` and `e19_after.sh` running. No tracebacks. Load ~105.
+- 2026-12-07 (rosetta13): added E6b (`e6b_seeds.py`, 7 more seeds per (K, target) for the E6 coat sweep,
+  output `runs/v2/e6b_seeds.json`), to quantify the seed spread the E6 medians hid. A cross-field
+  ideation agent writes `runs/v2/IDEAS_cross_field.md`.

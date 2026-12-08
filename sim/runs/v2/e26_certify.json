@@ -1,0 +1,977 @@
+{
+ "sequential": {
+  "recipe K5 (nominal)": {
+   "base_pass": 0.1796875,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.01876470588235294,
+      "pass_served": 0.4824939060906286,
+      "valid": 0.8,
+      "n_nonempty": 25
+     },
+     "0.5": {
+      "served": 0.002058823529411765,
+      "pass_served": 0.5505882352941177,
+      "valid": 0.8,
+      "n_nonempty": 5
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3": {
+   "base_pass": 0.33984375,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.055235294117647056,
+      "pass_served": 0.4549722134138359,
+      "valid": 0.8421052631578947,
+      "n_nonempty": 19
+     },
+     "0.5": {
+      "served": 0.0008235294117647059,
+      "pass_served": 0.42857142857142855,
+      "valid": 0.0,
+      "n_nonempty": 1
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.03470588235294118,
+      "pass_served": 0.49302701666753546,
+      "valid": 0.7692307692307693,
+      "n_nonempty": 26
+     },
+     "0.5": {
+      "served": 0.009058823529411765,
+      "pass_served": 0.48035885167464115,
+      "valid": 0.5,
+      "n_nonempty": 8
+     },
+     "0.4": {
+      "served": 0.0009411764705882353,
+      "pass_served": 0.5,
+      "valid": 0.5,
+      "n_nonempty": 2
+     },
+     "0.3": {
+      "served": 0.00047058823529411766,
+      "pass_served": 0.625,
+      "valid": 0.0,
+      "n_nonempty": 1
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.03923529411764706,
+      "pass_served": 0.5122702828304874,
+      "valid": 0.8125,
+      "n_nonempty": 16
+     },
+     "0.5": {
+      "served": 0.0013529411764705884,
+      "pass_served": 0.6555555555555556,
+      "valid": 0.6666666666666666,
+      "n_nonempty": 3
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3x2": {
+   "base_pass": 0.3776041666666667,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.033352941176470585,
+      "pass_served": 0.4829098748713256,
+      "valid": 0.8,
+      "n_nonempty": 10
+     },
+     "0.5": {
+      "served": 0.007823529411764707,
+      "pass_served": 0.5112842825291685,
+      "valid": 0.6666666666666666,
+      "n_nonempty": 3
+     },
+     "0.4": {
+      "served": 0.00047058823529411766,
+      "pass_served": 0.625,
+      "valid": 1.0,
+      "n_nonempty": 1
+     },
+     "0.3": {
+      "served": 0.00047058823529411766,
+      "pass_served": 0.625,
+      "valid": 0.0,
+      "n_nonempty": 1
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.016823529411764702,
+      "pass_served": 0.4591814193742402,
+      "valid": 0.7142857142857143,
+      "n_nonempty": 14
+     },
+     "0.5": {
+      "served": 0.003411764705882353,
+      "pass_served": 0.16363636363636364,
+      "valid": 0.0,
+      "n_nonempty": 3
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.036,
+      "pass_served": 0.5528076187635635,
+      "valid": 0.9230769230769231,
+      "n_nonempty": 13
+     },
+     "0.5": {
+      "served": 0.002176470588235294,
+      "pass_served": 0.6795454545454546,
+      "valid": 0.75,
+      "n_nonempty": 4
+     },
+     "0.4": {
+      "served": 0.0009411764705882353,
+      "pass_served": 0.6090909090909091,
+      "valid": 0.5,
+      "n_nonempty": 2
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  }
+ },
+ "lavender_first": {
+  "recipe K5 (nominal)": {
+   "base_pass": 0.203125,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.009117647058823529,
+      "pass_served": 0.5194475459181341,
+      "valid": 0.9230769230769231,
+      "n_nonempty": 13
+     },
+     "0.5": {
+      "served": 0.0007058823529411764,
+      "pass_served": 0.5,
+      "valid": 1.0,
+      "n_nonempty": 1
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3": {
+   "base_pass": 0.328125,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.008235294117647058,
+      "pass_served": 0.4277419550146824,
+      "valid": 0.6363636363636364,
+      "n_nonempty": 11
+     },
+     "0.5": {
+      "served": 0.0009411764705882353,
+      "pass_served": 0.31666666666666665,
+      "valid": 0.0,
+      "n_nonempty": 2
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.004705882352941176,
+      "pass_served": 0.4418942577030812,
+      "valid": 0.5,
+      "n_nonempty": 4
+     },
+     "0.5": {
+      "served": 0.0006470588235294117,
+      "pass_served": 0.6458333333333333,
+      "valid": 1.0,
+      "n_nonempty": 2
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.005764705882352941,
+      "pass_served": 0.49532967032967035,
+      "valid": 0.25,
+      "n_nonempty": 4
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3x2": {
+   "base_pass": 0.390625,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.006,
+      "pass_served": 0.3555741031683687,
+      "valid": 0.5,
+      "n_nonempty": 4
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.005235294117647059,
+      "pass_served": 0.4691504402030718,
+      "valid": 0.5714285714285714,
+      "n_nonempty": 7
+     },
+     "0.5": {
+      "served": 0.0009411764705882353,
+      "pass_served": 0.5370370370370371,
+      "valid": 0.3333333333333333,
+      "n_nonempty": 3
+     },
+     "0.4": {
+      "served": 0.0005294117647058823,
+      "pass_served": 0.4444444444444444,
+      "valid": 0.0,
+      "n_nonempty": 1
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.010823529411764706,
+      "pass_served": 0.4048266915732669,
+      "valid": 0.6,
+      "n_nonempty": 10
+     },
+     "0.5": {
+      "served": 0.0007058823529411764,
+      "pass_served": 0.19444444444444442,
+      "valid": 0.0,
+      "n_nonempty": 3
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  }
+ },
+ "alternating": {
+  "recipe K5 (nominal)": {
+   "base_pass": 0.17578125,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.0015294117647058824,
+      "pass_served": 0.24803921568627452,
+      "valid": 0.0,
+      "n_nonempty": 3
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3": {
+   "base_pass": 0.16796875,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.0012941176470588234,
+      "pass_served": 0.3732142857142857,
+      "valid": 0.5,
+      "n_nonempty": 4
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  },
+  "E13 B3x2": {
+   "base_pass": 0.2552083333333333,
+   "seeds": [
+    {
+     "0.6": {
+      "served": 0.0042352941176470585,
+      "pass_served": 0.33222912353347134,
+      "valid": 0.42857142857142855,
+      "n_nonempty": 7
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.000588235294117647,
+      "pass_served": 0.1,
+      "valid": 0.0,
+      "n_nonempty": 1
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    },
+    {
+     "0.6": {
+      "served": 0.0007058823529411764,
+      "pass_served": 0.39285714285714285,
+      "valid": 0.6666666666666666,
+      "n_nonempty": 3
+     },
+     "0.5": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.4": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.3": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.2": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.15": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     },
+     "0.1": {
+      "served": 0.0,
+      "pass_served": null,
+      "valid": null,
+      "n_nonempty": 0
+     }
+    }
+   ]
+  }
+ }
+}
