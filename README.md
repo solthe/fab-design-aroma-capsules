@@ -2,6 +2,26 @@
 
 MIT 6.4420 (Computational Design and Fabrication) project. Branch `sim-v2` holds the current work.
 
+> **Correction in progress (2026-12-08).** Building a 3D simulator (E24) revealed numerical diffusion in
+> our main 2D simulator, `aroma_sim`. At the grid we optimised on (0.15 mm), it smears the erosion front, so
+> an aroma buried in the capsule starts releasing about 3-4 s early. Its mean timing is right; its release
+> is spread over +-5 s instead of +-0.5 s. Three independent solvers agree on the correct curves: the
+> validated 3D voxel solver, an independent 2D eikonal solver, and a new exact closed-form solver for
+> concentric coats (`sim/shell_exact.py`, E29).
+>
+> | 5-coat recipe | old 2D (`aroma_sim`, dx 0.15) | exact | 3D (finest) |
+> |---|---|---|---|
+> | sequential: loss, lavender onset | 0.027, 9.4 s | 0.022, 14.3 s | 0.022, 14.3 s |
+> | lavender first: loss, lime onset | 0.016, 13.1 s | 0.033, 19.3 s | 0.033, 19.3 s |
+> | burst: loss, lavender onset | 0.037, 11.5 s | 0.039, 17.1 s | 0.039, 17.1 s |
+> | alternating: loss, lavender onset | 0.038, 10.7 s | 0.023, 15.7 s | 0.023, 15.6 s |
+>
+> **All numbers below (E1-E28) were computed with the old solver and are being recomputed with the exact
+> one** (plan: E30 in `sim/EXPERIMENTS.md`). Until then, read the conclusions as provisional. The
+> qualitative ones (eater-to-eater spread dominates, size charts help, the burst target is bounded by
+> physics) need re-establishing, and some design rankings change (lavender first reverses). The lab
+> protocol's pre-registered onset predictions will be regenerated before any lab work.
+
 **Goal (from the proposal).** Choose *when* each of two aromas should be smelled while eating, for example lime
 first and then lavender. Then **compute** a layered edible capsule that releases them on that schedule,
 instead of tuning layers by trial and error.
@@ -15,7 +35,7 @@ speed and mouth clearance) choose one of **6 variants**. A pre-registered lab pr
 
 ![a 5-coat capsule eroding in the mouth](sim/runs/v2/anim/recipe_sequential.gif)
 
-*The candidate deliverable, in the simulator. **Left:** a slice through the capsule. Gelatin is orange,
+*The candidate deliverable, in the simulator (old 2D solver; to be re-rendered with the exact solver). **Left:** a slice through the capsule. Gelatin is orange,
 isomalt pale blue and cocoa butter brown; green and purple tints mark the coats that carry lime and
 lavender. Saliva eats the capsule from the outside in. **Middle:** aroma concentration in the mouth air
 (solid) against the target (dashed). The dotted line is the first bite at 3 s, after which each material
@@ -138,6 +158,8 @@ above 40%.
 | running | BO baselines at 500 designs (E3 table); optimality gap by enumeration (E16); value of information (E18); designing a better calibration sweet (E19) |
 | done | Proposal checkup (E25) |
 | running | E6b seed spread; **from 2D to 3D** (E24: a 3D voxel simulator validated against the 2D one, then a fracture-plane bite or off-axis beads) |
+| done | **3D simulator (E24)** validated against exact solutions; it found numerical diffusion in the 2D solver. **Exact concentric-coat solver (E29)** agrees with 3D within 0.0004 loss |
+| next | **E30: recompute everything with the exact solver** (re-optimise and re-test on fresh eaters) |
 | running | Ideas from other fields (`sim/runs/v2/IDEAS_cross_field.md`): the bite time as a personalised control input (E27); a shared core with personalised outer coats (E28) |
 | next | Lab study (`docs/LAB_PROTOCOL.md`): gelatin discs and swelling test, clearance test, then build the sequential 5-coat capsule and compare with the pre-registered predictions (lavender onset 9.4 s; 5.6-11.9 s across eaters) |
 
