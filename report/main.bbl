@@ -1,0 +1,134 @@
+\begin{thebibliography}{13}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Angelopoulos et~al.(2021)Angelopoulos, Bates, Cand\`es, Jordan, and
+  Lei]{angelopoulos2021ltt}
+Anastasios~N. Angelopoulos, Stephen Bates, Emmanuel~J. Cand\`es, Michael~I.
+  Jordan, and Lihua Lei.
+\newblock Learn then test: Calibrating predictive algorithms to achieve risk
+  control, 2021.
+\newblock URL \url{https://arxiv.org/abs/2110.01052}.
+
+\bibitem[Carroll et~al.(1984)Carroll, Feinerman, Huzinec, and
+  Piccolo]{us4485118gum}
+Thomas~J. Carroll, Deborah Feinerman, Robert~J. Huzinec, and Dominic~J.
+  Piccolo.
+\newblock Gum composition with plural time releasing flavors and method of
+  preparation.
+\newblock US Patent 4,485,118, 1984.
+\newblock URL
+  \url{https://patentimages.storage.googleapis.com/cb/f7/d5/1eb0020f6919dc/US4485118.pdf}.
+\newblock Assignee: Warner-Lambert Company.
+
+\bibitem[Hansen(2016)]{hansen2016cmaes}
+Nikolaus Hansen.
+\newblock The {CMA} evolution strategy: A tutorial, 2016.
+\newblock URL \url{https://arxiv.org/abs/1604.00772}.
+
+\bibitem[Hayashi et~al.(2022)Hayashi, Nakada, S\'emon, and
+  Salles]{hayashi2022beefpate}
+Kazuhiro Hayashi, Yuji Nakada, Etienne S\'emon, and Christian Salles.
+\newblock Retronasal aroma of beef pate analyzed by a chewing simulator.
+\newblock \emph{Molecules}, 27:\penalty0 3259, 2022.
+\newblock \doi{10.3390/molecules27103259}.
+\newblock URL \url{https://www.mdpi.com/1420-3049/27/10/3259/pdf}.
+
+\bibitem[Mad\v{z}arevi\'c et~al.(2019)Mad\v{z}arevi\'c, Medarevi\'c, Vulovi\'c,
+  \v{S}u\v{s}ter\v{s}i\v{c}, Djuri\v{s}, Filipovi\'c,
+  et~al.]{madzarevic2019ibuprofen}
+Marijana Mad\v{z}arevi\'c, Djordje~P. Medarevi\'c, Aleksandra Vulovi\'c, Tijana
+  \v{S}u\v{s}ter\v{s}i\v{c}, Jelena Djuri\v{s}, Nenad Filipovi\'c, et~al.
+\newblock Optimization and prediction of ibuprofen release from {3D} {DLP}
+  printlets using artificial neural networks.
+\newblock \emph{Pharmaceutics}, 11:\penalty0 544, 2019.
+\newblock \doi{10.3390/pharmaceutics11100544}.
+\newblock URL \url{https://www.mdpi.com/1999-4923/11/10/544/pdf}.
+
+\bibitem[Padhy et~al.(2026)Padhy, Chandrasekhar, and
+  Mirzendehdel]{padhy2026pillcode}
+Rahul~Kumar Padhy, Aaditya Chandrasekhar, and Amir~M. Mirzendehdel.
+\newblock {PILL-CoDe}: Inverse design of polypills via automatic
+  differentiation for prescribed drug-release kinetics.
+\newblock \emph{Computer-Aided Design}, 199:\penalty0 104136, 2026.
+\newblock \doi{10.1016/j.cad.2026.104136}.
+\newblock URL \url{https://arxiv.org/abs/2512.09154}.
+\newblock PDF is the arXiv version (v2); v1 was titled PILLTOP.
+
+\bibitem[Sethian(1996)]{sethian1996fastmarching}
+James~A. Sethian.
+\newblock A fast marching level set method for monotonically advancing fronts.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 93\penalty0
+  (4):\penalty0 1591--1595, 1996.
+\newblock \doi{10.1073/pnas.93.4.1591}.
+\newblock URL
+  \url{https://math.berkeley.edu/~sethian/2006/Papers/sethian.fastmarching.pdf}.
+\newblock PDF is the author's preprint (Oct. 1995, submitted to PNAS) from the
+  author's page; its text layer is not extractable, so sources.py check cannot
+  match the title (checked by eye: title matches).
+
+\bibitem[Shen et~al.(2026)Shen, He, Li, Chen, Sun, Jiang, Zhang, Wu, Wang, Lu,
+  Wang, Cai, and Xu]{shen2026multiscale}
+Che Shen, Xiongfeng He, Zihao Li, Zidong Chen, Jiajin Sun, Xinyu Jiang, Yunhui
+  Zhang, Lizhang Wu, Ran Wang, Jingnan Lu, Bo~Wang, Kezhou Cai, and Baocai Xu.
+\newblock Multiscale coupling from mastication to retronasal aroma perception:
+  The {PG-DTCFN} model and multiphysics simulation.
+\newblock \emph{Advanced Science}, 13, 2026.
+\newblock \doi{10.1002/advs.76523}.
+\newblock URL
+  \url{https://pmc-oa-opendata.s3.amazonaws.com/PMC13379262.1/PMC13379262.1.pdf}.
+
+\bibitem[Sigmund(2001)]{sigmund2001topopt99}
+Ole Sigmund.
+\newblock A 99 line topology optimization code written in {Matlab}.
+\newblock \emph{Structural and Multidisciplinary Optimization}, 21:\penalty0
+  120--127, 2001.
+\newblock \doi{10.1007/s001580050176}.
+\newblock URL
+  \url{https://www.topopt.mek.dtu.dk/-/media/subsites/topopt/apps/dokumenter-og-filer-til-apps/matlab-1-.pdf}.
+
+\bibitem[Souto et~al.(2022)Souto, Zhang, Arag\'on, Velikov, and
+  Coulais]{souto2022edible}
+Andr\'e Souto, Jian Zhang, Alejandro~M. Arag\'on, Krassimir~P. Velikov, and
+  Corentin Coulais.
+\newblock Edible mechanical metamaterials with designed fracture for mouthfeel
+  control.
+\newblock \emph{Soft Matter}, 18:\penalty0 2910--2919, 2022.
+\newblock \doi{10.1039/d1sm01761f}.
+\newblock URL
+  \url{https://pure.uva.nl/ws/files/89263389/Edible_mechanical_metamaterials.pdf}.
+
+\bibitem[{U.S. Food and Drug Administration, Center for Drug Evaluation and
+  Research}(1997)]{fda1997dissolution}
+{U.S. Food and Drug Administration, Center for Drug Evaluation and Research}.
+\newblock Guidance for industry: Dissolution testing of immediate release solid
+  oral dosage forms.
+\newblock Technical report, U.S. Food and Drug Administration, 1997.
+\newblock URL \url{https://www.fda.gov/media/70936/download}.
+
+\bibitem[Wang et~al.(2026)Wang, He, Zeng, Li, Huang, Liu, Zhang, Yang, and
+  Yang]{wang2026potatochips}
+Ying Wang, Jitian He, Fankui Zeng, Xianping Li, Wenjing Huang, Yuanxing Liu,
+  Chunyan Zhang, Qiongfen Yang, and Wanlin Yang.
+\newblock Structural design dictates flavor release kinetics in potato chips:
+  Unraveling the mechanism by integrated temporal sensory and chemical
+  analysis.
+\newblock \emph{Current Research in Food Science}, 12:\penalty0 101432, 2026.
+\newblock \doi{10.1016/j.crfs.2026.101432}.
+\newblock URL
+  \url{https://pmc-oa-opendata.s3.amazonaws.com/PMC13156765.1/PMC13156765.1.pdf}.
+
+\bibitem[Yoo et~al.(2026)Yoo, An, Kim, Shin, and Shin]{yoo2026multicompartment}
+Seung-Dong Yoo, Yejin An, Gayoung Kim, Beom~Soo Shin, and Soyoung Shin.
+\newblock A multi-compartment pulsatile drug delivery system for sequential
+  release: in vitro and in vivo evaluation.
+\newblock \emph{Drug Delivery and Translational Research}, 16:\penalty0
+  3804--3816, 2026.
+\newblock \doi{10.1007/s13346-026-02071-3}.
+\newblock URL
+  \url{https://link.springer.com/content/pdf/10.1007/s13346-026-02071-3.pdf}.
+
+\end{thebibliography}

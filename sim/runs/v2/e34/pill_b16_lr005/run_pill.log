@@ -1,0 +1,20 @@
+pillcode sequential 4 loss 0.12005 coats 5 f2 [57.3 29.2] s 115.8
+pillcode sequential 6 loss 0.21347 coats 4 f2 [57.2 21.6] s 118.9
+pillcode sequential 0 loss 0.14368 coats 1 f2 [57.3 29. ] s 119.0
+pillcode sequential 5 loss 0.15599 coats 5 f2 [57.2 27.6] s 119.7
+pillcode sequential 2 loss 0.12385 coats 2 f2 [57.3 31.1] s 123.0
+pillcode sequential 1 loss 0.14185 coats 4 f2 [57.2 27.7] s 125.3
+pillcode sequential 7 loss 0.15359 coats 3 f2 [57.3 27. ] s 127.5
+pillcode sequential 3 loss 0.1213 coats 4 f2 [57.2 30.4] s 129.9
+pillcode lavender_first 0 loss 0.13927 coats 1 f2 [30.  56.1] s 101.1
+pillcode sequential 9 loss 0.15445 coats 3 f2 [57.2 27.1] s 103.7
+pillcode sequential 8 loss 0.06149 coats 4 f2 [57.2 38.6] s 108.0
+pillcode lavender_first 1 loss 0.14461 coats 3 f2 [27.2 56.1] s 106.8
+pillcode lavender_first 3 loss 0.19223 coats 3 f2 [24.  56.1] s 105.8
+pillcode lavender_first 2 loss 0.19802 coats 1 f2 [23.4 56.1] s 108.2
+pillcode lavender_first 5 loss 0.16489 coats 7 f2 [26.7 56.5] s 104.7
+pillcode lavender_first 4 loss 0.11311 coats 5 f2 [32.1 56.2] s 108.7
+pillcode lavender_first 6 loss 0.1848 coats 1 f2 [25.  56.1] s 94.7
+pillcode lavender_first 8 loss 0.11389 coats 5 f2 [32.7 56.3] s 95.7
+pillcode lavender_first 9 loss 0.09009 coats 5 f2 [36.1 56.2] s 95.9
+pillcode burst_then_sustain 0 loss 0.16528 coats 5 f2 [45.7 29.7] s 95.9

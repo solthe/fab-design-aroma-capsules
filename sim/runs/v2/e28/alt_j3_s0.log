@@ -1,0 +1,7 @@
+j=3 evals 320 best 0.5431 t 904
+j=3 evals 640 best 0.5309 t 1837
+j=3 evals 960 best 0.4980 t 2854
+j=3 evals 1280 best 0.4748 t 3819
+j=3 evals 1600 best 0.4685 t 4747
+j=3 evals 1920 best 0.4671 t 5564
+{"target": "alternating", "seed": 0, "j": 3, "train_obj": 0.46279168128967285, "test_p50": 0.07532218471169472, "test_p90": 0.15098823606967926, "pass_all": 0.0390625, "pass_fda": 0.0, "wall_s": 5796.588344573975}

@@ -1,0 +1,70 @@
+\section{Technical details}
+\label{sec:technical}
+% Formalize every part (see the skill's references/formalization.md): symbols defined once, units given.
+
+\subsection{Design and representation}
+\label{sec:representation}
+% What exactly is designed (fixed and varying parts) and how a design is represented in the computer; what the
+% representation can and cannot express; whether every representation is a valid design; differentiability.
+\missing{the design and its representation}
+\begin{equation}
+  \mathbf{x} = (x_1, \dots, x_n), \qquad \Omega(\mathbf{x}) \subset \mathbb{R}^3
+  \label{eq:design}
+\end{equation}
+
+\subsection{Design space}
+\label{sec:design-space}
+% Variables with types, units and ranges; constraints; dimension; sampling; fraction of samples that are feasible.
+\missing{variables, ranges, constraints, feasible fraction}
+\begin{equation}
+  \mathcal{X} = \{\, \mathbf{x} \;:\; \mathbf{l} \le \mathbf{x} \le \mathbf{u},\;\; g_j(\mathbf{x}) \le 0,\; j = 1, \dots, m \,\}
+  \label{eq:space}
+\end{equation}
+
+\subsection{Mapping to performance: simulation}
+\label{sec:simulation}
+% The forward model: physics and governing equations, discretization, boundary conditions and loads; or the
+% surrogate, its training data and held-out error; how it was verified; cost of one evaluation; noise.
+\missing{the simulator or surrogate, its verification, cost and noise}
+\begin{equation}
+  \mathbf{f}(\mathbf{x}) = M\big(S(\Omega(\mathbf{x}))\big) \in \mathbb{R}^k
+  \label{eq:mapping}
+\end{equation}
+
+\subsection{Performance metrics}
+\label{sec:metrics}
+% Each metric with its units and formula; which are objectives and which are constraints; with several objectives,
+% how they are combined (weights, constraints, Pareto front).
+\missing{metrics, objectives and constraints}
+
+\subsection{Optimization and inverse design}
+\label{sec:optimization}
+% The problem as an equation, the method and why it fits (variables, gradients, cost, noise, discrete variables),
+% its settings, the budget. The algorithm as pseudocode (Algorithm 1).
+\missing{the method, why it fits, settings, budget}
+\begin{equation}
+  \mathbf{x}^\star = \operatorname*{arg\,min}_{\mathbf{x} \in \mathcal{X}} \; J\big(\mathbf{f}(\mathbf{x})\big)
+  \quad \text{subject to} \quad c\big(\mathbf{f}(\mathbf{x})\big) \le 0
+  \label{eq:problem}
+\end{equation}
+
+\begin{algorithm}[t]
+  \caption{\missing{name of the algorithm}}
+  \label{alg:main}
+  \begin{algorithmic}[1]
+    \Require \missing{inputs}
+    \Ensure \missing{output}
+    \State \missing{initialization}
+    \Repeat
+      \State \missing{one step}
+    \Until{\missing{stopping rule}}
+    \State \Return \missing{result}
+  \end{algorithmic}
+\end{algorithm}
+
+\subsection{Sim-to-real gap}
+\label{sec:sim2real}
+% If the design were built: which effects the model leaves out (fabrication tolerances, material variation, contact,
+% friction, noise), how large they could be, and how you checked or bounded them. If nothing was built, say so and
+% estimate the gap (a sensitivity study, the literature). If there is no gap to discuss, say why in one sentence.
+\missing{sources of the gap, their size, how they were checked or bounded}

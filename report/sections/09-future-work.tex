@@ -1,0 +1,19 @@
+\section{Future work}
+\label{sec:future-work}
+
+\begin{itemize}
+  \item \textbf{Measure the rates.} Dissolve isomalt, gelatin and cocoa butter coupons in artificial saliva to measure
+  the three sucking speeds (gelatin in two time windows, to detect swelling), test which materials crack at the bite,
+  and re-optimise with the measured rates, which takes about 10 minutes of compute.
+  \item \textbf{Build and test the sequential capsule.} Make it with the silicone moulds and dip coating, weighing the
+  aroma into each coat, and compare the measured onsets with the registered predictions (lavender onset 12.7\,s,
+  10th to 90th percentile 8.2--26.8\,s).
+  \item \textbf{Closed-loop dosing.} Weigh each coat after it is dipped and re-solve the dose program for the remaining
+  coats, which removes the effect of thickness errors on the doses.
+  \item \textbf{Whipped gelatin.} Measure the dissolution speed of aerated gelatin. At three times the speed of plain
+  gelatin it makes the burst target pass.
+  \item \textbf{Fracture-aware design.} Optimise over eaters and bite cracks together, once coupon tests say which
+  materials crack.
+  \item \textbf{A wider thickness map.} Replace the $\pm 3$ logit bound by a direct thickness parametrisation, so that small
+  $K$ needs no exhaustive search.
+\end{itemize}

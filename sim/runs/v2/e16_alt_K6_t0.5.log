@@ -1,0 +1,7 @@
+/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-tf7e_9w6 because there was an issue with the default path (/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+cmaes_bl seed 0 0.0386 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'cocoa_butter']
+cmaes_bl seed 1 0.0373 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt']
+cmaes_bl seed 2 0.0386 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'cocoa_butter']
+cmaes_bl seed 3 0.0371 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+cmaes_bl seed 4 0.0374 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt']

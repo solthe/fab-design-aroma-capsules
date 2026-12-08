@@ -1,0 +1,10 @@
+recipe K5 (nominal) None eaters 64 t 128
+E13 B1 0 eaters 64 t 240
+E13 B1 1 eaters 64 t 349
+E13 B1 2 eaters 64 t 456
+E13 B3 0 eaters 64 t 587
+E13 B3 1 eaters 64 t 719
+E13 B3 2 eaters 64 t 850
+E13 B3x2 0 eaters 64 t 997
+E13 B3x2 1 eaters 64 t 1145
+E13 B3x2 2 eaters 64 t 1306

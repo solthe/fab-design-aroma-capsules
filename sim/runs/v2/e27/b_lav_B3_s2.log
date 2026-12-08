@@ -1,0 +1,29 @@
+{"round": 0, "train_loss_policy": 0.05151} 10
+/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-2zswkmed because there was an issue with the default path (/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+j=0 evals 320 best 0.0555 t 107
+j=0 evals 640 best 0.0544 t 210
+j=0 evals 960 best 0.0543 t 310
+j=0 evals 1280 best 0.0543 t 412
+j=0 evals 320 best 0.0378 t 106
+j=0 evals 640 best 0.0369 t 208
+j=0 evals 960 best 0.0365 t 306
+j=0 evals 1280 best 0.0360 t 402
+j=0 evals 320 best 0.0547 t 99
+j=0 evals 640 best 0.0547 t 190
+j=0 evals 960 best 0.0544 t 282
+j=0 evals 1280 best 0.0543 t 374
+{"round": 1, "train_loss_policy": 0.04798} 1433
+j=0 evals 320 best 0.0546 t 120
+j=0 evals 640 best 0.0545 t 233
+j=0 evals 960 best 0.0545 t 338
+j=0 evals 1280 best 0.0545 t 463
+j=0 evals 320 best 0.0378 t 137
+j=0 evals 640 best 0.0361 t 256
+j=0 evals 960 best 0.0330 t 358
+j=0 evals 1280 best 0.0329 t 456
+j=0 evals 320 best 0.0490 t 98
+j=0 evals 640 best 0.0488 t 190
+j=0 evals 960 best 0.0488 t 282
+j=0 evals 1280 best 0.0488 t 373
+{"round": 2, "train_loss_policy": 0.04354} 2964

@@ -1,0 +1,8 @@
+gelatin disc {'v_gel_sd': 0.2287, 'v_gel_rmse': 0.2287, 'lam_sd': 0.3651, 'lam_rmse': 0.3539, 'eig_nats': 2.5148, 'ess_median': 572.6323, 'objective': 8.5637}
+naive 2-coat {'v_gel_sd': 0.151, 'v_gel_rmse': 0.1521, 'lam_sd': 0.0922, 'lam_rmse': 0.0847, 'eig_nats': 4.0391, 'ess_median': 129.4209, 'objective': 2.4938}
+optimised s0 {'v_gel_sd': 0.1501, 'v_gel_rmse': 0.1512, 'lam_sd': 0.0963, 'lam_rmse': 0.0959, 'eig_nats': 4.4819, 'ess_median': 82.8843, 'objective': 2.4849}
+optimised s1 {'v_gel_sd': 0.1556, 'v_gel_rmse': 0.1605, 'lam_sd': 0.1267, 'lam_rmse': 0.1244, 'eig_nats': 4.7617, 'ess_median': 78.086, 'objective': 2.823}
+optimised s10n {'v_gel_sd': 0.1494, 'v_gel_rmse': 0.1505, 'lam_sd': 0.067, 'lam_rmse': 0.0635, 'eig_nats': 4.653, 'ess_median': 71.6401, 'objective': 2.3446}
+optimised s11n {'v_gel_sd': 0.1492, 'v_gel_rmse': 0.148, 'lam_sd': 0.0718, 'lam_rmse': 0.0676, 'eig_nats': 4.4254, 'ess_median': 83.3152, 'objective': 2.3547}
+optimised s2 {'v_gel_sd': 0.1714, 'v_gel_rmse': 0.1827, 'lam_sd': 0.1068, 'lam_rmse': 0.1036, 'eig_nats': 3.8374, 'ess_median': 161.4942, 'objective': 3.2233}
+optimised s3 {'v_gel_sd': 0.1425, 'v_gel_rmse': 0.1442, 'lam_sd': 0.1718, 'lam_rmse': 0.1761, 'eig_nats': 5.4654, 'ess_median': 31.9024, 'objective': 2.7698}

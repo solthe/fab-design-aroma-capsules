@@ -1,0 +1,16 @@
+{"best_static": "e9t03_lav_f2pass.json:0", "best_static_loss": 0.07750443494478532, "best_static_pass": 0.154296875, "evpi": 0.056103927611388826, "evpi_pass": 0.5986328125}
+v_gel    EVPPI 0.0233+-0.0015  EVSI10% 0.0213  pass +0.103  sobol 0.331
+v_cb     EVPPI 0.0079+-0.0013  EVSI10% 0.0080  pass -0.020  sobol 0.015
+lam      EVPPI 0.0061+-0.0014  EVSI10% 0.0077  pass -0.010  sobol 0.029
+c_cb     EVPPI 0.0054+-0.0013  EVSI10% 0.0067  pass -0.032  sobol 0.012
+c_iso    EVPPI 0.0041+-0.0014  EVSI10% 0.0028  pass -0.030  sobol 0.016
+v_iso    EVPPI 0.0024+-0.0013  EVSI10% -0.0003  pass -0.032  sobol 0.011
+c_gel    EVPPI 0.0003+-0.0013  EVSI10% 0.0008  pass -0.048  sobol 0.023
+t_bite   EVPPI -0.0023+-0.0014  EVSI10% -0.0024  pass -0.033  sobol 0.018
+k_lime   EVPPI -0.0028+-0.0012  EVSI10% -0.0039  pass -0.027  sobol 0.014
+k_lav    EVPPI -0.0031+-0.0013  EVSI10% -0.0002  pass -0.043  sobol 0.019
+gbm {'v_gel': [0.0236, 0.0016], 'v_cb': [0.0069, 0.0013], 'lam': [0.005, 0.0014], 'c_cb': [0.0038, 0.0013]}
+greedy [(['v_gel'], 0.023324682965721877), (['v_gel', 'c_gel'], 0.04704042516232221), (['v_gel', 'c_gel', 'lam'], 0.051062429255580355), (['v_gel', 'c_gel', 'lam', 't_bite'], 0.04795235920119012)]
+greedy noisy [(['v_gel'], 0.021343363962841977), (['v_gel', 'c_gel'], 0.035315950916810834), (['v_gel', 'c_gel', 'lam'], 0.0398559598703514), (['v_gel', 'c_gel', 'lam', 'k_lav'], 0.03708127581921872)]
+greedy pass [(['v_gel'], 0.1025390625), (['v_gel', 'c_gel'], 0.404296875), (['v_gel', 'c_gel', 'lam'], 0.4130859375)]
+all 10 noisy (0.028376969308737898, 0.0011409328833406804)

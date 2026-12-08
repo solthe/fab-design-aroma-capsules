@@ -1,0 +1,34 @@
+\section{Method overview}
+\label{sec:overview}
+
+\Cref{fig:overview} shows the pipeline. The input is two target curves and the material rates. A design is a list of
+concentric coats (\cref{sec:representation}) drawn from a space where every coat is at least 0.3\,mm thick
+(\cref{sec:design-space}). A closed-form erosion solver turns the coats into one unit response per coat and aroma,
+the mouth-air curve that one unit of aroma in that coat would give (\cref{sec:simulation}). Because the curves are
+linear in the doses, a convex program finds the best doses for those coats exactly, and the loss of
+\cref{sec:metrics} scores the result. CMA-ES proposes new coats from the scores (\cref{sec:optimization}). After
+3,500 designs the best recipe of 10 seeds is checked on a 3D solver, on simulated eaters and under fabrication errors
+(\cref{sec:sim2real}), and turned into moulds and build sheets.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\small, node distance=4mm and 5mm,
+  io/.style={draw=black!40, fill=black!6, rounded corners=2pt, align=center, minimum height=9mm, text width=24mm},
+  m/.style={draw=ours, fill=ours!12, rounded corners=2pt, align=center, minimum height=9mm, text width=24mm},
+  ar/.style={-{Stealth[length=2mm]}, thick, black!70}]
+\node[io] (in) {targets $C^\ast$, rates $\theta$\\ (\cref{sec:introduction})};
+\node[m, right=of in] (rep) {coats $\mathbf{z} \mapsto (\mathbf{h}, \mathbf{m})$\\ (\cref{sec:representation,sec:design-space})};
+\node[m, right=of rep] (sim) {exact solver: unit responses $G$ (\cref{sec:simulation})};
+\node[m, right=of sim] (qp) {dose QP, loss $L$\\ (\cref{sec:metrics})};
+\node[m, below=of qp] (cma) {CMA-ES update\\ (\cref{sec:optimization})};
+\node[io, below=14mm of sim] (chk) {3D solver, eaters, tolerance (\cref{sec:sim2real})};
+\node[io, below=14mm of rep] (out) {recipe, curves, print kit (\cref{sec:results})};
+\draw[ar] (in) -- (rep); \draw[ar] (rep) -- (sim); \draw[ar] (sim) -- (qp); \draw[ar] (qp) -- (cma);
+\draw[ar] (cma.west) -| node[pos=0.3, above, font=\scriptsize]{next 32 designs} (rep.south);
+\draw[ar, dashed] (cma.south) |- node[pos=0.25, right, font=\scriptsize]{best after 3,500} (chk.east);
+\draw[ar] (chk) -- (out);
+\end{tikzpicture}
+\caption{Overview of the method. Blue: the optimisation loop, run 3,500 times per seed. Grey: input and output.
+Each box names the section that details it.}
+\label{fig:overview}
+\end{figure}

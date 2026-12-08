@@ -1,0 +1,16 @@
+{"best_static": "e13_seq_B3a_s0.json:1", "best_static_loss": 0.06772597862072871, "best_static_pass": 0.2822265625, "evpi": 0.03970555056207559, "evpi_pass": 0.3466796875}
+v_gel    EVPPI 0.0194+-0.0013  EVSI10% 0.0164  pass +0.103  sobol 0.286
+v_cb     EVPPI 0.0064+-0.0009  EVSI10% 0.0053  pass -0.028  sobol 0.016
+c_iso    EVPPI 0.0037+-0.0011  EVSI10% 0.0035  pass -0.027  sobol 0.018
+lam      EVPPI 0.0025+-0.0010  EVSI10% 0.0031  pass -0.014  sobol 0.080
+c_cb     EVPPI 0.0022+-0.0009  EVSI10% 0.0024  pass -0.025  sobol 0.011
+v_iso    EVPPI 0.0001+-0.0011  EVSI10% -0.0008  pass -0.050  sobol 0.009
+c_gel    EVPPI 0.0001+-0.0010  EVSI10% -0.0002  pass -0.021  sobol 0.025
+k_lav    EVPPI -0.0006+-0.0010  EVSI10% 0.0002  pass -0.025  sobol 0.017
+t_bite   EVPPI -0.0007+-0.0009  EVSI10% -0.0011  pass -0.045  sobol 0.016
+k_lime   EVPPI -0.0020+-0.0009  EVSI10% -0.0022  pass -0.038  sobol 0.013
+gbm {'v_gel': [0.0189, 0.0013], 'v_cb': [0.0048, 0.001], 'c_iso': [0.0029, 0.0011], 'lam': [0.0016, 0.001]}
+greedy [(['v_gel'], 0.019412780507991556), (['v_gel', 'c_gel'], 0.03323174488286895), (['v_gel', 'c_gel', 'lam'], 0.036605314383450605), (['v_gel', 'c_gel', 'lam', 't_bite'], 0.03493301339358368)]
+greedy noisy [(['v_gel'], 0.01643551202778326), (['v_gel', 'c_gel'], 0.025976682793043437), (['v_gel', 'c_gel', 'lam'], 0.030127054684726318), (['v_gel', 'c_gel', 'lam', 'k_lav'], 0.02825761793747006)]
+greedy pass [(['v_gel'], 0.1025390625), (['v_gel', 'c_gel'], 0.314453125), (['v_gel', 'c_gel', 'lam'], 0.3173828125)]
+all 10 noisy (0.019646900055704464, 0.0010689546043113909)

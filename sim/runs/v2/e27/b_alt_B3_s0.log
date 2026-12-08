@@ -1,0 +1,41 @@
+{"round": 0, "train_loss_policy": 0.0527} 23
+j=0 evals 320 best 0.0487 t 179
+j=0 evals 640 best 0.0487 t 344
+j=0 evals 960 best 0.0458 t 516
+j=0 evals 1280 best 0.0450 t 684
+j=0 evals 320 best 0.0522 t 160
+j=0 evals 640 best 0.0499 t 306
+j=0 evals 960 best 0.0492 t 444
+j=0 evals 1280 best 0.0473 t 570
+j=0 evals 320 best 0.0537 t 156
+j=0 evals 640 best 0.0510 t 319
+j=0 evals 960 best 0.0509 t 489
+j=0 evals 1280 best 0.0501 t 671
+{"round": 1, "train_loss_policy": 0.05088} 2309
+j=0 evals 320 best 0.0469 t 211
+j=0 evals 640 best 0.0467 t 399
+j=0 evals 960 best 0.0462 t 531
+j=0 evals 1280 best 0.0462 t 660
+j=0 evals 320 best 0.0520 t 167
+j=0 evals 640 best 0.0499 t 337
+j=0 evals 960 best 0.0497 t 536
+j=0 evals 1280 best 0.0492 t 737
+j=0 evals 320 best 0.0548 t 195
+j=0 evals 640 best 0.0545 t 354
+j=0 evals 960 best 0.0545 t 510
+j=0 evals 1280 best 0.0545 t 675
+{"round": 2, "train_loss_policy": 0.05221} 4763
+j=0 evals 320 best 0.0504 t 167
+j=0 evals 640 best 0.0462 t 315
+j=0 evals 960 best 0.0461 t 450
+j=0 evals 1280 best 0.0461 t 595
+j=0 evals 320 best 0.0584 t 156
+j=0 evals 640 best 0.0565 t 294
+j=0 evals 960 best 0.0542 t 435
+j=0 evals 1280 best 0.0539 t 573
+j=0 evals 320 best 0.0543 t 143
+j=0 evals 640 best 0.0543 t 293
+j=0 evals 960 best 0.0543 t 442
+j=0 evals 1280 best 0.0543 t 586
+{"round": 3, "train_loss_policy": 0.05199} 6853
+{"target": "alternating", "seed": 0, "B": 3, "best_round": 1, "pol_p50": 0.0605, "pol_pass_all": 0.293, "pol_pass_fda": 0.1133, "own_p50": 0.0662, "own_pass_all": 0.3047, "own_pass_fda": 0.0938}

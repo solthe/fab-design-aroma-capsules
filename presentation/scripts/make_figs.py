@@ -1,0 +1,350 @@
+"""Figures for the final talk (mode 'slide', presentation/figures/) and report (mode 'report', report/figures/),
+drawn from the project's data at the size they are shown. Blue = our method, grey = baselines, black = state of the
+art / references / targets. Materials are drawn as greys (isomalt light, gelatin mid, cocoa butter dark); aroma
+as blue hatching (lime: dense blue dots, lavender: light-blue diagonal lines).
+
+    python make_figs.py slide|report [names...]
+Data: sim/runs/v2/recipes_exact, e30/core, e30/checkup.json, e34/*.json, presentation/data/check_3d.json,
+presentation/data/perfspace.json (made here on first use; 2,000 random 5-coat designs + QP doses)."""
+import glob, json, os, sys
+import numpy as np
+
+FAB = "/data/rbg/users/pblascof/compfab/fab"
+MODE = sys.argv[1] if len(sys.argv) > 1 else "slide"
+ONLY = set(sys.argv[2:])
+if MODE == "slide":
+    sys.path.insert(0, f"{FAB}/.claude/skills/final-presentation/scripts")
+    import slidefig as F
+    OUT = f"{FAB}/presentation/figures"; FS = 20; FT = 18; LW = 3
+else:
+    sys.path.insert(0, f"{FAB}/.claude/skills/final-report/scripts")
+    import reportfig as F
+    OUT = f"{FAB}/report/figures"; FS = 9; FT = 8; LW = 1.4
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Wedge, Patch
+
+C = F.COLORS; GR = F.GREYS
+
+
+def sm(k):
+    return FT - k if MODE == "slide" else FT - min(k, 1)
+MATC = {"isomalt": "#EDEDED", "gelatin": "#BDBDBD", "cocoa_butter": "#6E6E6E"}
+MATN = {"isomalt": "isomalt", "gelatin": "gelatin", "cocoa_butter": "cocoa butter"}
+LIME, LAV = C["ours"], C["ours2"]
+TG = ["sequential", "lavender_first", "burst_then_sustain", "alternating"]
+TN = {"sequential": "sequential", "lavender_first": "lavender first", "burst_then_sustain": "burst then sustain",
+      "alternating": "alternating"}
+AB = {"sequential": "seq", "lavender_first": "lav", "burst_then_sustain": "bur", "alternating": "alt"}
+RUNS = f"{FAB}/sim/runs/v2"
+
+
+def fig(slot, **kw):
+    if MODE == "slide":
+        return F.figure(slot, **kw)
+    import matplotlib.pyplot as plt
+    F.style()
+    if isinstance(slot, str) and slot not in F.SIZES:
+        slot = "half"
+    if isinstance(slot, tuple):
+        slot = "half"
+    return plt.subplots(figsize=F.size(slot), **kw)
+
+
+def save(f, name):
+    F.save(f, f"{OUT}/{name}.png" if MODE == "slide" else f"{OUT}/{name}.pdf")
+
+
+def recipe(t):
+    return json.load(open(f"{RUNS}/recipes_exact/{t}_K5.json"))
+
+
+def section(ax, desc, R=6.0, labels=False, lab_fs=None, theta=(0, 180)):
+    """Half cross-section of a concentric capsule (surface -> core list of coats)."""
+    lab_fs = lab_fs or FT
+    r_out = R
+    tot_l = sum(c.get("lime_mass", 0) for c in desc) or 1; tot_v = sum(c.get("lavender_mass", 0) for c in desc) or 1
+    for k, c in enumerate(desc):
+        h = c["thickness_mm"] if k < len(desc) - 1 else r_out
+        r_in = max(0.0, r_out - h)
+        ax.add_patch(Wedge((0, 0), r_out, *theta, width=r_out - r_in, facecolor=MATC[c["material"]], edgecolor="black", lw=0.8))
+        fl, fv = c.get("lime_mass", 0) / tot_l, c.get("lavender_mass", 0) / tot_v
+        if fl > 0.02:
+            ax.add_patch(Wedge((0, 0), r_out, *theta, width=r_out - r_in, facecolor="none", edgecolor=LIME, hatch="...", lw=0))
+        if fv > 0.02:
+            ax.add_patch(Wedge((0, 0), r_out, *theta, width=r_out - r_in, facecolor="none", edgecolor=LAV, hatch="////", lw=0))
+        c["_r"] = (r_in, r_out, fl, fv)
+        r_out = r_in
+    ax.set_xlim(-R * 1.02, R * 1.02); ax.set_ylim(-0.2, R * 1.04); ax.set_aspect("equal"); ax.axis("off")
+
+
+def legend_handles():
+    hs = [Patch(facecolor=MATC[m], edgecolor="black", label=MATN[m]) for m in MATC]
+    hs += [Patch(facecolor="white", edgecolor=LIME, hatch="...", label="lime"),
+           Patch(facecolor="white", edgecolor=LAV, hatch="////", label="lavender")]
+    return hs
+
+
+# ------------------------------------------------------------------------------------------------ figures
+def f_title():
+    f, ax = fig("title" if MODE == "slide" else "half")
+    section(ax, recipe("sequential")["design"], theta=(0, 360)); ax.set_ylim(-6.1, 6.1)
+    ax.legend(handles=legend_handles(), loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=3, fontsize=sm(2),
+              handlelength=1.2, columnspacing=0.8)
+    save(f, "title_capsule")
+
+
+def target_curves(t):
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm
+    pr = Cm.Problem(t); return pr.t, np.asarray(pr.Ct)
+
+
+def f_motivation():
+    tt, Ct = target_curves("sequential")
+    f, ax = fig("right")
+    ax.plot(tt, Ct[:, 0] / Ct[:, 0].max(), color=LIME, lw=LW, label="lime")
+    ax.plot(tt, Ct[:, 1] / Ct[:, 1].max(), color=LAV, lw=LW, ls="--", label="lavender")
+    ax.annotate("lime first", (5, 1.0), (12, 1.05), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
+    ax.annotate("lavender\n~11 s later", (20, 1.0), (30, 0.75), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
+    ax.set_xlabel("time in the mouth (s)"); ax.set_ylabel("aroma in mouth air\n(target, normalised)")
+    ax.set_xlim(0, 60); ax.set_ylim(0, 1.25); ax.legend(loc="upper right")
+    save(f, "motivation_target")
+
+
+def f_representation():
+    d = recipe("sequential")["design"]
+    f, ax = fig("right" if MODE == "slide" else "wide")
+    section(ax, d, theta=(0, 90))
+    ax.set_xlim(-0.4, 15.2); ax.set_ylim(-1.0, 6.4)
+    ys = np.linspace(6.0, 0.6, len(d)); angs = np.radians(np.linspace(75, 15, len(d)))
+    for k, (c, y, a) in enumerate(zip(d, ys, angs)):
+        r_in, r_out, fl, fv = c["_r"]; rm = 0.5 * (r_in + r_out)
+        aro = ("lime" if fl > 0.02 else "") + (f"lavender {fv:.0%}" if fv > 0.02 else "")
+        h = f"h{k+1} = {c['thickness_mm']:.2f} mm" if k < len(d) - 1 else "core"
+        txt = f"{h}\n{MATN[c['material']]}" + (f", {aro}" if aro else "")
+        ax.plot([rm * np.cos(a), 6.7], [rm * np.sin(a), y], color=GR[1], lw=0.8)
+        ax.plot(rm * np.cos(a), rm * np.sin(a), "o", color="black", ms=3)
+        ax.text(6.8, y, txt, fontsize=FT - (2 if MODE == "slide" else 1), va="center", linespacing=0.95)
+    ax.annotate("", (0, -0.5), (6, -0.5), arrowprops=dict(arrowstyle="<->", color="black"))
+    ax.text(3, -0.6, "R = 6 mm", ha="center", va="top", fontsize=sm(2))
+    save(f, "representation")
+
+
+def random_designs(n, seed=0):
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm, exact_bl as EB
+    pr = Cm.Problem("sequential"); ev = EB.Ev(pr.cfg, pr.Ct, pr.dt, 5, 0.3)
+    X = np.random.default_rng(seed).random((n, ev.d))
+    return [ev.describe(x) for x in X], ev, X, pr
+
+
+def f_design_space():
+    D, *_ = random_designs(12, seed=3)
+    f, axs = fig("right" if MODE == "slide" else "wide", nrows=3, ncols=4)
+    for ax, d in zip(axs.ravel(), D):
+        section(ax, d)
+    save(f, "design_space")
+
+
+def f_mapping():
+    d = json.load(open(f"{FAB}/presentation/data/check_3d.json"))
+    r = d["sequential"]; t = np.asarray(r["t"]); Cx = np.asarray(r["exact"]["C"]); Cv = np.asarray(r["vox"]["0.1"]["C"])
+    sz = (9.25, 4.25) if MODE == "slide" else "full"
+    f, (a, b) = fig(sz, ncols=2, gridspec_kw=dict(width_ratios=[1.6, 1]))
+    m = Cx.max()
+    a.plot(t, Cx[:, 0] / m, color=LIME, lw=LW, label="exact, lime"); a.plot(t, Cx[:, 1] / m, color=LAV, lw=LW, label="exact, lavender")
+    a.plot(t, Cv[:, 0] / m, color="black", lw=LW * 0.5, ls="--", label="3D voxels")
+    a.plot(t, Cv[:, 1] / m, color="black", lw=LW * 0.5, ls="--")
+    a.set_xlabel("time (s)"); a.set_ylabel("mouth air (rel.)"); a.set_xlim(0, 40); a.legend(fontsize=sm(2), loc="upper right")
+    for k, tg in enumerate(TG):
+        dx = [0.2, 0.15, 0.1]; e = [d[tg]["vox"][str(x)]["maxdiff_rel"] * 100 for x in dx]
+        b.loglog(dx, e, marker="o", color=[C["ours"], GR[1], GR[0], GR[2]][k], lw=LW * 0.6, label=TN[tg] if k == 0 else None)
+    b.loglog([0.1, 0.2], [4, 8], color="black", ls=":", lw=LW * 0.5); b.text(0.105, 1.3, "dotted: slope 1", fontsize=sm(4))
+    b.set_xlabel("voxel size (mm)"); b.set_ylabel("max diff. (% of peak)")
+    b.set_xticks([0.1, 0.15, 0.2]); b.set_xticklabels(["0.1", "0.15", "0.2"]); b.minorticks_off()
+    b.set_yticks([1, 3, 10]); b.set_yticklabels(["1", "3", "10"])
+    save(f, "mapping_check")
+
+
+def perfspace():
+    p = f"{FAB}/presentation/data/perfspace.json"
+    if os.path.exists(p):
+        return json.load(open(p))
+    sys.path.insert(0, f"{FAB}/sim")
+    import exact_bl as EB, robust as RB, optimize as O, jax.numpy as jnp
+    D, ev, X, pr = random_designs(2000, seed=11)
+    import shell_exact as SE
+    curves, _ = SE.make(pr.cfg)
+    L = ev(X); out = dict(loss=L.tolist(), f2=[])
+    for d in D:
+        th, mats, doses = SE.from_desc(d)
+        Cc = np.asarray(curves(th, mats, doses)); out["f2"].append([float(v) for v in RB.f2_of(Cc, np.asarray(pr.Ct), pr.t, pr.dt)])
+    json.dump(out, open(p, "w")); return out
+
+
+def f_objectives():
+    ps = perfspace(); f2 = np.asarray(ps["f2"]); ck = json.load(open(f"{RUNS}/e30/checkup.json"))["compare"]
+    f, ax = fig((8.6, 4.4) if MODE == "slide" else "full")
+    ax.axvspan(50, 100, ymin=0, ymax=1, color=C["ours"], alpha=0.0)
+    ax.fill_between([50, 100], 50, 100, color=C["ours2"], alpha=0.25, lw=0)
+    ax.text(75, 93, "both f2 ≥ 50", ha="center", fontsize=sm(2))
+    ax.scatter(f2[:, 0], f2[:, 1], s=8 if MODE == "slide" else 2, color=GR[0], alpha=0.5, lw=0, label="random (QP doses)")
+    for k, mk in (("(a) mixed matrix", "s"), ("(b) coated particle", "^")):
+        v = ck[k]["f2"]; ax.scatter(*v, marker=mk, s=120 if MODE == "slide" else 20, color="black", zorder=5,
+                                    label=k[4:])
+    r = recipe("sequential")["f2"]
+    ax.scatter(*r, marker="*", s=400 if MODE == "slide" else 60, color=C["ours"], zorder=6, label="our design")
+    ax.set_xlabel("f2, lime"); ax.set_ylabel("f2, lavender"); ax.set_xlim(0, 100); ax.set_ylim(0, 100)
+    lg = ax.legend(loc="center left", bbox_to_anchor=(1.02, 0.5), frameon=False, fontsize=sm(2) if MODE == "slide" else sm(1), borderaxespad=0.2, handletextpad=0.2)
+    lg.legend_handles[0].set_sizes([80 if MODE == "slide" else 12]); lg.legend_handles[0].set_alpha(1)
+    ax.annotate("better", (92, 70), (62, 58), fontsize=sm(2), arrowprops=dict(arrowstyle="->", color="black", lw=1.5))
+    save(f, "objectives_space")
+
+
+def load_e34(m, t):
+    return [json.load(open(p)) for p in sorted(glob.glob(f"{RUNS}/e34/{m}_{t}_s*.json"))]
+
+
+def load_ours(t, n=1):
+    return [json.load(open(p)) for p in sorted(glob.glob(f"{RUNS}/e30/core/{AB[t]}_K5_t0.3_n{n}_s*.json"))]
+
+
+def curve_ours(t):
+    R = load_ours(t); x = np.arange(len(R[0]["trace"])) * 50 + 1
+    return x, np.asarray([r["trace"] for r in R])
+
+
+def curve_e34(m, t, grid):
+    R = load_e34(m, t); out = []
+    for r in R:
+        xi = np.asarray(r["trace_idx"]) + (1 if m != "pillcode" else 0); y = np.asarray(r["trace"])
+        out.append(np.interp(grid, xi, y, left=np.nan))
+    return np.asarray(out)
+
+
+METH = [("random_bl", "random + QP", GR[0], "-"), ("sobol_bl", "Sobol + QP", GR[2], "-"),
+        ("cmaes_full", "CMA-ES, no QP", GR[1], "--"), ("pillcode", "gradient density\n(PILL-CoDe-style)", "black", ":")]
+
+
+def f_convergence(t="sequential", name="convergence"):
+    f, ax = fig((5.92, 5.0) if MODE == "slide" else "half")
+    x, Y = curve_ours(t); grid = x
+    for m, lab, col, ls in METH:
+        if not load_e34(m, t):
+            continue
+        Z = curve_e34(m, t, grid)
+        F.band(ax, grid, Z, col, lab, lo=0, hi=100, ls=ls, lw=LW * 0.8, alpha=0.12)
+    F.band(ax, grid, Y, C["ours"], "ours: CMA-ES + QP", lo=0, hi=100, lw=LW)
+    ck = json.load(open(f"{RUNS}/e30/checkup.json"))["compare"]
+    if t == "sequential":
+        ax.axhline(ck["(b) coated particle"]["loss"], color="black", ls="--", lw=LW * 0.5)
+        ax.text(grid[-1], ck["(b) coated particle"]["loss"] * 1.08, "coated particle", ha="right", fontsize=sm(2))
+    ax.set_yscale("log"); ax.set_xlabel("designs evaluated"); ax.set_ylabel("best loss so far")
+    ax.set_xlim(0, 3500); ax.legend(fontsize=sm(4) if MODE == "slide" else sm(1), loc="upper right")
+    save(f, name)
+
+
+def summary_table():
+    rows = {}
+    for t in TG:
+        rows[(t, "ours")] = [r["loss"] for r in load_ours(t)]
+        rows[(t, "ours_n4")] = [r["loss"] for r in load_ours(t, 4)]
+        for m, *_ in METH:
+            rows[(t, m)] = [r["loss"] for r in load_e34(m, t)]
+    return rows
+
+
+def f_comparison():
+    rows = summary_table()
+    f, ax = fig("full" if MODE == "slide" else "full")
+    meths = [("ours_n4", "ours, graded doses", C["ours2"], "o"), ("ours", "ours", C["ours"], "o")] + \
+        [(m, l, c, mk) for (m, l, c, _), mk in zip(METH, ["s", "D", "v", "^"])]
+    for i, t in enumerate(TG):
+        for j, (m, lab, col, mk) in enumerate(meths):
+            v = np.asarray(rows[(t, m)])
+            if not len(v):
+                continue
+            y = i + (j - 2.5) * 0.14
+            ax.plot([v.min(), v.max()], [y, y], color=col, lw=LW * 0.6)
+            ax.plot(np.median(v), y, marker=mk, color=col, ms=10 if MODE == "slide" else 4, ls="none",
+                    label=lab.replace("\n", " ") if i == 0 else None)
+    ax.set_yticks(range(4)); ax.set_yticklabels([TN[t].replace(" then ", "\nthen ").replace("lavender ", "lavender\n") for t in TG])
+    ax.invert_yaxis(); ax.set_xscale("log"); ax.set_xlabel("final loss, median and range of 10 seeds (lower is better)")
+    ax.legend(fontsize=FT if MODE == "slide" else sm(1), loc="center left", bbox_to_anchor=(1.01, 0.5))
+    save(f, "comparison_targets")
+
+
+def f_results():
+    r = recipe("sequential"); tt, Ct = target_curves("sequential")
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm, exact_bl as EB
+    pr = Cm.Problem("sequential"); Cc = np.asarray(EB.exact_curves(r["design"], pr.cfg))
+    f, ax = fig((5.92, 5.0) if MODE == "slide" else "half")
+    for a, col, ls, lab in ((0, LIME, "-", "lime"), (1, LAV, "-", "lavender")):
+        ax.plot(tt, Cc[:, a] / Ct[:, a].max(), color=col, lw=LW)
+        ax.plot(tt, Ct[:, a] / Ct[:, a].max(), color="black", lw=LW * 0.5, ls="--")
+    for a, col in ((0, LIME), (1, LAV)):
+        ax.axvline(r["onset"][a], color=col, lw=LW * 0.4, ls=":")
+    ax.text(r["onset"][1] + 0.7, 0.05, f"onset {r['onset'][1]:.1f} s", fontsize=sm(2))
+    ax.text(r["onset"][0] + 0.7, 1.15, f"onset {r['onset'][0]:.1f} s", fontsize=sm(2))
+    ax.set_xlim(0, 45); ax.set_ylim(0, 1.25); ax.set_xlabel("time (s)"); ax.set_ylabel("mouth air (rel. to target peak)")
+    ax.text(6.5, 0.62, "lime", color="black", fontsize=FT); ax.text(26, 0.62, "lavender", fontsize=FT)
+    ax.text(27, 0.95, "target (dashed)", fontsize=sm(2))
+    save(f, "results_sequential")
+
+
+def f_recipes():
+    f, axs = fig("full" if MODE == "slide" else "full", ncols=4)
+    for ax, t in zip(axs, TG):
+        r = recipe(t); section(ax, r["design"]); ax.set_title(f"{TN[t]}\nloss {r['loss']:.4f}", fontsize=sm(2))
+    save(f, "recipes_all")
+
+
+def f_eaters():
+    # E30b on the exact solver, 256 fresh eaters (sim/EXPERIMENTS.md, E30b table and text)
+    f, ax = fig("right")
+    names = ["sequential", "lavender\nfirst", "alternating"]; one = [30, 27, 18]; chart = [42, 41, 30]
+    x = np.arange(3); w = 0.36
+    b1 = ax.bar(x - w / 2 - 0.01, one, w, color=GR[0]); b2 = ax.bar(x + w / 2 + 0.01, chart, w, color=C["ours"])
+    for xi, v in zip(x - w / 2, one): ax.text(xi, v + 1, f"{v}%", ha="center", fontsize=FT)
+    for xi, v in zip(x + w / 2, chart): ax.text(xi, v + 1, f"{v}%", ha="center", fontsize=FT)
+    b1.set_label("one capsule"); b2.set_label("3x2 size chart"); ax.legend(loc="upper right")
+    ax.set_xticks(x); ax.set_xticklabels(names); ax.set_ylim(0, 55); ax.grid(axis="x", visible=False)
+    ax.set_ylabel("simulated eaters who pass (%)")
+    save(f, "backup_eaters")
+
+
+def f_dosing():
+    # E32b: pass probability at the typical eater under 15% coat-thickness variation, range over targets
+    f, ax = fig("right")
+    labs = ["dose by bath\nconcentration", "dose by\nmetered mass"]; lo, hi = [8, 82], [25, 95]
+    for i in range(2):
+        ax.bar(i, hi[i] - lo[i], 0.5, bottom=lo[i], color=[GR[0], C["ours"]][i])
+        ax.text(i, hi[i] + 2, f"{lo[i]}–{hi[i]}%", ha="center", fontsize=FS)
+    ax.set_xticks([0, 1]); ax.set_xticklabels(labs); ax.set_ylim(0, 105); ax.set_xlim(-0.6, 1.6); ax.grid(axis="x", visible=False)
+    ax.set_ylabel("pass probability (%)\nrange over the four targets")
+    save(f, "backup_dosing")
+
+
+def f_cracks():
+    f, ax = fig("right")
+    names = ["sequential", "lavender\nfirst", "alternating", "burst then\nsustain"]
+    intact = [0.0140, 0.0093, 0.0200, 0.0210]; cracked = [0.0166, 0.0432, 0.0720, 0.0721]; robust = [0.0153, 0.0152, 0.0415, 0.0491]
+    x = np.arange(4); w = 0.27
+    ax.bar(x - w, intact, w, color=C["ours2"], label="intact")
+    ax.bar(x, cracked, w, color=GR[0], label="cracked, exact optimum")
+    ax.bar(x + w, robust, w, color=C["ours"], label="cracked, robust design")
+    ax.set_xticks(x); ax.set_xticklabels(names, fontsize=sm(2)); ax.set_ylabel("expected loss"); ax.legend(fontsize=sm(2))
+    save(f, "backup_cracks")
+
+
+ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
+           mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
+           results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks)
+if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
+    for k, fn in ALL.items():
+        if not ONLY or k in ONLY:
+            fn()

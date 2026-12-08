@@ -1,0 +1,8 @@
+cmaes_bl seed 0 0.0333 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt']
+cmaes_bl seed 1 0.0333 ['gelatin', 'gelatin', 'gelatin', 'cocoa_butter', 'cocoa_butter']
+cmaes_bl seed 2 0.0333 ['gelatin', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
+cmaes_bl seed 3 0.0333 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+cmaes_bl seed 4 0.0522 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'gelatin']
+stage 1 done: 62208 designs, 7753s, best 0.0313
+stage 2 done: 61440 designs, 12310s
+{"enum_best": 0.03333589807152748, "cmaes_best": 0.03333589807152748, "cmaes_median": 0.03333593159914017, "gap_best_pct": 0.0, "gap_median_pct": 0.00010057509959449237}

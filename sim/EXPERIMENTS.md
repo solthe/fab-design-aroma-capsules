@@ -1595,3 +1595,46 @@ the E30 single, 3-variant and 3x2 chart levels. Look at the two lines converging
 - **Robust design does not replace the size chart,** even with 512 training eaters (E32d). Keep the 3x2 chart as the product for spread-out eaters; use many eaters only to make pass-share estimates honest.
 
 
+
+## E34. Same-budget baselines and the closest state-of-the-art method, on the exact solver (`e34_baselines.py`, `e34_pillcode.py`, `e34_analyse.py`; `runs/v2/e34/table.md`, `summary.json`)
+
+**Why.** The final report must compare against baselines with the same budget and against the state of the art
+under the same conditions. E3 did this on the old (smeared) solver only.
+**Hypothesis (stated when the runs were launched; not in a pre-registration file).** On the exact solver, at
+K 5, t_min 0.3 mm, 3,500 designs and 10 seeds, our method (CMA-ES + exact dose QP, the E30 core runs) has a lower
+median loss than every baseline on all four targets (one-sided Mann-Whitney p < 0.05).
+**Methods (all scored by the same exact solver and loss).** random + QP and scrambled Sobol + QP (same evaluator
+as ours, no search); CMA-ES over thicknesses, materials AND doses (no QP; doses as softmax logits); a
+PILL-CoDe-style gradient method (Padhy et al. 2026): a radial density field of 20 shells × 0.3 mm, soft material
+mix per shell (linear interpolation of speed, chew factor and fat retention), soft dose shares per shell, Adam
+with a sharpening schedule, 3 restarts × 1,150 steps (one step counted as one evaluation), then hardened (argmax
+material) and scored exactly. The exact solver's bisection inverse has no useful gradient, so it is wrapped
+with one Newton step around a stop-gradient solution; the gradients match finite differences to 1e-10.
+**Correction during the run.** The first PILL-CoDe-style setting (sharpness 1→16, Adam 0.05) left a large
+relaxation gap: relaxed loss 0.014 (as good as ours, but by mixing materials that do not exist), hardened loss
+0.12–0.21 on sequential. A 3-setting check showed sharpness 1→64 with Adam 0.1 closes the gap; all reported
+runs use it. The first runs are kept in `runs/v2/e34/pill_b16_lr005/`.
+
+**Results** (final loss, median [min–max] of 10 seeds; both-f2 ≥ 50 count):
+
+| method | sequential | lavender first | burst then sustain | alternating |
+|---|---|---|---|---|
+| **ours: CMA-ES + exact dose QP** | **0.0138** [0.0137–0.0139], 10/10 | **0.0097** [0.0094–0.0100], 10/10 | 0.0246 [0.0216–0.0265], 0/10 | **0.0216** [0.0201–0.0274], 10/10 |
+| random + QP | 0.0148, 10/10 | 0.0108, 10/10 | 0.0279, 0/10 | 0.0294, 9/10 |
+| Sobol + QP | 0.0154, 10/10 | 0.0108, 10/10 | 0.0284, 0/10 | 0.0295, 9/10 |
+| CMA-ES, no QP | 0.0140 [–0.0379] | 0.0104 [–0.0422] | 0.0344 [–0.0770] | 0.0436 [–0.1004] |
+| PILL-CoDe-style gradient density, 20 shells | 0.0224, 10/10 | 0.0113, 10/10 | **0.0212**, 0/10 | 0.0515, 0/10 |
+| ours with graded doses (5 coats × 4 dose sub-shells = 20 dose regions; E30 n4) | 0.0127 | 0.0086 | 0.0168 | 0.0126 |
+
+**Verdict: holds in 15 of 16 cells** (p ≤ 0.04). The exception is burst then sustain against the
+PILL-CoDe-style method (0.0212 vs 0.0246). The cause is the representation, not the optimiser: its 20 shells carry
+20 dose values, a graded dose. With the same number of dose regions, our method beats it on all four targets
+(0.0127 / 0.0086 / 0.0168 / 0.0126 vs 0.0224 / 0.0113 / 0.0212 / 0.0515, p < 1e-4 each).
+- **The exact dose QP is the main ingredient.** Random sampling with the QP is only 7–14% worse than CMA-ES with
+  it on three targets (36% on alternating). CMA-ES without the QP matches on its good seeds but its worst seeds
+  are 3–5× worse. This repeats E3's old-solver conclusion on exact physics.
+- **Gradient density design pays for its relaxation.** Material choice is discrete; mixtures that do not
+  exist give relaxed optima that the hardened design cannot keep, and on alternating every hardened run fails
+  f2. Annealing to a high sharpness fixes the gap only partly.
+- Not like for like: the PILL-CoDe-style design has 20 dose shells, which needs 20 dips (or printing), against
+  5 for ours; its budget counts a gradient step as one evaluation (generous to it).

@@ -1,0 +1,264 @@
+\section{Technical details}
+\label{sec:technical}
+
+\subsection{Design and representation}
+\label{sec:representation}
+
+The capsule is a sphere of radius $R = 6$\,mm made of $K$ concentric coats, numbered from the surface inwards. The last
+coat fills the centre. A design is
+\begin{equation}
+  \mathbf{x} = (\mathbf{h}, \mathbf{m}, \mathbf{Q}), \qquad
+  \mathbf{h} \in \mathbb{R}_{>0}^{K}, \quad \mathbf{m} \in \{1, 2, 3\}^{K}, \quad \mathbf{Q} \in \mathbb{R}_{\ge 0}^{K \times 2},
+  \label{eq:design}
+\end{equation}
+where $h_k$ is the thickness of coat $k$ in mm, $m_k$ its material (1 isomalt, 2 gelatin, 3 cocoa butter) and
+$Q_{k,a}$ the mass of aroma $a \in \{\text{lime}, \text{lavender}\}$ it carries, spread uniformly in the coat. Coat $k$
+spans the depths $[D_{k-1}, D_k)$ below the surface, with $D_0 = 0$, $D_k = \sum_{j \le k} h_j$ and $D_K = R$.
+The radius, the three materials and the total mass of each aroma are fixed.
+
+The optimiser does not see $\mathbf{x}$ directly. It sees $\mathbf{z} \in [0,1]^{(K-1) + 3K}$, mapped to coats by
+\begin{equation}
+  \mathbf{w} = \operatorname{softmax}\bigl(6(z_1 - \tfrac12), \dots, 6(z_{K-1} - \tfrac12), 0\bigr), \qquad
+  h_k = t_{\min} + (R - K t_{\min})\, w_k, \qquad
+  m_k = \operatorname*{arg\,max}_{j \in \{1,2,3\}} z_{K-1+3(k-1)+j},
+  \label{eq:encoding}
+\end{equation}
+and the doses $\mathbf{Q}$ are not searched: they are solved exactly for each $(\mathbf{h}, \mathbf{m})$
+(\cref{sec:optimization}). Every $\mathbf{z}$ gives a valid capsule in which every coat is at least $t_{\min}$ thick, so
+no design is rejected. The map is smooth in the thicknesses and piecewise constant in the materials. It cannot
+express pockets, channels or a dose that varies inside a coat. Our 3D study found that pockets and channels add
+at most 0.0001 to the loss of the best concentric design with 8 coats, and graded doses are an ablation
+(\cref{sec:ablations}). The factor 6 bounds each logit to $\pm 3$. This bound turned out to prevent thin coats on a thick core at
+$K \le 4$ (\cref{sec:ablations}). \Cref{fig:representation} shows the final sequential design in this representation.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/representation.pdf}
+  \caption{The sequential recipe as represented: a quarter section through the centre, coats from the surface inwards
+  with their thickness $h_k$, material (grey level) and aroma (blue dots: lime, light blue lines: lavender, with the
+  share of the lavender total). The 4.34\,mm isomalt coat is an inert spacer that delays the core.}
+  \label{fig:representation}
+\end{figure}
+
+\subsection{Design space}
+\label{sec:design-space}
+
+\begin{equation}
+  \mathcal{X} = \Bigl\{ (\mathbf{h}, \mathbf{m}, \mathbf{Q}) :\;
+     h_k \ge t_{\min},\; \textstyle\sum_k h_k = R,\; m_k \in \{1,2,3\},\; Q_{k,a} \ge 0,\;
+     \sum_k Q_{k,a} = \bar{Q}_a \Bigr\}
+  \label{eq:space}
+\end{equation}
+with $K = 5$, $t_{\min} = 0.3$\,mm and $\bar{Q}_a = 1$ (a mass unit, 2\,mg in the build sheets). \Cref{tab:variables} lists
+the variables. The search space has 19 dimensions (4 continuous, 15 that encode $3^5 = 243$ material sequences)
+and the 10 doses have 8 degrees of freedom. The bounds come from fabrication. $t_{\min} = 0.3$\,mm is what dip
+coating makes, and the loss of optimised designs is flat for $t_{\min}$ from 0.1 to 0.3\,mm, then rises 3.5 to 6 times
+by 1.2\,mm, the resolution of moulding (\cref{sec:ablations}). Five coats is the knee of the loss
+against the number of coats. Designs are sampled by drawing $\mathbf{z}$ uniformly (or from a scrambled Sobol
+sequence). Every sample is feasible, but few have the right timing. Of 2,000 uniform samples with exact doses,
+0.05\% have both onsets and both peaks within 3\,s of the target and 1.5\% pass f2 for both aromas.
+\Cref{fig:design-space} shows twelve of them.
+
+\begin{table}[t]
+  \centering\small
+  \caption{Design variables ($K = 5$). The doses are not searched: they come from the convex program of \cref{eq:qp}.}
+  \label{tab:variables}
+  \begin{tabular}{@{}llll@{}}
+    \toprule
+    Symbol & Meaning & Type, unit & Range \\
+    \midrule
+    $h_k$ & thickness of coat $k$ & real, mm & $\ge 0.3$, $\sum_k h_k = 6$ \\
+    $m_k$ & material of coat $k$ & categorical & isomalt, gelatin, cocoa butter \\
+    $Q_{k,a}$ & mass of aroma $a$ in coat $k$ & real, mass unit & $\ge 0$, $\sum_k Q_{k,a} = 1$ \\
+    $\mathbf{z}$ & search vector (\cref{eq:encoding}) & real & $[0,1]^{19}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/design_space.pdf}
+  \caption{Twelve designs drawn uniformly from the design space, at the same scale (half sections, surface at the
+  top). Grey level: material (light isomalt, mid gelatin, dark cocoa butter). Hatching: aroma, as in
+  \cref{fig:representation}.}
+  \label{fig:design-space}
+\end{figure}
+
+\subsection{Mapping to performance: simulation}
+\label{sec:simulation}
+
+\paragraph{Physics.} Saliva erodes the capsule from the surface inwards. In material $j$ the front moves at
+\begin{equation}
+  v_j(t) = v_j \bigl(1 + (c_j - 1)\, \sigma\bigl((t - t_b)/w\bigr)\bigr),
+\end{equation}
+a sucking speed $v_j$ (mm/s) multiplied by a chew factor $c_j$ after the first bite at $t_b = 3$\,s, smoothed over
+$w = 0.25$\,s ($\sigma$ is the logistic function). The integral of the factor has a closed form,
+\begin{equation}
+  W_j(t) = t + (c_j - 1)\, w \bigl[\operatorname{softplus}\bigl((t - t_b)/w\bigr) - \operatorname{softplus}(-t_b/w)\bigr],
+\end{equation}
+so the front enters coat $k$ at a time $T_{k-1}$ given by the recursion $T_0 = 0$,
+$v_{m_k}\bigl(W_{m_k}(T_k) - W_{m_k}(T_{k-1})\bigr) = h_k$, and within coat $k$ its depth is
+$d(t) = D_{k-1} + v_{m_k}\bigl(W_{m_k}(t) - W_{m_k}(T_{k-1})\bigr)$. $W_j$ is strictly increasing, so we invert it by
+bisection (60 steps). The eroded volume of a sphere at depth $d$ is proportional to $V(d) = R^3 - (R - d)^3$, so the share
+of coat $k$ released by time $t$ is
+\begin{equation}
+  s_k(t) = \frac{V\bigl(\min(\max(d(t), D_{k-1}), D_k)\bigr) - V(D_{k-1})}{V(D_k) - V(D_{k-1})}.
+\end{equation}
+Released aroma passes into one well-mixed volume of mouth air $V_m$ (a normalisation, $V_m = 1$), reduced by the
+fat retention $\kappa_{j,a}$ of the coat's material, and is cleared at rate $\lambda$:
+\begin{equation}
+  \frac{\mathrm{d}C_a}{\mathrm{d}t} = \frac{1}{V_m}\sum_{k} \kappa_{m_k,a}\, Q_{k,a}\, \frac{\mathrm{d}s_k}{\mathrm{d}t} - \lambda\, C_a ,
+  \qquad C_a(0) = 0 .
+  \label{eq:mapping}
+\end{equation}
+The literature rates are $v = (0.005, 0.080, 0.015)$\,mm/s and $c = (10, 1.25, 2.5)$ for isomalt, gelatin and cocoa
+butter, $\kappa = 0.2$ (lime) and 0.67 (lavender) in cocoa butter and 1 elsewhere, and $\lambda = 0.2$\,s$^{-1}$.
+The repository's \texttt{PARAMS.md} lists the source of each value. We integrate \cref{eq:mapping} exactly over 40 sub-steps per second
+($C \leftarrow C\,e^{-\lambda \Delta} + r$) and sample $C_a$ every second up to 60\,s.
+
+\paragraph{Unit responses.} \Cref{eq:mapping} is linear in the doses. With $G_{k,a}(t)$ the curve of one unit of aroma $a$
+in coat $k$, the curve of any dose matrix is
+\begin{equation}
+  C_a(t) = \sum_{k=1}^{K} Q_{k,a}\, G_{k,a}(t; \mathbf{h}, \mathbf{m}, \theta),
+  \label{eq:linear}
+\end{equation}
+where $\theta$ collects the rates. One solve gives all $2K$ responses in about 1.5\,ms on a CPU. Batches of 256
+eaters take 0.12\,s.
+
+\paragraph{Verification.} We checked the solver against an independent 3D voxel solver that computes the arrival
+time of the front by Godunov sweeps of the eikonal equation in each material's clock~\citep{sethian1996fastmarching},
+with no shared code apart from the material rates. On the four final recipes the maximum difference between the curves falls at first order
+with the voxel size, from 4--9\% of the larger aroma peak at 0.2\,mm to 1.2--4.5\% at 0.1\,mm, and the losses agree within 0.0006
+at 0.1\,mm (\cref{fig:mapping}). Earlier checks gave a released fraction within 0.0035 of the analytic sphere at
+0.1\,mm and onsets within 0.19\,s of a 2D eikonal code.
+
+\paragraph{A correction.} These checks found an error in our first simulator, a level-set solver on a 0.15\,mm grid
+that we used until the checkpoint and for 28 experiments. Its numerical diffusion smeared every front over about
+1\,mm, so a buried aroma was released over $\pm 5$\,s instead of $\pm 0.5$\,s and started 3--4\,s early. Within a
+target, the Kendall $\tau$ between its losses and the converged losses ranged from 0.14 to $-0.93$, so its rankings
+of designs were unreliable. Every result in this report comes from the exact solver. The earlier experiments are
+kept in the log and marked (\cref{app:log}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/mapping_check.pdf}
+  \caption{Verification of the solver. Left: mouth-air curves of the sequential recipe from the exact solver (blue)
+  and from the independent 3D voxel solver at 0.1\,mm (black dashed), relative to the peak. Right: maximum
+  difference between the two over both aromas, in \% of the larger aroma peak, against the voxel size, for the four recipes (blue: sequential).
+  Dotted: slope 1.}
+  \label{fig:mapping}
+\end{figure}
+
+\subsection{Performance metrics}
+\label{sec:metrics}
+
+The objective is the curve loss
+\begin{equation}
+  L(C, C^\ast) = \sum_{a} \Biggl[ \frac{1}{n}\sum_{i=1}^{n}
+     \biggl(\frac{\Sigma C_a(t_i) - \Sigma C^\ast_a(t_i)}{\max_i \Sigma C^\ast_a(t_i)}\biggr)^{\!2}
+   + \frac{1}{2n}\sum_{i=1}^{n} \biggl(\frac{C_a(t_i) - C^\ast_a(t_i)}{\max_i C^\ast_a(t_i)}\biggr)^{\!2} \Biggr],
+  \label{eq:loss}
+\end{equation}
+dimensionless, with $t_i = i$\,s, $n = 60$ and $\Sigma C$ the running integral of $C$. The first term compares the
+cumulative release, so it still gives a signal when the two curves do not overlap in time. The second compares the
+shapes. We report three further metrics, which are not optimised:
+\begin{itemize}
+  \item the similarity factor of the FDA dissolution guidance~\citep[p.~11]{fda1997dissolution}, applied to the cumulative
+  release every 5\,s,
+  \begin{equation}
+    f_{2,a} = 50 \log_{10}\frac{100}{\sqrt{1 + \frac{1}{12}\sum_{i} \delta_i^2}}, \qquad
+    \delta_i = 100\,\frac{\Sigma C_a(5i) - \Sigma C^\ast_a(5i)}{\Sigma C^\ast_a(60)},
+  \end{equation}
+  with $f_2 \ge 50$ read as similar~\citep[p.~12]{fda1997dissolution}. A design \emph{passes} when both aromas have
+  $f_2 \ge 50$. We use all 12 points, while the guidance allows only one point after 85\% release, so our $f_2$ is an
+  f2-style score, not a regulatory one;
+  \item the onset of each aroma (the first time $C_a$ reaches 10\% of its peak) and its peak time, in s;
+  \item the pass share: the fraction of 256 simulated eaters for whom the design passes (\cref{sec:sim2real}).
+\end{itemize}
+The proposal's success criteria are constraints on these: lime first, and onsets and peaks within 3\,s of the target.
+\Cref{fig:objectives} shows the performance space of the sequential target.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\linewidth]{figures/objectives_space.pdf}
+  \caption{Performance space for the sequential target: f2 of lime and lavender. Grey: 2,000 random designs, each
+  with its exact optimal doses. Black: the prior design families under our model. Blue star: our recipe.
+  Shaded: both aromas pass. No sampled design exceeds a lime f2 of 57.4.}
+  \label{fig:objectives}
+\end{figure}
+
+\subsection{Optimization and inverse design}
+\label{sec:optimization}
+
+The inverse problem is
+\begin{equation}
+  \mathbf{x}^\star = \operatorname*{arg\,min}_{\mathbf{x} \in \mathcal{X}} L\bigl(C(\mathbf{x}; \theta_0), C^\ast\bigr)
+  \quad \text{with at most } N = 3{,}500 \text{ solver calls per run},
+  \label{eq:problem}
+\end{equation}
+at the nominal rates $\theta_0$. We split it in two levels. For fixed coats, \cref{eq:linear} makes $C$ linear in
+$\mathbf{Q}$ and \cref{eq:loss} is then a convex quadratic in $\mathbf{Q}$ that separates by aroma:
+\begin{equation}
+  \mathbf{Q}_{\cdot a}^\star(\mathbf{h}, \mathbf{m}) = \operatorname*{arg\,min}_{\mathbf{q} \ge 0,\; \mathbf{1}^\top \mathbf{q} = \bar{Q}_a}
+  L_a\Bigl(\textstyle\sum_k q_k\, G_{k,a}\Bigr).
+  \label{eq:qp}
+\end{equation}
+We solve \cref{eq:qp} with FISTA (accelerated projected gradient onto the scaled simplex, step $1/(1.2\,\ell)$ with
+$\ell$ the largest eigenvalue of the Hessian from 30 power iterations, 300 iterations). The outer problem over
+$(\mathbf{h}, \mathbf{m})$ has discrete materials, many local minima and cheap evaluations, so we use CMA-ES~\citep{hansen2016cmaes} on
+$\mathbf{z}$ with population 32, initial step 0.3 and bounds $[0,1]$, scoring each candidate by
+$L$ at its optimal doses (\cref{alg:main}). A run of 3,500 designs takes about one minute on one CPU core. We run 10 seeds
+and keep the best. CMA-ES needs no gradient, so the argmax in \cref{eq:encoding} is no obstacle.
+
+\begin{algorithm}[t]
+  \caption{Bilevel inverse design of a timed capsule}
+  \label{alg:main}
+  \begin{algorithmic}[1]
+    \Require targets $C^\ast$, rates $\theta_0$, coats $K$, minimum thickness $t_{\min}$, budget $N$, seeds $S$
+    \Ensure recipe $(\mathbf{h}, \mathbf{m}, \mathbf{Q})$ and its curves
+    \For{$s = 1, \dots, S$}
+      \State start CMA-ES on $[0,1]^{4K-1}$ with mean $\tfrac12$, step 0.3, seed $s$
+      \While{fewer than $N$ designs evaluated}
+        \State draw 32 search vectors $\mathbf{z}$ from CMA-ES
+        \For{each $\mathbf{z}$}
+          \State $(\mathbf{h}, \mathbf{m}) \gets$ \cref{eq:encoding} \Comment{valid by construction}
+          \State $G \gets$ unit responses of the coats (exact solver, \cref{eq:mapping,eq:linear})
+          \State $\mathbf{Q} \gets$ solve \cref{eq:qp} for each aroma by FISTA
+          \State score $\mathbf{z}$ by $L\bigl(\sum_k Q_{k,\cdot} G_{k,\cdot}, C^\ast\bigr)$
+        \EndFor
+        \State update the CMA-ES mean, step size and covariance from the scores
+      \EndWhile
+    \EndFor
+    \State \Return the best design over all seeds, re-simulated with its doses
+  \end{algorithmic}
+\end{algorithm}
+
+\subsection{Sim-to-real gap}
+\label{sec:sim2real}
+
+Nothing has been built or measured yet, so we bound the gap in simulation and state the predictions a lab test will
+check.
+\begin{itemize}
+  \item \textbf{Rates.} All rates come from the literature, not from our materials. To see how much this matters we
+  drew 256 fresh simulated eaters, each rate log-uniform over its literature range (for example gelatin speed
+  0.05--0.15\,mm/s, bite at 1.5--6\,s, clearance 0.1--0.5\,s$^{-1}$), with 10\% measurement noise. The best single
+  sequential capsule passes for 30\% of them (95\% interval 25--34\%). For this recipe the isomalt chew factor explains
+  most of the spread, and for the other targets the gelatin speed (first-order Sobol indices). A size chart of six variants, chosen by a calibration of gelatin speed
+  and clearance, reaches 42\%. With the calibration data we have, Learn-then-Test~\citep{angelopoulos2021ltt} can
+  certify no useful pass rate.
+  \item \textbf{Fabrication.} With 15\% random error on each coat's thickness, dosing each coat from a bath of fixed
+  aroma concentration ties the dose to the thickness, and the pass probability at the typical eater falls to 8--25\%.
+  Weighing the aroma into each coat keeps it at 82--95\%. Onsets stay within 1\,s for boundary errors from 25\,µm to
+  over 0.3\,mm, while f2 loses about 5 points per 25--50\,µm.
+  \item \textbf{Fracture.} A bite can crack the capsule. With planar cracks opening at the bite (0 to 3 cracks with
+  assumed probabilities 25/35/25/15\%), the expected loss of the burst and alternating optima triples. The sequential
+  recipe changes by 18\% because its buried lavender sits in slow isomalt.
+  \item \textbf{Model form.} Uniform erosion and one compartment leave out gelatin swelling and saliva flow that rises
+  after the bite. Adding them changed the ranking of designs little for saliva flow once clearance is calibrated
+  (Kendall $\tau$ 0.96--0.98), but more for swelling ($\tau$ 0.60--0.90). Diffusion of aroma inside a coat is
+  negligible within 60\,s (0.3\,mm of gelatin takes about 3 minutes).
+  \item \textbf{Perception.} $f_2$ measures mouth-air concentration, not what is smelled. Designing for a perceived curve (a model with
+  adaptation and compression) did not lower the perceived loss of our designs.
+\end{itemize}
+The lab predictions are registered in the repository: for the sequential recipe at literature rates, lime onset 1.0\,s and lavender onset 12.7\,s,
+with a lavender onset between 8.2 and 26.8\,s (10th to 90th percentile over simulated eaters).

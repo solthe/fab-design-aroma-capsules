@@ -1,0 +1,17 @@
+{"round": 0, "train_loss_policy": 0.0571} 15
+j=0 evals 320 best 0.0619 t 184
+j=0 evals 640 best 0.0607 t 337
+j=0 evals 960 best 0.0524 t 507
+j=0 evals 1280 best 0.0524 t 675
+{"round": 1, "train_loss_policy": 0.04758} 849
+j=0 evals 320 best 0.0466 t 236
+j=0 evals 640 best 0.0445 t 448
+j=0 evals 960 best 0.0434 t 667
+j=0 evals 1280 best 0.0434 t 847
+{"round": 2, "train_loss_policy": 0.04665} 1828
+j=0 evals 320 best 0.0459 t 166
+j=0 evals 640 best 0.0459 t 319
+j=0 evals 960 best 0.0459 t 458
+j=0 evals 1280 best 0.0458 t 599
+{"round": 3, "train_loss_policy": 0.0507} 2537
+{"target": "lavender_first", "seed": 1, "B": 1, "best_round": 2, "pol_p50": 0.0447, "pol_pass_all": 0.3477, "pol_pass_fda": 0.1133, "own_p50": 0.0594, "own_pass_all": 0.2227, "own_pass_fda": 0.0391}

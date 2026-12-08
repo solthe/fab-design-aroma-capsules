@@ -1,0 +1,476 @@
+{
+ "n": 256,
+ "bank": 8192,
+ "probe_sd": {
+  "probe: gelatin disc": {
+   "v_gel_sd": 0.23124609887599945,
+   "lam_sd": 0.36682578921318054,
+   "v_gel_rmse": 0.2359207421541214,
+   "lam_rmse": 0.3565283417701721
+  },
+  "probe: naive 2-coat": {
+   "v_gel_sd": 0.1538306325674057,
+   "lam_sd": 0.09037598222494125,
+   "v_gel_rmse": 0.16476291418075562,
+   "lam_rmse": 0.08958040177822113
+  },
+  "probe: optimised (s10n)": {
+   "v_gel_sd": 0.15240411460399628,
+   "lam_sd": 0.06753692775964737,
+   "v_gel_rmse": 0.15543681383132935,
+   "lam_rmse": 0.06879018247127533
+  }
+ },
+ "rows": [
+  {
+   "target": "sequential",
+   "seed": 0,
+   "assign": "oracle",
+   "p50": 0.041337402537465096,
+   "p90": 0.0875721350312233,
+   "mean": 0.0474752325717418,
+   "passed": 0.390625,
+   "correct_band": 1.0
+  },
+  {
+   "target": "sequential",
+   "seed": 0,
+   "assign": "assumed 10%",
+   "p50": 0.04306843876838684,
+   "p90": 0.09780192747712135,
+   "mean": 0.050689058920397656,
+   "passed": 0.35546875,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "sequential",
+   "seed": 0,
+   "assign": "probe: gelatin disc",
+   "p50": 0.04093966446816921,
+   "p90": 0.08893866837024689,
+   "mean": 0.04775546694145305,
+   "passed": 0.3671875,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "sequential",
+   "seed": 0,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.03746420703828335,
+   "p90": 0.07740924507379532,
+   "mean": 0.04209310721125803,
+   "passed": 0.4453125,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "sequential",
+   "seed": 0,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.036127617582678795,
+   "p90": 0.07551296427845955,
+   "mean": 0.04114250155907939,
+   "passed": 0.4765625,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "sequential",
+   "seed": 1,
+   "assign": "oracle",
+   "p50": 0.04668446630239487,
+   "p90": 0.09705010429024696,
+   "mean": 0.0527713515330106,
+   "passed": 0.34375,
+   "correct_band": 1.0
+  },
+  {
+   "target": "sequential",
+   "seed": 1,
+   "assign": "assumed 10%",
+   "p50": 0.04773356020450592,
+   "p90": 0.10358884558081627,
+   "mean": 0.05414014328562189,
+   "passed": 0.328125,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "sequential",
+   "seed": 1,
+   "assign": "probe: gelatin disc",
+   "p50": 0.03735360503196716,
+   "p90": 0.08428871259093285,
+   "mean": 0.04485129453314585,
+   "passed": 0.421875,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "sequential",
+   "seed": 1,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.03824687749147415,
+   "p90": 0.07767441496253014,
+   "mean": 0.04482847871258855,
+   "passed": 0.42578125,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "sequential",
+   "seed": 1,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.03979688510298729,
+   "p90": 0.08151968568563461,
+   "mean": 0.046463664853945374,
+   "passed": 0.40625,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "sequential",
+   "seed": 2,
+   "assign": "oracle",
+   "p50": 0.04285241290926933,
+   "p90": 0.08422214910387993,
+   "mean": 0.04678330578826717,
+   "passed": 0.40625,
+   "correct_band": 1.0
+  },
+  {
+   "target": "sequential",
+   "seed": 2,
+   "assign": "assumed 10%",
+   "p50": 0.04485453478991985,
+   "p90": 0.08572700619697571,
+   "mean": 0.04900551194441505,
+   "passed": 0.37890625,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "sequential",
+   "seed": 2,
+   "assign": "probe: gelatin disc",
+   "p50": 0.037258777767419815,
+   "p90": 0.0811152346432209,
+   "mean": 0.04307495251123328,
+   "passed": 0.44140625,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "sequential",
+   "seed": 2,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.038230082020163536,
+   "p90": 0.07583514600992203,
+   "mean": 0.04175620296882698,
+   "passed": 0.46875,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "sequential",
+   "seed": 2,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.038605889305472374,
+   "p90": 0.07399926334619522,
+   "mean": 0.04176714593995712,
+   "passed": 0.46875,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 0,
+   "assign": "oracle",
+   "p50": 0.04437699541449547,
+   "p90": 0.10695596039295197,
+   "mean": 0.053796947198861744,
+   "passed": 0.40234375,
+   "correct_band": 1.0
+  },
+  {
+   "target": "lavender_first",
+   "seed": 0,
+   "assign": "assumed 10%",
+   "p50": 0.04719006456434727,
+   "p90": 0.1123073622584343,
+   "mean": 0.05718664825326414,
+   "passed": 0.37890625,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "lavender_first",
+   "seed": 0,
+   "assign": "probe: gelatin disc",
+   "p50": 0.04110115393996239,
+   "p90": 0.11753282323479652,
+   "mean": 0.05463329751364654,
+   "passed": 0.3828125,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 0,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.03730166517198086,
+   "p90": 0.08058032393455505,
+   "mean": 0.04548460706791957,
+   "passed": 0.49609375,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 0,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.03571468964219093,
+   "p90": 0.08304329589009285,
+   "mean": 0.04493568204634357,
+   "passed": 0.51171875,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 1,
+   "assign": "oracle",
+   "p50": 0.04736226052045822,
+   "p90": 0.10835802927613258,
+   "mean": 0.057741697899473365,
+   "passed": 0.33984375,
+   "correct_band": 1.0
+  },
+  {
+   "target": "lavender_first",
+   "seed": 1,
+   "assign": "assumed 10%",
+   "p50": 0.048824042081832886,
+   "p90": 0.11635315790772438,
+   "mean": 0.060954876644245815,
+   "passed": 0.328125,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "lavender_first",
+   "seed": 1,
+   "assign": "probe: gelatin disc",
+   "p50": 0.04223787225782871,
+   "p90": 0.10208814218640327,
+   "mean": 0.05123104435915593,
+   "passed": 0.40234375,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 1,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.03921537287533283,
+   "p90": 0.09968184679746628,
+   "mean": 0.048802649394929176,
+   "passed": 0.4609375,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 1,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.04170278646051884,
+   "p90": 0.10246112197637558,
+   "mean": 0.050725760473142145,
+   "passed": 0.42578125,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 2,
+   "assign": "oracle",
+   "p50": 0.041502777487039566,
+   "p90": 0.09542415291070938,
+   "mean": 0.05075276880597812,
+   "passed": 0.40625,
+   "correct_band": 1.0
+  },
+  {
+   "target": "lavender_first",
+   "seed": 2,
+   "assign": "assumed 10%",
+   "p50": 0.04217279143631458,
+   "p90": 0.09724707901477814,
+   "mean": 0.05251111343022785,
+   "passed": 0.40625,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "lavender_first",
+   "seed": 2,
+   "assign": "probe: gelatin disc",
+   "p50": 0.037922898307442665,
+   "p90": 0.09317651018500328,
+   "mean": 0.04780214068159694,
+   "passed": 0.4453125,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 2,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.03467486426234245,
+   "p90": 0.08209066838026047,
+   "mean": 0.042389036312670214,
+   "passed": 0.51171875,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "lavender_first",
+   "seed": 2,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.03467486426234245,
+   "p90": 0.07945964485406876,
+   "mean": 0.04160021515781409,
+   "passed": 0.51953125,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "alternating",
+   "seed": 0,
+   "assign": "oracle",
+   "p50": 0.06116321124136448,
+   "p90": 0.12983904033899307,
+   "mean": 0.07256882961519295,
+   "passed": 0.296875,
+   "correct_band": 1.0
+  },
+  {
+   "target": "alternating",
+   "seed": 0,
+   "assign": "assumed 10%",
+   "p50": 0.0618387833237648,
+   "p90": 0.1307903453707695,
+   "mean": 0.0754949091351591,
+   "passed": 0.29296875,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "alternating",
+   "seed": 0,
+   "assign": "probe: gelatin disc",
+   "p50": 0.06046180613338947,
+   "p90": 0.13595791906118393,
+   "mean": 0.07511364026140654,
+   "passed": 0.3046875,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "alternating",
+   "seed": 0,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.05547228828072548,
+   "p90": 0.10652624815702438,
+   "mean": 0.06367922958452255,
+   "passed": 0.375,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "alternating",
+   "seed": 0,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.05403863452374935,
+   "p90": 0.10652624815702438,
+   "mean": 0.06298485497245565,
+   "passed": 0.40234375,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "alternating",
+   "seed": 1,
+   "assign": "oracle",
+   "p50": 0.06406985223293304,
+   "p90": 0.12655847519636154,
+   "mean": 0.07526198859704891,
+   "passed": 0.19921875,
+   "correct_band": 1.0
+  },
+  {
+   "target": "alternating",
+   "seed": 1,
+   "assign": "assumed 10%",
+   "p50": 0.06688722968101501,
+   "p90": 0.133681058883667,
+   "mean": 0.07802539620024618,
+   "passed": 0.1875,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "alternating",
+   "seed": 1,
+   "assign": "probe: gelatin disc",
+   "p50": 0.05911596119403839,
+   "p90": 0.11404617503285408,
+   "mean": 0.0674284602937405,
+   "passed": 0.28125,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "alternating",
+   "seed": 1,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.058654382824897766,
+   "p90": 0.09975023195147514,
+   "mean": 0.06448085723968688,
+   "passed": 0.28125,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "alternating",
+   "seed": 1,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.05948951654136181,
+   "p90": 0.10257282108068466,
+   "mean": 0.06684058271639515,
+   "passed": 0.25,
+   "correct_band": 0.69921875
+  },
+  {
+   "target": "alternating",
+   "seed": 2,
+   "assign": "oracle",
+   "p50": 0.059891995042562485,
+   "p90": 0.11852862685918808,
+   "mean": 0.07004143873200519,
+   "passed": 0.2578125,
+   "correct_band": 1.0
+  },
+  {
+   "target": "alternating",
+   "seed": 2,
+   "assign": "assumed 10%",
+   "p50": 0.06040761433541775,
+   "p90": 0.12392287701368332,
+   "mean": 0.07221913708781358,
+   "passed": 0.2421875,
+   "correct_band": 0.7890625
+  },
+  {
+   "target": "alternating",
+   "seed": 2,
+   "assign": "probe: gelatin disc",
+   "p50": 0.05869746394455433,
+   "p90": 0.1199902705848217,
+   "mean": 0.06947871860757004,
+   "passed": 0.33203125,
+   "correct_band": 0.46875
+  },
+  {
+   "target": "alternating",
+   "seed": 2,
+   "assign": "probe: naive 2-coat",
+   "p50": 0.055894067510962486,
+   "p90": 0.09375190734863281,
+   "mean": 0.05971087971556699,
+   "passed": 0.3203125,
+   "correct_band": 0.6875
+  },
+  {
+   "target": "alternating",
+   "seed": 2,
+   "assign": "probe: optimised (s10n)",
+   "p50": 0.055321913212537766,
+   "p90": 0.09232404083013535,
+   "mean": 0.059433192771393806,
+   "passed": 0.3203125,
+   "correct_band": 0.69921875
+  }
+ ]
+}

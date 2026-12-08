@@ -1,0 +1,49 @@
+% 6.4420 / 6.8420 final project report.
+% Build:  python <skill>/scripts/build_report.py report     (pdflatex + bibtex; or upload report.zip to Overleaf)
+% Check:  python <skill>/scripts/check_report.py report
+% One file per section, in sections/. The bibliography is related-work/references.bib, copied here as
+% references.bib by the build: edit the copy in related-work/, not this one.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\definecolor{ours}{HTML}{0072B2}
+\usepackage[colorlinks=true,linkcolor=ours,citecolor=ours,urlcolor=ours]{hyperref}
+\usepackage[capitalize,noabbrev]{cleveref}
+
+% A gap still to fill. It prints in red, and check_report.py counts every one left: none may remain at submission.
+\newcommand{\missing}[1]{\textcolor{red}{[MISSING: #1]}}
+
+\title{Project title}
+\author{First Member \and Second Member \and Third Member}
+\date{6.4420 / 6.8420 Computational Design and Fabrication\\Final report, December 10, 2026}
+
+\begin{document}
+\maketitle
+
+\input{sections/00-abstract}
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-overview}
+\input{sections/04-technical}
+\input{sections/05-results}
+\input{sections/06-comparison}
+\input{sections/07-ablations}
+\input{sections/08-conclusions}
+\input{sections/09-future-work}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

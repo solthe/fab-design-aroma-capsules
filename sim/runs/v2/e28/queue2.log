@@ -1,0 +1,21 @@
+skip runs/v2/e28/seq_j1_s0.json (exists or started)
+skip runs/v2/e28/lav_j1_s0.json (exists or started)
+21:22:20 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 0 1 2000 > runs/v2/e28/alt_j1_s0.log 2>&1  # OUT=runs/v2/e28/alt_j1_s0.json
+21:33:12 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 0 2 2000 > runs/v2/e28/seq_j2_s0.log 2>&1  # OUT=runs/v2/e28/seq_j2_s0.json
+22:15:12 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 0 2 2000 > runs/v2/e28/lav_j2_s0.log 2>&1  # OUT=runs/v2/e28/lav_j2_s0.json
+22:42:42 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 0 2 2000 > runs/v2/e28/alt_j2_s0.log 2>&1  # OUT=runs/v2/e28/alt_j2_s0.json
+00:14:01 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 0 0 2000 > runs/v2/e28/seq_j0_s0.log 2>&1  # OUT=runs/v2/e28/seq_j0_s0.json
+00:28:59 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 0 0 2000 > runs/v2/e28/lav_j0_s0.log 2>&1  # OUT=runs/v2/e28/lav_j0_s0.json
+00:49:25 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 0 0 2000 > runs/v2/e28/alt_j0_s0.log 2>&1  # OUT=runs/v2/e28/alt_j0_s0.json
+01:06:49 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 0 3 2000 > runs/v2/e28/seq_j3_s0.log 2>&1  # OUT=runs/v2/e28/seq_j3_s0.json
+01:26:47 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 0 3 2000 > runs/v2/e28/lav_j3_s0.log 2>&1  # OUT=runs/v2/e28/lav_j3_s0.json
+01:59:16 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 0 3 2000 > runs/v2/e28/alt_j3_s0.log 2>&1  # OUT=runs/v2/e28/alt_j3_s0.json
+02:35:19 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 0 6 2000 > runs/v2/e28/seq_j6_s0.log 2>&1  # OUT=runs/v2/e28/seq_j6_s0.json
+03:04:47 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 0 6 2000 > runs/v2/e28/lav_j6_s0.log 2>&1  # OUT=runs/v2/e28/lav_j6_s0.json
+03:14:12 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 0 6 2000 > runs/v2/e28/alt_j6_s0.log 2>&1  # OUT=runs/v2/e28/alt_j6_s0.json
+03:38:07 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 1 1 2000 > runs/v2/e28/seq_j1_s1.log 2>&1  # OUT=runs/v2/e28/seq_j1_s1.json
+03:46:57 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 1 1 2000 > runs/v2/e28/lav_j1_s1.log 2>&1  # OUT=runs/v2/e28/lav_j1_s1.json
+04:16:20 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 1 1 2000 > runs/v2/e28/alt_j1_s1.log 2>&1  # OUT=runs/v2/e28/alt_j1_s1.json
+04:39:12 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 1 2 2000 > runs/v2/e28/seq_j2_s1.log 2>&1  # OUT=runs/v2/e28/seq_j2_s1.json
+04:47:03 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 1 2 2000 > runs/v2/e28/lav_j2_s1.log 2>&1  # OUT=runs/v2/e28/lav_j2_s1.json
+04:49:23 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py alternating 1 2 2000 > runs/v2/e28/alt_j2_s1.log 2>&1  # OUT=runs/v2/e28/alt_j2_s1.json

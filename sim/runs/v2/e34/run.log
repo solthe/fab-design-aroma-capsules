@@ -1,0 +1,201 @@
+random_bl sequential 3 loss 0.0151 evals 3500 s 25.5
+random_bl sequential 9 loss 0.01504 evals 3500 s 26.0
+random_bl sequential 0 loss 0.01376 evals 3500 s 26.0
+random_bl lavender_first 1 loss 0.01078 evals 3500 s 26.2
+random_bl sequential 4 loss 0.01413 evals 3500 s 26.7
+random_bl sequential 6 loss 0.01495 evals 3500 s 26.9
+random_bl lavender_first 0 loss 0.01084 evals 3500 s 26.9
+random_bl sequential 5 loss 0.01458 evals 3500 s 27.3
+random_bl sequential 8 loss 0.01426 evals 3500 s 27.5
+random_bl sequential 1 loss 0.01597 evals 3500 s 27.6
+random_bl sequential 2 loss 0.01517 evals 3500 s 27.8
+random_bl sequential 7 loss 0.01473 evals 3500 s 28.2
+random_bl lavender_first 4 loss 0.01257 evals 3500 s 25.6
+random_bl lavender_first 2 loss 0.01057 evals 3500 s 27.8
+random_bl lavender_first 3 loss 0.01123 evals 3500 s 27.3
+random_bl lavender_first 5 loss 0.01176 evals 3500 s 26.9
+random_bl lavender_first 7 loss 0.01212 evals 3500 s 26.6
+random_bl burst_then_sustain 0 loss 0.02915 evals 3500 s 26.5
+random_bl lavender_first 8 loss 0.01056 evals 3500 s 27.4
+random_bl lavender_first 9 loss 0.01077 evals 3500 s 27.3
+random_bl burst_then_sustain 1 loss 0.03228 evals 3500 s 27.1
+random_bl lavender_first 6 loss 0.01079 evals 3500 s 27.8
+random_bl burst_then_sustain 2 loss 0.03134 evals 3500 s 27.4
+random_bl burst_then_sustain 3 loss 0.02588 evals 3500 s 28.0
+random_bl burst_then_sustain 4 loss 0.02408 evals 3500 s 27.1
+random_bl burst_then_sustain 8 loss 0.02904 evals 3500 s 27.5
+random_bl burst_then_sustain 7 loss 0.02461 evals 3500 s 28.2
+random_bl burst_then_sustain 5 loss 0.02315 evals 3500 s 28.4
+random_bl burst_then_sustain 9 loss 0.02738 evals 3500 s 27.6
+random_bl burst_then_sustain 6 loss 0.02849 evals 3500 s 28.6
+random_bl alternating 1 loss 0.02832 evals 3500 s 27.5
+random_bl alternating 0 loss 0.02877 evals 3500 s 28.2
+random_bl alternating 4 loss 0.03342 evals 3500 s 27.5
+random_bl alternating 3 loss 0.02948 evals 3500 s 28.0
+random_bl alternating 2 loss 0.03317 evals 3500 s 28.6
+random_bl alternating 5 loss 0.02954 evals 3500 s 27.5
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+random_bl alternating 6 loss 0.02952 evals 3500 s 27.3
+random_bl alternating 9 loss 0.02913 evals 3500 s 28.1
+random_bl alternating 8 loss 0.02807 evals 3500 s 28.4
+random_bl alternating 7 loss 0.02933 evals 3500 s 28.6
+sobol_bl sequential 1 loss 0.01554 evals 3500 s 31.1
+sobol_bl sequential 5 loss 0.01577 evals 3500 s 30.8
+sobol_bl sequential 0 loss 0.01609 evals 3500 s 32.0
+sobol_bl sequential 6 loss 0.01592 evals 3500 s 30.8
+sobol_bl sequential 7 loss 0.01448 evals 3500 s 30.7
+sobol_bl sequential 2 loss 0.01524 evals 3500 s 31.9
+sobol_bl sequential 3 loss 0.01556 evals 3500 s 32.6
+sobol_bl sequential 4 loss 0.01483 evals 3500 s 32.6
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+sobol_bl sequential 8 loss 0.01459 evals 3500 s 37.8
+sobol_bl lavender_first 0 loss 0.01069 evals 3500 s 36.8
+sobol_bl lavender_first 1 loss 0.01145 evals 3500 s 36.9
+sobol_bl sequential 9 loss 0.01484 evals 3500 s 38.2
+sobol_bl lavender_first 2 loss 0.01271 evals 3500 s 36.3
+sobol_bl lavender_first 7 loss 0.01193 evals 3500 s 36.5
+sobol_bl lavender_first 4 loss 0.00987 evals 3500 s 37.3
+sobol_bl lavender_first 5 loss 0.01047 evals 3500 s 37.4
+sobol_bl lavender_first 6 loss 0.01067 evals 3500 s 37.7
+sobol_bl lavender_first 3 loss 0.01058 evals 3500 s 38.2
+sobol_bl lavender_first 8 loss 0.01357 evals 3500 s 37.0
+sobol_bl lavender_first 9 loss 0.01097 evals 3500 s 37.4
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+sobol_bl burst_then_sustain 0 loss 0.03169 evals 3500 s 39.1
+sobol_bl burst_then_sustain 1 loss 0.02584 evals 3500 s 38.3
+sobol_bl burst_then_sustain 2 loss 0.03008 evals 3500 s 38.6
+sobol_bl burst_then_sustain 3 loss 0.026 evals 3500 s 38.5
+sobol_bl burst_then_sustain 4 loss 0.02553 evals 3500 s 38.3
+sobol_bl burst_then_sustain 7 loss 0.02994 evals 3500 s 37.1
+sobol_bl burst_then_sustain 6 loss 0.0326 evals 3500 s 37.3
+sobol_bl burst_then_sustain 5 loss 0.02937 evals 3500 s 38.8
+sobol_bl alternating 1 loss 0.02982 evals 3500 s 37.1
+sobol_bl alternating 0 loss 0.0284 evals 3500 s 38.9
+sobol_bl burst_then_sustain 8 loss 0.02533 evals 3500 s 39.6
+sobol_bl burst_then_sustain 9 loss 0.02735 evals 3500 s 39.9
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+/data/rbg/users/pblascof/compfab/fab/sim/e34_baselines.py:46: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  X = qmc.Sobol(ev.d, scramble=True, seed=seed).random(budget)
+cmaes_full sequential 0 loss 0.01401 evals 3500 s 14.6
+cmaes_full sequential 3 loss 0.01406 evals 3500 s 15.5
+cmaes_full sequential 2 loss 0.03787 evals 3500 s 16.2
+cmaes_full sequential 1 loss 0.0139 evals 3500 s 16.8
+sobol_bl alternating 2 loss 0.02937 evals 3500 s 36.2
+sobol_bl alternating 3 loss 0.02772 evals 3500 s 36.3
+cmaes_full sequential 4 loss 0.03739 evals 3500 s 9.7
+sobol_bl alternating 5 loss 0.02985 evals 3500 s 36.4
+sobol_bl alternating 4 loss 0.02909 evals 3500 s 36.7
+cmaes_full sequential 5 loss 0.01398 evals 3500 s 9.8
+cmaes_full sequential 7 loss 0.0316 evals 3500 s 9.5
+cmaes_full sequential 6 loss 0.01393 evals 3500 s 10.2
+sobol_bl alternating 6 loss 0.02961 evals 3500 s 36.6
+sobol_bl alternating 7 loss 0.02781 evals 3500 s 36.7
+sobol_bl alternating 9 loss 0.02967 evals 3500 s 36.4
+sobol_bl alternating 8 loss 0.03281 evals 3500 s 37.5
+cmaes_full sequential 8 loss 0.03696 evals 3500 s 10.0
+cmaes_full sequential 9 loss 0.01402 evals 3500 s 9.8
+cmaes_full lavender_first 0 loss 0.0102 evals 3500 s 9.9
+cmaes_full lavender_first 1 loss 0.01018 evals 3500 s 10.4
+cmaes_full lavender_first 2 loss 0.01021 evals 3500 s 10.4
+cmaes_full lavender_first 3 loss 0.01038 evals 3500 s 10.7
+cmaes_full lavender_first 4 loss 0.04223 evals 3500 s 10.6
+cmaes_full lavender_first 5 loss 0.01001 evals 3500 s 10.5
+cmaes_full lavender_first 6 loss 0.01069 evals 3500 s 10.5
+cmaes_full lavender_first 7 loss 0.02787 evals 3500 s 11.4
+cmaes_full lavender_first 8 loss 0.03909 evals 3500 s 11.3
+cmaes_full lavender_first 9 loss 0.0104 evals 3500 s 10.9
+cmaes_full burst_then_sustain 0 loss 0.03351 evals 3500 s 10.7
+cmaes_full burst_then_sustain 2 loss 0.02452 evals 3500 s 10.8
+cmaes_full burst_then_sustain 1 loss 0.03529 evals 3500 s 11.0
+cmaes_full burst_then_sustain 3 loss 0.02175 evals 3500 s 10.8
+cmaes_full burst_then_sustain 4 loss 0.07701 evals 3500 s 11.0
+cmaes_full burst_then_sustain 5 loss 0.02505 evals 3500 s 10.6
+cmaes_full burst_then_sustain 7 loss 0.06974 evals 3500 s 10.6
+cmaes_full burst_then_sustain 6 loss 0.03622 evals 3500 s 11.3
+cmaes_full burst_then_sustain 8 loss 0.05162 evals 3500 s 12.0
+cmaes_full burst_then_sustain 9 loss 0.02176 evals 3500 s 12.1
+cmaes_full alternating 0 loss 0.02765 evals 3500 s 11.3
+cmaes_full alternating 1 loss 0.03788 evals 3500 s 11.8
+cmaes_full alternating 2 loss 0.04826 evals 3500 s 9.9
+cmaes_full alternating 3 loss 0.03426 evals 3500 s 9.9
+cmaes_full alternating 4 loss 0.0519 evals 3500 s 9.7
+cmaes_full alternating 5 loss 0.04336 evals 3500 s 10.0
+cmaes_full alternating 6 loss 0.05088 evals 3500 s 10.1
+cmaes_full alternating 8 loss 0.10035 evals 3500 s 10.0
+cmaes_full alternating 7 loss 0.04377 evals 3500 s 10.2
+cmaes_full alternating 9 loss 0.03426 evals 3500 s 10.4
+DONE

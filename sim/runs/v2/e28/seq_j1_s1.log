@@ -1,0 +1,9 @@
+/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-0k_ag6wo because there was an issue with the default path (/afs/csail.mit.edu/u/p/pblascof/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+j=1 evals 320 best 0.5611 t 585
+j=1 evals 640 best 0.3801 t 1167
+j=1 evals 960 best 0.3770 t 1725
+j=1 evals 1280 best 0.3726 t 2306
+j=1 evals 1600 best 0.3719 t 2928
+j=1 evals 1920 best 0.3719 t 3472
+{"target": "sequential", "seed": 1, "j": 1, "train_obj": 0.37187159061431885, "test_p50": 0.06136144697666168, "test_p90": 0.12886470556259155, "pass_all": 0.171875, "pass_fda": 0.01953125, "wall_s": 3652.928691625595}

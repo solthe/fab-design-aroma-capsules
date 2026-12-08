@@ -1,0 +1,2 @@
+20:33:56 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py sequential 0 1 2000 > runs/v2/e28/seq_j1_s0.log 2>&1  # OUT=runs/v2/e28/seq_j1_s0.json
+20:34:17 start: /data/rbg/users/pblascof/envs/aroma/bin/python e28_platform.py lavender_first 0 1 2000 > runs/v2/e28/lav_j1_s0.log 2>&1  # OUT=runs/v2/e28/lav_j1_s0.json

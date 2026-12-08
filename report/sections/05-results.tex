@@ -1,0 +1,70 @@
+\section{Results}
+\label{sec:results}
+
+\Cref{tab:recipes} lists the four recipes, each the best of 10 seeds at $K = 5$ and $t_{\min} = 0.3$\,mm, and
+\cref{fig:recipes} draws them. The sequential capsule (\cref{fig:representation,fig:results}) has a gelatin outer
+coat with all the lime, two thin isomalt coats with the lavender, a 4.34\,mm isomalt spacer and a gelatin core. Lime
+starts at 1.0\,s and peaks at 4\,s. Lavender starts at 12.7\,s (target 11.4\,s) and peaks at 20\,s, as the target
+does. Both aromas pass f2 (57 and 75). The lime peak is lower and wider than the target: gelatin is the fastest
+material and a 0.34\,mm coat of it still releases over several seconds, which caps lime f2 near 57 for every
+sampled design (\cref{fig:objectives}).
+
+\begin{table}[t]
+  \centering\small
+  \caption{The recipes (best of 10 seeds, $K = 5$, $t_{\min} = 0.3$\,mm, nominal rates). Coats from the surface inwards:
+  thickness in mm, material (iso isomalt, gel gelatin, cb cocoa butter) and aroma. Onsets and peaks in s, lime / lavender.}
+  \label{tab:recipes}
+  \begin{tabular}{@{}lp{6.2cm}cccc@{}}
+    \toprule
+    Target & Coats & Loss & f2 & Onsets & Peaks \\
+    \midrule
+    sequential & 0.34 gel lime, 0.44 iso (5\% lav.), 0.38 iso lav., 4.34 iso, core gel & 0.0137 & 57 / 75 & 1.0 / 12.7 & 4 / 20 \\
+    lavender first & 0.45 gel lav., 0.84 gel, 0.49 gel (22\% lime), 0.85 gel (77\% lime), core cb & 0.0094 & 82 / 60 & 14.3 / 1.0 & 26 / 5 \\
+    burst, sustain & 0.31 gel lime, 0.36 cb, 1.46 iso lav., 3.41 gel, core iso & 0.0216 & 46 / 89 & 1.0 / 13.6 & 4 / 26 \\
+    alternating & 0.51 gel (54\% lime), 1.09 gel, 0.45 gel lav., 0.90 gel, core gel (46\% lime) & 0.0201 & 61 / 67 & 1.0 / 16.5 & 6 / 21 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/recipes_all.pdf}
+  \caption{The four recipes as half sections at the same scale (grey level: material, hatching: aroma, as in
+  \cref{fig:representation}).}
+  \label{fig:recipes}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \begin{subfigure}[t]{0.49\linewidth}
+    \includegraphics[width=\linewidth]{figures/results_sequential.pdf}
+    \caption{Sequential recipe (blue) against the target (black dashed).}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.49\linewidth}
+    \includegraphics[width=\linewidth]{figures/convergence.pdf}
+    \caption{Best loss so far, sequential target.}
+  \end{subfigure}
+  \caption{(a) Mouth-air curves, relative to the target's peak, with the onsets (dotted). (b) Convergence of our method
+  (blue) and of the baselines of \cref{sec:comparison} at equal budget. Lines: median over 10 seeds. Bands: minimum to
+  maximum over the seeds. Dashed black: the hand-tuned coated particle (0.110).}
+  \label{fig:results}
+\end{figure}
+
+\paragraph{Convergence and seeds.} After 500 designs the median run is 4\% above its final loss on the sequential target
+(\cref{fig:results}b) and 6--21\% on the others. After 1,000 designs all four are within 7\%. The 10 seeds end within 0.0002 of each other on sequential and lavender first
+and within 0.006 on burst and alternating (\cref{tab:comparison}).
+
+\paragraph{Verification.} We re-simulated the recipes in three ways. The 3D voxel solver agrees within 0.0006 in loss (3\% of the burst loss)
+(\cref{sec:simulation}). Changing each of the 10 rates by $\pm 10\%$, one at a time, keeps lime first with both onsets
+and peaks within 3\,s, and the lowest f2 among the 20 changes is 53.2. An exhaustive search over all $3^5$ material sequences, 64 starts each polished by L-BFGS-B with exact gradients,
+finds the same sequential optimum (0.0137) and puts CMA-ES within 0.1--5\% of the optimum on the other targets.
+
+\paragraph{Burst then sustain.} This target asks for a sharp lime burst, and its lime f2 is 46. We proved that no release
+schedule built from these materials can exceed 47.4 for this target, so no design in the space passes. A gelatin
+whipped to three times its dissolution speed makes every seed pass, which makes it a material to test, not a design to change.
+
+\paragraph{Fabrication.} Moulds and build sheets are generated from each recipe: two-part spherical moulds for each
+stage, with registration pins, sprue and vent, and silicone masters for food contact. All 154 meshes are watertight
+and print without supports, and every cavity is within 1.5\% of its intended volume. Only 4 of the 16 coats are
+thick enough to cast (at least 1\,mm). The other coats, 8 of them under 0.5\,mm, are dip-coated, with the mould as a
+gauge.
