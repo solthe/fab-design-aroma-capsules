@@ -119,19 +119,19 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 </div></section>
 
 <section class="band" id="inform"><div class="in">
-<h2>Robustness cannot replace information: measure gelatin first, then sell three sizes</h2>
-<p>At dip-coating resolution, no objective we tried passes the f2 test for more than about 28% of held-out eaters. That includes two risk measures built on an exact convex reformulation of the f2 test. The rates vary too much for one design to fit everyone. So we asked which rates matter, whether measuring them pays off, and whether a few capsule variants can cover the spread.</p>
+<h2>Robustness cannot replace information: measure gelatin and clearance, then sell six variants</h2>
+<p>At dip-coating resolution, no single design passes the f2-style test for more than 2–23% of 256 fresh held-out eaters (E20, re-tested after review; the earlier 64-eater test said about 28%). That includes two risk measures built on an exact convex reformulation of the f2 test. The rates vary too much for one design to fit everyone. So we asked which rates matter, whether measuring them pays off, and whether a few capsule variants can cover the spread.</p>
 <div class="two">
 <div><h3>Which uncertain rate drives the error</h3><div id="sens"></div>
-<p class="sm mut" style="margin-top:8px">First-order sensitivity index of the log loss for the best design of the selected target, from 1024 random draws. Bars below about 0.015 are estimator noise. Change the target in the explorer at the top.</p></div>
+<p class="sm mut" style="margin-top:8px">First-order sensitivity index of the log loss for the best design of the selected target, from 1024 random draws. Bias-corrected: zero means no effect; grey bars are not distinguishable from zero by a permutation test. Change the target in the explorer at the top.</p></div>
 <div><h3>Designing for the pass rate (held-out share passing f2)</h3><div class="scroll"><table id="te9"></table></div>
 <p class="sm mut" style="margin-top:8px">6 coats at 0.3 mm, 3 seeds, the same 64 held-out draws as above.</p></div>
 </div>
 <div class="two" style="margin-top:24px">
 <div><h3>Virtual lab: measure k rates, redesign, test at the hidden truth</h3><div class="scroll"><table id="te11"></table></div>
-<p class="sm mut" style="margin-top:8px">16 hidden truths per target; each experiment reads one rate with 10% error. Median loss at the truth, with the share passing f2 in brackets. With 4 experiments, targeted beats random in 75–81% of truths (Wilcoxon p ≤ 0.01). With 1–2 the medians favour targeting, but the difference is not significant.</p></div>
+<p class="sm mut" style="margin-top:8px">16 hidden truths per target; each experiment reads one rate with 10% error. Median loss at the truth, with the share passing f2 in brackets. With 4 experiments, targeted beats random in 75–81% of truths (Wilcoxon, Holm-adjusted p = 0.03 and 0.008). With 1–2 the medians favour targeting, but the difference is not significant.</p></div>
 <div><h3>A size chart: variants by gelatin speed</h3><div class="scroll"><table id="te13"></table></div>
-<p class="sm mut" style="margin-top:8px">Each held-out eater gets the variant for their measured gelatin speed (10% error). Held-out median loss, with pass share in brackets. Three or four variants cut the median by 21–26% and the 90th percentile by 25–37%. Sorting by clearance too (3 × 2 = 6 variants, a second calibration) leaves the median alone but cuts the 90th percentile by another 18–34%.</p></div>
+<p class="sm mut" style="margin-top:8px">Each held-out eater gets the variant for their measured gelatin speed (10% error). Held-out median loss, with pass share in brackets. Numbers here are on the original 64 eaters. On 256 fresh eaters (E20), three variants cut the median by 11–21% and raise the pass share by 8–13 points. Sorting by clearance too (3 × 2 = 6 variants, a second calibration) adds another 4–9 points and cuts the 90th percentile by 12–18%. All of these are significant.</p></div>
 </div>
 <h3 style="margin-top:24px">Design space: which eaters each capsule serves</h3>
 <p class="sm">In Quality by Design, a product comes with the region of conditions where it meets its spec. Each map spans the literature ranges of the two rates that matter most; orange cells pass f2 for both aromas, the dot is the typical eater. <span id="dsnote"></span></p>
@@ -169,7 +169,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 </div></section>
 
 <section class="band" id="proposal"><div class="in">
-<h2>Proposal for the final phase: measure four rates, redesign, then make three sizes of a five-coat capsule</h2>
+<h2>Proposal for the final phase: measure gelatin and clearance, redesign, then make six variants of a five-coat capsule</h2>
 <div class="two">
 <div>
 <h3>What is new</h3>
@@ -178,7 +178,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <li><b>An explicit price of fabricability.</b> Loss as a function of the thinnest coat a process can make (panning, dipping, printing, moulding), explained by the ℓ/v rule. This answers "how much does fabricability cost".</li>
 <li><b>A recipe compiler.</b> Design to coat-by-coat recipe with doses; G-code for printed bead designs.</li>
 <li><b>Measure what matters.</b> A sensitivity ranking of the uncertain rates, and a virtual lab showing that 4 targeted measurements match measuring everything.</li>
-<li><b>A capsule size chart.</b> Variants by gelatin dissolution speed, assigned by a 1-minute calibration sweet.</li>
+<li><b>A capsule size chart.</b> Six variants by gelatin speed × mouth clearance, assigned by calibration (E13b, confirmed on fresh eaters in E20). With only one calibration, learned bands plus a standard variant are the next best (E22).</li>
 <li><b>Safe refinement.</b> Gradient refinement that simulates the built design and can never make it worse.</li>
 <li><b>An aroma-score language.</b> Pulse, hold, ramp and decay notes with units compile to target curves and are checked against the process resolution.</li>
 </ul>
@@ -187,7 +187,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <li>All results are simulated. Rates are from the literature, with wide ranges (E5).</li>
 <li>Mouth air is one well-mixed volume; there is no retronasal transport or saliva flow.</li>
 <li>Gel diffusion is negligible at this timescale (E14), but swelling and saliva flow are not modelled.</li>
-<li>No robust objective raised the f2 pass rate above about 28% under literature ranges (E9). Perceptual pre-compensation did not help (E12).</li>
+<li>No single design passes the f2-style test for more than 2–23% of fresh eaters under literature ranges (E20), and under the stricter FDA rule at most 12% pass, even with the best size chart. Perceptual pre-compensation did not help (E12).</li><li>Gelatin swelling is only partly absorbed by calibration (E23); the lab protocol tests for it first.</li>
 <li>The perception model has literature-typical, unfitted parameters.</li>
 </ul></div>
 <div>
@@ -195,7 +195,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <ol style="padding-left:1.2em;max-width:72ch">
 <li><b>Measure four rates, in order of sensitivity.</b> First gelatin's dissolution speed (dissolve discs in artificial saliva with mild agitation and weigh at fixed times; 3 replicates), then clearance and the next two ranked rates.</li>
 <li><b>Narrow the ranges and redesign.</b> Use the robust mean-loss design over the measured ranges, as in the virtual lab.</li>
-<li><b>Three sizes.</b> Make slow, medium and fast variants, and a gelatin calibration sweet that picks one for each taster.</li>
+<li><b>Six variants.</b> Make the 3 × 2 chart, plus a calibration sweet that picks one for each taster. A plain gelatin sweet is too imprecise for this; designing a better one is in progress (E19).</li><li><b>Pre-registered lab test.</b> The order of steps, the predictions and the failure criteria are fixed in advance in <code>docs/LAB_PROTOCOL.md</code>; it starts with a swelling check, the one mechanism calibration cannot absorb (E23).</li>
 <li><b>Make the sequential capsule.</b> Use the 5-coat recipe at 0.3 mm: a gelatin core, an isomalt timer and three gelatin coats.</li>
 <li><b>Check release.</b> Collect headspace at timed intervals in a chewing simulator, or with a simple sniff-panel timeline; compare onset times with the simulation.</li>
 <li><b>If time allows:</b> try a printed bead design, with dilution inks, for a pattern that coats cannot make.</li>
@@ -408,7 +408,7 @@ function drawSens(){
   const S = D.e10[st.t], PN = {v_iso:"Isomalt sucking speed",v_gel:"Gelatin sucking speed",v_cb:"Cocoa butter sucking speed",c_iso:"Isomalt chew factor",c_gel:"Gelatin chew factor",c_cb:"Cocoa butter chew factor",k_lime:"Fat retention, lime",k_lav:"Fat retention, lavender",lam:"Mouth clearance",t_bite:"Time of first bite"};
   const ks = Object.keys(S).sort((a,b)=>S[b][0]-S[a][0]), mx = Math.max(0.4, ...ks.map(k=>S[k][2]));
   document.getElementById("sens").innerHTML = `<div class="strip" style="grid-template-columns:minmax(8em,13em) minmax(0,1fr) 3.4em">` + ks.map((k,i) =>
-    `<div>${PN[k]}</div><div class="track"><i style="position:absolute;left:0;top:7px;height:14px;width:${(S[k][0]/mx*100).toFixed(1)}%;background:${i===0?"var(--ours)":"var(--gray)"};border-radius:2px"></i><i style="position:absolute;top:13px;height:2px;left:${(S[k][1]/mx*100).toFixed(1)}%;width:${((S[k][2]-S[k][1])/mx*100).toFixed(1)}%;background:var(--ink);opacity:.5"></i></div><div class="v">${S[k][0].toFixed(2)}</div>`).join("") + `</div>`;
+    `<div>${PN[k]}</div><div class="track"><i style="position:absolute;left:0;top:7px;height:14px;width:${(S[k][0]/mx*100).toFixed(1)}%;background:${S[k][3]?"var(--ours)":"var(--gray)"};border-radius:2px"></i><i style="position:absolute;top:13px;height:2px;left:${(S[k][1]/mx*100).toFixed(1)}%;width:${((S[k][2]-S[k][1])/mx*100).toFixed(1)}%;background:var(--ink);opacity:.5"></i></div><div class="v">${S[k][0].toFixed(2)}</div>`).join("") + `</div>`;
 }
 function tablesNew(){
   const TT = ["sequential","lavender_first","alternating"];

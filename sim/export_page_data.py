@@ -88,11 +88,12 @@ for _v in D["e15"].values():
     for _m in _v["maps"].values():
         _m["loss"] = [[r3(x) for x in row] for row in _m["loss"]]
 D["e11"] = [dict(target=r["target"], truth=r["truth"], policy=r["policy"], k=r["k"], loss=r3(r["loss_at_truth"]),
-                 passed=r["passed"], measured=r["measured"]) for f in glob.glob("runs/v2/e11_*.json") for r in json.load(open(f))]
+                 passed=r["passed"], measured=r["measured"]) for f in glob.glob("runs/v2/e11_*_*.json")
+            if not f.endswith("_holm.json") for r in json.load(open(f))]
 D["e12"] = [dict(target=r["target"], seed=r["seed"], design=r["design"], conc=r3(r["conc_loss"]), perc=r3(r["perc_loss"]))
             for f in glob.glob("runs/v2/e12_perception_*.json") for r in json.load(open(f))["rows"]]
 D["e13"] = [dict(target=r["target"], B=r["B"], Blam=r.get("Blam", 1), seed=r["seed"], p50=r3(r["test_p50"]), p90=r3(r["test_p90"]), f2pass=r3(r["f2_pass"]))
-            for r in (json.load(open(f)) for f in glob.glob("runs/v2/e13_*.json"))]
+            for r in (json.load(open(f)) for f in glob.glob("runs/v2/e13_*.json")) if not r.get("anchor")]   # E15b anchored charts excluded
 
 s = json.dumps(D, separators=(",", ":"), default=str)
 open("../page/data.js", "w").write("window.DATA=" + s + ";\n")

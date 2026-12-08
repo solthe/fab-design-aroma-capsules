@@ -241,8 +241,8 @@ The speeds come from papers on other foods. The ×10 chewing factor for isomalt 
 **What came after E5 (E9-E15).** We tried to design for the pass rate itself. The f2 test has a neat
 property: it passes when a single number X (the average squared miss of the cumulative curve, divided
 by 99) is at most 1, and X is a convex bowl in the aroma doses, so even "risk-aware" dosing stays an
-exact convex problem. It still did not help: no objective lifted the held-out pass rate above about
-28% (E9). The spread between eaters is simply too wide for one capsule. So the question became which
+exact convex problem. It still did not help: on 256 fresh test eaters (E20), no single capsule passes for more than about
+a quarter of them (2-23%), and aiming at the pass rate directly made things worse (E9, E20). The spread between eaters is simply too wide for one capsule. So the question became which
 uncertainty to remove. A **sensitivity analysis** (E10: how much of the loss's variation each
 parameter explains on its own) found one dominant knob, the gelatin dissolution speed. A **virtual lab**
 (E11: hidden "true" parameters, simulated noisy measurements, redesign, test at the truth) showed that 4

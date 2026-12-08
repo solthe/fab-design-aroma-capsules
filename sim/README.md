@@ -34,17 +34,26 @@ The v1 results below used placeholder rates and are kept for the record.
    traced to its front running 10-15% fast (E14); gel diffusion is negligible (< 0.004) (E8, E14). Recipes with
    per-coat doses are in `runs/v2/recipes/` (E7). Safe refinement (simulate the built design, keep
    the best) removes the snap collapse of plain refinement (E2b).
-7. No objective, including two built on an exact convex reformulation of the FDA f2 test, lifts the
-   held-out f2 pass rate above about 28% under literature ranges (E9): robustness cannot replace
-   information. The gelatin dissolution speed explains 29-37% of the error (E10). In a virtual lab,
-   4 measurements chosen by sensitivity beat 4 random ones in 75-81% of hidden truths (p <= 0.01) and
-   come close to measuring everything (E11). A 3-4 variant "size chart" by gelatin speed cuts the
-   held-out median loss by 21-26% (E13); adding a clearance axis (6 variants) cuts the 90th
-   percentile by a further 18-34% (E13b). Designing for perceived intensity (exact inversion of a
-   power-law + adaptation model) did not help (E12).
+7. Robustness cannot replace information. On 256 fresh held-out eaters (E20), no single design passes
+   the f2-style test for more than 2-23% of eaters under literature ranges. Robust objectives cut the
+   median and p90 loss but not the pass share, and optimising the pass share directly is significantly
+   worse (E9, E20). Gelatin speed explains 27-35% of the log-loss variance (bias-corrected; clearance
+   next) (E10). In a virtual lab, 4 measurements chosen by sensitivity beat 4 random ones (Holm-adjusted
+   p = 0.03 and 0.008) (E11). Size charts help significantly:
+   - 3 variants by gelatin speed: median -11-21%, pass share +8-13 points (E13);
+   - adding clearance (3 x 2 = 6 variants): a further +4-9 points and p90 -12-18% (E13b), the best product;
+   - learning the bands jointly helps only together with a "standard" variant (E22).
+   Under the stricter FDA-rule f2 (no plateau points), at most 12% pass (E20). Designing for perceived
+   intensity did not help (E12).
 8. Design space in the Quality-by-Design sense (E15): each capsule passes in a diagonal band of
    (gelatin speed, clearance); size charts more than double the band, slow clearance (< 0.15 /s) is
-   almost out of reach, and the charts leave a hole at the typical eater (open fix in EXPERIMENTS.md).
+   almost out of reach, and the charts leave a hole at the typical eater (E15b: anchoring only partly
+   fixes it).
+9. Model form and the lab (E14, E21, E23): gel diffusion is negligible. Saliva-driven clearance is
+   absorbed by calibrating a constant clearance (ranking tau 0.96-0.98). Gelatin swelling is only partly
+   absorbed (tau 0.60-0.90), so `docs/LAB_PROTOCOL.md` tests for it first, with pre-registered
+   predictions and failure criteria. A printed bead design cannot make the burst target pass: an exact
+   bound shows it needs lime layers of 0.22 mm or thinner (E17).
 
 ![matched budget](runs/v2/figs/bench.png)
 ![curves](runs/v2/figs/curves.png)

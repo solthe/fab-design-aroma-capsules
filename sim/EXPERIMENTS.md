@@ -583,3 +583,45 @@ A pre-registered plan for the first real data:
 
 It fixes the predictions in advance: lavender onset 9.4 s at nominal rates, 5.6-11.9 s across eaters,
 and 12.1 s / 7.8 s at 0.75x / 1.25x gelatin speed. It also fixes the failure criteria.
+
+## E22. Jointly optimised size charts, with an optional "standard" variant (`e22_lloyd.py`, `e22_analyse.py`)
+E13 cut gelatin speed into equal log bands and then designed one variant per band. Here the bands and
+the variants are optimised together on 64 training eaters, never the test set. The procedure is
+Lloyd-style:
+1. Simulate every training eater with every variant.
+2. Choose the band cut points on the MEASURED gelatin speed that minimise the summed loss. This is an
+   exact dynamic program over contiguous bands, trying every order of the variants.
+3. Redesign each variant on the eaters of its band.
+
+Three rounds, warm-started from E13's designs for the same seed.
+- "lloyd3" has 3 learned variants.
+- "lloyd3std" adds the nominal 5-coat recipe as a fixed fourth variant, so the bands decide who
+  gets it.
+
+Results are judged on E20's 256 fresh eaters with the same calibration noise, so the comparison with
+E13 is paired. Means over 3 seeds, given as median loss / pass share (all points) / pass share (FDA rule):
+
+| chart | sequential | lavender first | alternating |
+|---|---|---|---|
+| E13, 3 equal bands | 0.047 / 34% / 10% | 0.048 / 33% / 9% | 0.071 / 17% / 2% |
+| lloyd3 (3 learned) | 0.048 / 33% / 8% | 0.047 / 37% / 7% | 0.068 / 17% / 4% |
+| E13, 4 equal bands | 0.047 / 35% / 9% | 0.048 / 33% / 9% | 0.065 / 24% / 5% |
+| lloyd3std (3 learned + standard) | 0.045 / 36% / 8% | 0.046 / 36% / 7% | 0.063 / 26% / 8% |
+| E13b, 3 x 2 (also by clearance) | 0.045 / 38% / 12% | 0.043 / 39% / 12% | 0.062 / 26% / 7% |
+
+Paired bootstrap of per-eater loss (`runs/v2/e22_summary.json`, * = 95% CI excludes 0):
+
+| comparison | sequential | lavender first | alternating |
+|---|---|---|---|
+| lloyd3 - E13 3 bands, mean loss | +0.000 | -0.003 | -0.003 |
+| lloyd3std - E13 4 bands, mean loss | -0.004* | -0.004 (p90 -0.014*) | -0.005* |
+| lloyd3std - E13b 3 x 2, mean loss | +0.003* | +0.005* | +0.002 |
+
+- **Learning the bands alone gives no measurable gain** over equal log bands with 3 variants.
+- **A standard variant plus learned bands beats 4 equal bands** (significant on mean loss for
+  sequential and alternating, and on p90 for lavender first). It needs only the gelatin-speed
+  calibration.
+- **The 3 x 2 chart is still the best on sequential and lavender first, and tied on alternating.** It
+  uses a second calibration (clearance). The recommendation stands: measure gelatin speed and clearance,
+  then sell six variants. With only one calibration available, use learned bands plus the standard
+  recipe.
