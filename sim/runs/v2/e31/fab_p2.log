@@ -1,0 +1,21 @@
+runs/v2/e31/p/alternating_s0_w0.4_z0.3_f0.json
+ "designed_loss": 0.020974962040781975,
+ "as_built_loss": 0.021059056743979454,
+ "gap": 8.409470319747925e-05,
+runs/v2/e31/p/burst_then_sustain_s0_w0.4_z0.3_f0.json
+ "designed_loss": 0.02265430986881256,
+ "as_built_loss": 0.027426568791270256,
+ "gap": 0.004772258922457695,
+runs/v2/e31/p/burst_then_sustain_s0_w0.4_z0.3_f0_K8.json
+ "designed_loss": 0.019834114238619804,
+ "as_built_loss": 0.02409251034259796,
+ "gap": 0.004258396103978157,
+runs/v2/e31/p/alternating_s1_w0.4_z0.3_f1.json
+ "designed_loss": 0.01607345975935459,
+ "as_built_loss": 0.01632729172706604,
+ "gap": 0.00025383196771144867,
+runs/v2/e31/p/burst_then_sustain_s1_w0.4_z0.3_f1.json
+ "designed_loss": 0.02043597772717476,
+ "as_built_loss": 0.022723466157913208,
+ "gap": 0.002287488430738449,
+FAB2_DONE

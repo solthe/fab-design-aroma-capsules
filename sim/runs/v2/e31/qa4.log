@@ -1,0 +1,5 @@
+alternating s1: baseline (exact optimum, robust re-dosed) train expected loss 0.0712
+alternating s1: robust train expected 0.0449 (baseline re-dosed 0.0712) 1198s -> runs/v2/e31/a/alternating_s1.json
+lavender_first s1: baseline (exact optimum, robust re-dosed) train expected loss 0.0402
+lavender_first s1: robust train expected 0.0146 (baseline re-dosed 0.0402) 1195s -> runs/v2/e31/a/lavender_first_s1.json
+QUEUE_DONE

@@ -1,0 +1,13 @@
+burst_then_sustain s1: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0210
+burst_then_sustain s1: 3D loss 0.0195 (start 0.0210); pockets 26 channels 12 403s -> runs/v2/e31/b/burst_then_sustain_s1.json
+alternating s1: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0200
+alternating s1: 3D loss 0.0146 (start 0.0200); pockets 14 channels 6 434s -> runs/v2/e31/b/alternating_s1.json
+sequential s1: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0140
+sequential s1: 3D loss 0.0137 (start 0.0140); pockets 8 channels 6 423s -> runs/v2/e31/b/sequential_s1.json
+lavender_first s1: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0092
+lavender_first s1: 3D loss 0.0092 (start 0.0092); pockets 26 channels 8 399s -> runs/v2/e31/b/lavender_first_s1.json
+sequential s2: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0140
+sequential s2: 3D loss 0.0136 (start 0.0140); pockets 8 channels 8 362s -> runs/v2/e31/b/sequential_s2.json
+lavender_first s2: concentric start (exact optimum, 3D dx 0.1, re-dosed) loss 0.0092
+lavender_first s2: 3D loss 0.0092 (start 0.0092); pockets 8 channels 0 356s -> runs/v2/e31/b/lavender_first_s2.json
+QUEUE_DONE

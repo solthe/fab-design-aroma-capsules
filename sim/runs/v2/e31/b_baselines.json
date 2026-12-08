@@ -1,0 +1,42 @@
+{
+ "sequential": {
+  "K5": 0.01371845230460167,
+  "K5_file": "runs/v2/e30/core/seq_K5_t0.3_n1_s8.json",
+  "K8": 0.013402741402387619,
+  "K8_file": "runs/v2/e30/core/seq_K8_t0.3_n1_s1.json",
+  "f2_best": [
+   57.31156539916992,
+   75.85929870605469
+  ]
+ },
+ "lavender_first": {
+  "K5": 0.009362952783703804,
+  "K5_file": "runs/v2/e30/core/lav_K5_t0.3_n1_s7.json",
+  "K8": 0.009141083806753159,
+  "K8_file": "runs/v2/e30/core/lav_K6_t0.3_n1_s0.json",
+  "f2_best": [
+   83.96412658691406,
+   60.697723388671875
+  ]
+ },
+ "burst_then_sustain": {
+  "K5": 0.02158924750983715,
+  "K5_file": "runs/v2/e30/core/bur_K5_t0.3_n1_s2.json",
+  "K8": 0.020454751327633858,
+  "K8_file": "runs/v2/e30/core/bur_K8_t0.3_n1_s6.json",
+  "f2_best": [
+   45.635528564453125,
+   87.23257446289062
+  ]
+ },
+ "alternating": {
+  "K5": 0.020064691081643105,
+  "K5_file": "runs/v2/e30/core/alt_K5_t0.3_n1_s2.json",
+  "K8": 0.014430319890379906,
+  "K8_file": "runs/v2/e30/core/alt_K8_t0.3_n1_s1.json",
+  "f2_best": [
+   71.21235656738281,
+   66.44953918457031
+  ]
+ }
+}

@@ -1340,3 +1340,45 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
   on training eaters) would be a better product rule (not run).
 - 3 seeds per product, as originally. Seed spread is visible in `fresh_summary.json` (`pass_seeds`).
 - E11 has 16 truths per target, so pass shares there move in steps of 6 points.
+
+## E31. 3D design: fracture-robust coats, non-axisymmetric features, printed capsule (`e31_*.py`; note `runs/v2/E31_3D_NOTE.md`)
+
+**Question.** E24/E29 showed that a bite cracking the capsule moves the inner aroma by 7-14 s. Three questions follow:
+- (a) can coats be designed to expect cracks?
+- (b) do printable non-axisymmetric features beat the best exact concentric design?
+- (c) does the printed object reproduce the simulation?
+
+Hypotheses and thresholds are in `runs/v2/e31/PREREG.md`, written before any run, with an addendum before the print-aware runs.
+
+**Setup.**
+- 3D voxel solver (`e31_core.py`, the E24 physics) with planar cracks at t_bite (full or partial depth; blind or brittle-only) and an exact multi-scenario dose QP.
+- Crack distribution: P(0..3 cracks) = .25/.35/.25/.15 (assumed); isotropic; offset up to 0.5 R; half partial with depth U(1, 4) mm (first-bite cracks start at the indentation: Agrawal & Lucas 2003; brittle-only from the toughness/modulus argument: Agrawal et al. 1997).
+- Robust designs: CMA-ES over 5 coats with the expected-loss QP over 10 training cracks + nominal. Evaluation on 40 held-out cracks and on 64 fresh eaters.
+- Baselines: exact concentric optima (`shell_exact`/`exact_bl`, E30, K5, t_min 0.3).
+
+**Results.**
+- *Fracture* (dx 0.1, held-out):
+  - the exact optima degrade 3.4x (burst) and 3.6x (alternating) in expected loss (H1 pass);
+  - re-dosing alone gains 2-15% (H2 FAIL);
+  - robust coats cut the expected loss to 0.67x (burst) and 0.58x (alternating), and to 0.34x for lavender_first, with no train/held-out gap (H4 pass);
+  - but the nominal loss rises by 0.010-0.014, so H3 fails on its nominal clause;
+  - mechanism: the late aroma moves into thick, slow layers so a crack face exposes little of it.
+- *Brittle-only cracks*: the best design is simply "no isomalt" (crack-immune, 0.45x for burst). The two fracture models call for opposite designs, so a fracture measurement must decide.
+- *Eaters*: across 64 eaters the benefit is not significant for burst (p 0.5-0.8); it is for one alternating seed (p 8e-5) (H6 FAIL). Eater variability (about 0.1) exceeds the crack effect (about 0.05).
+- *3D features* (pocket and channel sets, min feature 0.3 mm): on a fine grid they match but do not beat the best concentric design with up to 8 coats (alternating 0.0145 vs 0.0144; H7 FAIL, as predicted). They add nothing under fracture (H8 FAIL). Burst lime f2 stays at 45.6-46.5, under the E17 bound (H9 pass).
+- *Printing*:
+  - a fine-grid 3D design exported at 0.4 x 0.3 mm loses +0.052 (H10 FAIL);
+  - optimising the as-printed voxels fixes this; the export reproduces the optimiser bit-exactly at the same dx, and within 0.0003-0.006 at dx 0.05;
+  - printed 3D beats printed K5 by 12-32% (H11b pass), but against a printed K8 concentric design the gain is -15% to +4.5% depending on solver resolution, i.e. unresolved.
+  - G-code and ink tables: `runs/v2/e31/c/`.
+
+**Conclusion.**
+- Fracture robustness comes from geometry, not doses, and it costs nominal accuracy.
+- 3D features are a way to add dose regions, not a new mechanism.
+- What gets printed must be optimised as printed.
+
+Figures `figs/e31_robust.png`, `e31_robust_curves.png`, `e31_3d.png`, `e31_fab_*.png`; animations `anim/e31_robust_{burst_then_sustain,alternating}.gif`, `anim/e31_3d_alternating.gif`.
+
+## 2-3 sentences for the page
+
+A bite that cracks the capsule ruins the best concentric designs: the expected loss triples, because the crack exposes the inner aroma at 3 s. Designing for an assumed distribution of cracks recovers 30-65% of that loss by moving the late aroma into thick, slow layers, but it costs nominal accuracy, and the right design depends on which materials actually crack. In 3D, printable pockets and channels only act as extra dose regions: they match but do not beat a concentric capsule with more coats. Any 3D design must be optimised as the printer will build it, since a fine-grid design loses most of its accuracy when sliced at 0.4 mm.

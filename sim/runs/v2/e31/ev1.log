@@ -1,0 +1,21 @@
+burst_then_sustain designs ['exact', 'exact_redosed', 'robust_s0', 'robust_s1']
+burst_then_sustain exact: exact-nominal 0.0216 | train: nom 0.0210 exp 0.0762 n1 0.0551 n2 0.1122 n3 0.1573 pass 0.00 | held: nom 0.0210 exp 0.0721 n1 0.0534 n2 0.0998 n3 0.1545 pass 0.00 | held_brittle: nom 0.0210 exp 0.0661 n1 0.0480 n2 0.0909 n3 0.1423 pass 0.00  (64s)
+burst_then_sustain exact_redosed: exact-nominal 0.0229 | train: nom 0.0223 exp 0.0758 n1 0.0535 n2 0.1117 n3 0.1573 pass 0.00 | held: nom 0.0223 exp 0.0710 n1 0.0512 n2 0.0977 n3 0.1536 pass 0.00 | held_brittle: nom 0.0223 exp 0.0621 n1 0.0433 n2 0.0844 n3 0.1348 pass 0.00  (28s)
+burst_then_sustain robust_s0: exact-nominal 0.0347 | train: nom 0.0353 exp 0.0516 n1 0.0317 n2 0.0644 n3 0.1034 pass 0.00 | held: nom 0.0353 exp 0.0491 n1 0.0311 n2 0.0568 n3 0.1014 pass 0.00 | held_brittle: nom 0.0353 exp 0.0490 n1 0.0311 n2 0.0567 n3 0.1012 pass 0.00  (28s)
+burst_then_sustain robust_s1: exact-nominal 0.0347 | train: nom 0.0353 exp 0.0497 n1 0.0313 n2 0.0611 n3 0.0979 pass 0.00 | held: nom 0.0353 exp 0.0481 n1 0.0311 n2 0.0554 n3 0.0971 pass 0.00 | held_brittle: nom 0.0353 exp 0.0472 n1 0.0310 n2 0.0541 n3 0.0937 pass 0.00  (28s)
+burst_then_sustain exact eaters: median expected 0.1325 median nominal 0.1184 pass(nominal) 0.17 pass(expected) 0.13 (130s)
+burst_then_sustain exact_redosed eaters: median expected 0.1320 median nominal 0.1160 pass(nominal) 0.17 pass(expected) 0.13 (117s)
+burst_then_sustain robust_s0 eaters: median expected 0.1339 median nominal 0.1408 pass(nominal) 0.14 pass(expected) 0.13 (97s)
+burst_then_sustain robust_s1 eaters: median expected 0.1304 median nominal 0.1397 pass(nominal) 0.16 pass(expected) 0.15 (110s)
+wrote runs/v2/e31/a_eval_burst_then_sustain.json
+alternating designs ['exact', 'exact_redosed', 'robust_s0', 'robust_s1']
+alternating exact: exact-nominal 0.0201 | train: nom 0.0200 exp 0.0746 n1 0.0592 n2 0.1100 n3 0.1427 pass 0.25 | held: nom 0.0200 exp 0.0720 n1 0.0584 n2 0.1030 n3 0.1384 pass 0.29 | held_brittle: nom 0.0200 exp 0.0200 n1 0.0200 n2 0.0200 n3 0.0200 pass 1.00  (73s)
+alternating exact_redosed: exact-nominal 0.0247 | train: nom 0.0241 exp 0.0708 n1 0.0519 n2 0.1042 n3 0.1372 pass 0.25 | held: nom 0.0241 exp 0.0687 n1 0.0528 n2 0.0970 n3 0.1330 pass 0.29 | held_brittle: nom 0.0241 exp 0.0241 n1 0.0241 n2 0.0241 n3 0.0241 pass 1.00  (30s)
+alternating robust_s0: exact-nominal 0.0313 | train: nom 0.0315 exp 0.0428 n1 0.0355 n2 0.0504 n3 0.0663 pass 0.60 | held: nom 0.0315 exp 0.0415 n1 0.0349 n2 0.0469 n3 0.0648 pass 0.60 | held_brittle: nom 0.0315 exp 0.0416 n1 0.0349 n2 0.0470 n3 0.0649 pass 0.60  (28s)
+alternating robust_s1: exact-nominal 0.0305 | train: nom 0.0303 exp 0.0453 n1 0.0388 n2 0.0547 n3 0.0697 pass 0.25 | held: nom 0.0303 exp 0.0440 n1 0.0383 n2 0.0511 n3 0.0684 pass 0.32 | held_brittle: nom 0.0303 exp 0.0421 n1 0.0373 n2 0.0481 n3 0.0626 pass 0.32  (30s)
+alternating exact eaters: median expected 0.1390 median nominal 0.1236 pass(nominal) 0.20 pass(expected) 0.08 (136s)
+alternating exact_redosed eaters: median expected 0.1352 median nominal 0.1275 pass(nominal) 0.20 pass(expected) 0.08 (105s)
+alternating robust_s0 eaters: median expected 0.1189 median nominal 0.1244 pass(nominal) 0.16 pass(expected) 0.07 (107s)
+alternating robust_s1 eaters: median expected 0.1001 median nominal 0.1111 pass(nominal) 0.05 pass(expected) 0.04 (110s)
+wrote runs/v2/e31/a_eval_alternating.json
+CHAIN_DONE

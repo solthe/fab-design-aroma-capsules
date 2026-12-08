@@ -1,0 +1,5 @@
+burst_then_sustain s0: baseline (exact optimum, robust re-dosed) train expected loss 0.0728
+burst_then_sustain s0: robust train expected 0.0517 (baseline re-dosed 0.0728) 1228s -> runs/v2/e31/a/burst_then_sustain_s0.json
+sequential s0: baseline (exact optimum, robust re-dosed) train expected loss 0.0162
+sequential s0: robust train expected 0.0153 (baseline re-dosed 0.0162) 1175s -> runs/v2/e31/a/sequential_s0.json
+QUEUE_DONE

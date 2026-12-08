@@ -1,0 +1,21 @@
+sequential designs ['exact', 'exact_redosed', 'robust_s0', 'robust_s1']
+sequential exact: exact-nominal 0.0137 | train: nom 0.0140 exp 0.0166 n1 0.0149 n2 0.0179 n3 0.0225 pass 1.00 | held: nom 0.0140 exp 0.0166 n1 0.0149 n2 0.0179 n3 0.0226 pass 1.00 | held_brittle: nom 0.0140 exp 0.0166 n1 0.0149 n2 0.0179 n3 0.0226 pass 1.00  (56s)
+sequential exact_redosed: exact-nominal 0.0140 | train: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0163 n3 0.0203 pass 1.00 | held: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0163 n3 0.0203 pass 1.00 | held_brittle: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0163 n3 0.0203 pass 1.00  (21s)
+sequential robust_s0: exact-nominal 0.0151 | train: nom 0.0146 exp 0.0153 n1 0.0140 n2 0.0156 n3 0.0188 pass 1.00 | held: nom 0.0146 exp 0.0153 n1 0.0140 n2 0.0156 n3 0.0189 pass 1.00 | held_brittle: nom 0.0146 exp 0.0152 n1 0.0140 n2 0.0155 n3 0.0186 pass 1.00  (23s)
+sequential robust_s1: exact-nominal 0.0154 | train: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0162 n3 0.0200 pass 1.00 | held: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0162 n3 0.0201 pass 1.00 | held_brittle: nom 0.0146 exp 0.0157 n1 0.0142 n2 0.0162 n3 0.0201 pass 1.00  (22s)
+sequential exact eaters: median expected 0.0839 median nominal 0.0862 pass(nominal) 0.17 pass(expected) 0.18 (112s)
+sequential exact_redosed eaters: median expected 0.0882 median nominal 0.0875 pass(nominal) 0.17 pass(expected) 0.18 (77s)
+sequential robust_s0 eaters: median expected 0.0595 median nominal 0.0688 pass(nominal) 0.28 pass(expected) 0.30 (102s)
+sequential robust_s1 eaters: median expected 0.0868 median nominal 0.0939 pass(nominal) 0.19 pass(expected) 0.19 (107s)
+wrote runs/v2/e31/a_eval_sequential.json
+lavender_first designs ['exact', 'exact_redosed', 'robust_s0', 'robust_s1']
+lavender_first exact: exact-nominal 0.0094 | train: nom 0.0093 exp 0.0471 n1 0.0305 n2 0.0739 n3 0.1042 pass 0.34 | held: nom 0.0093 exp 0.0432 n1 0.0295 n2 0.0619 n3 0.1007 pass 0.36 | held_brittle: nom 0.0093 exp 0.0093 n1 0.0093 n2 0.0093 n3 0.0093 pass 1.00  (75s)
+lavender_first exact_redosed: exact-nominal 0.0182 | train: nom 0.0170 exp 0.0407 n1 0.0220 n2 0.0607 n3 0.0905 pass 0.60 | held: nom 0.0170 exp 0.0368 n1 0.0212 n2 0.0485 n3 0.0863 pass 0.62 | held_brittle: nom 0.0170 exp 0.0170 n1 0.0170 n2 0.0170 n3 0.0170 pass 1.00  (28s)
+lavender_first robust_s0: exact-nominal 0.0119 | train: nom 0.0120 exp 0.0155 n1 0.0108 n2 0.0177 n3 0.0290 pass 0.95 | held: nom 0.0120 exp 0.0152 n1 0.0107 n2 0.0169 n3 0.0283 pass 0.98 | held_brittle: nom 0.0120 exp 0.0151 n1 0.0107 n2 0.0168 n3 0.0279 pass 1.00  (29s)
+lavender_first robust_s1: exact-nominal 0.0129 | train: nom 0.0132 exp 0.0146 n1 0.0104 n2 0.0154 n3 0.0250 pass 1.00 | held: nom 0.0132 exp 0.0145 n1 0.0104 n2 0.0151 n3 0.0250 pass 1.00 | held_brittle: nom 0.0132 exp 0.0143 n1 0.0104 n2 0.0149 n3 0.0245 pass 1.00  (28s)
+lavender_first exact eaters: median expected 0.1041 median nominal 0.1066 pass(nominal) 0.17 pass(expected) 0.09 (117s)
+lavender_first exact_redosed eaters: median expected 0.1082 median nominal 0.1059 pass(nominal) 0.28 pass(expected) 0.13 (104s)
+lavender_first robust_s0 eaters: median expected 0.0999 median nominal 0.1163 pass(nominal) 0.14 pass(expected) 0.14 (109s)
+lavender_first robust_s1 eaters: median expected 0.0816 median nominal 0.0913 pass(nominal) 0.25 pass(expected) 0.24 (108s)
+wrote runs/v2/e31/a_eval_lavender_first.json
+CHAIN_DONE

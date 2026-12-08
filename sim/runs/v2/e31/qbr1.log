@@ -1,0 +1,5 @@
+burst_then_sustain s0: concentric start (exact optimum, 3D dx 0.2, re-dosed) loss 0.0685
+burst_then_sustain s0: 3D loss 0.0481 (start 0.0685); pockets 12 channels 0 1345s -> runs/v2/e31/b/burst_then_sustain_s0_robust.json
+alternating s0: concentric start (exact optimum, 3D dx 0.2, re-dosed) loss 0.0626
+alternating s0: 3D loss 0.0425 (start 0.0626); pockets 26 channels 8 1102s -> runs/v2/e31/b/alternating_s0_robust.json
+QUEUE_DONE

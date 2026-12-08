@@ -1,0 +1,21 @@
+alternating s0 print-aware w0.4 lz0.3 features 1: starts as printed [0.0265 0.0194]
+alternating s0 print-aware f1: loss as printed 0.0143; pockets 18 channels 8 482s -> runs/v2/e31/p/alternating_s0_w0.4_z0.3_f1.json
+alternating s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.0265]
+alternating s0 print-aware f0: loss as printed 0.0210; pockets 0 channels 0 433s -> runs/v2/e31/p/alternating_s0_w0.4_z0.3_f0.json
+burst_then_sustain s0 print-aware w0.4 lz0.3 features 1: starts as printed [0.029  0.0245]
+burst_then_sustain s0 print-aware f1: loss as printed 0.0207; pockets 18 channels 26 384s -> runs/v2/e31/p/burst_then_sustain_s0_w0.4_z0.3_f1.json
+burst_then_sustain s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.029]
+burst_then_sustain s0 print-aware f0: loss as printed 0.0227; pockets 0 channels 0 457s -> runs/v2/e31/p/burst_then_sustain_s0_w0.4_z0.3_f0.json
+alternating s1 print-aware w0.4 lz0.3 features 1: starts as printed [0.0265 0.0222]
+alternating s1 print-aware f1: loss as printed 0.0161; pockets 26 channels 18 356s -> runs/v2/e31/p/alternating_s1_w0.4_z0.3_f1.json
+burst_then_sustain s1 print-aware w0.4 lz0.3 features 1: starts as printed [0.029  0.0249]
+burst_then_sustain s1 print-aware f1: loss as printed 0.0204; pockets 18 channels 14 304s -> runs/v2/e31/p/burst_then_sustain_s1_w0.4_z0.3_f1.json
+sequential s0 print-aware w0.4 lz0.3 features 1: starts as printed [0.0161 0.0242]
+sequential s0 print-aware f1: loss as printed 0.0143; pockets 12 channels 8 228s -> runs/v2/e31/p/sequential_s0_w0.4_z0.3_f1.json
+sequential s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.0161]
+sequential s0 print-aware f0: loss as printed 0.0145; pockets 0 channels 0 230s -> runs/v2/e31/p/sequential_s0_w0.4_z0.3_f0.json
+lavender_first s0 print-aware w0.4 lz0.3 features 1: starts as printed [0.0115 0.0102]
+lavender_first s0 print-aware f1: loss as printed 0.0088; pockets 26 channels 18 201s -> runs/v2/e31/p/lavender_first_s0_w0.4_z0.3_f1.json
+lavender_first s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.0115]
+lavender_first s0 print-aware f0: loss as printed 0.0100; pockets 0 channels 0 202s -> runs/v2/e31/p/lavender_first_s0_w0.4_z0.3_f0.json
+QUEUE_DONE

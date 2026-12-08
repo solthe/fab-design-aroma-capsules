@@ -1,0 +1,5 @@
+alternating s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.0515]
+alternating s0 print-aware f0: loss as printed 0.0158; pockets 0 channels 0 419s -> runs/v2/e31/p/alternating_s0_w0.4_z0.3_f0_K8.json
+burst_then_sustain s0 print-aware w0.4 lz0.3 features 0: starts as printed [0.0298]
+burst_then_sustain s0 print-aware f0: loss as printed 0.0198; pockets 0 channels 0 451s -> runs/v2/e31/p/burst_then_sustain_s0_w0.4_z0.3_f0_K8.json
+QUEUE_DONE
