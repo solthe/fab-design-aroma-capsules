@@ -2,7 +2,7 @@
 
 MIT 6.4420 (Computational Design and Fabrication) project. Branch `sim-v2` holds the current work.
 
-**Start here:** the [full report](REPORT.md) · the interactive walkthrough in [`walkthrough/`](walkthrough/)
+**Start here:** the interactive website, https://solthe.github.io/fab-design-aroma-capsules/ (GitHub Pages, built from `walkthrough/` by `.github/workflows/pages.yml`) · the [full report](REPORT.md) · the interactive walkthrough in [`walkthrough/`](walkthrough/)
 (live simulator, 3D model, build guide; open `walkthrough/index.html` through a local web server) · the
 [print kit](sim/runs/v2/printkit/) · the [experiment log](sim/EXPERIMENTS.md) (E1–E33, including failures
 and corrections).

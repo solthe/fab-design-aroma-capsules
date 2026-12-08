@@ -275,7 +275,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <figure><img class="anim" src="anim/e33_build.gif" alt="Animation of the capsule being built coat by coat" loading="lazy"><figcaption>Build sequence of the sequential capsule: core, then each coat around it (E33).</figcaption></figure>
 <div class="scroll" style="margin-top:14px"><table id="bomTable"></table></div>
 <p class="note" style="margin-top:8px" id="bomNote"></p>
-<p><a id="kitLink" href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit">Download the print kit on GitHub</a>: STL moulds (direct and silicone masters), 3MF display models and a BUILD.md sheet per recipe.</p>
+<p><a id="kitLink" href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit">Download the print kit on GitHub</a>. Each kit holds STL moulds (direct and silicone masters), 3MF display models and a BUILD.md sheet per recipe.</p>
 </div>
 </div>
 </div></section>
@@ -303,7 +303,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <h2>Next steps</h2>
 <p>Measure the dissolution speeds on coupons (isomalt first: it times this recipe's lavender), then print the silicone masters for the sequential recipe, build it with weighed aroma doses, and check the onsets against the predictions above.</p>
 <p>Improvement studies (E32): 4 coats are enough for three timelines; dosing by weight matters more than any design change; whipped gelatin is the only route found to a burst that passes; training on 512 eaters makes estimates honest but does not beat the size chart.</p>
-<p><a href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2">Repository</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/sim/EXPERIMENTS.md">Experiment log (E1–E33)</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/REPORT.md">Full report</a></p>
+<p><a href="report.html">Full report</a> · <a href="experiments.html">Experiment log (E1–E33)</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2">Repository</a></p>
 </div>
 </div></section>
 </main>
@@ -551,7 +551,10 @@ function bomTable() {
       j.coats.slice().sort((a, b) => a.build_stage - b.build_stage).map(c => `<tr><td>${c.build_stage}</td><td>${esc(c.material.replace("_", " "))}</td><td>${esc(c.label)}</td><td>${(2 * c.r_outer_mm).toFixed(2)}</td><td>${c.thickness_mm.toFixed(2)}</td><td>${esc(c.method)}</td></tr>`).join("");
     $("bomNote").textContent = `${TN[tgt]} capsule: about ${Math.round(j.mass_mg)} mg, ${j.aroma_total_mg[0]} mg lime + ${j.aroma_total_mg[1]} mg lavender. Stage 0 is the core; masses and temperatures per stage are in BUILD.md.`;
   }).catch(() => { $("bomNote").textContent = "Build table unavailable offline; see BUILD.md on GitHub."; });
-  $("kitLink").href = `https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit/${tgt}`;
+  // On a static host (GitHub Pages, local server) the kit zips ship with the page; elsewhere link to the repository.
+  const local = /github\.io$|^localhost$|^127\./.test(location.hostname);
+  $("kitLink").href = local ? `printkit/kits/${tgt}_kit.zip` : `https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit/${tgt}`;
+  $("kitLink").textContent = local ? `Download the ${TN[tgt].toLowerCase()} print kit (zip)` : "Download the print kit on GitHub";
 }
 
 /* ---------- 3D viewer ---------- */
