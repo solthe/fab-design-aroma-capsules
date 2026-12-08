@@ -112,7 +112,7 @@ flow:
 - box: Released volume
 - box: Mouth air
 - out: Curves, onsets, f2
-figure: figures/mapping_check.png
+figure: figures/mapping_check.png | deterministic, 1.5 ms per design, 3D check converges at first order
 notes:
 Saliva erodes the capsule from outside in: in each material the front moves at the sucking speed, times a chew
 factor after the bite at 3 s. For concentric coats the arrival time has a closed form, the released dose is the
@@ -177,9 +177,10 @@ change of every rate all timing criteria hold (min f2 53), and the 3D solver agr
 ## Results: within 3–10% of the best possible
 items: results
 seconds: 35
+figure: figures/results_table.png
 figure: figures/certificate.png
 notes:
-CMA-ES gives no guarantee, so we proved a lower bound on the loss of every concentric capsule with coats of at
+Left, the final numbers: three of the four recipes pass f2, and burst cannot pass with any concentric capsule. CMA-ES gives no guarantee, so we proved a lower bound on the loss of every concentric capsule with coats of at
 least 0.3 mm, any number of coats: a convex relaxation, tightened by branch and bound over the outer coats. Our
 best designs are within 3.0, 3.5, 2.8 and 9.8 percent of it. The 5-coat recipes are within 5 to 9 percent on
 three targets, and alternating needs about 8 coats. Checked on 2,400 designs, no violation. Backup: the same
@@ -188,7 +189,7 @@ bound shows lime cannot peak before about 3.7 s.
 ## Comparison to the state of the art
 items: comparison
 seconds: 50
-figure: figures/comparison_targets.png | with 4 doses per coat, ours is lowest on all four targets
+figure: figures/comparison_targets.png | as built we lose on burst to graded doses, with 4 doses per coat we win all four
 notes:
 Same exact solver, same budget, 10 seeds each (sim/runs/v2/e34/table.md). Light blue: ours with 4 doses per coat, dark blue: ours as built, 1 per coat. Prior design families under our model
 (sequential): mixed matrix 0.211, coated particle 0.110, ours 0.0137. Baselines: random and Sobol sampling
@@ -206,10 +207,11 @@ text:
 - Five coats hit a **60 s** timeline
 - Beats baselines in **15 of 16**
 - Within **10%** of the best possible
+- Simulation only: rates not yet measured
 notes:
 A five-coat dip-coated capsule hits the sequential timeline (onsets 1.0 and 12.7 s, f2 57 and 75) with 3,500
 simulations. It beats every same-budget baseline in 15 of 16 cases, and the certified bound puts our designs
-within 3 to 10% of the best any concentric capsule can do.
+within 3 to 10% of the best any concentric capsule can do. All of this is in simulation, with rates from the literature.
 
 ## Future work
 items: future-work

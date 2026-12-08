@@ -401,8 +401,33 @@ def certificate_data():
     return out
 
 
+def f_results_table():
+    """Slide-only table of the final numbers of the four recipes (recipes_exact/*_K5.json). Burst fails lime f2, and
+    the certified bound (E17) caps it at 47.4."""
+    if MODE != "slide":
+        return
+    f, ax = fig((5.92, 5.0)); ax.axis("off"); ax.set_xlim(0, 1); ax.set_ylim(0, 1)
+    xs = [0.0, 0.45, 0.72, 1.0]
+    names = {"sequential": "sequential", "lavender_first": "lavender first", "burst_then_sustain": "burst",
+             "alternating": "alternating"}
+    for x, h, ha in zip(xs, ["target", "loss", "f2 lime/lav.", "pass"], ["left", "center", "center", "right"]):
+        ax.text(x, 0.93, h, fontsize=FT, fontweight="bold", ha=ha, va="center")
+    ax.plot([0, 1], [0.87, 0.87], color="black", lw=1.5)
+    ys = [0.75, 0.58, 0.41, 0.24]
+    for t, y in zip(TG, ys):
+        r = recipe(t); ok = all(v >= 50 for v in r["f2"])
+        cells = [names[t], f"{r['loss']:.4f}", f"{r['f2'][0]:.0f} / {r['f2'][1]:.0f}", "yes" if ok else "no*"]
+        for x, c, ha in zip(xs, cells, ["left", "center", "center", "right"]):
+            ax.text(x, y, c, fontsize=FT, ha=ha, va="center")
+        ax.plot([0, 1], [y - 0.085, y - 0.085], color=GR[1], lw=0.8)
+    ax.text(0, 0.05, "* no capsule can pass: lime f2 ≤ 47.4", fontsize=FT, ha="left", va="center", color="#444444")
+    save(f, "results_table")
+
+
 def f_certificate():
-    f, ax = fig((8.6, 4.6) if MODE == "slide" else "wide")
+    if MODE == "slide":
+        return f_certificate_slide()
+    f, ax = fig("wide")
     d = certificate_data(); ms = 12 if MODE == "slide" else 6
     for i, r in enumerate(d):
         y = len(d) - 1 - i
@@ -421,6 +446,29 @@ def f_certificate():
          Line2D([], [], marker="D", color=C["ours"], ls="", ms=ms * 0.7, label="best design found"),
          Line2D([], [], marker="D", mfc="white", mec=C["ours"], ls="", ms=ms * 0.7, label="5-coat recipe")]
     ax.legend(handles=h, loc="lower left", bbox_to_anchor=(1.01, 0.0), frameon=False, fontsize=sm(1))
+    save(f, "certificate")
+
+
+def f_certificate_slide():
+    f, ax = fig((5.92, 5.0))
+    d = certificate_data(); ms = 12
+    for i, r in enumerate(d):
+        y = len(d) - 1 - i
+        ax.plot([r["lb"], r["best"]], [y, y], color="black", lw=1.2)
+        ax.plot(r["lb"], y, "o", color="black", ms=ms, zorder=4)
+        ax.plot(r["k5"], y, "D", mfc="white", mec=C["ours"], mew=1.5, ms=ms * 0.85, zorder=4)
+        ax.plot(r["best"], y, "D", color=C["ours"], ms=ms * 0.85, zorder=5)
+        ax.text(r["best"] * 1.03, y + 0.2, f"×{r['best'] / r['lb']:.3f}", fontsize=FT, va="bottom")
+    ax.set_yticks(range(len(d))); ax.set_yticklabels([r["label"] for r in d][::-1])
+    ax.set_xscale("log"); ax.set_ylim(-0.6, len(d) + 1.5)
+    ax.set_xlabel("loss (lower is better)")
+    ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}"))
+    ax.xaxis.set_minor_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}" if round(v / 10 ** np.floor(np.log10(v))) in (2, 3, 5) else ""))
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], marker="o", color="black", ls="", ms=ms * 0.8, label="proved bound"),
+         Line2D([], [], marker="D", color=C["ours"], ls="", ms=ms * 0.7, label="best found"),
+         Line2D([], [], marker="D", mfc="white", mec=C["ours"], ls="", ms=ms * 0.7, label="5-coat recipe")]
+    ax.legend(handles=h, loc="upper left", ncol=1, frameon=False, fontsize=FT, borderaxespad=0.1, handletextpad=0.2)
     save(f, "certificate")
 
 
@@ -527,7 +575,7 @@ def f_final3d():
 ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
            mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
            results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks,
-           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video, final3d=f_final3d, io=f_io, future_eaters=f_future_eaters)
+           certificate=f_certificate, results_table=f_results_table, timing_map=f_timing_map, results_video=f_results_video, final3d=f_final3d, io=f_io, future_eaters=f_future_eaters)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, fn in ALL.items():

@@ -48,11 +48,11 @@ Numbers come from `presentation/facts.md`, which lists each source.
 
 **11. Results: the sequential capsule.** The video shows the capsule dissolving while its curves draw in against the target. Lime at 1.0 s, lavender at 12.7 s against 11.4 s targeted, f2 57 and 75. Holds under ±10% of every rate (min f2 53). Ten seeds end within 0.0002 of each other. Three of four targets pass. Burst cannot pass with these materials, and we proved the bound.
 
-**12. Results: within 3–10% of the best possible.** CMA-ES gives no guarantee, so we proved a lower bound on the loss of any concentric capsule with coats of at least 0.3 mm. Our best designs are within 3–10% of it (5-coat recipes within 5–9% on three targets, alternating needs about 8 coats). The same bound shows lime cannot peak before about 3.7 s (backup: timing map).
+**12. Results: within 3–10% of the best possible.** Left, the final numbers of all four recipes. CMA-ES gives no guarantee, so we proved a lower bound on the loss of any concentric capsule with coats of at least 0.3 mm. Our best designs are within 3–10% of it (5-coat recipes within 5–9% on three targets, alternating needs about 8 coats). The same bound shows lime cannot peak before about 3.7 s (backup: timing map).
 
 **13. Comparison to the state of the art.** Same budget, 10 seeds, same solver. Best in 15 of 16 cases. PILL-CoDe-style wins burst because its 20 shells carry graded doses. With 4 doses per coat (light blue) we beat it on all four targets.
 
-**14. Conclusions.** A designed 60 s timeline from five dip-coatable coats. Best in 15 of 16 same-budget cases, and within 10% of the best any concentric capsule can do.
+**14. Conclusions.** A designed 60 s timeline from five dip-coatable coats. Best in 15 of 16 same-budget cases, and within 10% of the best any concentric capsule can do. The limit: all of it is simulation with literature rates.
 
 **15. Future work.** Measure the rates on coupons, re-optimise in ten minutes, build with the print kit and taste against our registered prediction (lavender onset 12.7 s). One capsule fits 30% of simulated eaters, and a 3x2 size chart reaches 42%.
 

@@ -246,7 +246,7 @@ constraints define a convex set $\mathcal{P}_n \subseteq \mathcal{P}_0$ that con
 where $U$ is the best known loss and nodes whose bound exceeds $U$ are pruned (\cref{alg:bnb}). Each node bound
 is a Lagrange dual value whose inner minimum is a linear program solved exactly (HiGHS), so it is valid however far
 the convex solver is from convergence. A node takes about 1\,s and we explore 4,000 nodes per target. A stress
-test (2,400 designs including coats of exactly 0.3\,mm, 257 eaters, 196 3D and cracked capsules for the looser
+test (2,400 designs including coats of exactly 0.3\,mm, the nominal and 256 test eaters, 196 3D and cracked capsules for the looser
 bound that holds for any release mechanism) found no violation after it caught one bug, an invalid cap on coat
 concentration. We fixed it and reran every target, and the bounds did not change to 4 digits.
 
