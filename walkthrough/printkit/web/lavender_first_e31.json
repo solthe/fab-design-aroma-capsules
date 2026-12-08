@@ -1,0 +1,101 @@
+{
+ "target": "lavender_first",
+ "source": "runs/v2/e31/b/lavender_first_s1.json",
+ "loss": 0.009187843650579453,
+ "regions": [
+  {
+   "body": "coat1_gelatin_lavender",
+   "volume_mm3": 190.41,
+   "mass_mg": 238.0,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.81,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.40496450662612915
+  },
+  {
+   "body": "coat2_gelatin_blank",
+   "volume_mm3": 255.72,
+   "mass_mg": 319.7,
+   "lime_mg": 0.032,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.015777572989463806,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat3_gelatin_lime",
+   "volume_mm3": 168.16,
+   "mass_mg": 210.2,
+   "lime_mg": 0.307,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.15342269837856293,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat4_gelatin_lime",
+   "volume_mm3": 86.17,
+   "mass_mg": 107.7,
+   "lime_mg": 0.397,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.19867490231990814,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat5_cocoa_butter_blank",
+   "volume_mm3": 172.7,
+   "mass_mg": 157.2,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "cocoa_butter",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "pockets_gelatin_lime",
+   "volume_mm3": 28.59,
+   "mass_mg": 35.7,
+   "lime_mg": 1.264,
+   "lavender_mg": 0.0,
+   "kind": "pockets",
+   "n": 26,
+   "radius_mm": 0.6403136253356934,
+   "depth_mm": 2.1210715770721436,
+   "material": "gelatin",
+   "lime_mass": 0.6321249008178711,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "channels_gelatin_lavender",
+   "volume_mm3": 3.03,
+   "mass_mg": 3.8,
+   "lime_mg": 0.0,
+   "lavender_mg": 1.19,
+   "kind": "channels",
+   "n": 8,
+   "radius_mm": 0.5426013469696045,
+   "depth_mm": 0.4312434792518616,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.5950355529785156
+  }
+ ],
+ "glb": "web/lavender_first_e31_capsule.glb",
+ "glb_kb": 224.5,
+ "colours": [
+  "#B37DCA",
+  "#F4A3A8",
+  "#B1B46F",
+  "#ADB56C",
+  "#8D5B3E",
+  "#94BC56",
+  "#AD79CD"
+ ]
+}

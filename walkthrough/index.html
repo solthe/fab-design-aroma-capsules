@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timed Aroma Capsules</title>
+<meta name="claude:search" content="An illustrated walkthrough of a 12 mm edible capsule that releases lime and then lavender on a schedule as it dissolves in the mouth. Readers drag coat thicknesses, materials and aroma doses in a live simulator, roll random eaters, turn a 3D cut-away model, and follow step-by-step mould and build instructions. Like an interactive science explainer crossed with a confectioner's recipe card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday science explainer with a lab's precision; calm, exact, a little playful
+   IDEA a confectioner's cross-section card: the capsule cut in half, each coat a coloured ring, with the release plot beneath like a recipe's timing chart
+   PICTURE the live cut capsule eroding beside its mouth-air curves against the target; the same simulator drives every section
+   COLOUR white ground; deep plum #2b1638 bands; lime #6fae2e and lavender #8a5cd0 as the two aromas; isomalt amber, gelatin pink, cocoa brown as materials
+   TYPE Fraunces 600 for titles, Inter for text and numbers
+   LAYOUT plum hero band: title and figures above, capsule left and curves right (stack under 760px); then white sections, each a graphic beside its text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140b1b);--ink:light-dark(#1d1424,#f1ebf5);--mut:light-dark(#5e5367,#b6a9c0);--line:light-dark(#e6dfeb,#33253f);--panel:light-dark(#f7f3fa,#1d1227);--plum:#2b1638;--plum2:#3d2150;--lime:#6fae2e;--lav:#8a5cd0;--iso:#e9c46a;--gel:#f4a3a8;--coc:#8d5b3e;--bad:#d9480f;--ok:light-dark(#2f7d1e,#8fd36a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:20px}
+p{margin:0 0 .9em;max-width:68ch}a{color:inherit;text-decoration-color:var(--lav);text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:14px;color:var(--mut)}nav a:hover,nav a:focus-visible{background:var(--panel);color:var(--ink)}
+.hero{background:var(--plum);color:#f6effa}.hero p{color:#dccfe6}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px}
+.fg{border-top:1px solid #6d4f84;padding-top:6px}.fg b{display:block;font:600 26px/1.1 Fraunces,serif;white-space:nowrap}.fg span{font-size:13px;color:#cdbad9}
+.stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:20px}
+.card{background:var(--plum2);border-radius:14px;padding:14px;position:relative}
+.hero .card{min-height:330px}
+.fig{position:relative;min-height:300px}.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;paint-order:stroke;stroke-width:4px;stroke-linejoin:round}
+.hero svg text{fill:#efe5f5;stroke:var(--plum2)}main svg text{fill:var(--mut);stroke:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+button,select{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.hero button,.hero select{background:#4b2b62;color:#fff;border-color:#6d4f84}
+button:hover{border-color:var(--lav)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--lav);outline-offset:2px}
+button.on{background:var(--lav);color:#fff;border-color:var(--lav)}
+input[type=range]{accent-color:var(--lav);width:100%;min-height:32px}
+.tlab{font-size:14px;color:#dccfe6;display:flex;gap:10px;align-items:center;flex:1 1 220px}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-top:6px}.leg i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,44px);align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mini{min-height:150px}.mini h3{font-size:16px;margin:0 0 4px}
+.coat{display:grid;grid-template-columns:2.2em minmax(0,1.3fr) auto minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.coat .sw{width:2em;height:2em;border-radius:50%;border:2px solid var(--line)}
+.mat{display:flex;gap:4px}.mat button{min-height:36px;padding:0 8px;font-size:13px}
+.coat label{display:block;font-size:12px;color:var(--mut)}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:10px;margin:10px 0}
+.score div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.score b{display:block;font:600 22px/1.1 Fraunces,serif;white-space:nowrap}.score span{font-size:13px;color:var(--mut)}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-weight:600;color:var(--mut)}
+.scroll{overflow-x:auto}
+img.anim{width:100%;border-radius:12px;border:1px solid var(--line);background:#fff}
+figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:0 0 14px 48px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:600 16px Fraunces,serif}
+.warn{border-left:4px solid var(--bad);padding:8px 12px;background:var(--panel);border-radius:0 10px 10px 0;margin:10px 0}
+.viewer{min-height:420px;border-radius:14px;background:radial-gradient(circle at 40% 35%,#4a2c60,#1b0f24);overflow:hidden}
+.note{font-size:14px;color:var(--mut)}
+.plumband{background:var(--plum);color:#f6effa}.plumband p,.plumband li{color:#dccfe6}.plumband a{color:#fff}
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}
+.pipe div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}.pipe b{display:block;font-family:Fraunces,serif;font-size:17px;margin-bottom:4px}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .top,.stage,.two{grid-template-columns:minmax(0,1fr)}.hero .card{min-height:280px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.coat{grid-template-columns:2em minmax(0,1fr) minmax(0,1fr)}.coat .mat{grid-column:2/4}.coat .dose{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="scroll">
+<a href="#start">Start</a><a href="#goal">The goal</a><a href="#physics">How it dissolves</a><a href="#lab">Design one</a><a href="#design">How we optimise</a><a href="#correction">A correction</a><a href="#eaters">Every mouth</a><a href="#bite">The bite</a><a href="#model">3D model</a><a href="#build">Build it</a><a href="#next">What next</a>
+</div></nav>
+
+<header class="band hero" id="start"><div class="wrap">
+<div class="top">
+<div>
+<h1>A sweet that tells time with smell</h1>
+<p>A 12 mm capsule of five edible coats. As it dissolves on the tongue, lime arrives first and lavender takes over twelve seconds later. Every number on this page comes from the exact simulator used to design it, running live in your browser.</p>
+</div>
+<div class="figs">
+<div class="fg"><b>12 mm</b><span>sphere, 5 coats</span></div>
+<div class="fg"><b>1.0 s</b><span>lime onset</span></div>
+<div class="fg"><b>12.7 s</b><span>lavender onset (target 11.4)</span></div>
+<div class="fg"><b id="hf2">57 / 75</b><span>f2 lime / lavender (pass 50)</span></div>
+</div>
+</div>
+<div class="stage">
+<div class="card"><div class="fig" style="min-height:300px"><canvas id="heroCap" aria-label="Cut capsule eroding over time"></canvas></div></div>
+<div class="card"><div class="fig" style="min-height:300px"><svg id="heroPlot" role="img" aria-label="Mouth-air aroma curves against the target"></svg></div>
+<div class="leg"><span><i style="background:var(--lime)"></i>lime</span><span><i style="background:var(--lav)"></i>lavender</span><span><i style="background:none;border:2px dashed #cdbad9"></i>target</span></div></div>
+</div>
+<div class="ctl">
+<button id="heroPlay" aria-pressed="true">Pause</button>
+<label class="tlab">Time <input type="range" id="heroT" min="0" max="59" value="0" aria-label="Time in seconds"> <span id="heroTv" style="white-space:nowrap">0 s</span></label>
+<select id="heroTgt" aria-label="Target"></select>
+</div>
+</div></header>
+
+<main>
+<section class="band" id="goal"><div class="wrap">
+<h2>The goal: a scent timeline you can design</h2>
+<p>Course proposal: a capsule whose aroma changes on a schedule. We set four timelines, each a pair of curves for how much lime and lavender should be in the mouth's air over 60 seconds. The designer's job is to turn a curve into a capsule.</p>
+<div class="grid4" id="goalGrid"></div>
+<p class="note" style="margin-top:12px">Scored two ways. The loss compares cumulative and instantaneous curves (lower is better). f2 is the FDA dissolution-similarity score on cumulative release every 5 s; 50 or more means similar. Onset is when an aroma first reaches 10% of its peak.</p>
+</div></section>
+
+<section class="band" id="physics" style="background:var(--panel)"><div class="wrap two">
+<div>
+<h2>How it dissolves</h2>
+<p>Saliva wears the capsule away from the outside in. Each material has its own speed: <b>gelatin</b> goes fastest (about 0.08 mm/s), <b>cocoa butter</b> is slow (0.015) and <b>isomalt</b> is glacial (0.005). The bite at about 3 s multiplies each speed by a chew factor, which is 10× for brittle isomalt.</p>
+<p>When the front enters a coat, that coat's aroma starts leaving in proportion to the volume eaten. A thin outer shell holds a lot of volume; the core holds almost none. Cocoa butter keeps some aroma back in its fat (80% of lime, a third of lavender). The mouth air then clears it with a half-life of about 3.5 s.</p>
+<p>Because the coats are concentric spheres, the arrival time at every depth has a closed form. So the simulator is exact: no grid and no numerical smear. That matters, as the correction below shows.</p>
+</div>
+<div class="panel">
+<h3>Inside one coat: front depth over time</h3>
+<div class="fig" style="min-height:280px"><svg id="depthPlot" role="img" aria-label="Erosion front depth over time for the selected recipe"></svg></div>
+<p class="note">Erosion front depth for the recipe chosen above. Flat steps are slow coats (isomalt); steep runs are gelatin; the kink at the bite is chewing.</p>
+</div>
+</div></section>
+
+<section class="band" id="lab"><div class="wrap">
+<h2>Design one yourself</h2>
+<p>Here is the full simulator. Change a coat's thickness, material or aroma share, or change the eater, and the capsule and curves update at once. Start from an optimised recipe, or break it to see why it works.</p>
+<div class="two">
+<div class="panel" style="position:sticky;top:64px">
+<div class="fig" style="min-height:230px"><canvas id="labCap" aria-label="Capsule cross-section of your design"></canvas></div>
+<div class="fig" style="min-height:240px"><svg id="labPlot" role="img" aria-label="Your design's aroma curves against the target"></svg></div>
+<label class="tlab" style="color:var(--mut)">Time <input type="range" id="labT" min="0" max="59" value="12" aria-label="Time in seconds"> <span id="labTv" style="white-space:nowrap">12 s</span></label>
+<div class="score" id="labScore"></div>
+</div>
+<div>
+<div class="ctl" style="margin-top:0">
+<select id="labTgt" aria-label="Target timeline"></select>
+<button id="labLoad">Load optimised recipe</button>
+<button id="labAdd">Add coat</button>
+<button id="labDel">Remove inner coat</button>
+</div>
+<p class="note" style="margin:8px 0">Coats run from the surface (top) to the core (bottom); the last one fills the centre. Aroma sliders are shares of each aroma's total, normalised over the coats.</p>
+<div id="coats"></div>
+<h3 style="margin-top:18px">The eater</h3>
+<div class="ctl" style="margin-top:0"><button id="eNom" class="on">Average eater</button><button id="eRand">Roll a random eater</button><span class="note" id="eInfo"></span></div>
+<div class="grid4" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px">
+<label class="note">Gelatin speed <b id="vgV"></b><input type="range" id="vg" min="0.05" max="0.15" step="0.005" value="0.08"></label>
+<label class="note">Isomalt chew factor <b id="ciV"></b><input type="range" id="ci" min="4" max="20" step="0.5" value="10"></label>
+<label class="note">First bite <b id="tbV"></b><input type="range" id="tb" min="1.5" max="6" step="0.1" value="3"></label>
+<label class="note">Mouth clearance <b id="lmV"></b><input type="range" id="lm" min="0.1" max="0.5" step="0.01" value="0.2"></label>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="design" style="background:var(--panel)"><div class="wrap">
+<h2>How we optimise: geometry by evolution, doses by convex maths</h2>
+<p>The design vector holds coat depths and materials (discrete and bumpy, so a CMA-ES evolution strategy searches it). For each candidate, the best aroma doses are an exact convex quadratic programme, solved inside. One evaluation takes 4 ms, so 3,500 designs per run, 10 seeds each, 480 runs in all.</p>
+<div class="pipe">
+<div><b>1. Target</b>two sketched curves, 60 s</div>
+<div><b>2. Geometry</b>CMA-ES picks depths and materials</div>
+<div><b>3. Physics</b>exact arrival times per coat</div>
+<div><b>4. Doses</b>convex QP places the aroma</div>
+<div><b>5. Recipe</b>best of 10 seeds, to the print kit</div>
+</div>
+<div class="leg" id="tLeg" style="margin-bottom:10px"></div>
+<div class="two">
+<figure class="panel"><h3>Five coats is the knee</h3><div class="fig" style="min-height:260px"><svg id="kPlot" role="img" aria-label="Loss against number of coats"></svg></div>
+<figcaption>Best loss of 10 seeds against the number of coats (coats at least 0.3 mm). Gains flatten after 5; 2 coats cannot make a timeline at all.</figcaption></figure>
+<figure class="panel"><h3>Thin coats are free up to 0.3 mm</h3><div class="fig" style="min-height:260px"><svg id="tPlot" role="img" aria-label="Loss against minimum coat thickness"></svg></div>
+<figcaption>Best loss against the thinnest coat a process can make (8 coats; 6 at 0.8 mm and 4 at 1.2 mm, because more do not fit). Dip coating (0.3 mm) loses nothing against panning; moulding (1.2 mm) costs 3–6×.</figcaption></figure>
+</div>
+<div class="scroll" style="margin-top:16px"><table id="recTable"></table></div>
+<p class="note" style="margin-top:8px">The four optimised five-coat recipes on the exact solver. Burst-then-sustain is the hard one: its lime f2 stays below 50 because no coat dissolves fast enough to make a sharp burst (E17 bound).</p>
+</div></section>
+
+<section class="band" id="correction"><div class="wrap two">
+<div>
+<h2>A correction we made along the way</h2>
+<p>Our first simulator worked on a grid. When we built a 3D voxel simulator to check it (E24), the two disagreed. The grid code smeared each erosion front over about a millimetre, so buried aromas leaked out 3–4 s early. Designs tuned on it were partly exploiting that smear.</p>
+<p>We wrote the exact solver (E29), matched it against the finest 3D runs to within 1–2%, and re-ran every optimisation on it (E30). The old recipes score worse under exact physics; new ones are 1.5–2× better than the old numbers claimed. The main conclusions held: five coats is the knee, and the sequential capsule meets the proposal's timing.</p>
+<div class="scroll"><table id="corrTable"></table></div>
+</div>
+<figure class="panel"><h3>Old recipe vs re-optimised, both under exact physics</h3>
+<div class="fig" style="min-height:300px"><svg id="corrPlot" role="img" aria-label="Old and new recipe curves under exact physics"></svg></div>
+<figcaption>Dashed: target. Thin: the old recipe designed on the smeared simulator. Thick: the recipe re-optimised on the exact solver. Pick the timeline in the hero or the lab.</figcaption></figure>
+</div></section>
+
+<section class="band" id="eaters" style="background:var(--panel)"><div class="wrap two">
+<div>
+<h2>Every mouth is different</h2>
+<p>Saliva flow, chewing and breathing vary a lot between people. We draw eaters by spreading each rate over its literature range (gelatin speed 0.05–0.15 mm/s, bite at 1.5–6 s, clearance 0.1–0.5 /s, and so on). Each grey line is one eater, all simulated here and now.</p>
+<p>A capsule tuned to the average eater is not tuned to you. The exact solver makes testing thousands of eaters cheap. That is how we build size charts (a few variants, each for a band of eaters) and robust recipes.</p>
+<div class="score" id="eatScore"></div>
+<button id="eatGo">Draw 48 new eaters</button>
+</div>
+<figure class="panel"><h3 id="eatTitle">48 eaters, one recipe</h3>
+<div class="fig" style="min-height:320px"><svg id="eatPlot" role="img" aria-label="Curves for many eaters"></svg></div>
+<figcaption>Lavender (purple) and lime (green) for each eater, each against its own target (clearance changes the target's height). Passing eaters drawn darker.</figcaption></figure>
+</div></section>
+
+<section class="band" id="bite"><div class="wrap">
+<h2>When the bite cracks it: the 3D simulator</h2>
+<p>A real bite can crack a capsule and let saliva in along the crack. A concentric model cannot see that, so we wrote a 3D voxel simulator: an eikonal arrival-time solver in which each material has its own clock (E24). It reproduces the exact solver on intact capsules and adds fracture planes.</p>
+<div class="two">
+<div>
+<div class="scroll"><table id="fracTable"></table></div>
+<p class="note" style="margin-top:8px">Expected loss over held-out fracture scenarios (0–3 cracks with probabilities 25/35/25/15%), dx 0.1 mm. Robust designs were optimised over a separate training set of crack scenarios (E31a).</p>
+<p>The sequential capsule shrugs off cracks (only 18% worse) because its buried lavender sits in slow isomalt. Lavender-first is fragile: a crack makes it 4.7× worse. Re-designing against cracks cuts that by two thirds and costs little on an intact capsule. Burst and alternating stay hard either way.</p>
+</div>
+<figure><img class="anim" src="anim/e31_robust_burst_then_sustain.gif" alt="3D simulation of a cracked capsule releasing aroma" loading="lazy">
+<figcaption>3D voxel simulation of a cracked capsule (E31). Saliva enters along the fracture planes, so inner coats start early.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band plumband" id="model"><div class="wrap two">
+<div>
+<h2>Hold it in 3D</h2>
+<p>The cut-away model shows every coat at true proportion: drag to turn it, scroll or pinch to zoom. Colour shows the material, tinted green for lime and purple for lavender. The same files print as a 4× teaching model in multi-colour FDM.</p>
+<div class="ctl"><select id="mSel" aria-label="Recipe for the 3D model"></select><button id="mCap" class="on">Capsule</button><button id="mMould">Outer mould</button></div>
+<div id="mLeg" class="leg" style="margin-top:12px"></div>
+<p class="note" id="mStat" style="color:#cdbad9;margin-top:10px">Loading the 3D viewer…</p>
+</div>
+<div class="viewer" id="viewer" aria-label="3D model viewer"></div>
+</div></section>
+
+<section class="band" id="build"><div class="wrap">
+<h2>Build it: moulds, coats and checks</h2>
+<p>The print kit builds the capsule from the inside out: a core, then each coat cast or dip-coated around the last. Each stage has its own two-part spherical mould: registration pins, a pour sprue with funnel, an air vent, and posts that keep the core centred and stop it floating.</p>
+<div class="two">
+<div>
+<ol class="steps">
+<li><b>Print masters, cast silicone.</b> Printed plastic is not food-safe. Print the master and frame in PLA, PETG or resin (0.1–0.2 mm layers, sanded smooth). Pour food-grade platinum silicone over it; it must be rated for 150 °C if the stage is isomalt.</li>
+<li><b>Check the scale first.</b> Printers make cavities 0.05–0.2 mm small. Cast one blank sphere per mould, measure it with calipers, and correct the slicer scale.</li>
+<li><b>Make the core.</b> Small cores (about 1 mm) are below FDM resolution: drop-form them, or use a resin-printed or silicone mould.</li>
+<li><b>Coat by stage.</b> Thick coats (1 mm or more) are cast in the stage mould around the previous part, centred on its needle and posts. Coats under 0.5 mm are dip-coated, and the mould becomes a go/no-go gauge.</li>
+<li><b>Mix the aroma cool.</b> Isomalt melts at 160 °C; let it cool to 120–130 °C before stirring in the aroma (limonene boils at 176 °C). Gelatin pours at 35–50 °C; chill it at 4–10 °C.</li>
+<li><b>Weigh and measure every stage.</b> The build sheet gives each stage's expected mass and diameter. Coat boundaries next to an aroma coat need ±25–50 µm to keep f2; the onsets tolerate far more.</li>
+</ol>
+<div class="warn"><b>Hot isomalt melts what is under it.</b> Pouring at about 125 °C onto a gelatin or cocoa-butter part softens its surface. Chill the part first, or cast two isomalt cups with the plug STL and join them around the part.</div>
+</div>
+<div>
+<figure><img class="anim" src="anim/e33_build.gif" alt="Animation of the capsule being built coat by coat" loading="lazy"><figcaption>Build sequence of the sequential capsule: core, then each coat around it (E33).</figcaption></figure>
+<div class="scroll" style="margin-top:14px"><table id="bomTable"></table></div>
+<p class="note" style="margin-top:8px" id="bomNote"></p>
+<p><a id="kitLink" href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit">Download the print kit on GitHub</a>: STL moulds (direct and silicone masters), 3MF display models and a BUILD.md sheet per recipe.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+<figure><img class="anim" id="recGif" src="anim/recipe_sequential_exact.gif" alt="Animation of the sequential recipe dissolving with its release curves" loading="lazy"><figcaption>The sequential recipe dissolving under exact physics: the cut capsule (left) and mouth-air curves against the target (right).</figcaption></figure>
+<div>
+<h2>What the lab should see</h2>
+<p>These are pre-registered predictions for the sequential capsule, before any capsule is made. Measured onsets far outside these ranges would mean the material rates are wrong, not the design method.</p>
+<div class="scroll"><table id="labTable"></table></div>
+<p class="note" style="margin-top:8px">Nominal = literature rates. Spread = p10–p90 over 256 simulated eaters. Gelatin speed is the least certain rate, so it is shown at ±25%.</p>
+</div>
+</div></section>
+
+<section class="band plumband" id="next"><div class="wrap two">
+<div>
+<h2>What is solid, what is not</h2>
+<ul>
+<li><b>Solid:</b> the physics is exact for concentric coats and matches the 3D solver; the optimiser finds the same answer from most seeds; five coats at 0.3 mm meet the proposal's timing.</li>
+<li><b>Assumed:</b> material speeds and fat retention come from the literature, not our own measurements. One lab calibration (docs/LAB_PROTOCOL.md) would pin them down.</li>
+<li><b>Hard:</b> a sharp burst needs a faster-dissolving material than any of the three, and personalisation only helps if an eater's rates can be measured.</li>
+</ul>
+</div>
+<div>
+<h2>Next steps</h2>
+<p>Measure the three dissolution speeds in a 3-capsule lab test. Then print the silicone masters for the sequential recipe and check the onsets against the predictions above. The improvement studies (gradient design, many-eater robustness, tolerance-aware design) are logged in the report and the experiment log.</p>
+<p><a href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2">Repository</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/sim/EXPERIMENTS.md">Experiment log (E1–E33)</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/REPORT.md">Full report</a></p>
+</div>
+</div></section>
+</main>
+<footer>MIT 6.4420 Computational Design and Fabrication, final project: timed aroma capsules. Simulations: exact concentric solver (E29) and 3D voxel solver (E24); all curves on this page are computed live from <code>capsule-sim.js</code>. Eater rates are literature ranges, not measurements.</footer>
+
+<script src="capsule-sim.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const S = window.CapsuleSim;
+const T = ["sequential", "lavender_first", "burst_then_sustain", "alternating"];
+const TN = {sequential: "Sequential", lavender_first: "Lavender first", burst_then_sustain: "Burst then sustain", alternating: "Alternating"};
+const MN = ["isomalt", "gelatin", "cocoa butter"], MC = ["#e9c46a", "#f4a3a8", "#8d5b3e"];
+const LIME = "#6fae2e", LAV = "#8a5cd0";
+let D = null, tgt = "sequential", heroRes = null, heroPlay = true, heroT = 0;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const probe = document.createElement("i"); probe.style.display = "none"; document.body.appendChild(probe);
+const css = v => { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; };
+
+function metrics(C, Ct, dt) {
+  const n = C.length, out = {loss: 0, f2: [0, 0], onset: [0, 0], peak: [0, 0]};
+  for (let a = 0; a < 2; a++) {
+    let c = 0, ct = 0; const cum = [], cumt = [];
+    let mx = 0, mxt = 0, pk = 0;
+    for (let i = 0; i < n; i++) { c += C[i][a] * dt; ct += Ct[i][a] * dt; cum.push(c); cumt.push(ct); if (C[i][a] > mx) { mx = C[i][a]; pk = i; } mxt = Math.max(mxt, Ct[i][a]); }
+    let s1 = 0, s2 = 0;
+    for (let i = 0; i < n; i++) { s1 += ((cum[i] - cumt[i]) / (ct + 1e-9)) ** 2; s2 += ((C[i][a] - Ct[i][a]) / (mxt + 1e-9)) ** 2; }
+    out.loss += s1 / n + 0.5 * s2 / n;
+    let sd = 0, k = 0;
+    for (let i = 0; i < n; i++) { const t = (i + 1) * dt; if (Math.abs(t / 5 - Math.round(t / 5)) < 1e-6) { sd += (100 * (cum[i] - cumt[i]) / ct) ** 2; k++; } }
+    out.f2[a] = 50 * Math.log10(100 / Math.sqrt(1 + sd / k));
+    let run = 0, on = n * dt;
+    for (let i = 0; i < n; i++) { run = Math.max(run, C[i][a]); if (run >= 0.1 * mx) { const prev = i ? Math.max(...C.slice(0, i).map(r => r[a])) : 0; const t0 = i * dt, t1 = (i + 1) * dt; on = i ? t0 + (0.1 * mx - prev) / (run - prev + 1e-12) * (t1 - t0) : t1; break; } }
+    out.onset[a] = on; out.peak[a] = (pk + 1) * dt;
+  }
+  return out;
+}
+const scaleCt = (Ct, lam) => Ct.map(r => [r[0] * 0.2 / lam, r[1] * 0.2 / lam]);
+
+function curveSVG(svg, series, opt) {
+  const W = svg.clientWidth, H = svg.clientHeight; if (!W || !H) return;
+  const m = {l: W < 420 ? 30 : 40, r: 12, t: 12, b: 30}, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const ymax = opt.ymax || Math.max(...series.flatMap(s => s.y)) * 1.08 || 1;
+  const X = t => m.l + t / 60 * iw, Y = v => m.t + ih - v / ymax * ih;
+  let g = `<line x1="${m.l}" x2="${m.l + iw}" y1="${m.t + ih}" y2="${m.t + ih}" stroke="currentColor" opacity=".35"/>`;
+  for (let t = 0; t <= 60; t += (W < 420 ? 20 : 10)) g += `<text x="${X(t)}" y="${H - 8}" text-anchor="middle">${t}${t === 60 ? " s" : ""}</text>`;
+  for (const s of series) {
+    const d = s.y.map((v, i) => `${i ? "L" : "M"}${X(s.t[i]).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+    g += `<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${s.w || 2.5}" ${s.dash ? 'stroke-dasharray="5 4"' : ""} opacity="${s.o || 1}" stroke-linejoin="round"/>`;
+  }
+  if (opt.now != null) g += `<line x1="${X(opt.now)}" x2="${X(opt.now)}" y1="${m.t}" y2="${m.t + ih}" stroke="currentColor" opacity=".5"/>`;
+  if (opt.ylab) g += `<text x="${m.l}" y="${m.t + 10}">${opt.ylab}</text>`;
+  svg.style.color = opt.col || "inherit"; svg.innerHTML = g;
+}
+
+function drawCapsule(cv, coats, depth, opt = {}) {
+  const r = cv.getBoundingClientRect(), dpr = devicePixelRatio || 1; if (!r.width) return;
+  cv.width = r.width * dpr; cv.height = r.height * dpr; const c = cv.getContext("2d"); c.scale(dpr, dpr);
+  const W = r.width, H = r.height, R = Math.min(W, H) * 0.42, cx = W / 2, cy = H / 2, s = R / 6;
+  const totL = coats.reduce((a, k) => a + k.lime, 0) || 1, totV = coats.reduce((a, k) => a + k.lav, 0) || 1;
+  let rad = 6;
+  coats.forEach((k, i) => {
+    const ro = rad, ri = i === coats.length - 1 ? 0 : Math.max(0, rad - k.t); rad = ri;
+    c.beginPath(); c.arc(cx, cy, ro * s, 0, 2 * Math.PI); c.arc(cx, cy, ri * s, 0, 2 * Math.PI, true);
+    c.fillStyle = MC[k.m]; c.fill("evenodd");
+    const fl = k.lime / totL, fv = k.lav / totV;
+    if (fl > 0.01 || fv > 0.01) { c.globalAlpha = Math.min(0.75, 0.25 + 0.6 * Math.max(fl, fv)); c.fillStyle = fl >= fv ? LIME : LAV; c.fill("evenodd"); c.globalAlpha = 1; }
+    c.strokeStyle = "rgba(0,0,0,.25)"; c.lineWidth = 1; c.beginPath(); c.arc(cx, cy, ro * s, 0, 2 * Math.PI); c.stroke();
+  });
+  if (depth > 0) {
+    const rr = Math.max(0, 6 - depth);
+    c.beginPath(); c.arc(cx, cy, 6 * s + 2, 0, 2 * Math.PI); c.arc(cx, cy, rr * s, 0, 2 * Math.PI, true);
+    c.fillStyle = opt.bg || "#3d2150"; c.globalAlpha = 0.8; c.fill("evenodd"); c.globalAlpha = 1;
+    c.setLineDash([4, 4]); c.strokeStyle = opt.ink || "#fff"; c.beginPath(); c.arc(cx, cy, rr * s, 0, 2 * Math.PI); c.stroke(); c.setLineDash([]);
+  }
+  c.fillStyle = opt.ink || "#fff"; c.font = "13px Inter, sans-serif"; c.textAlign = "left";
+  c.fillText(opt.label || "", 8, 18);
+}
+
+/* ---------- hero ---------- */
+function heroCompute() { const d = D.targets[tgt]; heroRes = S.simulate(d.coats); }
+function heroDraw() {
+  const d = D.targets[tgt]; if (!heroRes) heroCompute();
+  const i = Math.min(59, Math.round(heroT));
+  drawCapsule($("heroCap"), d.coats, heroRes.depth[i], {bg: "#3d2150", ink: "#efe5f5", label: `${TN[tgt]} at ${i + 1} s, front ${heroRes.depth[i].toFixed(2)} mm deep`});
+  const t = d.t;
+  curveSVG($("heroPlot"), [
+    {t, y: d.Ct.map(r => r[0]), c: "#b5dc8a", dash: 1, w: 1.8}, {t, y: d.Ct.map(r => r[1]), c: "#c9b0f0", dash: 1, w: 1.8},
+    {t, y: heroRes.C.map(r => r[0]), c: "#93d356", w: 3}, {t, y: heroRes.C.map(r => r[1]), c: "#b48cf0", w: 3}], {now: i + 1, col: "#efe5f5", ylab: "aroma in mouth air"});
+  $("heroTv").textContent = `${i + 1} s`; $("heroT").value = i;
+}
+let last = 0;
+let heroVis = true; new IntersectionObserver(es => { heroVis = es[0].isIntersecting; }).observe(document.getElementById("start"));
+function tick(ts) {
+  if (heroPlay && heroVis && ts - last > 120) { heroT = (heroT + 1) % 60; heroDraw(); last = ts; }
+  requestAnimationFrame(tick);
+}
+
+/* ---------- goal small multiples ---------- */
+function goalDraw() {
+  $("goalGrid").innerHTML = T.map(n => `<div class="panel mini"><h3>${TN[n]}</h3><div class="fig" style="min-height:120px"><svg data-g="${n}"></svg></div></div>`).join("");
+  goalRedraw();
+}
+function goalRedraw() {
+  document.querySelectorAll("[data-g]").forEach(s => { const d = D.targets[s.dataset.g]; curveSVG(s, [{t: d.t, y: d.Ct.map(r => r[0]), c: LIME}, {t: d.t, y: d.Ct.map(r => r[1]), c: LAV}], {}); });
+}
+
+/* ---------- depth plot ---------- */
+function depthDraw() {
+  const d = D.targets[tgt], r = S.simulate(d.coats); const svg = $("depthPlot");
+  const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const m = {l: 44, r: 12, t: 12, b: 30}, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const X = t => m.l + t / 60 * iw, Y = v => m.t + v / 6 * ih;
+  let g = "", rad = 0;
+  d.coats.forEach((k, i) => { const y0 = rad, y1 = i === d.coats.length - 1 ? 6 : Math.min(6, rad + k.t); g += `<rect x="${m.l}" y="${Y(y0)}" width="${iw}" height="${Y(y1) - Y(y0)}" fill="${MC[k.m]}" opacity=".35"/>`; rad = y1; });
+  g += `<path d="M${m.l},${m.t}${r.depth.map((v, i) => `L${X(r.t[i]).toFixed(1)},${Y(v).toFixed(1)}`).join("")}" fill="none" stroke="currentColor" stroke-width="2.5"/>`;
+  for (let v = 0; v <= 6; v += 2) g += `<text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  for (let t = 0; t <= 60; t += 20) g += `<text x="${X(t)}" y="${H - 8}" text-anchor="middle">${t} s</text>`;
+  g += `<text x="${m.l + 6}" y="${H - m.b - 8}">depth (mm from surface)</text>`;
+  svg.innerHTML = g;
+}
+
+/* ---------- lab ---------- */
+let lab = null, eater = {}, eIdx = -1;
+function labLoad() { lab = D.targets[$("labTgt").value].coats.map(k => ({...k})); coatsUI(); labRun(); }
+function coatsUI() {
+  const totL = lab.reduce((a, k) => a + k.lime, 0) || 1, totV = lab.reduce((a, k) => a + k.lav, 0) || 1;
+  $("coats").innerHTML = lab.map((k, i) => `<div class="coat" data-i="${i}">
+<div class="sw" style="background:${MC[k.m]}"></div>
+<label>${i === lab.length - 1 ? "core" : "coat " + (i + 1)} <b>${i === lab.length - 1 ? "fills centre" : k.t.toFixed(2) + " mm"}</b><input type="range" min="0.1" max="5" step="0.01" value="${k.t}" data-k="t" ${i === lab.length - 1 ? "disabled" : ""} aria-label="Thickness of coat ${i + 1}"></label>
+<div class="mat">${MN.map((n, j) => `<button data-m="${j}" class="${k.m === j ? "on" : ""}" aria-pressed="${k.m === j}">${n.split(" ")[0]}</button>`).join("")}</div>
+<label class="dose">lime <b>${Math.round(100 * k.lime / totL)}%</b><input type="range" min="0" max="1" step="0.01" value="${k.lime}" data-k="lime" aria-label="Lime share of coat ${i + 1}"></label>
+<label class="dose">lavender <b>${Math.round(100 * k.lav / totV)}%</b><input type="range" min="0" max="1" step="0.01" value="${k.lav}" data-k="lav" aria-label="Lavender share of coat ${i + 1}"></label></div>`).join("");
+}
+function rates() {
+  if (eIdx >= 0) { const e = D.eaters[eIdx]; return {speeds: e.speeds, chew: e.chew, kappa: e.kappa, lam: e.lam, tBite: e.tBite}; }
+  const sp = S.LIT.speeds.slice(), ch = S.LIT.chew.slice(); sp[1] = +$("vg").value; ch[0] = +$("ci").value;
+  return {speeds: sp, chew: ch, kappa: S.LIT.kappa, lam: +$("lm").value, tBite: +$("tb").value};
+}
+function eatLabels() {
+  const r = rates(); $("vgV").textContent = r.speeds[1].toFixed(3) + " mm/s"; $("ciV").textContent = r.chew[0].toFixed(1) + "×";
+  $("tbV").textContent = r.tBite.toFixed(1) + " s"; $("lmV").textContent = r.lam.toFixed(2) + " /s";
+}
+let labRes = null;
+function labRun() {
+  const r = rates(), tn = $("labTgt").value, d = D.targets[tn];
+  labRes = S.simulate(lab, r); const Ct = eIdx >= 0 ? D.eaters[eIdx].Ct[tn] : scaleCt(d.Ct, r.lam);
+  const mt = metrics(labRes.C, Ct, 1.0); labRes.Ct = Ct; labRes.m = mt;
+  const p = v => `<b class="${v >= 50 ? "pass" : "fail"}">${v.toFixed(0)}</b>`;
+  $("labScore").innerHTML = `<div><b>${mt.loss.toFixed(4)}</b><span>loss (recipe ${d.loss.toFixed(4)})</span></div><div>${p(mt.f2[0])}<span>f2 lime</span></div><div>${p(mt.f2[1])}<span>f2 lavender</span></div><div><b>${mt.onset[0].toFixed(1)} / ${mt.onset[1].toFixed(1)} s</b><span>onsets lime / lavender</span></div>`;
+  eatLabels(); labDraw();
+}
+function labDraw() {
+  if (!labRes) return; const i = +$("labT").value, d = D.targets[$("labTgt").value];
+  const bg = css("--panel") || "#f7f3fa", ink = css("--ink") || "#1d1424";
+  drawCapsule($("labCap"), lab, labRes.depth[i], {bg, ink, label: `front ${labRes.depth[i].toFixed(2)} mm at ${i + 1} s`});
+  curveSVG($("labPlot"), [{t: d.t, y: labRes.Ct.map(r => r[0]), c: LIME, dash: 1, w: 1.6, o: .7}, {t: d.t, y: labRes.Ct.map(r => r[1]), c: LAV, dash: 1, w: 1.6, o: .7},
+    {t: d.t, y: labRes.C.map(r => r[0]), c: LIME, w: 3}, {t: d.t, y: labRes.C.map(r => r[1]), c: LAV, w: 3}], {now: i + 1, ylab: "aroma in mouth air"});
+  $("labTv").textContent = `${i + 1} s`;
+}
+
+/* ---------- charts from tables ---------- */
+function linePlot(svg, xs, rows, opt) {
+  const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const m = {l: 46, r: 14, t: 12, b: 34}, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const ymax = Math.max(...rows.flatMap(r => r.y)) * 1.1;
+  const X = i => m.l + i / (xs.length - 1) * iw, Y = v => m.t + ih - v / ymax * ih;
+  let g = `<line x1="${m.l}" x2="${m.l + iw}" y1="${m.t + ih}" y2="${m.t + ih}" stroke="currentColor" opacity=".3"/>`;
+  xs.forEach((x, i) => g += `<text x="${X(i)}" y="${H - 14}" text-anchor="middle">${x}</text>`);
+  g += `<text x="${m.l + iw / 2}" y="${H}" text-anchor="middle">${opt.xl}</text>`;
+  for (let v = 0; v <= ymax; v += opt.step) g += `<text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(2)}</text><line x1="${m.l}" x2="${m.l + iw}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".08"/>`;
+  rows.forEach(r => {
+    g += `<path d="${r.y.map((v, i) => `${i ? "L" : "M"}${X(i)},${Y(v)}`).join("")}" fill="none" stroke="${r.c}" stroke-width="2.5"/>` + r.y.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="${r.c}"/>`).join("");
+  });
+  svg.innerHTML = g;
+}
+const TC = {sequential: "#c2410c", lavender_first: LAV, burst_then_sustain: "#0f766e", alternating: "#2563eb"};
+function tablesDraw() {
+  const E6 = D.tables.E6, E4 = D.tables.E4;
+  $("tLeg").innerHTML = T.map(n => `<span><i style="background:${TC[n]}"></i>${TN[n]}</span>`).join("");
+  linePlot($("kPlot"), [2, 3, 4, 5, 6, 8], T.map(n => ({n: TN[n], c: TC[n], y: [2, 3, 4, 5, 6, 8].map(K => E6[`${n}|${K}`].best)})), {xl: "number of coats", step: 0.02});
+  linePlot($("tPlot"), ["0.1", "0.2", "0.3", "0.5", "0.8", "1.2"], T.map(n => ({n: TN[n], c: TC[n], y: [0.1, 0.2, 0.3, 0.5, 0.8, 1.2].map(t => E4[`${n}|${t}`].best)})), {xl: "minimum coat thickness (mm)", step: 0.02});
+}
+function recTable() {
+  const head = "<tr><th>Recipe (5 coats)</th><th>Coats, surface to core</th><th>Loss</th><th>f2 lime / lav</th><th>Onsets (s)</th><th>Peaks (s)</th></tr>";
+  $("recTable").innerHTML = head + T.map(n => { const d = D.targets[n];
+    const cs = d.coats.map(k => `${k.t.toFixed(2)} ${MN[k.m].split(" ")[0]}${k.lime > .5 ? " +lime" : k.lav > .5 ? " +lav" : ""}`).join(" · ");
+    return `<tr><td>${TN[n]}</td><td style="white-space:normal;text-align:left;font-size:13px">${cs}</td><td>${d.loss.toFixed(4)}</td><td><span class="${d.f2[0] >= 50 ? "pass" : "fail"}">${d.f2[0].toFixed(0)}</span> / <span class="${d.f2[1] >= 50 ? "pass" : "fail"}">${d.f2[1].toFixed(0)}</span></td><td>${d.onset[0].toFixed(1)} / ${d.onset[1].toFixed(1)}</td><td>${d.peak[0].toFixed(0)} / ${d.peak[1].toFixed(0)}</td></tr>`; }).join("");
+  $("corrTable").innerHTML = "<tr><th>5 coats</th><th>Old claim</th><th>Old design, exact</th><th>Re-optimised</th></tr>" + T.map(n => { const e = D.tables.E6[`${n}|5`];
+    return `<tr><td>${TN[n]}</td><td>${e.old.toFixed(3)}</td><td>${e.old_exact.toFixed(3)}</td><td><b>${e.best.toFixed(3)}</b></td></tr>`; }).join("");
+}
+function corrDraw() {
+  const d = D.targets[tgt], o = D.old_recipe[tgt], t = d.t;
+  curveSVG($("corrPlot"), [{t, y: d.Ct.map(r => r[0]), c: LIME, dash: 1, w: 1.5, o: .7}, {t, y: d.Ct.map(r => r[1]), c: LAV, dash: 1, w: 1.5, o: .7},
+    {t, y: o.C.map(r => r[0]), c: LIME, w: 1.5, o: .55}, {t, y: o.C.map(r => r[1]), c: LAV, w: 1.5, o: .55},
+    {t, y: d.C.map(r => r[0]), c: LIME, w: 3.2}, {t, y: d.C.map(r => r[1]), c: LAV, w: 3.2}], {ylab: `${TN[tgt]}: old loss ${o.loss.toFixed(3)}, new ${d.loss.toFixed(3)}`});
+}
+
+/* ---------- eaters ---------- */
+let eatSeed = 1;
+function rnd() { eatSeed = eatSeed * 16807 % 2147483647; return (eatSeed - 1) / 2147483646; }
+const RANGES = {v_iso: [0.0025, 0.010], v_gel: [0.050, 0.150], v_cb: [0.008, 0.030], c_iso: [4, 20], c_gel: [1, 2], c_cb: [1.5, 4], k_lime: [0.10, 0.33], k_lav: [0.50, 0.90], lam: [0.1, 0.5], t_bite: [1.5, 6]};
+const lu = ([a, b]) => Math.exp(Math.log(a) + rnd() * (Math.log(b) - Math.log(a)));
+function drawEater() { const s = {}; for (const k in RANGES) s[k] = lu(RANGES[k]);
+  return {speeds: [s.v_iso, s.v_gel, s.v_cb], chew: [s.c_iso, s.c_gel, s.c_cb], kappa: [[1, 1], [1, 1], [s.k_lime, s.k_lav]], lam: s.lam, tBite: s.t_bite}; }
+function eatRun(fresh) {
+  const d = D.targets[tgt]; const svg = $("eatPlot"); const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
+  const list = fresh ? Array.from({length: 48}, drawEater) : D.eaters.map(e => ({speeds: e.speeds, chew: e.chew, kappa: e.kappa, lam: e.lam, tBite: e.tBite}));
+  const res = list.map(r => { const s = S.simulate(d.coats, r); const Ct = scaleCt(d.Ct, r.lam); const m = metrics(s.C, Ct, 1); return {s, m}; });
+  const pass = res.filter(x => Math.min(...x.m.f2) >= 50).length;
+  const ons = res.map(x => x.m.onset[1]).sort((a, b) => a - b);
+  const m = {l: 30, r: 10, t: 10, b: 30}, iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const ymax = Math.min(Math.max(...res.flatMap(x => x.s.C.flat())) * 1.05, 4 * Math.max(...d.C.flat()));
+  const X = t => m.l + t / 60 * iw, Y = v => m.t + ih - Math.min(v, ymax) / ymax * ih;
+  let g = "";
+  res.forEach(x => { const ok = Math.min(...x.m.f2) >= 50; for (const a of [0, 1]) g += `<path d="${x.s.C.map((r, i) => `${i ? "L" : "M"}${X(i + 1).toFixed(1)},${Y(r[a]).toFixed(1)}`).join("")}" fill="none" stroke="${a ? LAV : LIME}" stroke-width="1.2" opacity="${ok ? .8 : .22}"/>`; });
+  for (let t = 0; t <= 60; t += 20) g += `<text x="${X(t)}" y="${H - 8}" text-anchor="middle">${t} s</text>`;
+  svg.innerHTML = g; $("eatTitle").textContent = `${list.length} eaters, ${TN[tgt]} recipe`;
+  $("eatScore").innerHTML = `<div><b>${pass} / ${list.length}</b><span>pass f2 on both aromas</span></div><div><b>${ons[Math.floor(ons.length * .1)].toFixed(1)}–${ons[Math.floor(ons.length * .9)].toFixed(1)} s</b><span>lavender onset, p10–p90</span></div>`;
+}
+
+/* ---------- fracture + lab tables ---------- */
+const FR = [["Sequential", 0.0140, 0.0166, 0.0153, 1.00], ["Lavender first", 0.0093, 0.0432, 0.0152, 0.98], ["Alternating", 0.0200, 0.0720, 0.0415, 0.60], ["Burst then sustain", 0.0210, 0.0721, 0.0491, 0.00]];
+function fracTable() {
+  $("fracTable").innerHTML = "<tr><th>Recipe</th><th>Intact</th><th>Cracked, exact design</th><th>Cracked, robust design</th><th>Robust pass share</th></tr>" +
+    FR.map(r => `<tr><td>${r[0]}</td><td>${r[1].toFixed(4)}</td><td>${r[2].toFixed(4)}</td><td><b>${r[3].toFixed(4)}</b></td><td>${Math.round(r[4] * 100)}%</td></tr>`).join("");
+}
+function labTable() {
+  const L = D.lab; if (!L) { $("labTable").innerHTML = ""; return; }
+  const p = L.eaters_p10_p50_p90, f = a => `${a[0].toFixed(1)}–${a[2].toFixed(1)}`;
+  let h = "<tr><th>Quantity</th><th>Nominal</th><th>Eater spread</th><th>Gelatin −25%</th><th>Gelatin +25%</th></tr>";
+  const g = L.vs_v_gel;
+  h += `<tr><td>Lime onset (s)</td><td>${L.nominal.onset_s[0].toFixed(1)}</td><td>${f(p.onset_lime)}</td><td>${g["0.75"].onset_s[0].toFixed(1)}</td><td>${g["1.25"].onset_s[0].toFixed(1)}</td></tr>`;
+  h += `<tr><td>Lavender onset (s)</td><td>${L.nominal.onset_s[1].toFixed(1)}</td><td>${f(p.onset_lav)}</td><td>${g["0.75"].onset_s[1].toFixed(1)}</td><td>${g["1.25"].onset_s[1].toFixed(1)}</td></tr>`;
+  h += `<tr><td>Lime peak (s)</td><td>${L.nominal.peak_s[0].toFixed(0)}</td><td>${f(p.peak_lime)}</td><td>${g["0.75"].peak_s[0].toFixed(0)}</td><td>${g["1.25"].peak_s[0].toFixed(0)}</td></tr>`;
+  h += `<tr><td>Lavender peak (s)</td><td>${L.nominal.peak_s[1].toFixed(0)}</td><td>${f(p.peak_lav)}</td><td>${g["0.75"].peak_s[1].toFixed(0)}</td><td>${g["1.25"].peak_s[1].toFixed(0)}</td></tr>`;
+  $("labTable").innerHTML = h;
+}
+function bomTable() {
+  const k = D.printkit.recipes[tgt]; const key = tgt;
+  fetch(`printkit/web/${key}.json`).then(r => r.json()).then(j => {
+    $("bomTable").innerHTML = "<tr><th>Stage</th><th>Material</th><th>Aroma</th><th>Outer D (mm)</th><th>Coat (mm)</th><th>Method</th></tr>" +
+      j.coats.slice().sort((a, b) => a.build_stage - b.build_stage).map(c => `<tr><td>${c.build_stage}</td><td>${esc(c.material.replace("_", " "))}</td><td>${esc(c.label)}</td><td>${(2 * c.r_outer_mm).toFixed(2)}</td><td>${c.thickness_mm.toFixed(2)}</td><td>${esc(c.method)}</td></tr>`).join("");
+    $("bomNote").textContent = `${TN[tgt]} capsule: about ${Math.round(j.mass_mg)} mg, ${j.aroma_total_mg[0]} mg lime + ${j.aroma_total_mg[1]} mg lavender. Stage 0 is the core; masses and temperatures per stage are in BUILD.md.`;
+  }).catch(() => { $("bomNote").textContent = "Build table unavailable offline; see BUILD.md on GitHub."; });
+  $("kitLink").href = `https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit/${tgt}`;
+}
+
+/* ---------- 3D viewer ---------- */
+let V = null;
+function viewerInit() {
+  const box = $("viewer");
+  if (!window.THREE || !THREE.GLTFLoader) { $("mStat").textContent = "3D viewer could not load; the STL files are on GitHub."; return; }
+  const r = new THREE.WebGLRenderer({antialias: true, alpha: true}); r.setPixelRatio(Math.min(2, devicePixelRatio)); box.appendChild(r.domElement);
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(35, 1, 0.1, 500); cam.position.set(18, 14, 26);
+  sc.add(new THREE.HemisphereLight(0xffffff, 0x442255, 0.9)); const dl = new THREE.DirectionalLight(0xffffff, 0.8); dl.position.set(10, 20, 15); sc.add(dl);
+  const oc = new THREE.OrbitControls(cam, r.domElement); oc.enableDamping = true; oc.autoRotate = !reduce; oc.autoRotateSpeed = 1.2;
+  const size = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+  const ro = new ResizeObserver(size); ro.observe(box); size();
+  V = {r, sc, cam, oc, obj: null, loader: new THREE.GLTFLoader(), kind: "capsule"};
+  let vis = false; const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; }); io.observe(box);
+  (function loop() { if (vis) { oc.update(); r.render(sc, cam); } requestAnimationFrame(loop); })();
+  viewerLoad();
+}
+function viewerLoad() {
+  if (!V) return; const n = $("mSel").value; const rec = D.printkit.recipes[n]; if (!rec) return;
+  const file = (V.kind === "mould" && rec.mould_glb ? rec.mould_glb : rec.capsule_glb).replace(".glb", ".gltf.json");
+  $("mStat").textContent = "Loading model…";
+  V.loader.load(`printkit/${file}`, g => {
+    if (V.obj) V.sc.remove(V.obj); V.obj = g.scene; V.sc.add(V.obj);
+    const b = new THREE.Box3().setFromObject(V.obj), c = b.getCenter(new THREE.Vector3()), s = b.getSize(new THREE.Vector3()).length();
+    V.obj.position.sub(c); V.cam.position.set(s * .65, s * .5, s * .95); V.oc.target.set(0, 0, 0);
+    const names = []; V.obj.traverse(o => { if (o.isMesh) { names.push(o.name); o.material.side = THREE.DoubleSide; } });
+    $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mould: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.`;
+    names.sort(); $("mLeg").innerHTML = V.kind === "mould" ? "" : names.map(x => { const p = x.split("_"); const mat = p.slice(1, -1).join(" "); const aro = p[p.length - 1];
+      const col = {isomalt: "#e9c46a", gelatin: "#f4a3a8", "cocoa butter": "#8d5b3e"}[mat] || "#ccc";
+      return `<span><i style="background:${col}"></i>${esc(p[0])}: ${esc(mat)}${aro !== "blank" ? ", " + esc(aro) : ""}</span>`; }).join("");
+  }, undefined, () => { $("mStat").textContent = "Model file not found."; });
+}
+
+/* ---------- wiring ---------- */
+function setTgt(n) {
+  tgt = n; heroRes = null; ["heroTgt", "labTgt"].forEach(id => $(id).value = n);
+  const d = D.targets[n]; $("hf2").textContent = `${d.f2[0].toFixed(0)} / ${d.f2[1].toFixed(0)}`;
+  heroDraw(); depthDraw(); corrDraw(); eatRun(false); bomTable(); labLoad();
+  const g = $("recGif"); const src = `anim/recipe_${n}_exact.gif`; if (!g.src.endsWith(src)) { g.onerror = () => { g.onerror = null; g.src = "anim/recipe_sequential_exact.gif"; }; g.src = src; }
+}
+function init(data) {
+  D = data;
+  const opts = T.map(n => `<option value="${n}">${TN[n]}</option>`).join("");
+  $("heroTgt").innerHTML = opts; $("labTgt").innerHTML = opts;
+  $("mSel").innerHTML = Object.keys(D.printkit.recipes).map(n => `<option value="${n}">${n.endsWith("_e31") ? TN[n.replace("_e31", "")] + " (3D design, E31)" : TN[n]}</option>`).join("");
+  goalDraw(); tablesDraw(); recTable(); fracTable(); labTable(); setTgt("sequential");
+  $("heroTgt").onchange = e => setTgt(e.target.value); $("labTgt").onchange = e => setTgt(e.target.value);
+  $("heroPlay").onclick = () => { heroPlay = !heroPlay; $("heroPlay").textContent = heroPlay ? "Pause" : "Play"; $("heroPlay").setAttribute("aria-pressed", heroPlay); };
+  $("heroT").oninput = e => { heroPlay = false; $("heroPlay").textContent = "Play"; heroT = +e.target.value; heroDraw(); };
+  $("labT").oninput = labDraw; $("labLoad").onclick = labLoad;
+  $("labAdd").onclick = () => { if (lab.length >= 8) return; const core = lab[lab.length - 1]; lab.splice(lab.length - 1, 0, {t: 0.4, m: core.m, lime: 0, lav: 0}); coatsUI(); labRun(); };
+  $("labDel").onclick = () => { if (lab.length <= 1) return; lab.splice(lab.length - 2, 1); coatsUI(); labRun(); };
+  $("coats").addEventListener("input", e => { const row = e.target.closest(".coat"); if (!row || !e.target.dataset.k) return; lab[+row.dataset.i][e.target.dataset.k] = +e.target.value; labRun();
+    const lbl = e.target.parentElement.querySelector("b"); if (e.target.dataset.k === "t") lbl.textContent = (+e.target.value).toFixed(2) + " mm";
+    else { const totL = lab.reduce((a, k) => a + k.lime, 0) || 1, totV = lab.reduce((a, k) => a + k.lav, 0) || 1;
+      document.querySelectorAll(".coat").forEach((r, i) => { const b = r.querySelectorAll(".dose b"); b[0].textContent = Math.round(100 * lab[i].lime / totL) + "%"; b[1].textContent = Math.round(100 * lab[i].lav / totV) + "%"; }); } });
+  $("coats").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (!b) return; lab[+b.closest(".coat").dataset.i].m = +b.dataset.m; coatsUI(); labRun(); });
+  ["vg", "ci", "tb", "lm"].forEach(id => $(id).oninput = () => { eIdx = -1; $("eNom").classList.add("on"); $("eRand").classList.remove("on"); $("eInfo").textContent = "custom eater"; labRun(); });
+  $("eNom").onclick = () => { eIdx = -1; $("vg").value = 0.08; $("ci").value = 10; $("tb").value = 3; $("lm").value = 0.2; $("eNom").classList.add("on"); $("eRand").classList.remove("on"); $("eInfo").textContent = ""; labRun(); };
+  $("eRand").onclick = () => { eIdx = Math.floor(Math.random() * D.eaters.length); const e = D.eaters[eIdx]; $("vg").value = e.speeds[1]; $("ci").value = e.chew[0]; $("tb").value = e.tBite; $("lm").value = e.lam;
+    $("eRand").classList.add("on"); $("eNom").classList.remove("on"); $("eInfo").textContent = `eater ${eIdx + 1} of ${D.eaters.length}`; labRun(); };
+  $("eatGo").onclick = () => { eatSeed = (Date.now() % 2147483646) + 1; eatRun(true); };
+  $("mSel").onchange = viewerLoad;
+  $("mCap").onclick = () => { V && (V.kind = "capsule"); $("mCap").classList.add("on"); $("mMould").classList.remove("on"); viewerLoad(); };
+  $("mMould").onclick = () => { V && (V.kind = "mould"); $("mMould").classList.add("on"); $("mCap").classList.remove("on"); viewerLoad(); };
+  let lastW = innerWidth, rz = 0;
+  addEventListener("resize", () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rz);
+    rz = setTimeout(() => { heroDraw(); labDraw(); depthDraw(); corrDraw(); tablesDraw(); goalRedraw(); eatRun(false); }, 150); });
+  if (!reduce) requestAnimationFrame(tick); else { heroPlay = false; $("heroPlay").textContent = "Play"; heroT = 20; heroDraw(); }
+  const s3 = document.createElement("script"); s3.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+  s3.onload = () => { let n = 0; const done = () => { if (++n === 2) viewerInit(); };
+    for (const u of ["https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"]) { const x = document.createElement("script"); x.src = u; x.onload = done; x.onerror = () => { $("mStat").textContent = "3D viewer could not load."; }; document.head.appendChild(x); } };
+  s3.onerror = () => { $("mStat").textContent = "3D viewer could not load; the STL files are on GitHub."; };
+  document.head.appendChild(s3);
+}
+fetch("data.json").then(r => r.json()).then(init).catch(e => { document.querySelector(".hero p").textContent = "Could not load the simulation data (" + e.message + ")."; });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1234 @@
+{
+ "note": "E33: e33_predict.py; exact solver; tolerance_mm = largest boundary shift (one at a time, both signs) keeping both onsets within 1 s of nominal; tolerance_onset_and_f2_mm also keeps f2 within 5 points; coat aroma masses fixed.",
+ "eaters": "RB.sample_cfgs(256, 2027) (E20 fresh eaters)",
+ "targets": {
+  "sequential": {
+   "recipe": "runs/v2/recipes_exact/sequential_K5.json",
+   "solver": "exact",
+   "nominal": {
+    "onset_s": [
+     1.0,
+     12.682747620979889
+    ],
+    "peak_s": [
+     4.0,
+     20.0
+    ],
+    "loss": 0.01371845230460167,
+    "f2": [
+     57.3115234375,
+     74.66850280761719
+    ],
+    "onset_target_s": [
+     1.0,
+     11.36624782686423
+    ],
+    "peak_target_s": [
+     5.0,
+     20.0
+    ]
+   },
+   "eaters_p10_p50_p90": {
+    "onset_lime": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "onset_lav": [
+     8.162328120111667,
+     13.345618399544458,
+     26.78857608986077
+    ],
+    "peak_lime": [
+     3.0,
+     3.0,
+     5.0
+    ],
+    "peak_lav": [
+     12.0,
+     21.0,
+     41.0
+    ],
+    "pass_share_f2_both": 0.2265625
+   },
+   "tolerance": [
+    {
+     "boundary": 0,
+     "depth_mm": 0.0,
+     "diameter_mm": 12.0,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.483,
+       "f2_drop": 3.557
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.564,
+       "f2_drop": 5.919
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.695,
+       "f2_drop": 8.566
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.993,
+       "f2_drop": 11.934
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.564,
+       "f2_drop": 17.023
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 1.993,
+       "f2_drop": 21.166
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 2.993,
+       "f2_drop": 27.606
+      }
+     ]
+    },
+    {
+     "boundary": 1,
+     "depth_mm": 0.3401,
+     "diameter_mm": 11.32,
+     "tolerance_mm": 0.075,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.498,
+       "f2_drop": 3.652
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.588,
+       "f2_drop": 6.067
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.775,
+       "f2_drop": 9.245
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 1.386,
+       "f2_drop": 13.513
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 2.006,
+       "f2_drop": 20.556
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 2.906,
+       "f2_drop": 26.591
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 4.807,
+       "f2_drop": 35.542
+      }
+     ]
+    },
+    {
+     "boundary": 2,
+     "depth_mm": 0.7759,
+     "diameter_mm": 10.448,
+     "tolerance_mm": 0.025,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.587,
+       "f2_drop": 2.742
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 1.079,
+       "f2_drop": 5.734
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 1.598,
+       "f2_drop": 9.095
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 2.187,
+       "f2_drop": 11.872
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 3.32,
+       "f2_drop": 16.623
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 4.466,
+       "f2_drop": 20.907
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 6.689,
+       "f2_drop": 29.133
+      }
+     ]
+    },
+    {
+     "boundary": 3,
+     "depth_mm": 1.155,
+     "diameter_mm": 9.69,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.037,
+       "f2_drop": 2.952
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.026,
+       "f2_drop": 6.277
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.062,
+       "f2_drop": 9.181
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.065,
+       "f2_drop": 11.907
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.116,
+       "f2_drop": 16.426
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.176,
+       "f2_drop": 20.203
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.388,
+       "f2_drop": 26.47
+      }
+     ]
+    },
+    {
+     "boundary": 4,
+     "depth_mm": 5.4924,
+     "diameter_mm": 1.015,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.3,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  "lavender_first": {
+   "recipe": "runs/v2/recipes_exact/lavender_first_K5.json",
+   "solver": "exact",
+   "nominal": {
+    "onset_s": [
+     14.324522447506059,
+     1.0
+    ],
+    "peak_s": [
+     26.0,
+     5.0
+    ],
+    "loss": 0.009362952783703804,
+    "f2": [
+     82.19602966308594,
+     59.9525032043457
+    ],
+    "onset_target_s": [
+     14.239224145303918,
+     1.0
+    ],
+    "peak_target_s": [
+     25.0,
+     6.0
+    ]
+   },
+   "eaters_p10_p50_p90": {
+    "onset_lime": [
+     7.947979214499538,
+     11.252883836080983,
+     18.565420502250763
+    ],
+    "onset_lav": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "peak_lime": [
+     14.0,
+     20.0,
+     32.5
+    ],
+    "peak_lav": [
+     3.0,
+     4.0,
+     6.0
+    ],
+    "pass_share_f2_both": 0.19921875
+   },
+   "tolerance": [
+    {
+     "boundary": 0,
+     "depth_mm": 0.0,
+     "diameter_mm": 12.0,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.271,
+       "f2_drop": 4.637
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.525,
+       "f2_drop": 9.471
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.746,
+       "f2_drop": 12.375
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 1.0,
+       "f2_drop": 15.277
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.525,
+       "f2_drop": 21.563
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 2.0,
+       "f2_drop": 25.364
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 3.0,
+       "f2_drop": 32.454
+      }
+     ]
+    },
+    {
+     "boundary": 1,
+     "depth_mm": 0.4527,
+     "diameter_mm": 11.095,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.1,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.003,
+       "f2_drop": 1.198
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.005,
+       "f2_drop": 2.03
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.008,
+       "f2_drop": 2.556
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.011,
+       "f2_drop": 3.473
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.017,
+       "f2_drop": 5.544
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.023,
+       "f2_drop": 7.007
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.037,
+       "f2_drop": 10.125
+      }
+     ]
+    },
+    {
+     "boundary": 2,
+     "depth_mm": 1.2973,
+     "diameter_mm": 9.405,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.1,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.234,
+       "f2_drop": 0.485
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.458,
+       "f2_drop": 1.014
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.651,
+       "f2_drop": 0.934
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.867,
+       "f2_drop": 1.199
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.335,
+       "f2_drop": 2.572
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 1.744,
+       "f2_drop": 2.633
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 2.632,
+       "f2_drop": 4.135
+      }
+     ]
+    },
+    {
+     "boundary": 3,
+     "depth_mm": 1.788,
+     "diameter_mm": 8.424,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.058,
+       "f2_drop": 2.262
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.118,
+       "f2_drop": 5.246
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.179,
+       "f2_drop": 7.041
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.242,
+       "f2_drop": 9.061
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.381,
+       "f2_drop": 13.936
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.533,
+       "f2_drop": 16.756
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.93,
+       "f2_drop": 22.707
+      }
+     ]
+    },
+    {
+     "boundary": 4,
+     "depth_mm": 2.634,
+     "diameter_mm": 6.732,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.05,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.022,
+       "f2_drop": 1.888
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.044,
+       "f2_drop": 3.717
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.069,
+       "f2_drop": 5.214
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.085,
+       "f2_drop": 6.439
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.142,
+       "f2_drop": 9.539
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.192,
+       "f2_drop": 11.858
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.315,
+       "f2_drop": 16.386
+      }
+     ]
+    }
+   ]
+  },
+  "burst_then_sustain": {
+   "recipe": "runs/v2/recipes_exact/burst_then_sustain_K5.json",
+   "solver": "exact",
+   "nominal": {
+    "onset_s": [
+     1.0,
+     13.621058918895857
+    ],
+    "peak_s": [
+     4.0,
+     26.0
+    ],
+    "loss": 0.02158924750983715,
+    "f2": [
+     45.57438278198242,
+     89.48797607421875
+    ],
+    "onset_target_s": [
+     1.0,
+     12.800000017881393
+    ],
+    "peak_target_s": [
+     4.0,
+     20.0
+    ]
+   },
+   "eaters_p10_p50_p90": {
+    "onset_lime": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "onset_lav": [
+     8.999811950863712,
+     13.338277917027966,
+     21.598638385303154
+    ],
+    "peak_lime": [
+     2.0,
+     3.0,
+     5.0
+    ],
+    "peak_lav": [
+     18.0,
+     26.0,
+     36.0
+    ],
+    "pass_share_f2_both": 0.1640625
+   },
+   "tolerance": [
+    {
+     "boundary": 0,
+     "depth_mm": 0.0,
+     "diameter_mm": 12.0,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.05,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.333,
+       "f2_drop": 1.55
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.626,
+       "f2_drop": 4.964
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.841,
+       "f2_drop": 9.008
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.995,
+       "f2_drop": 12.163
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.626,
+       "f2_drop": 18.53
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 1.995,
+       "f2_drop": 23.615
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 2.995,
+       "f2_drop": 31.55
+      }
+     ]
+    },
+    {
+     "boundary": 1,
+     "depth_mm": 0.3084,
+     "diameter_mm": 11.383,
+     "tolerance_mm": 0.05,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.554,
+       "f2_drop": 3.863
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.906,
+       "f2_drop": 10.571
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 1.458,
+       "f2_drop": 16.56
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 1.89,
+       "f2_drop": 22.28
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 2.928,
+       "f2_drop": 30.977
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 3.988,
+       "f2_drop": 37.429
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 5.005,
+       "f2_drop": 41.529
+      }
+     ]
+    },
+    {
+     "boundary": 2,
+     "depth_mm": 0.6698,
+     "diameter_mm": 10.66,
+     "tolerance_mm": 0.025,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.805,
+       "f2_drop": 4.973
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 1.452,
+       "f2_drop": 11.281
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 1.999,
+       "f2_drop": 17.607
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 2.804,
+       "f2_drop": 23.195
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 3.997,
+       "f2_drop": 30.964
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 5.45,
+       "f2_drop": 36.965
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 7.994,
+       "f2_drop": 45.45
+      }
+     ]
+    },
+    {
+     "boundary": 3,
+     "depth_mm": 2.131,
+     "diameter_mm": 7.738,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.05,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 1.776
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 4.85
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.0,
+       "f2_drop": 7.843
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 0.0,
+       "f2_drop": 11.054
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.0,
+       "f2_drop": 16.609
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.0,
+       "f2_drop": 21.168
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.0,
+       "f2_drop": 28.414
+      }
+     ]
+    },
+    {
+     "boundary": 4,
+     "depth_mm": 5.5444,
+     "diameter_mm": 0.911,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.3,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  "alternating": {
+   "recipe": "runs/v2/recipes_exact/alternating_K5.json",
+   "solver": "exact",
+   "nominal": {
+    "onset_s": [
+     1.0,
+     16.45264982725736
+    ],
+    "peak_s": [
+     6.0,
+     21.0
+    ],
+    "loss": 0.020064691081643105,
+    "f2": [
+     60.814361572265625,
+     66.67625427246094
+    ],
+    "onset_target_s": [
+     2.6690081568905377,
+     15.492314371564978
+    ],
+    "peak_target_s": [
+     6.0,
+     22.0
+    ]
+   },
+   "eaters_p10_p50_p90": {
+    "onset_lime": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "onset_lav": [
+     8.730563384215861,
+     13.050599035880989,
+     21.969210745202716
+    ],
+    "peak_lime": [
+     3.0,
+     5.0,
+     7.0
+    ],
+    "peak_lav": [
+     11.0,
+     16.0,
+     27.5
+    ],
+    "pass_share_f2_both": 0.2109375
+   },
+   "tolerance": [
+    {
+     "boundary": 0,
+     "depth_mm": 0.0,
+     "diameter_mm": 12.0,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.025,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.478,
+       "f2_drop": 2.951
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": false,
+       "d_onset": 0.759,
+       "f2_drop": 5.948
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": false,
+       "d_onset": 0.83,
+       "f2_drop": 7.327
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": false,
+       "d_onset": 1.0,
+       "f2_drop": 9.024
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.759,
+       "f2_drop": 14.396
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 2.0,
+       "f2_drop": 16.975
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 3.0,
+       "f2_drop": 22.816
+      }
+     ]
+    },
+    {
+     "boundary": 1,
+     "depth_mm": 0.509,
+     "diameter_mm": 10.982,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.3,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.003,
+       "f2_drop": 0.014
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.006,
+       "f2_drop": 0.168
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.009,
+       "f2_drop": 0.413
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.012,
+       "f2_drop": 0.594
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": true,
+       "d_onset": 0.019,
+       "f2_drop": 1.027
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": true,
+       "d_onset": 0.026,
+       "f2_drop": 1.624
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": true,
+       "d_onset": 0.041,
+       "f2_drop": 2.89
+      }
+     ]
+    },
+    {
+     "boundary": 2,
+     "depth_mm": 1.5942,
+     "diameter_mm": 8.812,
+     "tolerance_mm": 0.1,
+     "tolerance_onset_and_f2_mm": 0.1,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.5,
+       "f2_drop": 1.185
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.769,
+       "f2_drop": 2.868
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.832,
+       "f2_drop": 3.154
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.989,
+       "f2_drop": 4.153
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 1.742,
+       "f2_drop": 8.032
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 2.002,
+       "f2_drop": 9.594
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 3.035,
+       "f2_drop": 14.831
+      }
+     ]
+    },
+    {
+     "boundary": 3,
+     "depth_mm": 2.0407,
+     "diameter_mm": 7.919,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.1,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.037,
+       "f2_drop": 1.61
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.062,
+       "f2_drop": 2.828
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.054,
+       "f2_drop": 3.693
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.046,
+       "f2_drop": 4.315
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": false,
+       "d_onset": 0.123,
+       "f2_drop": 6.952
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": false,
+       "d_onset": 0.118,
+       "f2_drop": 8.507
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": false,
+       "d_onset": 0.223,
+       "f2_drop": 12.24
+      }
+     ]
+    },
+    {
+     "boundary": 4,
+     "depth_mm": 2.9442,
+     "diameter_mm": 6.112,
+     "tolerance_mm": 0.3,
+     "tolerance_onset_and_f2_mm": 0.3,
+     "scan": [
+      {
+       "delta_mm": 0.025,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.043
+      },
+      {
+       "delta_mm": 0.05,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.171
+      },
+      {
+       "delta_mm": 0.075,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.399
+      },
+      {
+       "delta_mm": 0.1,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 0.698
+      },
+      {
+       "delta_mm": 0.15,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 1.15
+      },
+      {
+       "delta_mm": 0.2,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 1.983
+      },
+      {
+       "delta_mm": 0.3,
+       "ok": true,
+       "d_onset": 0.0,
+       "f2_drop": 3.723
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

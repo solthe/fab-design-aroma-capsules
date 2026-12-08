@@ -1,0 +1,243 @@
+{
+ "target": "alternating",
+ "source": "runs/v2/recipes_exact/alternating_K5.json",
+ "solver": "shell_exact (E29/E30)",
+ "stages": [
+  {
+   "stage": 0,
+   "coat_from_surface": 5,
+   "material": "gelatin",
+   "r_out": 3.0558,
+   "r_in": 0.0,
+   "thickness": 3.0558,
+   "outer_d": 6.1116,
+   "cavity_d": 6.129934799999999,
+   "allowance": 0.003,
+   "volume_mm3": 119.52627607943091,
+   "mass_mg": 149.40784509928864,
+   "cum_mass_mg": 149.40784509928864,
+   "lime_share": 0.457518577575226,
+   "lav_share": 0.0,
+   "lime_mg": 0.915037155150452,
+   "lav_mg": 0.0,
+   "method": [
+    "core",
+    "cast",
+    "cast the core sphere in the stage-0 mould"
+   ],
+   "tol_mm": 0.3,
+   "warnings": [],
+   "centring": [
+    "core stage: nothing to centre"
+   ],
+   "files": [
+    "direct/stage0_gelatin_D6.11_half_A.stl",
+    "direct/stage0_gelatin_D6.11_half_B.stl",
+    "silicone/stage0_gelatin_D6.11_master_A.stl",
+    "silicone/stage0_gelatin_D6.11_master_B.stl",
+    "silicone/stage0_gelatin_D6.11_frame.stl"
+   ],
+   "block": [
+    22.1299348,
+    22.1299348,
+    12.1299348
+   ],
+   "silicone_ml": 4.379120252367388,
+   "colour": "#98BB59",
+   "aroma_label": "lime",
+   "sub_doses": null
+  },
+  {
+   "stage": 1,
+   "coat_from_surface": 4,
+   "material": "gelatin",
+   "r_out": 3.9593,
+   "r_in": 3.0558,
+   "thickness": 0.9034999999999997,
+   "outer_d": 7.9186,
+   "cavity_d": 7.942355799999999,
+   "allowance": 0.003,
+   "volume_mm3": 140.45605834721746,
+   "mass_mg": 175.57007293402182,
+   "cum_mass_mg": 324.97791803331046,
+   "lime_share": 0.0,
+   "lav_share": 0.0,
+   "lime_mg": 0.0,
+   "lav_mg": 0.0,
+   "method": [
+    "cast or dip",
+    "cast (resin/silicone mould) or dip",
+    "thin enough that a printed FDM mould is too coarse: cast in a resin-printed or silicone mould, or dip-coat and use the mould cavity as a go/no-go gauge"
+   ],
+   "tol_mm": 0.3,
+   "warnings": [
+    "the gelatin part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (0.92 mm posts touching the core at 1.68 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 1.85 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage1_gelatin_D7.92_half_A.stl",
+    "direct/stage1_gelatin_D7.92_half_B.stl",
+    "silicone/stage1_gelatin_D7.92_master_A.stl",
+    "silicone/stage1_gelatin_D7.92_master_B.stl",
+    "silicone/stage1_gelatin_D7.92_frame.stl"
+   ],
+   "block": [
+    23.942355799999998,
+    23.942355799999998,
+    13.942355799999998
+   ],
+   "silicone_ml": 5.584677534667838,
+   "colour": "#F4A3A8",
+   "aroma_label": "blank",
+   "sub_doses": null
+  },
+  {
+   "stage": 2,
+   "coat_from_surface": 3,
+   "material": "gelatin",
+   "r_out": 4.4058,
+   "r_in": 3.9593,
+   "thickness": 0.44650000000000034,
+   "outer_d": 8.8116,
+   "cavity_d": 8.838034799999999,
+   "allowance": 0.003,
+   "volume_mm3": 98.24848384261678,
+   "mass_mg": 122.81060480327098,
+   "cum_mass_mg": 447.7885228365814,
+   "lime_share": 0.0,
+   "lav_share": 0.9551015211601981,
+   "lime_mg": 0.0,
+   "lav_mg": 1.9102030423203962,
+   "method": [
+    "dip",
+    "dip coat; mould = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+   ],
+   "tol_mm": 0.1,
+   "warnings": [
+    "the gelatin part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 2.18 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 2.18 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage2_gelatin_D8.81_half_A.stl",
+    "direct/stage2_gelatin_D8.81_half_B.stl",
+    "silicone/stage2_gelatin_D8.81_master_A.stl",
+    "silicone/stage2_gelatin_D8.81_master_B.stl",
+    "silicone/stage2_gelatin_D8.81_frame.stl"
+   ],
+   "block": [
+    24.8380348,
+    24.8380348,
+    14.838034799999999
+   ],
+   "silicone_ml": 6.247050993610027,
+   "colour": "#AD79CD",
+   "aroma_label": "lavender",
+   "sub_doses": null
+  },
+  {
+   "stage": 3,
+   "coat_from_surface": 2,
+   "material": "gelatin",
+   "r_out": 5.491,
+   "r_in": 4.4058,
+   "thickness": 1.0851999999999995,
+   "outer_d": 10.982,
+   "cavity_d": 11.014945999999998,
+   "allowance": 0.003,
+   "volume_mm3": 335.2635529167918,
+   "mass_mg": 419.0794411459898,
+   "cum_mass_mg": 866.8679639825712,
+   "lime_share": 0.0,
+   "lav_share": 0.04489847883880182,
+   "lime_mg": 0.0,
+   "lav_mg": 0.08979695767760364,
+   "method": [
+    "cast",
+    "cast",
+    "cast around the previous stage in this stage's mould"
+   ],
+   "tol_mm": 0.3,
+   "warnings": [
+    "the gelatin part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 2.42 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 2.42 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage3_gelatin_D10.98_half_A.stl",
+    "direct/stage3_gelatin_D10.98_half_B.stl",
+    "silicone/stage3_gelatin_D10.98_master_A.stl",
+    "silicone/stage3_gelatin_D10.98_master_B.stl",
+    "silicone/stage3_gelatin_D10.98_frame.stl"
+   ],
+   "block": [
+    27.014946,
+    27.014946,
+    17.014946
+   ],
+   "silicone_ml": 8.048360603112055,
+   "colour": "#C98ABE",
+   "aroma_label": "lavender",
+   "sub_doses": null
+  },
+  {
+   "stage": 4,
+   "coat_from_surface": 1,
+   "material": "gelatin",
+   "r_out": 6.0,
+   "r_in": 5.491,
+   "thickness": 0.5090000000000003,
+   "outer_d": 12.0,
+   "cavity_d": 12.035999999999998,
+   "allowance": 0.003,
+   "volume_mm3": 211.28431304780338,
+   "mass_mg": 264.1053913097542,
+   "cum_mass_mg": 1130.9733552923253,
+   "lime_share": 0.5424814224237738,
+   "lav_share": 0.0,
+   "lime_mg": 1.0849628448475477,
+   "lav_mg": 0.0,
+   "method": [
+    "cast or dip",
+    "cast (resin/silicone mould) or dip",
+    "thin enough that a printed FDM mould is too coarse: cast in a resin-printed or silicone mould, or dip-coat and use the mould cavity as a go/no-go gauge"
+   ],
+   "tol_mm": 0.1,
+   "warnings": [
+    "the gelatin part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 3.02 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 3.02 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage4_gelatin_D12.00_half_A.stl",
+    "direct/stage4_gelatin_D12.00_half_B.stl",
+    "silicone/stage4_gelatin_D12.00_master_A.stl",
+    "silicone/stage4_gelatin_D12.00_master_B.stl",
+    "silicone/stage4_gelatin_D12.00_frame.stl"
+   ],
+   "block": [
+    28.035999999999998,
+    28.035999999999998,
+    18.035999999999998
+   ],
+   "silicone_ml": 8.989882790405265,
+   "colour": "#94BC56",
+   "aroma_label": "lime",
+   "sub_doses": null
+  }
+ ]
+}

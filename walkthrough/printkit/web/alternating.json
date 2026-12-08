@@ -1,0 +1,156 @@
+{
+ "target": "alternating",
+ "recipe": "runs/v2/recipes_exact/alternating_K5.json",
+ "solver": "shell_exact (E29/E30)",
+ "R_mm": 6.0,
+ "display_scale": 4.0,
+ "aroma_total_mg": [
+  2.0,
+  2.0
+ ],
+ "coats": [
+  {
+   "coat_from_surface": 1,
+   "build_stage": 4,
+   "material": "gelatin",
+   "r_outer_mm": 6.0,
+   "r_inner_mm": 5.491,
+   "thickness_mm": 0.509,
+   "lime_share": 0.5425,
+   "lavender_share": 0.0,
+   "color": "#94BC56",
+   "label": "lime",
+   "method": "cast or dip"
+  },
+  {
+   "coat_from_surface": 2,
+   "build_stage": 3,
+   "material": "gelatin",
+   "r_outer_mm": 5.491,
+   "r_inner_mm": 4.4058,
+   "thickness_mm": 1.0852,
+   "lime_share": 0.0,
+   "lavender_share": 0.0449,
+   "color": "#C98ABE",
+   "label": "lavender",
+   "method": "cast"
+  },
+  {
+   "coat_from_surface": 3,
+   "build_stage": 2,
+   "material": "gelatin",
+   "r_outer_mm": 4.4058,
+   "r_inner_mm": 3.9593,
+   "thickness_mm": 0.4465,
+   "lime_share": 0.0,
+   "lavender_share": 0.9551,
+   "color": "#AD79CD",
+   "label": "lavender",
+   "method": "dip"
+  },
+  {
+   "coat_from_surface": 4,
+   "build_stage": 1,
+   "material": "gelatin",
+   "r_outer_mm": 3.9593,
+   "r_inner_mm": 3.0558,
+   "thickness_mm": 0.9034,
+   "lime_share": 0.0,
+   "lavender_share": 0.0,
+   "color": "#F4A3A8",
+   "label": "blank",
+   "method": "cast or dip"
+  },
+  {
+   "coat_from_surface": 5,
+   "build_stage": 0,
+   "material": "gelatin",
+   "r_outer_mm": 3.0558,
+   "r_inner_mm": 0.0,
+   "thickness_mm": 3.0558,
+   "lime_share": 0.4575,
+   "lavender_share": 0.0,
+   "color": "#98BB59",
+   "label": "lime",
+   "method": "core"
+  }
+ ],
+ "mass_mg": 1131.0,
+ "predicted": {
+  "onset_s": [
+   1.0,
+   16.45264982725736
+  ],
+  "peak_s": [
+   6.0,
+   21.0
+  ],
+  "eaters_p10_p50_p90": {
+   "onset_lime": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "onset_lav": [
+    8.730563384215861,
+    13.050599035880989,
+    21.969210745202716
+   ],
+   "peak_lime": [
+    3.0,
+    5.0,
+    7.0
+   ],
+   "peak_lav": [
+    11.0,
+    16.0,
+    27.5
+   ],
+   "pass_share_f2_both": 0.2109375
+  }
+ },
+ "assets": {
+  "capsule_glb": "web/alternating_capsule.glb",
+  "capsule_glb_kb": 55.1,
+  "mould_glb": "web/alternating_mould_outer.glb",
+  "mould_glb_kb": 48.7
+ },
+ "downloads": {
+  "build_sheet": "https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/sim/runs/v2/printkit/alternating/BUILD.md",
+  "kit_zip": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating_kit.zip",
+  "folder": "https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit/alternating",
+  "files": {
+   "direct/stage0_gelatin_D6.11_half_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage0_gelatin_D6.11_half_A.stl",
+   "direct/stage0_gelatin_D6.11_half_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage0_gelatin_D6.11_half_B.stl",
+   "silicone/stage0_gelatin_D6.11_master_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage0_gelatin_D6.11_master_A.stl",
+   "silicone/stage0_gelatin_D6.11_master_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage0_gelatin_D6.11_master_B.stl",
+   "silicone/stage0_gelatin_D6.11_frame.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage0_gelatin_D6.11_frame.stl",
+   "direct/stage1_gelatin_D7.92_half_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage1_gelatin_D7.92_half_A.stl",
+   "direct/stage1_gelatin_D7.92_half_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage1_gelatin_D7.92_half_B.stl",
+   "silicone/stage1_gelatin_D7.92_master_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage1_gelatin_D7.92_master_A.stl",
+   "silicone/stage1_gelatin_D7.92_master_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage1_gelatin_D7.92_master_B.stl",
+   "silicone/stage1_gelatin_D7.92_frame.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage1_gelatin_D7.92_frame.stl",
+   "direct/stage2_gelatin_D8.81_half_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage2_gelatin_D8.81_half_A.stl",
+   "direct/stage2_gelatin_D8.81_half_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage2_gelatin_D8.81_half_B.stl",
+   "silicone/stage2_gelatin_D8.81_master_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage2_gelatin_D8.81_master_A.stl",
+   "silicone/stage2_gelatin_D8.81_master_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage2_gelatin_D8.81_master_B.stl",
+   "silicone/stage2_gelatin_D8.81_frame.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage2_gelatin_D8.81_frame.stl",
+   "direct/stage3_gelatin_D10.98_half_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage3_gelatin_D10.98_half_A.stl",
+   "direct/stage3_gelatin_D10.98_half_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage3_gelatin_D10.98_half_B.stl",
+   "silicone/stage3_gelatin_D10.98_master_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage3_gelatin_D10.98_master_A.stl",
+   "silicone/stage3_gelatin_D10.98_master_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage3_gelatin_D10.98_master_B.stl",
+   "silicone/stage3_gelatin_D10.98_frame.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage3_gelatin_D10.98_frame.stl",
+   "direct/stage4_gelatin_D12.00_half_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage4_gelatin_D12.00_half_A.stl",
+   "direct/stage4_gelatin_D12.00_half_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/direct/stage4_gelatin_D12.00_half_B.stl",
+   "silicone/stage4_gelatin_D12.00_master_A.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage4_gelatin_D12.00_master_A.stl",
+   "silicone/stage4_gelatin_D12.00_master_B.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage4_gelatin_D12.00_master_B.stl",
+   "silicone/stage4_gelatin_D12.00_frame.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/silicone/stage4_gelatin_D12.00_frame.stl",
+   "model/coat1_gelatin_lime_x4_half.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/coat1_gelatin_lime_x4_half.stl",
+   "model/coat2_gelatin_lavender_x4_half.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/coat2_gelatin_lavender_x4_half.stl",
+   "model/coat3_gelatin_lavender_x4_half.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/coat3_gelatin_lavender_x4_half.stl",
+   "model/coat4_gelatin_blank_x4_half.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/coat4_gelatin_blank_x4_half.stl",
+   "model/coat5_gelatin_lime_x4_half.stl": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/coat5_gelatin_lime_x4_half.stl",
+   "model/alternating_cutaway_x4.3mf": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit/alternating/model/alternating_cutaway_x4.3mf"
+  }
+ }
+}

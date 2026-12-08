@@ -1,0 +1,101 @@
+{
+ "target": "sequential",
+ "source": "runs/v2/e31/b/sequential_s2.json",
+ "loss": 0.01360916905105114,
+ "regions": [
+  {
+   "body": "coat1_gelatin_lime",
+   "volume_mm3": 135.32,
+   "mass_mg": 169.1,
+   "lime_mg": 2.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 1.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat2_isomalt_lavender",
+   "volume_mm3": 147.67,
+   "mass_mg": 214.1,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.078,
+   "kind": "coat",
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.03921296074986458
+  },
+  {
+   "body": "coat3_isomalt_lavender",
+   "volume_mm3": 107.54,
+   "mass_mg": 155.9,
+   "lime_mg": 0.0,
+   "lavender_mg": 1.048,
+   "kind": "coat",
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.5241280794143677
+  },
+  {
+   "body": "coat4_gelatin_blank",
+   "volume_mm3": 510.69,
+   "mass_mg": 638.4,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat5_gelatin_blank",
+   "volume_mm3": 1.02,
+   "mass_mg": 1.3,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "pockets_gelatin_lavender",
+   "volume_mm3": 1.36,
+   "mass_mg": 1.7,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.873,
+   "kind": "pockets",
+   "n": 8,
+   "radius_mm": 0.34398549795150757,
+   "depth_mm": 1.5977540016174316,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.43665897846221924
+  },
+  {
+   "body": "channels_gelatin_blank",
+   "volume_mm3": 1.18,
+   "mass_mg": 1.5,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "channels",
+   "n": 8,
+   "radius_mm": 0.20246702432632446,
+   "depth_mm": 1.1725656986236572,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  }
+ ],
+ "glb": "web/sequential_e31_capsule.glb",
+ "glb_kb": 135.5,
+ "colours": [
+  "#94BC56",
+  "#C49B9E",
+  "#AB80C0",
+  "#F4A3A8",
+  "#F4A3A8",
+  "#B17CCB",
+  "#F4A3A8"
+ ]
+}

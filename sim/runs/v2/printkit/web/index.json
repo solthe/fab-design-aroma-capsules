@@ -1,0 +1,68 @@
+{
+ "note": "E33 print kit, web index (sim/e33_printkit.py). Asset paths are relative to sim/runs/v2/printkit/.",
+ "github_folder": "https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit",
+ "raw_base": "https://raw.githubusercontent.com/solthe/fab-design-aroma-capsules/sim-v2/sim/runs/v2/printkit",
+ "colours": {
+  "material": {
+   "isomalt": "#E9C46A",
+   "gelatin": "#F4A3A8",
+   "cocoa_butter": "#8D5B3E"
+  },
+  "aroma": {
+   "lime": "#7CC242",
+   "lavender": "#9B6FD6"
+  }
+ },
+ "recipes": {
+  "sequential": {
+   "json": "web/sequential.json",
+   "capsule_glb": "web/sequential_capsule.glb",
+   "mould_glb": "web/sequential_mould_outer.glb"
+  },
+  "lavender_first": {
+   "json": "web/lavender_first.json",
+   "capsule_glb": "web/lavender_first_capsule.glb",
+   "mould_glb": "web/lavender_first_mould_outer.glb"
+  },
+  "burst_then_sustain": {
+   "json": "web/burst_then_sustain.json",
+   "capsule_glb": "web/burst_then_sustain_capsule.glb",
+   "mould_glb": "web/burst_then_sustain_mould_outer.glb"
+  },
+  "alternating": {
+   "json": "web/alternating.json",
+   "capsule_glb": "web/alternating_capsule.glb",
+   "mould_glb": "web/alternating_mould_outer.glb"
+  },
+  "alternating_e31": {
+   "json": "web/alternating_e31.json",
+   "capsule_glb": "web/alternating_e31_capsule.glb"
+  },
+  "burst_then_sustain_e31": {
+   "json": "web/burst_then_sustain_e31.json",
+   "capsule_glb": "web/burst_then_sustain_e31_capsule.glb"
+  },
+  "lavender_first_e31": {
+   "json": "web/lavender_first_e31.json",
+   "capsule_glb": "web/lavender_first_e31_capsule.glb"
+  },
+  "sequential_e31": {
+   "json": "web/sequential_e31.json",
+   "capsule_glb": "web/sequential_e31_capsule.glb"
+  }
+ },
+ "glb_kb": {
+  "alternating_capsule.glb": 55.1,
+  "alternating_e31_capsule.glb": 152.0,
+  "alternating_mould_outer.glb": 48.7,
+  "burst_then_sustain_capsule.glb": 55.1,
+  "burst_then_sustain_e31_capsule.glb": 185.1,
+  "burst_then_sustain_mould_outer.glb": 48.6,
+  "lavender_first_capsule.glb": 55.1,
+  "lavender_first_e31_capsule.glb": 224.5,
+  "lavender_first_mould_outer.glb": 48.7,
+  "sequential_capsule.glb": 55.1,
+  "sequential_e31_capsule.glb": 135.5,
+  "sequential_mould_outer.glb": 48.6
+ }
+}

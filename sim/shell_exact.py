@@ -24,54 +24,60 @@ MATS = ("isomalt", "gelatin", "cocoa_butter")
 SUB = 40          # sub-steps per output interval for the clearance integral
 
 
-def _W(t, c, cfg):
-    w, tb = cfg.chew_width, cfg.t_bite
-    sp = lambda x: jax.nn.softplus(x)
+def _W(t, c, tb, w):
+    sp = jax.nn.softplus
     return t + (c - 1.0) * w * (sp((t - tb) / w) - sp(-tb / w))
 
 
-def _W_inv(u, c, cfg, iters=60):
-    lo, hi = jnp.zeros_like(u), u + 0.0   # W(t) >= t * min(1, c) and W(t) >= t for c >= 1; bracket below
-    hi = jnp.maximum(u / jnp.minimum(1.0, c), u) + 1e-9
+def _W_inv(u, c, tb, w, iters=60):
+    lo = jnp.zeros_like(u); hi = jnp.maximum(u / jnp.minimum(1.0, c), u) + 1e-9
     def body(_, lh):
         lo, hi = lh; mid = 0.5 * (lo + hi)
-        big = _W(mid, c, cfg) > u
+        big = _W(mid, c, tb, w) > u
         return jnp.where(big, lo, mid), jnp.where(big, mid, hi)
     lo, hi = jax.lax.fori_loop(0, iters, body, (lo, hi))
     return 0.5 * (lo + hi)
 
 
-def responses(th, mats, cfg):
-    """Unit-dose mouth-air responses G[k, t, a]: aroma a placed only in coat k (dose 1)."""
+def rates_of(cfg):
+    """The eater-specific rates as arrays (so one compiled function serves every eater; vmap-able)."""
+    return dict(speeds=jnp.asarray(cfg.speeds, jnp.float32),
+                chew=jnp.asarray(cfg.chew if cfg.chew is not None else (cfg.chew_boost,) * 3, jnp.float32),
+                kappa=jnp.asarray(cfg.kappa if cfg.kappa is not None else ((1.0, 1.0),) * 3, jnp.float32),
+                lam=jnp.float32(cfg.lam), t_bite=jnp.float32(cfg.t_bite))
+
+
+def responses_r(th, mats, rates, cfg):
+    """Unit-dose mouth-air responses G[k, t, a] for eater `rates` (see rates_of); cfg gives only the fixed
+    settings (R_cap, T, n_out, chew_width, V_mouth)."""
     th = jnp.asarray(th, jnp.float32); mats = jnp.asarray(mats)
-    R = cfg.R_cap; K = th.shape[0]
+    R = cfg.R_cap; K = th.shape[0]; w = cfg.chew_width; tb = rates["t_bite"]
     D = jnp.concatenate([jnp.zeros(1), jnp.cumsum(th)])
     D = jnp.minimum(D, R).at[-1].set(R)                       # the innermost coat reaches the centre
-    v = jnp.asarray(cfg.speeds)[mats]; c = jnp.asarray(cfg.chew if cfg.chew is not None else (cfg.chew_boost,) * 3)[mats]
-    kap = jnp.asarray(cfg.kappa if cfg.kappa is not None else ((1.0, 1.0),) * 3)[mats]   # (K, 2)
-    # entry time of each coat (sequential crossing)
+    v = rates["speeds"][mats]; c = rates["chew"][mats]; kap = rates["kappa"][mats]
     def cross(T_in, k):
-        T_out = _W_inv(_W(T_in, c[k], cfg) + (D[k + 1] - D[k]) / v[k], c[k], cfg)
-        return T_out, T_in
+        return _W_inv(_W(T_in, c[k], tb, w) + (D[k + 1] - D[k]) / v[k], c[k], tb, w), T_in
     _, T_in = jax.lax.scan(cross, jnp.float32(0.0), jnp.arange(K))
     n = cfg.n_out * SUB; dt = cfg.T / n
     t = (jnp.arange(n) + 1) * dt
-    # depth inside coat k at time t
     def depth(k):
-        prog = v[k] * (_W(t, c[k], cfg) - _W(T_in[k], c[k], cfg))
+        prog = v[k] * (_W(t, c[k], tb, w) - _W(T_in[k], c[k], tb, w))
         return jnp.clip(D[k] + jnp.where(t > T_in[k], prog, 0.0), D[k], D[k + 1])
     d = jax.vmap(depth)(jnp.arange(K))                                    # (K, n)
     vol = lambda x: R ** 3 - (R - x) ** 3
-    share = (vol(d) - vol(D[:-1, None])) / (vol(D[1:, None]) - vol(D[:-1, None]) + 1e-12)  # (K, n), 0..1
-    rel = jnp.diff(jnp.concatenate([jnp.zeros((K, 1)), share], 1), axis=1)                  # released per sub-step
+    share = (vol(d) - vol(D[:-1, None])) / (vol(D[1:, None]) - vol(D[:-1, None]) + 1e-12)
+    rel = jnp.diff(jnp.concatenate([jnp.zeros((K, 1)), share], 1), axis=1)
     rel = rel[:, :, None] * kap[:, None, :] / cfg.V_mouth                                   # (K, n, 2)
-    decay = jnp.exp(-cfg.lam * dt)
+    decay = jnp.exp(-rates["lam"] * dt)
     def filt(Cprev, r):
         Cn = Cprev * decay + r
         return Cn, Cn
-    _, Cs = jax.lax.scan(filt, jnp.zeros((K, 2)), jnp.moveaxis(rel, 1, 0))                 # (n, K, 2)
-    G = jnp.moveaxis(Cs[SUB - 1::SUB], 1, 0)                                                # (K, n_out, 2)
-    return G
+    _, Cs = jax.lax.scan(filt, jnp.zeros((K, 2)), jnp.moveaxis(rel, 1, 0))
+    return jnp.moveaxis(Cs[SUB - 1::SUB], 1, 0)                                             # (K, n_out, 2)
+
+
+def responses(th, mats, cfg):
+    return responses_r(th, mats, rates_of(cfg), cfg)
 
 
 def curves(th, mats, doses, cfg):
@@ -93,3 +99,20 @@ def make(cfg):
     """Jitted (curves, responses) for one eater configuration."""
     return (jax.jit(lambda th, mats, doses: curves(th, mats, doses, cfg)),
             jax.jit(lambda th, mats: responses(th, mats, cfg)))
+
+
+def front_depth(th, mats, rates, cfg):
+    """Depth of the erosion front (mm from the surface) at the n_out output times."""
+    th = jnp.asarray(th, jnp.float32); mats = jnp.asarray(mats)
+    R = cfg.R_cap; K = th.shape[0]; w = cfg.chew_width; tb = rates["t_bite"]
+    D = jnp.concatenate([jnp.zeros(1), jnp.cumsum(th)]); D = jnp.minimum(D, R).at[-1].set(R)
+    v = rates["speeds"][mats]; c = rates["chew"][mats]
+    def cross(T_in, k):
+        return _W_inv(_W(T_in, c[k], tb, w) + (D[k + 1] - D[k]) / v[k], c[k], tb, w), T_in
+    _, T_in = jax.lax.scan(cross, jnp.float32(0.0), jnp.arange(K))
+    t = (jnp.arange(cfg.n_out) + 1) * cfg.T / cfg.n_out
+    def depth(k):
+        prog = v[k] * (_W(t, c[k], tb, w) - _W(T_in[k], c[k], tb, w))
+        return jnp.where(t > T_in[k], jnp.clip(D[k] + prog, D[k], D[k + 1]), D[k])
+    d = jax.vmap(depth)(jnp.arange(K))
+    return jnp.max(jnp.where(t[None] > T_in[:, None], d, 0.0), 0)

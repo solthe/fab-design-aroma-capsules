@@ -1,0 +1,242 @@
+{
+ "target": "sequential",
+ "source": "runs/v2/recipes_exact/sequential_K5.json",
+ "solver": "shell_exact (E29/E30)",
+ "stages": [
+  {
+   "stage": 0,
+   "coat_from_surface": 5,
+   "material": "gelatin",
+   "r_out": 0.5076,
+   "r_in": 0.0,
+   "thickness": 0.5076,
+   "outer_d": 1.0152,
+   "cavity_d": 1.0182456,
+   "allowance": 0.003,
+   "volume_mm3": 0.547839635327293,
+   "mass_mg": 0.6847995441591161,
+   "cum_mass_mg": 0.6847995441591161,
+   "lime_share": 0.0,
+   "lav_share": 0.0,
+   "lime_mg": 0.0,
+   "lav_mg": 0.0,
+   "method": [
+    "core",
+    "drop-form or resin/silicone mould",
+    "a 1.02 mm core is below FDM resolution: cast it in a resin-printed or silicone mould, or form it as a drop (gelatin: drip warm solution into chilled oil; cocoa butter/isomalt: a drop on a cold non-stick sheet, then roll) and check the diameter [ASSUMPTION: technique choice]"
+   ],
+   "tol_mm": 0.3,
+   "warnings": [],
+   "centring": [
+    "core stage: nothing to centre"
+   ],
+   "files": [
+    "direct/stage0_gelatin_D1.02_half_A.stl",
+    "direct/stage0_gelatin_D1.02_half_B.stl",
+    "silicone/stage0_gelatin_D1.02_master_A.stl",
+    "silicone/stage0_gelatin_D1.02_master_B.stl",
+    "silicone/stage0_gelatin_D1.02_frame.stl"
+   ],
+   "block": [
+    22.0,
+    22.0,
+    7.0182456
+   ],
+   "silicone_ml": 3.1501390427007463,
+   "colour": "#F4A3A8",
+   "aroma_label": "blank",
+   "sub_doses": null
+  },
+  {
+   "stage": 1,
+   "coat_from_surface": 4,
+   "material": "isomalt",
+   "r_out": 4.845,
+   "r_in": 0.5076,
+   "thickness": 4.3374,
+   "outer_d": 9.69,
+   "cavity_d": 9.719069999999999,
+   "allowance": 0.003,
+   "volume_mm3": 475.85018657125573,
+   "mass_mg": 689.9827705283208,
+   "cum_mass_mg": 690.6675700724799,
+   "lime_share": 0.0,
+   "lav_share": 0.0,
+   "lime_mg": 0.0,
+   "lav_mg": 0.0,
+   "method": [
+    "cast",
+    "cast",
+    "cast around the previous stage in this stage's mould"
+   ],
+   "tol_mm": 0.3,
+   "warnings": [
+    "pour 125 C onto a gelatin part that softens near 33 C: pre-chill/freeze the part and pour minimal melt, or cast two isomalt cups with the plug and join them around the part with a dab of molten isomalt (as for chocolate shells, E7)",
+    "the part (gelatin, 1.25) is lighter than the melt (isomalt, 1.45): it will float; keep the needle in / rely on the half-B standoffs"
+   ],
+   "centring": [
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "no standoffs fit (core or gap too small): centre on the needle only"
+   ],
+   "files": [
+    "direct/stage1_isomalt_D9.69_half_A.stl",
+    "direct/stage1_isomalt_D9.69_half_B.stl",
+    "silicone/stage1_isomalt_D9.69_master_A.stl",
+    "silicone/stage1_isomalt_D9.69_master_B.stl",
+    "silicone/stage1_isomalt_D9.69_frame.stl",
+    "direct/stage1_isomalt_D9.69_isomalt_cup_plug.stl"
+   ],
+   "block": [
+    25.71907,
+    25.71907,
+    15.719069999999999
+   ],
+   "silicone_ml": 6.94291347384369,
+   "colour": "#E9C46A",
+   "aroma_label": "blank",
+   "sub_doses": null
+  },
+  {
+   "stage": 2,
+   "coat_from_surface": 3,
+   "material": "isomalt",
+   "r_out": 5.2241,
+   "r_in": 4.845,
+   "thickness": 0.3791000000000002,
+   "outer_d": 10.4482,
+   "cavity_d": 10.479544599999999,
+   "allowance": 0.003,
+   "volume_mm3": 120.8064499840623,
+   "mass_mg": 175.16935247689034,
+   "cum_mass_mg": 865.8369225493702,
+   "lime_share": 0.0,
+   "lav_share": 0.9485844868418879,
+   "lime_mg": 0.0,
+   "lav_mg": 1.8971689736837758,
+   "method": [
+    "dip",
+    "dip coat; mould = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+   ],
+   "tol_mm": 0.025,
+   "warnings": [
+    "the isomalt part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 2.66 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 2.66 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage2_isomalt_D10.45_half_A.stl",
+    "direct/stage2_isomalt_D10.45_half_B.stl",
+    "silicone/stage2_isomalt_D10.45_master_A.stl",
+    "silicone/stage2_isomalt_D10.45_master_B.stl",
+    "silicone/stage2_isomalt_D10.45_frame.stl"
+   ],
+   "block": [
+    26.479544599999997,
+    26.479544599999997,
+    16.479544599999997
+   ],
+   "silicone_ml": 7.57965162806756,
+   "colour": "#AB80C0",
+   "aroma_label": "lavender",
+   "sub_doses": null
+  },
+  {
+   "stage": 3,
+   "coat_from_surface": 2,
+   "material": "isomalt",
+   "r_out": 5.6599,
+   "r_in": 5.2241,
+   "thickness": 0.4358000000000004,
+   "outer_d": 11.3198,
+   "cavity_d": 11.3537594,
+   "allowance": 0.003,
+   "volume_mm3": 162.2729737603766,
+   "mass_mg": 235.29581195254607,
+   "cum_mass_mg": 1101.1327345019163,
+   "lime_share": 0.0,
+   "lav_share": 0.05141551315711209,
+   "lime_mg": 0.0,
+   "lav_mg": 0.10283102631422418,
+   "method": [
+    "dip",
+    "dip coat; mould = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+   ],
+   "tol_mm": 0.075,
+   "warnings": [
+    "the isomalt part's surface remelts and fuses with the new coat: fine for one material, but keep contact short so aroma does not migrate across the boundary [ASSUMPTION]"
+   ],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 2.87 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 2.87 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage3_isomalt_D11.32_half_A.stl",
+    "direct/stage3_isomalt_D11.32_half_B.stl",
+    "silicone/stage3_isomalt_D11.32_master_A.stl",
+    "silicone/stage3_isomalt_D11.32_master_B.stl",
+    "silicone/stage3_isomalt_D11.32_frame.stl"
+   ],
+   "block": [
+    27.3537594,
+    27.3537594,
+    17.3537594
+   ],
+   "silicone_ml": 8.353803497691281,
+   "colour": "#C39B9E",
+   "aroma_label": "lavender",
+   "sub_doses": null
+  },
+  {
+   "stage": 4,
+   "coat_from_surface": 1,
+   "material": "gelatin",
+   "r_out": 6.0,
+   "r_in": 5.6599,
+   "thickness": 0.3400999999999996,
+   "outer_d": 12.0,
+   "cavity_d": 12.035999999999998,
+   "allowance": 0.003,
+   "volume_mm3": 145.30123428283844,
+   "mass_mg": 181.62654285354805,
+   "cum_mass_mg": 1282.7592773554643,
+   "lime_share": 0.9999999999989999,
+   "lav_share": 0.0,
+   "lime_mg": 1.9999999999979998,
+   "lav_mg": 0.0,
+   "method": [
+    "dip",
+    "dip coat; mould = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+   ],
+   "tol_mm": 0.1,
+   "warnings": [],
+   "centring": [
+    "3 standoffs in half A (1.00 mm posts touching the core at 3.11 mm from the axis)",
+    "needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin)",
+    "3 standoffs in half B (hold the core down against buoyancy, 3.11 mm from the axis)"
+   ],
+   "files": [
+    "direct/stage4_gelatin_D12.00_half_A.stl",
+    "direct/stage4_gelatin_D12.00_half_B.stl",
+    "silicone/stage4_gelatin_D12.00_master_A.stl",
+    "silicone/stage4_gelatin_D12.00_master_B.stl",
+    "silicone/stage4_gelatin_D12.00_frame.stl"
+   ],
+   "block": [
+    28.035999999999998,
+    28.035999999999998,
+    18.035999999999998
+   ],
+   "silicone_ml": 8.989882790405265,
+   "colour": "#94BC56",
+   "aroma_label": "lime",
+   "sub_doses": null
+  }
+ ]
+}

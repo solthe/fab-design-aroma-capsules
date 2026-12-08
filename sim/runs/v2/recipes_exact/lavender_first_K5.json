@@ -1,0 +1,70 @@
+{
+ "target": "lavender_first",
+ "source": "e30 core, best of 10 seeds (seed 7)",
+ "solver": "shell_exact",
+ "loss": 0.009362952783703804,
+ "f2": [
+  82.19602966308594,
+  59.9525032043457
+ ],
+ "onset": [
+  14.324522447506059,
+  1.0
+ ],
+ "peak": [
+  26.0,
+  5.0
+ ],
+ "design": [
+  {
+   "depth_mm": [
+    0.0,
+    0.4527
+   ],
+   "thickness_mm": 0.4527,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 1.0
+  },
+  {
+   "depth_mm": [
+    0.4527,
+    1.2973
+   ],
+   "thickness_mm": 0.8447,
+   "material": "gelatin",
+   "lime_mass": 0.012091699056327343,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    1.2973,
+    1.788
+   ],
+   "thickness_mm": 0.4907,
+   "material": "gelatin",
+   "lime_mass": 0.21815571188926697,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    1.788,
+    2.634
+   ],
+   "thickness_mm": 0.8459,
+   "material": "gelatin",
+   "lime_mass": 0.769752562046051,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    2.634,
+    6.0
+   ],
+   "thickness_mm": 3.366,
+   "material": "cocoa_butter",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  }
+ ]
+}

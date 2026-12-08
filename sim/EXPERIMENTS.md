@@ -1015,3 +1015,91 @@ in the simulator changes design conclusions.
 
 **Cost.** The exact solver needs about 1.5 ms per forward run, against about 100 ms+ for `aroma_sim` at
 dx 0.15. Steps 1-6 should take hours, not days, once the CPU is free.
+
+## E30 results, step 2: core re-optimisation on the exact solver (`e30_run.py`, `e30_core_analyse.py`; `runs/v2/e30/core_tables.md`, `figs/e30_core.png`)
+**Input -> output.** For each target, coat count K and minimum coat thickness, 10 seeds of cmaes_bl on the
+exact solver (3,500 designs each, ~4 ms per design) -> best-of-seeds and median loss, f2, onsets, and the new
+recipes (`runs/v2/recipes_exact/{target}_K5.json`, best of 10 seeds at K 5, t_min 0.3).
+**Design choices.** Same design vector, softmax depth map and dose QP as the old cmaes_bl, so differences come
+from the physics alone. 10 seeds instead of 3 (E6b asked whether one run finds the best basin). The old designs
+are also re-scored with the exact solver, which separates "old optimiser on smeared physics" from "the old
+numbers were optimistic".
+**Correction during the run.** The first E4 grid used K 8 at t_min 0.8 and 1.2 mm. Eight coats of >= 1.2 mm do
+not fit in R = 6 mm, so the softmax map allowed thinner coats than t_min, which made "no price of fabricability"
+look like a finding. These 80 runs were moved to `runs/v2/e30/core/invalid_Kt/`, `exact_bl.make_eval` now
+refuses K x t_min > R, and the runs were redone with K 6 at 0.8 mm and K 4 at 1.2 mm, as in the old E4.
+
+**E6 (loss vs coats, t_min 0.3; best / median of 10 seeds; old = old-solver median of 3 seeds, then the old
+design re-scored exactly):**
+
+| K | sequential | lavender first | burst then sustain | alternating |
+|---|---|---|---|---|
+| 2 | 0.066 / 0.066 (old 0.076 -> 0.066) | 0.056 / 0.056 (0.064 -> 0.056) | 0.101 / 0.101 (0.103 -> 0.102) | 0.103 / 0.103 (0.107 -> 0.103) |
+| 3 | 0.037 / 0.037 (0.052 -> 0.042) | 0.042 / 0.042 (0.053 -> 0.042) | 0.048 / 0.048 (0.051 -> 0.051) | 0.044 / 0.045 (0.057 -> 0.048) |
+| 4 | 0.019 / 0.019 (0.049 -> 0.038) | 0.010 / 0.010 (0.019 -> 0.023) | 0.035 / 0.035 (0.044 -> 0.039) | 0.028 / 0.029 (0.046 -> 0.030) |
+| 5 | 0.014 / 0.014 (0.029 -> 0.018) | 0.009 / 0.010 (0.016 -> 0.033) | 0.022 / 0.025 (0.037 -> 0.039) | 0.020 / 0.022 (0.038 -> 0.023) |
+| 6 | 0.013 / 0.014 (0.024 -> 0.023) | 0.009 / 0.009 (0.016 -> 0.033) | 0.021 / 0.021 (0.036 -> 0.035) | 0.015 / 0.022 (0.037 -> 0.022) |
+| 8 | 0.013 / 0.013 (0.025 -> 0.024) | 0.009 / 0.009 (0.016 -> 0.033) | 0.020 / 0.021 (0.031 -> 0.105) | 0.014 / 0.015 (0.035 -> 0.021) |
+
+**E4 (loss vs minimum coat thickness; K 8, 6 at 0.8 mm, 4 at 1.2 mm; best / median; old median):**
+
+| t_min (mm) | sequential | lavender first | burst then sustain | alternating |
+|---|---|---|---|---|
+| 0.1 | 0.013 / 0.013 (old 0.015) | 0.009 / 0.009 (0.011) | 0.017 / 0.018 (0.019) | 0.013 / 0.014 (0.021) |
+| 0.2 | 0.013 / 0.013 (0.015) | 0.009 / 0.009 (0.011) | 0.018 / 0.018 (0.020) | 0.014 / 0.015 (0.021) |
+| 0.3 | 0.013 / 0.013 (0.025) | 0.009 / 0.009 (0.016) | 0.020 / 0.021 (0.031) | 0.014 / 0.015 (0.035) |
+| 0.5 | 0.020 / 0.020 (0.033) | 0.010 / 0.010 (0.020) | 0.032 / 0.033 (0.045) | 0.015 / 0.015 (0.036) |
+| 0.8 | 0.047 / 0.047 (0.058) | 0.023 / 0.023 (0.034) | 0.056 / 0.056 (0.065) | 0.033 / 0.033 (0.050) |
+| 1.2 | 0.072 / 0.072 (0.084) | 0.055 / 0.055 (0.064) | 0.080 / 0.080 (0.089) | 0.046 / 0.046 (0.058) |
+
+**Graded doses within a coat** (K 5, each coat split into 4 sub-shells for the QP; best of 10): sequential
+0.0137 -> 0.0127, lavender first 0.0094 -> 0.0086, burst 0.0216 -> 0.0168, alternating 0.0201 -> 0.0125.
+
+**New recipes (K 5, t_min 0.3, uniform doses, best of 10 seeds):** sequential 0.0137 (f2 57/75, onsets
+1.0/12.7 s, peaks 4/20 s); lavender first 0.0094 (f2 82/60); burst then sustain 0.0216 (f2 46/89: lime fails);
+alternating 0.0201 (f2 61/67).
+
+**Verdicts.**
+- H3 (knee at 4-5 coats): **holds.** Gains after K 5 are <= 0.002 except alternating (0.020 -> 0.014 at K 8).
+- H2 (loss roughly doubles per process step): **holds only above 0.3 mm.** From 0.1 to 0.3 mm the loss is
+  flat for every target (the old solver said 0.015 -> 0.025 for sequential; that rise was front smear, which
+  hurts thin coats most). From 0.3 mm up it climbs 1.1-1.6x to 0.5 mm, 1.6-2.4x to 0.8 mm and 1.4-2.4x to
+  1.2 mm. Dip coating (0.3 mm) therefore loses nothing against panning (0.1-0.2 mm); moulding (1.2 mm)
+  costs 3.5-6x.
+- Seed reliability (E6b question): from K 5 up, 10 seeds agree within 0.002 in most cells. At K 3-4, single
+  runs still land in worse basins (sequential K 4: 0.019 to 0.037), so best-of-seeds matters for small K.
+- Old against exact: optimised capsules are 1.5-2x better than the old numbers. Old designs re-scored exactly
+  are worse than the re-optimised ones by up to 3.6x (lavender first K 5: 0.033 against 0.009), so designs
+  tuned on the smeared solver partly exploited the smear (E29).
+- Graded doses help on the exact solver (7-38%), most for alternating. Uniform-dose recipes are kept as the
+  deliverable because a graded dose within a 0.3-0.5 mm coat is hard to make; graded variants are logged.
+
+## E30 results, step 5: proposal checkup and lab predictions on the exact solver (`e30_checkup.py`; `runs/v2/e30/checkup.json`, `lab_predictions_exact.json`, `figs/e30_timing_map.png`)
+Same baselines and criteria as E25. Exact solver, sequential target (onset targets 1.0/11.4 s, peaks 5/20 s):
+mixed matrix loss 0.211 (fails every criterion), coated particle 0.110 (order and onsets pass, peaks fail),
+best-of-20 trial and error 0.64-0.94 over 5 seeds (fails), old recipe re-scored exactly 0.022 (all timing
+criteria pass, f2 55/71), new exact recipe 0.0138 (all pass, f2 57/74). Under +-10% one-at-a-time changes of
+every rate, the order, onsets within 3 s and peaks within 3 s hold for every case, and min f2 is 53.2 (the old
+solver gave 47). Random designs rarely hit the timing window: 0/2000 proposal-style 4-layer designs (>= 0.5 mm),
+and 1/2000 5-coat designs (>= 0.3 mm) hit both the onset and the peak windows. H8: **holds**, more strongly than
+on the old solver.
+
+## E33. A print kit for the capsules (`e33_printkit.py`, `e33_predict.py`, `e33_figs.py`; note `runs/v2/E33_PRINTKIT_NOTE.md`)
+The four 5-coat exact recipes turned into files a fab lab can use: one two-part spherical mould per coat for
+building the capsule inside out, as printed masters for food-grade platinum-silicone moulds (recommended) or as
+directly printed test moulds. Each mould has registration pins, a sprue with funnel, a vent, a needle hole and
+3-point standoffs that centre the previous part and hold it against buoyancy. Both halves print flat back down
+with no supports. Cavities carry a linear shrinkage allowance: gelatin 0.3% (water density, assumption),
+isomalt 0.3% (assumption), cocoa butter 2% (Lovegren & Feuge 1965). There is also a coloured multi-body 3MF
+cut-away teaching model at 4x, and a build sheet per recipe (BOM with masses and aroma doses, temperatures and
+set times from E7, risks, checks, predicted timing). Meshes are made with manifold3d booleans.
+Checks: 154/154 meshes watertight, manifold and support-free; assembled cavity volume within 1.5% of the intended
+sphere for all 20 moulds (0.31% without the standoffs).
+Findings: (1) most coats are thin. Of 16 coats only 4 are clearly castable (>= 1 mm), and 8 are < 0.5 mm and
+should be dip-coated with the mould as a gauge. The sequential and burst cores are about 1 mm across. (2) Pouring
+isomalt (about 125 C) onto a gelatin or cocoa-butter part is a real process risk. Isomalt cups joined around
+the part are offered as the alternative. (3) Build tolerance (exact solver, one boundary at a time): onsets stay
+within 1 s for boundary errors of 0.025 to >= 0.3 mm, tightest next to the inner aroma coat. f2 is far more
+sensitive: 25-50 µm costs 5 points on most boundaries. Measured f2 should therefore be expected below the design
+value even when the onsets are right.
+Figures: figs/e33_printkit.png, anim/e33_build.gif. Kit: runs/v2/printkit/ (README, BUILD.md per recipe, zips).

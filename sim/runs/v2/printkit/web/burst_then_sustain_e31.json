@@ -1,0 +1,101 @@
+{
+ "target": "burst_then_sustain",
+ "source": "runs/v2/e31/b/burst_then_sustain_s1.json",
+ "loss": 0.019538432359695435,
+ "regions": [
+  {
+   "body": "coat1_gelatin_blank",
+   "volume_mm3": 144.04,
+   "mass_mg": 180.0,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat2_cocoa_butter_blank",
+   "volume_mm3": 124.99,
+   "mass_mg": 113.7,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "cocoa_butter",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat3_isomalt_lavender",
+   "volume_mm3": 233.05,
+   "mass_mg": 337.9,
+   "lime_mg": 0.0,
+   "lavender_mg": 1.143,
+   "kind": "coat",
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.5717484354972839
+  },
+  {
+   "body": "coat4_gelatin_blank",
+   "volume_mm3": 305.64,
+   "mass_mg": 382.1,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "coat5_isomalt_blank",
+   "volume_mm3": 0.51,
+   "mass_mg": 0.7,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.0,
+   "kind": "coat",
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "body": "pockets_gelatin_lavender",
+   "volume_mm3": 87.06,
+   "mass_mg": 108.8,
+   "lime_mg": 0.0,
+   "lavender_mg": 0.857,
+   "kind": "pockets",
+   "n": 26,
+   "radius_mm": 0.9280931949615479,
+   "depth_mm": 2.287780284881592,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.42825156450271606
+  },
+  {
+   "body": "channels_gelatin_lime",
+   "volume_mm3": 9.48,
+   "mass_mg": 11.9,
+   "lime_mg": 2.0,
+   "lavender_mg": 0.0,
+   "kind": "channels",
+   "n": 12,
+   "radius_mm": 0.9530613422393799,
+   "depth_mm": 0.31520316004753113,
+   "material": "gelatin",
+   "lime_mass": 1.0,
+   "lavender_mass": 0.0
+  }
+ ],
+ "glb": "web/burst_then_sustain_e31_capsule.glb",
+ "glb_kb": 185.1,
+ "colours": [
+  "#F4A3A8",
+  "#8D5B3E",
+  "#AB80C0",
+  "#F4A3A8",
+  "#E9C46A",
+  "#B17CCA",
+  "#94BC56"
+ ]
+}

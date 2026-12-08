@@ -55,9 +55,21 @@ def mirror(a):   # (nr, nz, ...) -> (nz, 2 nr, ...) full slice, r horizontal
     return np.concatenate([a[:, ::-1], a], 1)
 
 
+EXACT = True   # E29/E30: exact concentric-coat solver (no front diffusion); False = old aroma_sim
+
+
 def simulate(pr, desc):
-    p = desc_to_params(desc, pr.grid); out = pr.sim_j(p)
-    return {k: np.asarray(v) for k, v in out.items() if k in ("t", "C", "phi")}
+    if not EXACT:
+        p = desc_to_params(desc, pr.grid); out = pr.sim_j(p)
+        return {k: np.asarray(v) for k, v in out.items() if k in ("t", "C", "phi")}
+    import shell_exact as SE, exact_bl as EB
+    C = EB.exact_curves(desc, pr.cfg)
+    th = np.array([r["thickness_mm"] for r in desc], np.float32); mats = np.array([SE.MATS.index(r["material"]) for r in desc])
+    d = np.asarray(SE.front_depth(th, mats, SE.rates_of(pr.cfg), pr.cfg))
+    depth = pr.cfg.R_cap - np.asarray(pr.grid["rho"])                     # cell depth below the surface
+    h = pr.cfg.dx
+    phi = np.clip((depth[None] - d[:, None, None]) / h + 0.5, 0, 1) * (depth[None] >= -0.5 * h)
+    return dict(t=np.asarray(pr.t), C=C, phi=phi)
 
 
 def cumshare(C, dt):
@@ -122,15 +134,17 @@ def animate(name, tn, runs, title, fps=12):
 
 if __name__ == "__main__":
     mode, tn = sys.argv[1], sys.argv[2]
-    desc = json.load(open(f"runs/v2/recipes/{tn}_K5.json"))["design"]
+    src = sys.argv[3] if len(sys.argv) > 3 else f"runs/v2/recipes/{tn}_K5.json"     # e.g. runs/v2/recipes_exact/...
+    desc = json.load(open(src))["design"]
+    tag = "_exact" if EXACT else ""
     base = Cm.lit_fast()
     if mode == "recipe":
         pr = setup(tn, base)
-        animate(f"recipe_{tn}", tn, [("5-coat recipe, typical eater", pr, desc, simulate(pr, desc))],
+        animate(f"recipe_{tn}{tag}", tn, [("5-coat recipe, typical eater", pr, desc, simulate(pr, desc))],
                 f"Candidate deliverable: 5-coat dip-coated capsule, target '{tn}'")
     elif mode == "eaters":
         runs = []
         for f, lab in ((0.7, "slow gelatin eater (x0.7)"), (1.0, "typical eater"), (1.4, "fast gelatin eater (x1.4)")):
             pr = setup(tn, dataclasses.replace(base, speeds=(base.speeds[0], base.speeds[1] * f, base.speeds[2])))
             runs.append((lab, pr, desc, simulate(pr, desc)))
-        animate(f"eaters_{tn}", tn, runs, "One capsule, three eaters: why a size chart is needed")
+        animate(f"eaters_{tn}{tag}", tn, runs, "One capsule, three eaters: why a size chart is needed")
