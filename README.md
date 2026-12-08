@@ -2,6 +2,8 @@
 
 MIT 6.4420 (Computational Design and Fabrication) project. Branch `sim-v2` holds the current work.
 
+**Course submission:** the [final report (PDF)](report/main.pdf) with its LaTeX source in [`report/`](report/), the [talk](presentation/deck.pptx) and how to [reproduce](#4-reproduce) every result.
+
 **Start here:** the interactive website, https://solthe.github.io/fab-design-aroma-capsules/ (GitHub Pages, built from `walkthrough/` by `.github/workflows/pages.yml`) · the [full report](REPORT.md) · the interactive walkthrough in [`walkthrough/`](walkthrough/)
 (live simulator, 3D model, build guide; open `walkthrough/index.html` through a local web server) · the
 [print kit](sim/runs/v2/printkit/) · the [experiment log](sim/EXPERIMENTS.md) (E1–E33, including failures
@@ -164,20 +166,47 @@ collapse.
 | done | **E33:** print kit (moulds, silicone masters, display models, build sheets) |
 | done | Walkthrough page (`walkthrough/`) and full report (`REPORT.md`) |
 | done | **E32** improvements: enumeration, tolerance, new materials, many training eaters; lab protocol and build sheets updated (metered dosing, 4-coat option) |
-| running | Old-solver jobs being recorded (E16, E6b, E27b, E28) |
+| done | **E34:** same-budget baselines and a PILL-CoDe-style gradient method. **E35:** certified lower bound by branch and bound |
 | next | Lab: coupon tests of the three dissolution speeds and of fracture, then build the sequential capsule and compare with the predictions (lavender onset 12.7 s; 8.2–26.8 s across eaters) |
 
 ## 4. Reproduce
 
+Everything below runs on CPU. Python 3.12, from the `sim/` folder, with `export JAX_PLATFORMS=cpu`. The run
+files of every result are in the repository, so the analysis and figure steps work without rerunning the
+optimisations. The optimisations are deterministic: rerunning `sequential`, K = 5, seed 0 gives the stored loss
+0.013834 and f2 57.3 / 74.0 exactly (24 s on one core).
+
 ```bash
-cd sim && pip install -r requirements.txt
-python demo.py                                # one capsule, curves and snapshots
-python bench.py --methods cmaes_bl --targets sequential --seeds 0 --budget 3500 --K 6 --out runs/v2/try.jsonl
-python anim_capsule.py recipe sequential runs/v2/recipes_exact/sequential_K5.json   # the animation above
-python anim_capsule.py eaters sequential      # one capsule, slow / typical / fast eater
+cd sim
+pip install -r requirements.txt          # core: simulator, optimiser, bounds, print kit
+pip install -r requirements-extra.txt    # optional: BO baseline, talk and report figures
+export JAX_PLATFORMS=cpu
+python demo.py                           # one capsule: curves and snapshots
 ```
 
-Run with `JAX_PLATFORMS=cpu` on CPU. The interactive results page is built by `sim/export_page_data.py` into `page/`.
+| result in the report and talk | command (from `sim/`) | output |
+|---|---|---|
+| Recipes, Table 3, coats and thickness ablations, Table 5 (E30, 480 runs of 3,500 designs) | `xargs -P 10 -L 1 python e30_run.py < runs/v2/e30/core/jobs.txt` (each line: target K seed t_min nsub budget), then `python e30_core_analyse.py` | `runs/v2/e30/core/*.json`, `runs/v2/recipes_exact/*_K5.json` |
+| Comparison at equal budget, Table 4 and Figure 10 (E34) | `xargs -P 12 -L 1 python e34_baselines.py < runs/v2/e34/jobs.txt`, `xargs -P 8 -L 1 python e34_pillcode.py < runs/v2/e34/jobs_pill.txt`, then `python e34_analyse.py` | `runs/v2/e34/table.md`, `summary.json` |
+| Certified lower bound, Figure 8 (E35) | `python novelty/bnb_run.py <target> 4000 4` for each target, `python novelty/r2_validity.py <i> 4` for i = 0..3 | `runs/v2/novelty/r2_bnb_*.json`, `r2_valid_*.json` |
+| Timing map, Figure 9 | `python novelty/r2_map.py <i> 4` for i = 0..3 | `runs/v2/novelty/r2_map_*.json` |
+| 3D solver check, Figure 4 | `python ../presentation/scripts/check_3d.py` | `presentation/data/check_3d.json` |
+| Simulated eaters and size charts (sim-to-real, Table 2) | `python e30_fresh.py`, then `python e30_analyse.py` | `runs/v2/e30/eaters/` |
+| Print kit (moulds, build sheets) | `python e33_printkit.py` | `runs/v2/printkit/` |
+| Every other experiment (E0 to E35) | the script and command named in its entry | see `sim/EXPERIMENTS.md` |
+
+Figures, report and talk (from the project folder):
+
+```bash
+python presentation/scripts/make_figs.py report      # report/figures/*.pdf
+python presentation/scripts/make_figs.py slide       # presentation/figures/*.png and the results video
+python .claude/skills/final-report/scripts/build_report.py report        # report/main.pdf (tectonic or latexmk)
+python .claude/skills/final-presentation/scripts/build_deck.py presentation/outline.md presentation/deck.pptx
+python presentation/scripts/add_qr.py presentation/deck.pptx             # title-slide QR code (needs node)
+```
+
+The interactive results page is built by `sim/export_page_data.py` into `page/`, and the website by
+`sim/export_walkthrough_data.py` into `walkthrough/`.
 
 | folder | contents |
 |---|---|

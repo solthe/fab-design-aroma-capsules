@@ -166,11 +166,9 @@ seconds: 55
 video: figures/results_sequential.mp4 | figures/results_sequential_poster.png
 figure: figures/convergence.png | best loss vs. evaluations, 10 seeds
 notes:
-Left, the video: the capsule dissolves from the outside in (front depth from the exact solver), and the curves draw
-in against the dashed target as each coat goes. The plain isomalt core is what is left at 45 s.
+Left: the capsule dissolves from the outside in, and its curves draw in against the dashed target.
 The sequential recipe: lime onset 1.0 s, lavender onset 12.7 s (target 11.4), peaks at 4 and 20 s, f2 57 for
-lime and 75 for lavender, both pass (recipes_exact/sequential_K5.json). All four targets: losses 0.0137 /
-0.0094 / 0.0216 / 0.0201. Three pass f2, and burst fails for lime (46, at a proven bound of 47.4, E17). Right: convergence,
+lime and 75 for lavender, both pass (recipes_exact/sequential_K5.json). Three of four targets pass f2, and burst cannot (next slide). Right: convergence,
 median and min-max band over 10 seeds. Seeds agree within 0.0002 on sequential. Verification: under +-10%
 change of every rate all timing criteria hold (min f2 53), and the 3D solver agrees within 0.0006 in loss.
 
@@ -191,8 +189,8 @@ items: comparison
 seconds: 50
 figure: figures/comparison_targets.png | as built we lose on burst to graded doses, with 4 doses per coat we win all four
 notes:
-Same exact solver, same budget, 10 seeds each (sim/runs/v2/e34/table.md). Light blue: ours with 4 doses per coat, dark blue: ours as built, 1 per coat. Prior design families under our model
-(sequential): mixed matrix 0.211, coated particle 0.110, ours 0.0137. Baselines: random and Sobol sampling
+Same exact solver, same budget, 10 seeds each (sim/runs/v2/e34/table.md). Dark blue: ours as built, light blue: 4
+doses per coat. Prior design families (sequential): mixed matrix 0.211, coated particle 0.110, ours 0.0137. Baselines: random and Sobol sampling
 with the same exact dose QP are 7 to 36% worse. CMA-ES without the QP has seeds 3 to 5 times worse. The
 PILL-CoDe-style gradient method, re-implemented on our solver, is 1.2 to 2.4 times worse on three targets but
 beats us on burst (0.021 vs 0.025). Why: its 20 shells carry 20 graded doses. With the same 20 dose regions

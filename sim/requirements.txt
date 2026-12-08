@@ -1,7 +1,12 @@
-jax==0.4.30
-jaxlib==0.4.30
-numpy==2.0.2
-scipy==1.13.1
-optax==0.2.4
-matplotlib==3.9.4
-pytest==8.4.2
+# Python 3.12. The versions the results in the report were computed with (envs/aroma).
+jax==0.12.1
+jaxlib==0.12.1
+numpy==2.5.5
+scipy==1.18.1
+optax==0.2.9
+cma==4.6.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+trimesh==5.2.2
+manifold3d==3.5.5
+pytest==9.2.0

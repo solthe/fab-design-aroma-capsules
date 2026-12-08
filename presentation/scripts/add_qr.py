@@ -3,15 +3,15 @@
 Run after build_deck.py (which this does not change). Input: the deck, the site URL. The QR matrix comes from
 qr_matrix.js (npm's vendored QR encoder, level M); it is drawn as figures/qr_site.png with a 4-module quiet zone.
 Output: the deck, updated in place.  Usage: python add_qr.py presentation/deck.pptx"""
-import json, subprocess, sys
+import json, os, shutil, subprocess, sys
 from PIL import Image
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 
-FAB = "/data/rbg/users/pblascof/compfab/fab"
+FAB = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 URL = "https://solthe.github.io/fab-design-aroma-capsules/"
-NODE = "/data/rbg/users/pblascof/envs/inverse/bin/node"
+NODE = os.environ.get("NODE", shutil.which("node") or "node")
 
 rows = json.loads(subprocess.run([NODE, f"{FAB}/presentation/scripts/qr_matrix.js", URL], capture_output=True, text=True, check=True).stdout)
 n, q, px = len(rows), 4, 20

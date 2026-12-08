@@ -18,7 +18,6 @@ Anastasios~N. Angelopoulos, Stephen Bates, Emmanuel~J. Cand\`es, Michael~I.
 Guillermo Angeris, Jelena Vu{\v{c}}kovi{\'c}, and Stephen Boyd.
 \newblock Computational bounds for photonic design, 2018.
 \newblock URL \url{https://arxiv.org/abs/1811.12936}.
-\newblock Bounds on the optimal value by Lagrange duality (abstract, p.~1).
 
 \bibitem[Carroll et~al.(1984)Carroll, Feinerman, Huzinec, and
   Piccolo]{us4485118gum}
@@ -63,7 +62,6 @@ Rahul~Kumar Padhy, Aaditya Chandrasekhar, and Amir~M. Mirzendehdel.
 \newblock \emph{Computer-Aided Design}, 199:\penalty0 104136, 2026.
 \newblock \doi{10.1016/j.cad.2026.104136}.
 \newblock URL \url{https://arxiv.org/abs/2512.09154}.
-\newblock PDF is the arXiv version (v2); v1 was titled PILLTOP.
 
 \bibitem[Sethian(1996)]{sethian1996fastmarching}
 James~A. Sethian.
@@ -73,9 +71,6 @@ James~A. Sethian.
 \newblock \doi{10.1073/pnas.93.4.1591}.
 \newblock URL
   \url{https://math.berkeley.edu/~sethian/2006/Papers/sethian.fastmarching.pdf}.
-\newblock PDF is the author's preprint (Oct. 1995, submitted to PNAS) from the
-  author's page; its text layer is not extractable, so sources.py check cannot
-  match the title (checked by eye: title matches).
 
 \bibitem[Shen et~al.(2026)Shen, He, Li, Chen, Sun, Jiang, Zhang, Wu, Wang, Lu,
   Wang, Cai, and Xu]{shen2026multiscale}

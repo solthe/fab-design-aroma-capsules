@@ -1,14 +1,15 @@
 """Forward-model check for the talk/report: the 4 exact recipes simulated by the exact concentric solver
 (shell_exact, closed form) and by the independent 3D voxel eikonal solver (e31_core, Godunov sweeps, octant
 symmetry) at dx = 0.2, 0.15, 0.1 mm. Output: presentation/data/check_3d.json (curves, losses, max diffs, wall)."""
-import json, sys, time
-sys.path.insert(0, "/data/rbg/users/pblascof/compfab/fab/sim")
+import json, os, sys, time
+FAB = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, f"{FAB}/sim")
 import numpy as np, jax.numpy as jnp
 import common as Cm, shell_exact as SE, e31_core as E3, optimize as O, exact_bl as EB
 
 out = {}
 for tn in Cm.TARGETS:
-    rec = json.load(open(f"/data/rbg/users/pblascof/compfab/fab/sim/runs/v2/recipes_exact/{tn}_K5.json"))
+    rec = json.load(open(f"{FAB}/sim/runs/v2/recipes_exact/{tn}_K5.json"))
     pr = Cm.Problem(tn); cfg = pr.cfg; th, mats, doses = SE.from_desc(rec["design"])
     t0 = time.time(); Cx = np.asarray(EB.exact_curves(rec["design"], cfg)); tx = time.time() - t0
     m = doses / doses.sum(0, keepdims=True) * np.asarray(cfg.amounts)[None]
@@ -26,4 +27,4 @@ for tn in Cm.TARGETS:
                                  maxdiff_rel=float(np.abs(C - Cx).max() / Cx.max()), wall_s=tw)
         print(tn, dx, r["vox"][str(dx)]["loss"], r["exact"]["loss"], r["vox"][str(dx)]["maxdiff_rel"], round(tw, 1), flush=True)
     out[tn] = r
-json.dump(out, open("/data/rbg/users/pblascof/compfab/fab/presentation/data/check_3d.json", "w"))
+json.dump(out, open(f"{FAB}/presentation/data/check_3d.json", "w"))

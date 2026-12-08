@@ -9,7 +9,7 @@ presentation/data/perfspace.json (made here on first use; 2,000 random 5-coat de
 import glob, json, os, sys
 import numpy as np
 
-FAB = "/data/rbg/users/pblascof/compfab/fab"
+FAB = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MODE = sys.argv[1] if len(sys.argv) > 1 else "slide"
 ONLY = set(sys.argv[2:])
 if MODE == "slide":

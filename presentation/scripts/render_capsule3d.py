@@ -8,7 +8,7 @@ Usage (Playwright env): PLAYWRIGHT_BROWSERS_PATH=... python -I render_capsule3d.
 import os, shutil, subprocess, sys, tempfile, time
 from playwright.sync_api import sync_playwright
 
-FAB = "/data/rbg/users/pblascof/compfab/fab"
+FAB = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 tmp = tempfile.mkdtemp()
 shutil.copy(f"{FAB}/presentation/scripts/render_capsule3d.html", f"{tmp}/index.html")
 shutil.copy(f"{FAB}/walkthrough/capsule3d-render.js", tmp)

@@ -1,0 +1,9 @@
+# Optional. BO baseline (E3, E34 bo_bl): torch, botorch, gpytorch.
+# Talk and report figures and checks (presentation/scripts, .claude/skills): python-pptx, pillow, pymupdf, imageio-ffmpeg.
+torch==2.15.0
+botorch==0.18.1
+gpytorch==1.15.2
+python-pptx==1.0.2
+pillow==13.0.0
+pymupdf==2.2
+imageio-ffmpeg==0.8.2
