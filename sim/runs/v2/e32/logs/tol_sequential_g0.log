@@ -1,0 +1,4 @@
+{"target": "sequential", "seed": 1, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.013823449611663818, "wall_s": 23.613422632217407}
+{"target": "sequential", "seed": 2, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.013730645179748535, "wall_s": 12.108831405639648}
+{"target": "sequential", "seed": 3, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.013826251029968262, "wall_s": 11.85471796989441}
+{"target": "sequential", "seed": 4, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.013801753520965576, "wall_s": 13.006654024124146}

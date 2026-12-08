@@ -49,28 +49,43 @@ not reachable, and the target needs to be slowed rather than the capsule changed
 
 ## Stage C: build the sequential capsule and compare release
 
-Build the 5-coat recipe at 0.3 mm minimum coat (`sim/runs/v2/recipes/sequential_K5.md`), listed from
-the outside in:
+> **Updated 2026-12-08 for the exact solver (E29/E30) and E32.** The recipe and predictions below replace the
+> old-solver ones (lavender onset 9.4 s, band 5.6-11.9 s), which were biased early by front smear in `aroma_sim`.
 
-1. gelatin + lime, 0.37 mm;
-2. blank gelatin, 0.99 mm;
-3. gelatin + lavender, 0.35 mm;
-4. isomalt, 3.07 mm;
-5. gelatin core, 1.23 mm.
+Build the 5-coat exact recipe at 0.3 mm minimum coat (`sim/runs/v2/recipes_exact/sequential_K5.json`;
+build sheet and moulds in `sim/runs/v2/printkit/sequential/BUILD.md`), listed from the outside in:
+
+1. gelatin + all the lime, 0.34 mm;
+2. isomalt + 5% of the lavender, 0.44 mm;
+3. isomalt + 95% of the lavender, 0.38 mm;
+4. blank isomalt, 4.34 mm;
+5. gelatin core, about 1 mm across.
+
+A 4-coat variant has the same loss (0.0137) and an indistinguishable eater pass share (E32a): 0.34 mm gelatin
++ lime, 0.86 mm gelatin delay (4% of the lavender), 0.38 mm isomalt + 96% of the lavender, on a 4.4 mm gelatin
+core (`sim/runs/v2/e32/recipes_K4/`). It saves one dip. Either may be built; record which.
+
+**Load the aroma by metered mass, not by bath concentration (E32b).** Weigh the part before and after every
+coat. Add each coat's aroma dose by pipette or spray as a mass, or set the next bath's concentration from the
+weighed coat mass. In simulation, dipping in a bath of fixed aroma concentration with 15% thickness variation
+drops the pass probability at the typical eater from 100% to 8%, because a thick coat also carries too much
+aroma. Metered doses keep it at 94%. Record every coat's mass and aroma mass.
 
 Coat thicknesses should be checked on a sacrificial capsule cut in half. Discard capsules with any coat
 more than 20% off. Use 3 capsules for headspace and 3 for each panel taster.
 
-Simulated predictions:
+Simulated predictions (exact solver, `sim/runs/v2/e30/lab_predictions_exact.json`):
 - **At nominal rates:**
-  - lime onset (10% of its peak) at 1 s, peak at 5 s;
-  - lavender onset at 9.4 s, peak at 19 s;
+  - lime onset (10% of its peak) at 1.0 s, peak at 4 s;
+  - lavender onset at 12.7 s, peak at 20 s;
   - the target lavender onset is 11.4 s.
-- **Over plausible eaters (10th-90th percentile, 256 fresh draws, E20):**
-  - lavender onset 5.6-11.9 s;
-  - lavender peak 10-24 s.
-- **Lavender onset vs gelatin speed:** 12.1 s at 0.75x and 7.8 s at 1.25x. A measured onset can
-  therefore be inverted into an effective gelatin speed.
+- **Over plausible eaters (10th-90th percentile, 256 fresh draws):**
+  - lavender onset 8.2-26.8 s (median 13.3 s);
+  - lavender peak 12-41 s.
+- **Lavender onset vs gelatin speed:** 14.0 s at 0.75x and 12.2 s at 1.25x. This recipe's lavender is
+  timed by isomalt, so gelatin speed matters little; the isomalt chew factor and speed dominate its
+  variance (E30b Sobol). A measured onset therefore mainly informs the isomalt rates; measure isomalt
+  dissolution in stage A as well (same disc method, 0.3-0.5 mm isomalt films).
 
 Measurement, one of:
 - **Headspace:** a chewing simulator, sampled every 1 s for 60 s, with a GC or PID reading per aroma.
@@ -80,12 +95,11 @@ Measurement, one of:
 | criterion, fixed now | pass if |
 |---|---|
 | order | lime is detected before lavender in at least 5 of 6 runs |
-| lavender onset | within ±2 s of the prediction made with stage A/B rates; or, without them, inside the 5.6-11.9 s eater band |
+| lavender onset | within ±2 s of the prediction made with stage A/B rates; or, without them, inside the 8.2-26.8 s eater band |
 | shape (headspace only) | f2-style similarity of cumulative release (as in E20, with both the all-points and the FDA-rule version) ≥ 50 for each aroma, measured against the simulation with the fitted rates |
 
 If the order fails, the timing mechanism itself is in doubt, since erosion of an isomalt timer should
-dominate. If the order holds but onset is off, refit v_gel from the onset (inverting the relationship
-above) and check whether it agrees with stage A. Disagreement points to a missing mechanism, for example
+dominate. If the order holds but onset is off, refit the isomalt rates (and v_gel) from the onset and check whether it agrees with stage A. Disagreement points to a missing mechanism, for example
 swelling or coat cracking. In that case, fit a model-discrepancy term (Kennedy & O'Hagan 2001) rather
 than forcing the rates.
 

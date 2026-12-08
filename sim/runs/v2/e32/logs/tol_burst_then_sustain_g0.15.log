@@ -1,0 +1,5 @@
+{"target": "burst_then_sustain", "seed": 0, "sigma_train": 0.15, "S": 64, "budget": 3500, "train_obj": 0.06864708662033081, "wall_s": 156.62089896202087}
+{"target": "burst_then_sustain", "seed": 1, "sigma_train": 0.15, "S": 64, "budget": 3500, "train_obj": 0.07170975208282471, "wall_s": 130.25360298156738}
+{"target": "burst_then_sustain", "seed": 2, "sigma_train": 0.15, "S": 64, "budget": 3500, "train_obj": 0.06560325622558594, "wall_s": 120.0904803276062}
+{"target": "burst_then_sustain", "seed": 3, "sigma_train": 0.15, "S": 64, "budget": 3500, "train_obj": 0.06555402278900146, "wall_s": 123.08542132377625}
+{"target": "burst_then_sustain", "seed": 4, "sigma_train": 0.15, "S": 64, "budget": 3500, "train_obj": 0.06566256284713745, "wall_s": 120.80055046081543}

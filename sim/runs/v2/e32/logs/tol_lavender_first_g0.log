@@ -1,0 +1,4 @@
+{"target": "lavender_first", "seed": 1, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.009793221950531006, "wall_s": 20.831632375717163}
+{"target": "lavender_first", "seed": 2, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.00996708869934082, "wall_s": 9.522477626800537}
+{"target": "lavender_first", "seed": 3, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.009857594966888428, "wall_s": 9.05875825881958}
+{"target": "lavender_first", "seed": 4, "sigma_train": 0.0, "S": 64, "budget": 3500, "train_obj": 0.009751319885253906, "wall_s": 10.033710718154907}

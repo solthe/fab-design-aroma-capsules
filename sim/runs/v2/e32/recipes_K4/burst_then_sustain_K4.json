@@ -1,0 +1,75 @@
+{
+ "target": "burst_then_sustain",
+ "source": "E32a: all 81 material sequences x Sobol starts + exact-gradient L-BFGS (e32_gap.py)",
+ "solver": "shell_exact",
+ "t_min": 0.3,
+ "loss": 0.021313835626088847,
+ "f2": [
+  45.74405826186693,
+  88.63755895414975
+ ],
+ "onset": [
+  1.0,
+  13.759656778621427
+ ],
+ "peak": [
+  4.0,
+  26.0
+ ],
+ "tol_0p15": {
+  "dip_bath": {
+   "mean": 0.07438748158523095,
+   "pass_": 0.0
+  },
+  "metered": {
+   "mean": 0.03575012686412832,
+   "pass_": 0.00048828125
+  }
+ },
+ "eaters_256": {
+  "pass_": 0.1640625,
+  "p50": 0.12132492876863893
+ },
+ "design": [
+  {
+   "depth_mm": [
+    0.0,
+    0.3004
+   ],
+   "thickness_mm": 0.3004,
+   "material": "gelatin",
+   "lime_mass": 1.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.3004,
+    0.6696
+   ],
+   "thickness_mm": 0.3692,
+   "material": "cocoa_butter",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.6696,
+    2.1346
+   ],
+   "thickness_mm": 1.465,
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 1.0
+  },
+  {
+   "depth_mm": [
+    2.1346,
+    6.0
+   ],
+   "thickness_mm": 3.8654,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  }
+ ]
+}

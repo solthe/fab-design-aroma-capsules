@@ -169,8 +169,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 </div>
 <div class="leg" id="tLeg" style="margin-bottom:10px"></div>
 <div class="two">
-<figure class="panel"><h3>Five coats is the knee</h3><div class="fig" style="min-height:260px"><svg id="kPlot" role="img" aria-label="Loss against number of coats"></svg></div>
-<figcaption>Best loss of 10 seeds against the number of coats (coats at least 0.3 mm). Gains flatten after 5; 2 coats cannot make a timeline at all.</figcaption></figure>
+<figure class="panel"><h3>Four to five coats is the knee</h3><div class="fig" style="min-height:260px"><svg id="kPlot" role="img" aria-label="Loss against number of coats"></svg></div>
+<figcaption>Best loss of 10 CMA-ES seeds against the number of coats (coats at least 0.3 mm). Gains flatten after 5; 2 coats cannot make a timeline. Exhaustive enumeration later found 4 coats already enough for three targets (E32a): the optimiser could not reach thin coats at small K.</figcaption></figure>
 <figure class="panel"><h3>Thin coats are free up to 0.3 mm</h3><div class="fig" style="min-height:260px"><svg id="tPlot" role="img" aria-label="Loss against minimum coat thickness"></svg></div>
 <figcaption>Best loss against the thinnest coat a process can make (8 coats; 6 at 0.8 mm and 4 at 1.2 mm, because more do not fit). Dip coating (0.3 mm) loses nothing against panning; moulding (1.2 mm) costs 3–6×.</figcaption></figure>
 </div>
@@ -212,8 +212,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <p class="note" style="margin-top:8px">Expected loss over held-out fracture scenarios (0–3 cracks with probabilities 25/35/25/15%), dx 0.1 mm. Robust designs were optimised over a separate training set of crack scenarios (E31a).</p>
 <p>The sequential capsule shrugs off cracks (only 18% worse) because its buried lavender sits in slow isomalt. Lavender-first is fragile: a crack makes it 4.7× worse. Re-designing against cracks cuts that by two thirds and costs little on an intact capsule. Burst and alternating stay hard either way.</p>
 </div>
-<figure><img class="anim" src="anim/e31_robust_burst_then_sustain.gif" alt="3D simulation of a cracked capsule releasing aroma" loading="lazy">
-<figcaption>3D voxel simulation of a cracked capsule (E31). Saliva enters along the fracture planes, so inner coats start early.</figcaption></figure>
+<figure><img class="anim" src="anim/e31_robust_alternating.gif" alt="Two cracked capsules side by side in a 3D simulation" loading="lazy">
+<figcaption>The same two-crack bite hitting the exact alternating optimum (left) and the fracture-robust design (right), 3D voxel solver (E31). Saliva runs along the cracks, so inner coats start early; the robust design keeps its late aroma in thick, slow layers.</figcaption></figure>
 </div>
 </div></section>
 
@@ -238,8 +238,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <li><b>Check the scale first.</b> Printers make cavities 0.05–0.2 mm small. Cast one blank sphere per mould, measure it with calipers, and correct the slicer scale.</li>
 <li><b>Make the core.</b> Small cores (about 1 mm) are below FDM resolution: drop-form them, or use a resin-printed or silicone mould.</li>
 <li><b>Coat by stage.</b> Thick coats (1 mm or more) are cast in the stage mould around the previous part, centred on its needle and posts. Coats under 0.5 mm are dip-coated, and the mould becomes a go/no-go gauge.</li>
-<li><b>Mix the aroma cool.</b> Isomalt melts at 160 °C; let it cool to 120–130 °C before stirring in the aroma (limonene boils at 176 °C). Gelatin pours at 35–50 °C; chill it at 4–10 °C.</li>
-<li><b>Weigh and measure every stage.</b> The build sheet gives each stage's expected mass and diameter. Coat boundaries next to an aroma coat need ±25–50 µm to keep f2; the onsets tolerate far more.</li>
+<li><b>Dose the aroma by weight, not by bath.</b> Weigh the part after each coat and add that coat's aroma as a measured mass. A bath of fixed concentration ties the dose to the coat's thickness: with 15% thickness variation the pass rate at the typical eater falls to 8–25%, against 82–95% with metered doses (E32b). Add aroma to isomalt only after cooling it from 160 °C to 120–130 °C (limonene boils at 176 °C).</li>
+<li><b>Weigh and measure every stage.</b> The build sheet gives each stage's expected mass and diameter; gelatin pours at 35–50 °C and sets at 4–10 °C. Coat boundaries next to an aroma coat need ±25–50 µm to keep f2; the onsets tolerate far more.</li>
 </ol>
 <div class="warn"><b>Hot isomalt melts what is under it.</b> Pouring at about 125 °C onto a gelatin or cocoa-butter part softens its surface. Chill the part first, or cast two isomalt cups with the plug STL and join them around the part.</div>
 </div>
@@ -268,12 +268,13 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <ul>
 <li><b>Solid:</b> the physics is exact for concentric coats and matches the 3D solver; the optimiser finds the same answer from most seeds; five coats at 0.3 mm meet the proposal's timing.</li>
 <li><b>Assumed:</b> material speeds and fat retention come from the literature, not our own measurements. One lab calibration (docs/LAB_PROTOCOL.md) would pin them down.</li>
-<li><b>Hard:</b> a sharp burst needs a faster-dissolving material than any of the three, and personalisation only helps if an eater's rates can be measured.</li>
+<li><b>Hard:</b> a sharp burst needs a faster-dissolving material than any of the three (whipped gelatin at 3× speed would do it, untested), and personalisation only helps if an eater's rates can be measured.</li>
 </ul>
 </div>
 <div>
 <h2>Next steps</h2>
-<p>Measure the three dissolution speeds in a 3-capsule lab test. Then print the silicone masters for the sequential recipe and check the onsets against the predictions above. The improvement studies (gradient design, many-eater robustness, tolerance-aware design) are logged in the report and the experiment log.</p>
+<p>Measure the dissolution speeds on coupons (isomalt first: it times this recipe's lavender), then print the silicone masters for the sequential recipe, build it with weighed aroma doses, and check the onsets against the predictions above.</p>
+<p>Improvement studies (E32): 4 coats are enough for three timelines; dosing by weight matters more than any design change; whipped gelatin is the only route found to a burst that passes; training on 512 eaters makes estimates honest but does not beat the size chart.</p>
 <p><a href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2">Repository</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/sim/EXPERIMENTS.md">Experiment log (E1–E33)</a> · <a href="https://github.com/solthe/fab-design-aroma-capsules/blob/sim-v2/REPORT.md">Full report</a></p>
 </div>
 </div></section>

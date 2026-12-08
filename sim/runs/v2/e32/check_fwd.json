@@ -1,0 +1,23 @@
+{
+ "sequential": {
+  "stored": 0.01371845230460167,
+  "recomputed": 0.013718452008598864,
+  "qp_reopt": 0.013718247413635254
+ },
+ "lavender_first": {
+  "stored": 0.009362952783703804,
+  "recomputed": 0.009362956749697091,
+  "qp_reopt": 0.009362876415252686
+ },
+ "burst_then_sustain": {
+  "stored": 0.02158924750983715,
+  "recomputed": 0.021589252893314783,
+  "qp_reopt": 0.021589338779449463
+ },
+ "alternating": {
+  "stored": 0.020064691081643105,
+  "recomputed": 0.0200646957484146,
+  "qp_reopt": 0.02006477117538452
+ },
+ "forward_max_rel_err": 0.0
+}

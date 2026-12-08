@@ -1,0 +1,4 @@
+stage 1 done 12s  best 0.03465
+stage 2 done 302s nfev 30067
+{"enum_best": 0.027739175995965815, "cmaes_best": 0.0277620722316253, "cmaes_median": 0.02850305227934244, "polished_best": 0.027747314276711954, "polished_median": 0.028066855909669033, "grid_best": null}
+done 315s

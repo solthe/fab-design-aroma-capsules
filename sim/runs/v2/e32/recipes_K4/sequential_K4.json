@@ -1,0 +1,75 @@
+{
+ "target": "sequential",
+ "source": "E32a: all 81 material sequences x Sobol starts + exact-gradient L-BFGS (e32_gap.py)",
+ "solver": "shell_exact",
+ "t_min": 0.3,
+ "loss": 0.01372146049257237,
+ "f2": [
+  57.311515966519536,
+  74.88265432005402
+ ],
+ "onset": [
+  1.0,
+  12.596037495493235
+ ],
+ "peak": [
+  4.0,
+  20.0
+ ],
+ "tol_0p15": {
+  "dip_bath": {
+   "mean": 0.05986315429174569,
+   "pass_": 0.172607421875
+  },
+  "metered": {
+   "mean": 0.020853996860608244,
+   "pass_": 0.937255859375
+  }
+ },
+ "eaters_256": {
+  "pass_": 0.25,
+  "p50": 0.06177777042948261
+ },
+ "design": [
+  {
+   "depth_mm": [
+    0.0,
+    0.3401
+   ],
+   "thickness_mm": 0.3401,
+   "material": "gelatin",
+   "lime_mass": 1.0,
+   "lavender_mass": 0.0
+  },
+  {
+   "depth_mm": [
+    0.3401,
+    1.2029
+   ],
+   "thickness_mm": 0.8628,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.043912163199219374
+  },
+  {
+   "depth_mm": [
+    1.2029,
+    1.587
+   ],
+   "thickness_mm": 0.3841,
+   "material": "isomalt",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.9560878368007807
+  },
+  {
+   "depth_mm": [
+    1.587,
+    6.0
+   ],
+   "thickness_mm": 4.413,
+   "material": "gelatin",
+   "lime_mass": 0.0,
+   "lavender_mass": 0.0
+  }
+ ]
+}

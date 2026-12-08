@@ -27,7 +27,9 @@ instead of tuning layers by trial and error.
 - **Open problem: the eater.** People dissolve gelatin and clear their mouths at very different speeds. The
   best single capsule passes for 30% of 256 fresh simulated eaters; a 3×2 **size chart** of variants reaches
   42%.
-- **Next:** calibrate the material rates in the lab (`docs/LAB_PROTOCOL.md`).
+- **Build rule:** load the aroma by weighed mass per coat, never by bath concentration (E32b): that one
+  process choice matters more than any design change tested.
+- **Next:** calibrate the material rates in the lab (`docs/LAB_PROTOCOL.md`, isomalt first for this recipe).
 
 ![the sequential capsule eroding in the mouth, exact solver](sim/runs/v2/anim/recipe_sequential_exact.gif)
 
@@ -85,7 +87,7 @@ negatives. The "verdict" column is on the exact solver; where the old solver sai
 |---|---|---|---|
 | E3 | Exact QP for doses + CMA-ES for coats is the best search | matched budget against random, CMA-ES, surrogate, LLM, BO, voxel gradients (old solver) | **Supported (old solver);** on exact physics cmaes_bl seeds agree within 0.002 from K 5 |
 | E4 | Fabrication resolution sets how sharp a note can be | min. coat thickness 0.1–1.2 mm, K 8 (6 / 4 where 8 do not fit), 10 seeds | **Only above 0.3 mm.** Flat to 0.3 mm (dip = panning); moulding at 1.2 mm costs 3.5–6×. The old rise below 0.3 mm was front smear |
-| E6 | A few coats are enough | K 2–8 at 0.3 mm, 10 seeds | **Supported.** Knee at 4–5 coats; 5-coat recipes 1.5–2× better than the old numbers |
+| E6 | A few coats are enough | K 2–8 at 0.3 mm, 10 seeds; then exhaustive enumeration with exact gradients (E32a) | **Supported.** 5-coat recipes 1.5–2× better than the old numbers. Enumeration shows the knee is at **4 coats** (5 for alternating): the optimiser's logit box hid thin coats at small K |
 | E9, E20 | A robust objective makes one capsule work for most eaters | mean, CVaR, chance, f2-pass objectives; 256 fresh eaters | **Refuted.** Best single capsule 30% [25–34]; robust objectives cut the tail but lower the pass share (−4 to −13 points) |
 | E10 | A few rates explain the error | bias-corrected Sobol, 8,192 draws | **Design-dependent.** Gelatin speed for lavender first and alternating; the isomalt chew factor for the new sequential recipe (its spacer coats) |
 | E11 | Measuring the right rates beats random | virtual lab, Holm correction | Lavender first yes (p 0.008); sequential borderline (0.053) |
@@ -96,7 +98,7 @@ negatives. The "verdict" column is on the exact solver; where the old solver sai
 | E24, E29 | Our simulator is numerically right | 3D eikonal solver, 2D eikonal, closed form | **It was not** (front smear); exact solver agrees with 3D within 1–2% |
 | E31 | Cracks and 3D geometry matter | fracture scenarios, robust coats, pockets/channels, print-aware optimisation | Cracks triple the loss of burst/alternating optima; robust coats recover 30–65%. 3D features match but do not beat more coats |
 | E33 | The recipes can be built | moulds per coat, silicone masters, build sheets | 154/154 meshes watertight; most coats < 0.5 mm must be dip-coated; hot isomalt melts gelatin parts (workaround in kit) |
-| E32 | Improvements: gradient polish, tolerance-aware design, many-eater robustness | pre-registered in `sim/runs/v2/e32/PREREG.md` | *running* |
+| E32 | Improvements the exact solver makes cheap: global optimality, tolerance, new materials, many training eaters | pre-registered in `sim/runs/v2/e32/PREREG.md`; enumeration + L-BFGS with exact gradients; 4,096 thickness draws; 2,048 extra fresh eaters | **Meter the aroma by weight:** bath dosing with 15% coat variation drops pass at the typical eater to 8–25% (metered: 82–95%). 4 coats suffice. Whipped gelatin (×3 speed) gives the first passing burst design. 512 training eaters remove overfitting but do not beat the size chart |
 
 ### Figures
 
@@ -134,6 +136,17 @@ scenarios.
 ![print kit](sim/runs/v2/figs/e33_printkit.png)
 ![build](sim/runs/v2/anim/e33_build.gif)
 
+**Manufacturing tolerance (E32b).** Mean loss (top) and pass probability at the typical eater (bottom)
+against coat-thickness variation. Dotted: metered aroma doses stay near 90–100%; the bath-concentration lines
+collapse.
+
+![tolerance](sim/runs/v2/figs/e32_tolerance.png)
+
+**Is the optimiser finished? (E32a).** Enumerated optimum (blue) against the best of 10 CMA-ES seeds
+(orange); at K 4 sequential and burst reach the 5-coat level.
+
+![gap](sim/runs/v2/figs/e32_gap.png)
+
 **Why burst cannot pass (E17).**
 
 ![burst bound](sim/runs/v2/figs/readme_burst_bound.png)
@@ -150,7 +163,8 @@ scenarios.
 | done | **E31:** fracture-robust coats, non-axisymmetric designs, print-aware 3D optimisation and G-code |
 | done | **E33:** print kit (moulds, silicone masters, display models, build sheets) |
 | done | Walkthrough page (`walkthrough/`) and full report (`REPORT.md`) |
-| running | **E32** improvements on the exact solver; old-solver jobs being recorded (E16, E6b, E27b, E28) |
+| done | **E32** improvements: enumeration, tolerance, new materials, many training eaters; lab protocol and build sheets updated (metered dosing, 4-coat option) |
+| running | Old-solver jobs being recorded (E16, E6b, E27b, E28) |
 | next | Lab: coupon tests of the three dissolution speeds and of fracture, then build the sequential capsule and compare with the predictions (lavender onset 12.7 s; 8.2–26.8 s across eaters) |
 
 ## 4. Reproduce

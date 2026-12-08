@@ -27,6 +27,13 @@ Cavity diameters include a linear shrinkage allowance per material: **gelatin** 
 FDM holes and cavities print ~0.1-0.2 mm undersize and resin ~0.05 mm, which is larger than these allowances for
 small parts: print the stage's mould, cast one blank sphere, measure it, and correct the scale in the slicer.
 
+> **Load the aroma by metered mass, not by bath concentration (E32b, added 2026-12-08).** Weigh the part
+> before and after every coat; dose each coat's aroma as a mass (pipette or spray onto the fresh coat, or set
+> the next bath's concentration from the weighed coat mass). In simulation, a fixed bath concentration with
+> 15% coat-thickness variation drops the pass probability at the typical eater to 8-25%, because a thick coat
+> also carries too much aroma; metered doses keep it at 82-95%. The concentration column below is the
+> nominal value only: use it to prepare the first coat, then correct from the weighed masses.
+
 ## Bill of materials (per capsule)
 
 | stage | coat (from surface) | material | aroma | outer D mm | thickness mm | volume mm^3 | mass mg | lime mg (share) | lavender mg (share) | conc. mg aroma / g |

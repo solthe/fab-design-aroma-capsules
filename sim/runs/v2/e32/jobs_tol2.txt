@@ -1,0 +1,8 @@
+e32_tol.py design sequential 0,1,2,3,4 0.15 > runs/v2/e32/logs/tol_sequential_g0.15.log 2>&1
+e32_tol.py design sequential 0,1,2,3,4 0 > runs/v2/e32/logs/tol_sequential_g0.log 2>&1
+e32_tol.py design lavender_first 0,1,2,3,4 0.15 > runs/v2/e32/logs/tol_lavender_first_g0.15.log 2>&1
+e32_tol.py design lavender_first 0,1,2,3,4 0 > runs/v2/e32/logs/tol_lavender_first_g0.log 2>&1
+e32_tol.py design burst_then_sustain 0,1,2,3,4 0.15 > runs/v2/e32/logs/tol_burst_then_sustain_g0.15.log 2>&1
+e32_tol.py design burst_then_sustain 0,1,2,3,4 0 > runs/v2/e32/logs/tol_burst_then_sustain_g0.log 2>&1
+e32_tol.py design alternating 0,1,2,3,4 0.15 > runs/v2/e32/logs/tol_alternating_g0.15.log 2>&1
+e32_tol.py design alternating 0,1,2,3,4 0 > runs/v2/e32/logs/tol_alternating_g0.log 2>&1
