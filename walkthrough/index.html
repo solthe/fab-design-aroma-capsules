@@ -222,7 +222,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 
 <section class="band plumband" id="lab3d"><div class="wrap">
 <h2>3D lab: crack it and watch</h2>
-<p>A voxel simulator of the whole capsule, running in your browser. Intact erosion from the surface uses the exact arrival times. A crack opens at the bite and lets saliva in along its plane; erosion away from the crack faces is a time-dependent shortest-path computation on the voxel grid, in each material's own clock. Pick the cracks, then press Run and scrub time.</p>
+<p>A voxel simulator of the whole capsule, running in your browser. Intact erosion from the surface uses the exact arrival times. A crack opens at the bite and lets saliva in along its plane; erosion away from the crack faces is a time-dependent shortest-path computation on the voxel grid, in each material's own clock. Pick the cracks, then press Run and scrub time. The surface you see is the erosion front itself: the place where the simulated arrival time equals the current time, interpolated between voxel centres (with light smoothing for display), and the cut face shows each coat at its exact radius.</p>
 <div class="two lab3">
 <div>
 <div class="viewer" id="v3d" aria-label="3D voxel capsule eroding" style="min-height:440px;position:relative"></div>
@@ -232,6 +232,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div>
 <div class="ctl" style="margin-top:0">
 <label class="note" style="color:#dccfe6">Cracks <select id="nc3d" aria-label="Number of cracks"><option value="0">none</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+<label class="note" style="color:#dccfe6">Detail <select id="dx3d" aria-label="Voxel size"><option value="0.25">fast (0.25 mm)</option><option value="0.15" selected>fine (0.15 mm)</option><option value="0.12">very fine (0.12 mm)</option></select></label>
 <label class="note" style="color:#dccfe6">Which materials crack <select id="cm3d" aria-label="Materials that crack"><option value="all">all</option><option value="iso">brittle isomalt only</option></select></label>
 </div>
 <label class="note" style="color:#dccfe6;display:block;margin-top:8px">Crack depth from the surface <b id="cdv">100%</b><input type="range" id="cd3d" min="0.1" max="1" step="0.05" value="1"></label>
@@ -311,6 +312,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 
 <script src="capsule-sim.js"></script>
 <script src="capsule3d.js"></script>
+<script src="capsule3d-render.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -593,77 +595,113 @@ function viewerLoad() {
 let L3 = null;
 const CRACKS = [{n: [1, 0, 0.15]}, {n: [0.1, 1, 0.35]}, {n: [0.6, -0.35, 1]}];
 function lab3dInit() {
-  const box = $("v3d"); if (!window.THREE) { $("s3d").textContent = "3D could not load."; return; }
+  const box = $("v3d"); if (!window.THREE || !window.Capsule3DRender) { $("s3d").textContent = "3D could not load."; return; }
   const r = new THREE.WebGLRenderer({antialias: true, alpha: true}); r.setPixelRatio(Math.min(2, devicePixelRatio)); box.appendChild(r.domElement);
-  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(35, 1, 0.1, 500); cam.position.set(16, 11, 20);
-  sc.add(new THREE.HemisphereLight(0xffffff, 0x442255, 0.95)); const dl = new THREE.DirectionalLight(0xffffff, 0.7); dl.position.set(-8, 15, 12); sc.add(dl);
-  const oc = new THREE.OrbitControls(cam, r.domElement); oc.enableDamping = true;
+  r.outputEncoding = THREE.sRGBEncoding; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.85;
+  r.localClippingEnabled = true; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(32, 1, 0.1, 500); cam.position.set(20, 9, -12);
+  if (THREE.RoomEnvironment) { const pm = new THREE.PMREMGenerator(r); sc.environment = pm.fromScene(new THREE.RoomEnvironment(), 0.04).texture; }
+  sc.add(new THREE.HemisphereLight(0xfff2e6, 0x2c1838, 0.35));
+  const key = new THREE.DirectionalLight(0xffffff, 1.5); key.position.set(6, 18, -16); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  const sh = key.shadow.camera; sh.left = sh.bottom = -16; sh.right = sh.top = 16; sh.near = 1; sh.far = 80; key.shadow.bias = -0.0006; key.shadow.normalBias = 0.06; key.shadow.radius = 4; sc.add(key);
+  const rim = new THREE.DirectionalLight(0xe0d0ff, 0.7); rim.position.set(-12, 4, 10); sc.add(rim);
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(13, 96), new THREE.ShadowMaterial({opacity: 0.32})); ground.rotation.x = -Math.PI / 2; ground.position.y = -6.6; ground.receiveShadow = true; sc.add(ground);
+  const oc = new THREE.OrbitControls(cam, r.domElement); oc.enableDamping = true; oc.minDistance = 10; oc.maxDistance = 60;
   const size = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
   const ro3 = new ResizeObserver(size); ro3.observe(box); size();
   let vis = false; new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(box);
-  L3 = {r, sc, cam, oc, mesh: null, planes: [], res: null, t: 0, play: false, cut: true, worker: null, busy: false, id: 0};
+  // cut plane through the centre, at 50-80 degrees to all three crack planes so a crack never runs along the cut
+  const nC = new THREE.Vector3(1, 0, -1).normalize(), cu = [-Math.SQRT1_2, 0, -Math.SQRT1_2], cw = [0, 1, 0];
+  const clip = new THREE.Plane(nC.clone().negate(), 0), side = THREE.DoubleSide;
+  // isomalt: glassy candy; gelatin: soft gloss; cocoa butter: matte fat
+  const mats = [new THREE.MeshPhysicalMaterial({vertexColors: true, roughness: 0.2, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.08, envMapIntensity: 0.45, side, clipShadows: true}),
+                new THREE.MeshPhysicalMaterial({vertexColors: true, roughness: 0.38, metalness: 0, clearcoat: 0.4, clearcoatRoughness: 0.3, envMapIntensity: 0.4, side, clipShadows: true}),
+                new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.7, metalness: 0, envMapIntensity: 0.3, side, clipShadows: true})];
+  const surf = new THREE.Mesh(new THREE.BufferGeometry(), mats); surf.castShadow = true; surf.receiveShadow = true; sc.add(surf);
+  const S = 384, cv = document.createElement("canvas"); cv.width = cv.height = S; const cx = cv.getContext("2d"), img = cx.createImageData(S, S);
+  const tex = new THREE.CanvasTexture(cv); tex.encoding = THREE.sRGBEncoding; tex.anisotropy = 4;
+  const R = 6, qg = new THREE.BufferGeometry();
+  const P = (a, b) => [a * cu[0] + b * cw[0], a * cu[1] + b * cw[1], a * cu[2] + b * cw[2]];
+  qg.setAttribute("position", new THREE.Float32BufferAttribute([...P(-R, -R), ...P(R, -R), ...P(R, R), ...P(-R, R)], 3));
+  qg.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2)); qg.setIndex([0, 1, 2, 0, 2, 3]); qg.computeVertexNormals();
+  const face = new THREE.Mesh(qg, new THREE.MeshStandardMaterial({map: tex, transparent: true, alphaTest: 0.5, roughness: 0.6, metalness: 0, envMapIntensity: 0.3, side}));
+  face.customDepthMaterial = new THREE.MeshDepthMaterial({depthPacking: THREE.RGBADepthPacking, map: tex, alphaTest: 0.5});   // shadow follows the transparent parts
+  face.castShadow = true; face.receiveShadow = false; sc.add(face);
+  L3 = {r, sc, cam, oc, surf, mats, clip, face, cu, cw, cv, cx, img, tex, planes: [], res: null, fd: null, t: 0, play: false, cut: true, worker: null, busy: false, id: 0, shownT: -1};
   try { L3.worker = new Worker("capsule3d-worker.js"); L3.worker.onmessage = e => lab3dDone(e.data); } catch (e) { L3.worker = null; }
   let last = 0;
   (function loop(ts) { if (vis) { if (L3.play && L3.res && ts - last > 140) { L3.t = (L3.t + 1) % 60; $("t3d").value = L3.t; lab3dFrame(); last = ts; } oc.update(); r.render(sc, cam); } requestAnimationFrame(loop); })(0);
   $("run3d").onclick = lab3dRun; $("t3d").oninput = e => { L3.t = +e.target.value; L3.play = false; $("p3d").textContent = "Play"; lab3dFrame(); };
   $("p3d").onclick = () => { L3.play = !L3.play; $("p3d").textContent = L3.play ? "Pause" : "Play"; };
-  $("cut3d").onclick = () => { L3.cut = !L3.cut; $("cut3d").classList.toggle("on", L3.cut); $("cut3d").setAttribute("aria-pressed", L3.cut); lab3dFrame(); };
+  $("cut3d").onclick = () => { L3.cut = !L3.cut; $("cut3d").classList.toggle("on", L3.cut); $("cut3d").setAttribute("aria-pressed", L3.cut); L3.shownT = -1; lab3dFrame(); };
   $("cd3d").oninput = e => $("cdv").textContent = Math.round(e.target.value * 100) + "%";
   $("co3d").oninput = e => $("cov").textContent = (+e.target.value).toFixed(2) + " mm";
   lab3dRun();
 }
 function lab3dOpts() {
   const nc = +$("nc3d").value, off = +$("co3d").value;
-  return {dx: 0.25, cracks: CRACKS.slice(0, nc).map(c => ({n: c.n, o: off})), crackDepth: +$("cd3d").value, crackMats: $("cm3d").value === "iso" ? [true, false, false] : [true, true, true]};
+  return {dx: +$("dx3d").value, cracks: CRACKS.slice(0, nc).map(c => ({n: c.n, o: off})), crackDepth: +$("cd3d").value, crackMats: $("cm3d").value === "iso" ? [true, false, false] : [true, true, true]};
 }
 function lab3dRun() {
   if (!L3 || L3.busy) return; const d = D.targets[tgt], opts = lab3dOpts(); L3.busy = true; L3.id++;
-  $("s3d").textContent = "Simulating " + (opts.cracks.length ? opts.cracks.length + " crack(s)" : "the intact capsule") + "…"; $("run3d").disabled = true;
+  $("s3d").textContent = "Simulating " + (opts.cracks.length ? opts.cracks.length + " crack(s)" : "the intact capsule") + " at " + opts.dx + " mm…"; $("run3d").disabled = true;
   const msg = {coats: d.coats, rates: {}, opts, id: L3.id};
   if (L3.worker) L3.worker.postMessage(msg);
   else setTimeout(() => { const t0 = Date.now(); const r = Capsule3D.run(d.coats, {}, opts); r.ms = Date.now() - t0; r.id = msg.id; lab3dDone(r); }, 30);
 }
 function lab3dDone(res) {
   L3.busy = false; $("run3d").disabled = false; if (res.id !== L3.id) return;
-  L3.res = res; L3.opts = lab3dOpts(); const {N, dx} = res; const R = 6;
-  if (!L3.mesh || L3.mesh.userData.N !== N) {
-    if (L3.mesh) L3.sc.remove(L3.mesh);
-    const g = new THREE.BoxGeometry(dx * 0.97, dx * 0.97, dx * 0.97), m = new THREE.MeshLambertMaterial();
-    L3.mesh = new THREE.InstancedMesh(g, m, Math.ceil(N * N * N * 0.6)); L3.mesh.userData.N = N; L3.sc.add(L3.mesh);
-    const col = new THREE.Color(); for (let i = 0; i < L3.mesh.count; i++) L3.mesh.setColorAt(i, col.set("#ffffff"));
-  }
+  const d = D.targets[tgt]; L3.res = res; L3.opts = lab3dOpts(); L3.coats = d.coats; const {N, dx} = res, R = 6;
+  L3.fd = Capsule3DRender.field(res, d.coats, Capsule3D.LIT.speeds);
+  L3.D = [0]; for (const c of d.coats) L3.D.push(Math.min(R, L3.D[L3.D.length - 1] + c.t)); L3.D[L3.D.length - 1] = R;
   L3.planes.forEach(p => L3.sc.remove(p)); L3.planes = [];
   for (const c of L3.opts.cracks) {
-    const n = new THREE.Vector3(...c.n).normalize(), disc = new THREE.Mesh(new THREE.CircleGeometry(6.6, 48), new THREE.MeshBasicMaterial({color: 0x8fd3ff, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false}));
+    const n = new THREE.Vector3(...c.n).normalize(), disc = new THREE.Group();
+    disc.add(new THREE.Mesh(new THREE.CircleGeometry(6.8, 96), new THREE.MeshBasicMaterial({color: 0x8fd3ff, transparent: true, opacity: 0.05, side: THREE.DoubleSide, depthWrite: false})));
+    disc.add(new THREE.Mesh(new THREE.RingGeometry(6.74, 6.8, 128), new THREE.MeshBasicMaterial({color: 0xbfe6ff, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false})));
     disc.lookAt(n); disc.position.copy(n.clone().multiplyScalar(c.o)); L3.sc.add(disc); L3.planes.push(disc);
   }
-  // per-voxel colour: material, tinted by the coat's aroma
-  const d = D.targets[tgt], totL = d.coats.reduce((a, k) => a + k.lime, 0) || 1, totV = d.coats.reduce((a, k) => a + k.lav, 0) || 1;
+  // per-coat colour: material, tinted by the coat's aroma (sRGB for the cut texture, linear for the mesh)
+  const totL = d.coats.reduce((a, k) => a + k.lime, 0) || 1, totV = d.coats.reduce((a, k) => a + k.lav, 0) || 1;
   L3.coatCol = d.coats.map(k => { const c = new THREE.Color(MC[k.m]), fl = k.lime / totL, fv = k.lav / totV;
     if (fl > 0.01 || fv > 0.01) c.lerp(new THREE.Color(fl >= fv ? LIME : LAV), Math.min(0.75, 0.25 + 0.6 * Math.max(fl, fv))); return c; });
+  L3.coatRGB = L3.coatCol.map(c => [c.r * 255, c.g * 255, c.b * 255]);
+  L3.coatLin = L3.coatCol.map(c => c.clone().convertSRGBToLinear());
+  L3.crackLin = new THREE.Color(0x9fd8ff).convertSRGBToLinear();
   const intact = S.simulate(d.coats), Ct = d.Ct;
   const mi = metrics(intact.C, Ct, 1), mc = metrics(res.C, Ct, 1);
   L3.intact = intact.C;
   $("sc3d").innerHTML = `<div><b>${mc.loss.toFixed(3)}</b><span>loss with cracks (intact ${mi.loss.toFixed(3)})</span></div><div><b class="${Math.min(...mc.f2) >= 50 ? "pass" : "fail"}">${mc.f2[0].toFixed(0)} / ${mc.f2[1].toFixed(0)}</b><span>f2 lime / lavender</span></div><div><b>${mc.onset[0].toFixed(1)} / ${mc.onset[1].toFixed(1)} s</b><span>onsets (intact ${mi.onset[0].toFixed(1)} / ${mi.onset[1].toFixed(1)})</span></div>`;
-  $("s3d").textContent = `${TN[tgt]}: ${N}³ voxels at ${dx} mm, ${res.ms} ms. Drag to turn.`;
-  const s = L3.r.domElement; s.dispatchEvent(new Event("resize"));
-  lab3dFrame();
+  $("s3d").textContent = `${TN[tgt]}: ${N}³ voxels at ${dx} mm, simulated in ${res.ms} ms. Drag to turn.`;
+  L3.shownT = -1; lab3dFrame();
 }
 function lab3dFrame() {
-  if (!L3 || !L3.res || !L3.mesh) return; const {N, dx, arr, coat, crack} = L3.res, t = L3.t + 1, R = 6, half = N / 2;
-  const m4 = new THREE.Matrix4(), mesh = L3.mesh, cc = new THREE.Color(0x9fd8ff); let n = 0;
-  const alive = q => coat[q] >= 0 && arr[q] > t;
-  for (let i = 0; i < N; i++) { if (L3.cut && i >= half) break;
-    for (let j = 0; j < N; j++) for (let k = 0; k < N; k++) {
-      const q = (i * N + j) * N + k; if (!alive(q)) continue;
-      const ex = (L3.cut && i === half - 1) || i === 0 || j === 0 || k === 0 || i === N - 1 || j === N - 1 || k === N - 1 ||
-        !alive(q + N * N) || !alive(q - N * N) || !alive(q + N) || !alive(q - N) || !alive(q + 1) || !alive(q - 1);
-      if (!ex || n >= mesh.instanceMatrix.count) continue;
-      m4.makeTranslation((i + 0.5) * dx - R, (j + 0.5) * dx - R, (k + 0.5) * dx - R); mesh.setMatrixAt(n, m4);
-      mesh.setColorAt(n, crack[q] ? cc : L3.coatCol[coat[q]]); n++;
-    } }
-  mesh.count = n; mesh.instanceMatrix.needsUpdate = true; if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  if (!L3 || !L3.res || !L3.fd) return; const t = L3.t + 1, R = 6;
   $("t3dv").textContent = `${t} s`;
+  if (L3.shownT !== t) {
+    L3.shownT = t;
+    const m = Capsule3DRender.mesh(L3.fd, t), nv = m.pos.length / 3, col = new Float32Array(3 * nv), mt = new Uint8Array(nv);
+    const D = L3.D, coats = L3.coats, cr = L3.opts.cracks.map(c => { const l = Math.hypot(...c.n); return {n: c.n.map(x => x / l), o: c.o}; }), dx = L3.res.dx;
+    for (let i = 0; i < nv; i++) {
+      const x = m.pos[3 * i], y = m.pos[3 * i + 1], z = m.pos[3 * i + 2], d = R - Math.hypot(x, y, z);
+      let c = 0; while (c < coats.length - 1 && d >= D[c + 1]) c++;
+      let cc = L3.coatLin[c];
+      if (cr.length && d <= L3.opts.crackDepth * R && L3.opts.crackMats[coats[c].m]) for (const p of cr) if (Math.abs(p.n[0] * x + p.n[1] * y + p.n[2] * z - p.o) < 0.6 * dx) { cc = L3.crackLin; break; }
+      col[3 * i] = cc.r; col[3 * i + 1] = cc.g; col[3 * i + 2] = cc.b; mt[i] = coats[c].m;
+    }
+    // one draw group per material, so each material gets its own finish
+    const cnt = [0, 0, 0], nt = m.idx.length / 3; for (let f = 0; f < nt; f++) cnt[mt[m.idx[3 * f]]]++;
+    const start = [0, cnt[0], cnt[0] + cnt[1]], fill = start.slice(), ord = new Uint32Array(m.idx.length);
+    for (let f = 0; f < nt; f++) { const g = mt[m.idx[3 * f]], o = 3 * fill[g]++; ord[o] = m.idx[3 * f]; ord[o + 1] = m.idx[3 * f + 1]; ord[o + 2] = m.idx[3 * f + 2]; }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(m.pos, 3)); g.setAttribute("normal", new THREE.BufferAttribute(m.nrm, 3));
+    g.setAttribute("color", new THREE.BufferAttribute(col, 3)); g.setIndex(new THREE.BufferAttribute(ord, 1));
+    for (let k = 0; k < 3; k++) if (cnt[k]) g.addGroup(3 * start[k], 3 * cnt[k], k);
+    L3.surf.geometry.dispose(); L3.surf.geometry = g;
+    L3.mats.forEach(mm => { mm.clippingPlanes = L3.cut ? [L3.clip] : []; });
+    L3.face.visible = L3.cut;
+    if (L3.cut) { Capsule3DRender.cutImage(L3.img, L3.fd, L3.res, t, L3.coatRGB, [159, 216, 255], L3.D, L3.cu, L3.cw); L3.cx.putImageData(L3.img, 0, 0); L3.tex.needsUpdate = true; }
+  }
   const d = D.targets[tgt];
   curveSVG($("plot3d"), [{t: d.t, y: L3.intact.map(r => r[0]), c: "#b5dc8a", dash: 1, w: 1.6}, {t: d.t, y: L3.intact.map(r => r[1]), c: "#c9b0f0", dash: 1, w: 1.6},
     {t: d.t, y: L3.res.C.map(r => r[0]), c: "#93d356", w: 3}, {t: d.t, y: L3.res.C.map(r => r[1]), c: "#b48cf0", w: 3}], {now: t, col: "#efe5f5", ylab: "aroma in mouth air"});
@@ -706,8 +744,8 @@ function init(data) {
     rz = setTimeout(() => { heroDraw(); labDraw(); depthDraw(); corrDraw(); tablesDraw(); goalRedraw(); eatRun(false); }, 150); });
   if (!reduce) requestAnimationFrame(tick); else { heroPlay = false; $("heroPlay").textContent = "Play"; heroT = 20; heroDraw(); }
   const s3 = document.createElement("script"); s3.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
-  s3.onload = () => { let n = 0; const done = () => { if (++n === 2) { viewerInit(); lab3dInit(); } };
-    for (const u of ["https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"]) { const x = document.createElement("script"); x.src = u; x.onload = done; x.onerror = () => { $("mStat").textContent = "3D viewer could not load."; }; document.head.appendChild(x); } };
+  s3.onload = () => { let n = 0; const done = () => { if (++n === 3) { viewerInit(); lab3dInit(); } };
+    for (const u of ["https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/environments/RoomEnvironment.js"]) { const x = document.createElement("script"); x.src = u; x.onload = done; x.onerror = () => { if (u.includes("RoomEnvironment")) done(); else $("mStat").textContent = "3D viewer could not load."; }; document.head.appendChild(x); } };
   s3.onerror = () => { $("mStat").textContent = "3D viewer could not load; the STL files are on GitHub."; };
   document.head.appendChild(s3);
 }
