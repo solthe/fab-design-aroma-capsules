@@ -1,0 +1,38 @@
+(a) mixed matrix               loss 0.215 onset   1.0/  1.0 (tgt 1.0/11.4) peak   11/  11 overlap 1.00 f2 22/41 order False on3 False pk3 False
+(b) coated particle            loss 0.120 onset   1.0/  8.1 (tgt 1.0/11.4) peak    8/  21 overlap 0.42 f2 36/34 order True on3 False pk3 True
+(c) trial and error s0         loss 0.830 onset  10.9/ 30.8 (tgt 1.0/11.4) peak   26/  52 overlap 0.29 f2 13/9 order True on3 False pk3 False
+(c) trial and error s1         loss 0.621 onset  23.2/  7.8 (tgt 1.0/11.4) peak   43/  19 overlap 0.26 f2 6/55 order False on3 False pk3 False
+(c) trial and error s2         loss 0.799 onset   7.0/ 37.3 (tgt 1.0/11.4) peak   16/  60 overlap 0.04 f2 20/6 order True on3 False pk3 False
+(c) trial and error s3         loss 0.881 onset   6.0/ 36.2 (tgt 1.0/11.4) peak   18/  60 overlap 0.13 f2 18/5 order True on3 False pk3 False
+(c) trial and error s4         loss 0.688 onset  26.2/  7.1 (tgt 1.0/11.4) peak   47/  20 overlap 0.23 f2 5/49 order False on3 False pk3 False
+(d) 5-coat recipe (0.3 mm)     loss 0.027 onset   1.0/  9.4 (tgt 1.0/11.4) peak    5/  19 overlap 0.25 f2 50/64 order True on3 True pk3 True
+(d) cmaes_bl K6 s0             loss 0.033 onset   1.0/  9.2 (tgt 1.0/11.4) peak    5/  19 overlap 0.28 f2 46/64 order True on3 True pk3 True
+(d) cmaes_bl K6 s1             loss 0.033 onset   1.0/  9.2 (tgt 1.0/11.4) peak    5/  19 overlap 0.28 f2 46/64 order True on3 True pk3 True
+  v_iso x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  v_iso x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  v_gel x0.9: onset 1.0/10.3 peak 5/21 f2 48/52 order True on3 True pk3 True
+  v_gel x1.1: onset 1.0/8.7 peak 4/17 f2 52/65 order True on3 True pk3 True
+  v_cb x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  v_cb x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  c_iso x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  c_iso x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  c_gel x0.9: onset 1.0/10.1 peak 5/20 f2 50/54 order True on3 True pk3 True
+  c_gel x1.1: onset 1.0/8.9 peak 5/18 f2 51/66 order True on3 True pk3 True
+  c_cb x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  c_cb x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  k_lime x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  k_lime x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  k_lav x0.9: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  k_lav x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  lam x0.9: onset 1.0/9.5 peak 5/19 f2 47/60 order True on3 True pk3 True
+  lam x1.1: onset 1.0/9.3 peak 4/19 f2 53/67 order True on3 True pk3 True
+  t_bite x0.9: onset 1.0/9.3 peak 5/19 f2 50/64 order True on3 True pk3 True
+  t_bite x1.1: onset 1.0/9.4 peak 5/19 f2 50/64 order True on3 True pk3 True
+  dt 0.05: onset [1.0, 9.389493501585104] peak [5.0, 19.0] loss 0.0268
+  dt 0.025: onset [1.0, 9.333808415119487] peak [5.0, 19.0] loss 0.0274
+  dt 0.0125: onset [1.0, 9.306642201566357] peak [5.0, 19.0] loss 0.0278
+map 0 914.505110502243
+map 500 1105.76926445961
+map 1000 1281.2715718746185
+map 1500 1471.2016954421997
+done 1671.729756116867

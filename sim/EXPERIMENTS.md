@@ -711,3 +711,67 @@ Sample size also hurts. About 85 calibration eaters per split make the binomial 
 **Consequences.** A certificate needs a better predictor (E19's designed calibration sweet, or measuring
 more rates, E11) and more calibration eaters (about 1000). It is a falsifiable target for the lab study:
 with 2 calibrations, a guarantee cannot be sold.
+
+## E25. Proposal checkup: are the proposal's own success criteria met? (`e25_proposal_check.py`)
+**Hypothesis.** The current pipeline meets the success criteria written in the proposal
+(`proposal/proposal.tex`, section 4), tested with today's literature-rate simulator rather than the placeholders.
+
+**Target.** The proposal's goal: lime at 5 s, lavender at 20 s. `targets/sequential.json` encodes these as
+the curves' PEAK times; their onsets (10% of peak, the proposal's definition of "start") are 1.0 s and 11.4 s.
+Both readings are checked. Literally, "start at 5 s / 20 s" would be a different target; its reachability
+is in the timing map below.
+
+**Design choices.**
+- Baselines are the proposal's own: (a) mixed matrix (best of 3 materials), (b) coated particle (best of a
+  hand grid), (c) trial and error (best of 20 random 4-layer designs, 5 seeds). They are built by the
+  original `baselines.py` code, so the comparison is the one promised.
+- Ours: the 5-coat recipe (0.3 mm dip coating; the deliverable in `docs/LAB_PROTOCOL.md`) and cmaes_bl with
+  K = 6 (E3).
+- "Holds up": each of the 10 literature rates changed by +-10%, one at a time, as the proposal specifies.
+- "Trust": the time step halved twice.
+- Timing map (proposal step 3): 2000 random designs in the proposal's 4-layer space (layers >= 0.5 mm) and
+  2000 random 5-coat designs (0.3-1.5 mm coats).
+
+**End to end.** Design -> simulator at the nominal eater -> mouth-air curves -> onset (10% of peak), peak
+time, overlap, f2, loss.
+
+**Results.**
+
+| design | loss | lime / lavender onset (s; target 1.0 / 11.4) | peak (s; target 5 / 20) | overlap | f2 lime / lav | order, both within 3 s |
+|---|---|---|---|---|---|---|
+| (a) mixed matrix | 0.215 | 1.0 / 1.0 | 11 / 11 | 1.00 | 22 / 41 | no |
+| (b) coated particle | 0.120 | 1.0 / 8.1 | 8 / 21 | 0.42 | 36 / 34 | onset misses by 3.3 s |
+| (c) trial and error, 5 seeds | 0.62-0.88 | 6-26 / 7-37 | 16-47 / 19-60 | 0.04-0.29 | 5-20 / 5-55 | no |
+| **(d) 5-coat recipe** | **0.027** | **1.0 / 9.4** | **5 / 19** | 0.25 | **50 / 64** | **yes** |
+| (d) cmaes_bl K6 | 0.033 | 1.0 / 9.2 | 5 / 19 | 0.28 | 46 / 64 | yes |
+
+- **Hits the target: met.** Lime comes first and both onsets and peaks are within 3 s. The lime onset sits
+  at the first output sample (1 s), as in the target. **The overlap clause is not met literally**: some
+  random designs overlap less (0.04) because they separate the aromas at the wrong times. The target curves
+  themselves overlap, so overlap alone is the wrong criterion; we report it but judge timing and f2.
+- **Holds up: met.** All 20 changes of +-10% keep lime first with both onsets and peaks within 3 s. The
+  lavender onset moves at most 0.9 s (gelatin speed) and 0.7 s (gelatin chew factor); 6 of the 10 rates
+  change nothing because the recipe is all gelatin. f2 dips below 50 for 0.9x gelatin speed (48) and
+  0.9x clearance (47): timing is robust, the f2 pass is borderline. This anticipates E9/E20, where the full
+  literature ranges (factors of 2-4, not 10%) break it.
+- **Model trust: met, with one exception.** Onsets move 0.08 s when dt goes from 0.05 to 0.0125 s
+  (criterion < 0.5 s). The analytic sphere is a unit test, and two independent solvers agree on rankings
+  (E8). **Not done:** reproducing a published release curve (Harrison 1998); still open.
+- **Timing map** (`figs/e25_timing_map.png`). No random design in the proposal's 4-layer space lands in
+  the target window (0 of 2000, onset or peak). Of random 5-coat designs, 2.1% hit the onset window, 0.8%
+  the peak window and 0.1% both; cmaes_bl hits both on every seed. Random search, the proposal's planned
+  map-then-BO route, would rarely find the target. This is the quantitative case for the optimiser.
+- **Changed from the proposal:**
+  - the FEM crack rule was replaced by a bite model with per-material chew factors (`sim/README.md`, v1
+    scope);
+  - BO was kept only as a baseline, because it is slower than cmaes_bl at equal budget (E3);
+  - the main finding became the eater-to-eater spread, which the proposal's +-10% check could not reveal.
+
+**Figures.**
+- `figs/e25_timing_map.png`: reachable (lime, lavender) onset and peak pairs. The box is the target +-3 s;
+  the circle is the recipe; the cross is the literal "start 5 s / 20 s". The diagonal line is designs that
+  put both aromas in the same coat.
+- `anim/recipe_sequential.gif`: the recipe eroding, with its curves filling in against the target.
+- `anim/eaters_sequential.gif`: the same capsule for slow (x0.7), typical and fast (x1.4) gelatin eaters.
+  f2 for lime / lavender is 47 / 33, 53 / 69 and 59 / 44: lavender arrives about 6 s late or early,
+  which is why a size chart is needed.
