@@ -75,6 +75,9 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 @media(max-width:760px){.hero .top,.stage,.two,.lab3{grid-template-columns:minmax(0,1fr)}.hero .card{min-height:280px}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.coat{grid-template-columns:2em minmax(0,1fr) minmax(0,1fr)}.coat .mat{grid-column:2/4}.coat .dose{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ctl button:disabled { opacity: .4; cursor: not-allowed; }
+.doclinks { margin-top: 14px; font-weight: 600; }
+.doclinks a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -87,6 +90,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div>
 <h1>A sweet that tells time with smell</h1>
 <p>A 12 mm capsule of five edible coats. As it dissolves on the tongue, lime arrives first and lavender takes over twelve seconds later. Every number on this page comes from the exact simulator used to design it, running live in your browser.</p>
+<p class="doclinks"><a href="docs/timed-aroma-capsules-report.pdf">Read the report (PDF)</a> · <a href="docs/timed-aroma-capsules-talk.pptx" download>Download the talk slides (PowerPoint)</a></p>
 </div>
 <div class="figs">
 <div class="fg"><b>12 mm</b><span>sphere, 5 coats</span></div>
@@ -584,7 +588,10 @@ function viewerInit() {
 }
 function viewerLoad() {
   if (!V) return; const n = $("mSel").value; const rec = D.printkit.recipes[n]; if (!rec) return;
-  const file = (V.kind === "mould" && rec.mould_glb ? rec.mould_glb : rec.capsule_glb).replace(".glb", ".gltf.json");
+  // only the concentric recipes have a mould model; for the others, show the capsule and say why
+  $("mMould").disabled = !rec.mould_glb; $("mMould").title = rec.mould_glb ? "" : "No mould model for the E31 3D designs";
+  if (!rec.mould_glb && V.kind === "mould") { V.kind = "capsule"; $("mCap").classList.add("on"); $("mMould").classList.remove("on"); }
+  const file = (V.kind === "mould" ? rec.mould_glb : rec.capsule_glb).replace(".glb", ".gltf.json");
   $("mStat").textContent = "Loading model…";
   V.loader.load(`printkit/${file}`, g => {
     if (V.obj) V.sc.remove(V.obj); V.obj = g.scene; V.sc.add(V.obj);
@@ -603,7 +610,7 @@ function viewerLoad() {
     const b = new THREE.Box3().setFromObject(V.obj), c = b.getCenter(new THREE.Vector3()), s = b.getSize(new THREE.Vector3()).length();
     V.obj.position.sub(c); V.cam.position.set(s * .75, s * .55, s * 1.1); V.oc.target.set(0, 0, 0);
     V.ground.position.y = b.min.y - c.y - 0.4;
-    $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mould: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.`;
+    $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mould: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.` + (rec.mould_glb ? "" : " The print kit has no mould model for this 3D design.");
     names.sort(); $("mLeg").innerHTML = V.kind === "mould" ? "" : names.map(x => { const p = x.split("_"); const mat = p.slice(1, -1).join(" "); const aro = p[p.length - 1];
       const col = {isomalt: "#e9c46a", gelatin: "#f4a3a8", "cocoa butter": "#8d5b3e"}[mat] || "#ccc";
       return `<span><i style="background:${col}"></i>${esc(p[0])}: ${esc(mat)}${aro !== "blank" ? ", " + esc(aro) : ""}</span>`; }).join("");
