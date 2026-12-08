@@ -775,3 +775,81 @@ time, overlap, f2, loss.
 - `anim/eaters_sequential.gif`: the same capsule for slow (x0.7), typical and fast (x1.4) gelatin eaters.
   f2 for lime / lavender is 47 / 33, 53 / 69 and 59 / 44: lavender arrives about 6 s late or early,
   which is why a size chart is needed.
+
+## E24. From 2D to 3D (`aroma3d.py`, `e24_validate.py`, `e24_fracture.py`; note `runs/v2/E24_3D_NOTE.md`)
+A 3D voxel simulator of the same physics: per-voxel material and aroma, arrival time of the erosion front
+from a 3D Godunov eikonal solver run in each material's own warped clock (exact smooth bite with
+per-material chew factors), linear release per voxel, aroma_sim's clearance filter and metrics. 0.1 s per
+run at dx 0.1 mm (octant symmetry), 3 s at 0.025 mm (14 M voxels), on a shared 2080 Ti.
+Targets set in advance (runs/v2/e24/PREREG.md) and outcome:
+- V1 analytic spheres (no bite, bite, two materials): max error 0.0035 at dx 0.1, first order. PASS.
+- V2 grid convergence (24 concentric designs): dx 0.1 within 0.0006 loss / 0.26 s onset of dx 0.025. PASS.
+- V3 agreement within 0.003 loss on the same concentric designs: vs the independent 2D eikonal max 0.0014
+  (PASS); vs aroma_sim at the optimisation grid max 0.019, onsets up to 6 s apart (FAIL).
+- Diagnosis of the FAIL: aroma_sim's first-order upwind scheme on phi has numerical diffusion. A buried
+  aroma layer starts releasing 3.1 s early at dx 0.15 (exact t10 13.55 s; 3D -0.05 s), and the error
+  converges slowly (-0.43 s at dx 0.0125). Converged losses differ: lavender_first recipe 0.016 -> 0.033,
+  sequential 0.027 -> 0.022, alternating 0.038 -> 0.023, burst 0.037 -> 0.039; within-target ranking of
+  lavender_first designs reversed (Kendall tau -0.93). Exact re-dosing with converged responses lowers
+  losses (e.g. lavender_first cmaes_bl 0.0225 -> 0.0117). Earlier E-series numbers need re-scoring.
+- D1 demonstration: the first bite as a clean fracture at 3 s (2D cannot represent it). One centred
+  crack moves the inner aroma's onset 7-14 s earlier in 8/8 designs; loss rises > 0.01 in 4/8 (burst
+  0.039 -> 0.136, alternating 0.024 -> 0.099); with 3 cracks every design fails f2 (loss 0.05-0.53). The outer
+  aroma is unaffected (< 3% of peak); errors are largest at 12-22 s. Exact re-dosing repairs an
+  off-centre crack for burst (0.104 -> 0.048) but not centred cracks. PASS (3D matters).
+Next: re-score v2 on a converged solver; fracture-robust coat design (expected loss over crack
+scenarios); non-axisymmetric voxel design at printer resolution coupled to fabricate.py.
+```
+Figures: `figs/e24_validation.png` (convergence and agreement), `figs/e24_slices.png` (3D capsule slices
+over time), `figs/e24_fracture_curves.png` (curves with and without a crack); animations
+`anim/e24_sequential.gif`, `anim/e24_alternating.gif`.
+
+## E29. An exact solver for concentric coats, and what E24's finding changes (`shell_exact.py`)
+**Hypothesis.** E24's diagnosis is right: `aroma_sim` smears the erosion front, so buried aromas start
+releasing several seconds early at the grids we optimised on.
+
+**Independent check (written without E24's code).** All gelatin, literature bite, lavender only in a
+coat 1.2-1.3 mm deep. The exact front reaches 1.2 / 1.25 / 1.3 mm at 12.60 / 13.10 / 13.60 s.
+
+| aroma_sim | lavender released 10% / 50% / 90% (s) |
+|---|---|
+| dx 0.15, dt 0.05 | 8.73 / 13.14 / 18.88 |
+| dx 0.15, dt 0.0125 | 8.68 / 13.15 / 18.97 |
+| dx 0.1 | 9.52 / 13.17 / 17.66 |
+| dx 0.05 | 10.48 / 13.12 / 16.17 |
+| exact | about 12.7 / 13.1 / 13.5 |
+
+The mean timing is right but the release is spread over about +-5 s instead of +-0.5 s. Refining the grid
+helps only slowly; the time step does not matter. This is numerical diffusion of the first-order upwind
+level set, the textbook failure of a volume-fraction phi under upwinding. **Confirmed.** The E8
+independent eikonal solver already disagreed with aroma_sim (sequential 0.024 vs 0.033); that warning was
+read as a model-form difference instead of a numerical error.
+
+**The fix.** For concentric coats (every design from E3 on) the front position has a closed form, so no
+grid is needed:
+- inside a coat of material j the front advances v_j (W_j(t) - W_j(t_in)), where W_j integrates the
+  smooth bite factor (softplus closed form); coat crossing times follow by exact 1D inversion;
+- a sphere eroded to depth d has lost (4/3) pi (R^3 - (R - d)^3), so each coat releases its dose in
+  proportion to its eroded volume;
+- fat retention and the mouth-air clearance are as before (the clearance is integrated per sub-step of
+  T / 2400).
+
+Same inputs and outputs as `aroma_sim`; it also gives the per-coat unit responses the dose QP needs.
+
+**Validation** (5-coat recipes, nominal eater):
+
+| target | exact | 3D finest (E24) | 2D eikonal h 0.05 | aroma_sim dx 0.15 |
+|---|---|---|---|---|
+| sequential | 0.0222 (onsets 1.0 / 14.3 s) | 0.0220 (1.0 / 14.3) | 0.0220 | 0.0268 (1.0 / 9.4) |
+| lavender first | 0.0329 (19.3 / 1.0) | 0.0333 (19.3 / 1.0) | 0.0319 | 0.0160 (13.1 / 1.0) |
+| burst | 0.0393 (1.0 / 17.1) | 0.0392 (1.0 / 17.1) | 0.0395 | 0.0366 (1.0 / 11.5) |
+| alternating | 0.0233 (1.0 / 15.7) | 0.0234 (1.0 / 15.6) | 0.0231 | 0.0380 (1.0 / 10.7) |
+
+Three independent methods agree to within 0.0004 loss and 0.1 s onset. The exact solver needs about 1.5 ms
+per run on a loaded CPU core.
+
+**What this changes.** Every number from E1-E28 was computed with the smeared solver. Designs were
+optimised to compensate for the smear, so they are slightly wrong in the real (exact) physics, and some
+rankings flip (lavender first, Kendall tau -0.93). The lab predictions also change (lavender onset 14.3 s,
+not 9.4 s). Which conclusions survive (eater spread dominating, size charts helping, the burst bound) must
+be re-established by re-optimising and re-testing with the exact solver. The plan follows in E30.

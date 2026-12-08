@@ -1,0 +1,361 @@
+device cuda:0
+analytic {'case': 'gelatin_nobite', 'dx': 0.2, 'shape': [32, 32, 32], 'iters': 56, 'wall_s': 0.06070542335510254, 'max_err': 0.007010936737060547, 'mean_err': 0.004920888226479292, 'M60': 0.9942982196807861, 'M60_exact': 0.9919999837875366}
+analytic {'case': 'gelatin_nobite', 'dx': 0.1, 'shape': [62, 62, 62], 'iters': 108, 'wall_s': 0.10389256477355957, 'max_err': 0.003482222557067871, 'mean_err': 0.002476772293448448, 'M60': 0.9931772351264954, 'M60_exact': 0.9919999837875366}
+analytic {'case': 'gelatin_nobite', 'dx': 0.05, 'shape': [122, 122, 122], 'iters': 212, 'wall_s': 0.38025927543640137, 'max_err': 0.0017420649528503418, 'mean_err': 0.0012495454866439104, 'M60': 0.9926065802574158, 'M60_exact': 0.9919999837875366}
+analytic {'case': 'gelatin_nobite', 'dx': 0.025, 'shape': [242, 242, 242], 'iters': 420, 'wall_s': 3.1766068935394287, 'max_err': 0.0009271502494812012, 'mean_err': 0.0006717058131471276, 'M60': 0.9923413991928101, 'M60_exact': 0.9919999837875366}
+analytic {'case': 'gelatin_bite', 'dx': 0.2, 'shape': [32, 32, 32], 'iters': 56, 'wall_s': 0.050348758697509766, 'max_err': 0.007014453411102295, 'mean_err': 0.004108462482690811, 'M60': 1.0, 'M60_exact': 0.9999989867210388}
+analytic {'case': 'gelatin_bite', 'dx': 0.1, 'shape': [62, 62, 62], 'iters': 108, 'wall_s': 0.16326141357421875, 'max_err': 0.003482341766357422, 'mean_err': 0.0020760283805429935, 'M60': 1.0, 'M60_exact': 0.9999989867210388}
+analytic {'case': 'gelatin_bite', 'dx': 0.05, 'shape': [122, 122, 122], 'iters': 212, 'wall_s': 0.42967963218688965, 'max_err': 0.0017424821853637695, 'mean_err': 0.0010495171882212162, 'M60': 1.0000001192092896, 'M60_exact': 0.9999989867210388}
+analytic {'case': 'gelatin_bite', 'dx': 0.025, 'shape': [242, 242, 242], 'iters': 420, 'wall_s': 3.276844024658203, 'max_err': 0.0009297728538513184, 'mean_err': 0.0005664443597197533, 'M60': 1.0, 'M60_exact': 0.9999989867210388}
+analytic {'case': 'gelatin_over_cocoa_bite', 'dx': 0.2, 'shape': [32, 32, 32], 'iters': 56, 'wall_s': 0.051625728607177734, 'max_err': 0.009515166282653809, 'mean_err': 0.0034353190567344427, 'M60': 0.8947345018386841, 'M60_exact': 0.8945114016532898}
+analytic {'case': 'gelatin_over_cocoa_bite', 'dx': 0.1, 'shape': [62, 62, 62], 'iters': 108, 'wall_s': 0.08799982070922852, 'max_err': 0.005694270133972168, 'mean_err': 0.002049469854682684, 'M60': 0.8944295048713684, 'M60_exact': 0.8945114016532898}
+analytic {'case': 'gelatin_over_cocoa_bite', 'dx': 0.05, 'shape': [122, 122, 122], 'iters': 212, 'wall_s': 0.42704296112060547, 'max_err': 0.0027129650115966797, 'mean_err': 0.0009217162732966244, 'M60': 0.8945682644844055, 'M60_exact': 0.8945114016532898}
+analytic {'case': 'gelatin_over_cocoa_bite', 'dx': 0.025, 'shape': [242, 242, 242], 'iters': 420, 'wall_s': 3.191948652267456, 'max_err': 0.0013604164123535156, 'mean_err': 0.0004449160769581795, 'M60': 0.8945863842964172, 'M60_exact': 0.8945114016532898}
+symmetry octant vs full, max rel diff 2.806021655032964e-07
+buried {'solver': '3D', 'dx': 0.2, 'max_err': 0.07370954006910324, 't10': 13.29583075463988, 't10_exact': 13.553534026696179, 't50': 15.299259065361854, 't50_exact': 15.461546865703582}
+buried {'solver': '3D', 'dx': 0.1, 'max_err': 0.03747711703181267, 't10': 13.470398651835096, 't10_exact': 13.553534026696179, 't50': 15.36954543117604, 't50_exact': 15.461546865703582}
+buried {'solver': '3D', 'dx': 0.05, 'max_err': 0.01997913047671318, 't10': 13.503155536186945, 't10_exact': 13.553534026696179, 't50': 15.403246817244074, 't50_exact': 15.461546865703582}
+buried {'solver': '3D', 'dx': 0.025, 'max_err': 0.009803345426917076, 't10': 13.529469287312692, 't10_exact': 13.553534026696179, 't50': 15.433074655442175, 't50_exact': 15.461546865703582}
+buried {'solver': '2D aroma_sim', 'dx': 0.15, 'max_err': 0.2959909439086914, 't10': 10.455558414578727, 't10_exact': 13.553584204039124, 't50': 15.566647644921249, 't50_exact': 15.461591367040056}
+buried {'solver': '2D aroma_sim', 'dx': 0.1, 'max_err': 0.2583714723587036, 't10': 11.23640576504323, 't10_exact': 13.553584204039124, 't50': 15.559589839371476, 't50_exact': 15.461591367040056}
+buried {'solver': '2D aroma_sim', 'dx': 0.05, 'max_err': 0.19106251001358032, 't10': 12.120738649471024, 't10_exact': 13.553584204039124, 't50': 15.496594190469184, 't50_exact': 15.461591367040056}
+buried {'solver': '2D aroma_sim', 'dx': 0.025, 'max_err': 0.13603466749191284, 't10': 12.742921393016099, 't10_exact': 13.553584204039124, 't50': 15.485601273527918, 't50_exact': 15.461591367040056}
+buried {'solver': '2D aroma_sim', 'dx': 0.0125, 'max_err': 0.09676987677812576, 't10': 13.12829849713185, 't10_exact': 13.553584204039124, 't50': 15.479246206948293, 't50_exact': 15.461591367040056}
+designs 24 ['sequential/recipe_K5', 'lavender_first/recipe_K5', 'burst_then_sustain/recipe_K5', 'alternating/recipe_K5', 'sequential/cmaes_bl_s0', 'sequential/cmaes_bl_s1', 'sequential/cmaes_bl_s2', 'sequential/cmaes_bl_s3', 'sequential/cmaes_bl_s4', 'lavender_first/cmaes_bl_s0', 'lavender_first/cmaes_bl_s1', 'lavender_first/cmaes_bl_s2', 'lavender_first/cmaes_bl_s3', 'lavender_first/cmaes_bl_s4', 'burst_then_sustain/cmaes_bl_s0', 'burst_then_sustain/cmaes_bl_s1', 'burst_then_sustain/cmaes_bl_s2', 'burst_then_sustain/cmaes_bl_s3', 'burst_then_sustain/cmaes_bl_s4', 'alternating/cmaes_bl_s0', 'alternating/cmaes_bl_s1', 'alternating/cmaes_bl_s2', 'alternating/cmaes_bl_s3', 'alternating/cmaes_bl_s4']
+2D sequential/recipe_K5 0.15 0.02676 [50.17, 63.86] [1.0, 9.39] 0.044s
+2D lavender_first/recipe_K5 0.15 0.01601 [70.17, 58.94] [13.09, 1.0] 0.025s
+2D burst_then_sustain/recipe_K5 0.15 0.03664 [41.99, 76.75] [1.0, 11.55] 0.078s
+2D alternating/recipe_K5 0.15 0.03801 [55.8, 55.37] [1.0, 10.68] 0.035s
+2D sequential/cmaes_bl_s0 0.15 0.03327 [46.12, 63.69] [1.0, 9.15] 0.041s
+2D sequential/cmaes_bl_s1 0.15 0.03327 [46.12, 63.69] [1.0, 9.15] 0.019s
+2D sequential/cmaes_bl_s2 0.15 0.03327 [46.12, 63.69] [1.0, 9.15] 0.020s
+2D sequential/cmaes_bl_s3 0.15 0.03327 [46.12, 63.69] [1.0, 9.15] 0.073s
+2D sequential/cmaes_bl_s4 0.15 0.03327 [46.12, 63.69] [1.0, 9.15] 0.021s
+2D lavender_first/cmaes_bl_s0 0.15 0.01982 [69.6, 53.3] [12.89, 1.0] 0.012s
+2D lavender_first/cmaes_bl_s1 0.15 0.02209 [63.91, 53.15] [12.62, 1.0] 0.016s
+2D lavender_first/cmaes_bl_s2 0.15 0.01982 [69.6, 53.3] [12.89, 1.0] 0.051s
+2D lavender_first/cmaes_bl_s3 0.15 0.01985 [69.37, 53.3] [12.92, 1.0] 0.019s
+2D lavender_first/cmaes_bl_s4 0.15 0.01982 [69.6, 53.3] [12.89, 1.0] 0.022s
+2D burst_then_sustain/cmaes_bl_s0 0.15 0.04667 [37.7, 78.06] [1.0, 11.13] 0.039s
+2D burst_then_sustain/cmaes_bl_s1 0.15 0.04676 [37.7, 77.11] [1.0, 11.08] 0.037s
+2D burst_then_sustain/cmaes_bl_s2 0.15 0.04507 [37.7, 77.69] [1.0, 11.42] 0.015s
+2D burst_then_sustain/cmaes_bl_s3 0.15 0.04667 [37.7, 78.06] [1.0, 11.13] 0.047s
+2D burst_then_sustain/cmaes_bl_s4 0.15 0.04667 [37.7, 78.06] [1.0, 11.13] 0.021s
+2D alternating/cmaes_bl_s0 0.15 0.03863 [55.59, 55.02] [1.0, 10.67] 0.031s
+2D alternating/cmaes_bl_s1 0.15 0.03711 [58.09, 55.06] [1.0, 10.42] 0.022s
+2D alternating/cmaes_bl_s2 0.15 0.03863 [55.59, 55.02] [1.0, 10.67] 0.022s
+2D alternating/cmaes_bl_s3 0.15 0.03708 [58.21, 55.06] [1.0, 10.42] 0.018s
+2D alternating/cmaes_bl_s4 0.15 0.03722 [58.15, 54.91] [1.0, 10.45] 0.030s
+2D sequential/recipe_K5 0.1 0.02122 [51.82, 68.78] [1.0, 10.53] 0.015s
+2D lavender_first/recipe_K5 0.1 0.01256 [77.18, 60.55] [14.48, 1.0] 0.025s
+2D burst_then_sustain/recipe_K5 0.1 0.03403 [43.15, 79.65] [1.0, 12.87] 0.029s
+2D alternating/recipe_K5 0.1 0.03212 [57.37, 58.86] [1.0, 11.86] 0.041s
+2D sequential/cmaes_bl_s0 0.1 0.02737 [47.5, 68.47] [1.0, 10.19] 0.023s
+2D sequential/cmaes_bl_s1 0.1 0.02748 [47.43, 68.47] [1.0, 10.19] 0.016s
+2D sequential/cmaes_bl_s2 0.1 0.02748 [47.43, 68.47] [1.0, 10.19] 0.015s
+2D sequential/cmaes_bl_s3 0.1 0.02737 [47.5, 68.56] [1.0, 10.19] 0.018s
+2D sequential/cmaes_bl_s4 0.1 0.02761 [47.36, 68.47] [1.0, 10.19] 0.033s
+2D lavender_first/cmaes_bl_s0 0.1 0.01501 [76.12, 55.11] [14.21, 1.0] 0.027s
+2D lavender_first/cmaes_bl_s1 0.1 0.01703 [67.33, 54.79] [14.01, 1.0] 0.023s
+2D lavender_first/cmaes_bl_s2 0.1 0.01501 [76.12, 55.11] [14.21, 1.0] 0.050s
+2D lavender_first/cmaes_bl_s3 0.1 0.01509 [75.97, 55.03] [14.22, 1.0] 0.064s
+2D lavender_first/cmaes_bl_s4 0.1 0.01501 [76.12, 55.11] [14.21, 1.0] 0.018s
+2D burst_then_sustain/cmaes_bl_s0 0.1 0.04257 [38.53, 80.81] [1.0, 12.27] 0.031s
+2D burst_then_sustain/cmaes_bl_s1 0.1 0.04237 [38.53, 80.99] [1.0, 12.22] 0.023s
+2D burst_then_sustain/cmaes_bl_s2 0.1 0.04085 [38.29, 82.55] [1.0, 12.36] 0.015s
+2D burst_then_sustain/cmaes_bl_s3 0.1 0.04242 [38.53, 81.64] [1.0, 12.2] 0.048s
+2D burst_then_sustain/cmaes_bl_s4 0.1 0.04242 [38.53, 81.64] [1.0, 12.2] 0.035s
+2D alternating/cmaes_bl_s0 0.1 0.03247 [57.32, 58.34] [1.0, 11.91] 0.019s
+2D alternating/cmaes_bl_s1 0.1 0.03077 [60.65, 58.36] [1.0, 11.51] 0.025s
+2D alternating/cmaes_bl_s2 0.1 0.03254 [57.27, 58.39] [1.0, 11.84] 0.022s
+2D alternating/cmaes_bl_s3 0.1 0.03077 [60.72, 58.36] [1.0, 11.51] 0.032s
+2D alternating/cmaes_bl_s4 0.1 0.0307 [60.72, 58.36] [1.0, 11.57] 0.026s
+2D sequential/recipe_K5 0.05 0.0173 [53.43, 74.34] [1.0, 11.94] 0.056s
+2D lavender_first/recipe_K5 0.05 0.01272 [81.17, 61.03] [16.2, 1.0] 0.035s
+2D burst_then_sustain/recipe_K5 0.05 0.03389 [44.4, 78.5] [1.0, 14.4] 0.074s
+2D alternating/recipe_K5 0.05 0.02626 [58.93, 63.04] [1.0, 13.34] 0.032s
+2D sequential/cmaes_bl_s0 0.05 0.02317 [48.46, 74.25] [1.0, 11.44] 0.028s
+2D sequential/cmaes_bl_s1 0.05 0.02317 [48.46, 74.25] [1.0, 11.44] 0.032s
+2D sequential/cmaes_bl_s2 0.05 0.02336 [48.33, 74.22] [1.0, 11.45] 0.043s
+2D sequential/cmaes_bl_s3 0.05 0.02307 [48.54, 74.33] [1.0, 11.43] 0.059s
+2D sequential/cmaes_bl_s4 0.05 0.02344 [48.29, 74.25] [1.0, 11.44] 0.047s
+2D lavender_first/cmaes_bl_s0 0.05 0.01294 [81.99, 56.47] [15.78, 1.0] 0.051s
+2D lavender_first/cmaes_bl_s1 0.05 0.01314 [71.92, 56.05] [15.46, 1.0] 0.030s
+2D lavender_first/cmaes_bl_s2 0.05 0.01294 [81.99, 56.47] [15.78, 1.0] 0.042s
+2D lavender_first/cmaes_bl_s3 0.05 0.01299 [81.55, 56.29] [15.83, 1.0] 0.056s
+2D lavender_first/cmaes_bl_s4 0.05 0.01294 [81.99, 56.47] [15.78, 1.0] 0.032s
+2D burst_then_sustain/cmaes_bl_s0 0.05 0.04053 [39.1, 81.97] [1.0, 13.6] 0.063s
+2D burst_then_sustain/cmaes_bl_s1 0.05 0.03982 [39.1, 82.47] [1.0, 13.53] 0.141s
+2D burst_then_sustain/cmaes_bl_s2 0.05 0.03709 [38.97, 85.77] [1.0, 13.38] 0.059s
+2D burst_then_sustain/cmaes_bl_s3 0.05 0.0403 [39.15, 82.04] [1.0, 13.58] 0.027s
+2D burst_then_sustain/cmaes_bl_s4 0.05 0.0403 [39.15, 82.04] [1.0, 13.58] 0.060s
+2D alternating/cmaes_bl_s0 0.05 0.02636 [59.01, 62.61] [1.0, 13.28] 0.057s
+2D alternating/cmaes_bl_s1 0.05 0.02398 [63.89, 62.28] [1.0, 12.98] 0.061s
+2D alternating/cmaes_bl_s2 0.05 0.02644 [58.95, 62.56] [1.0, 13.25] 0.055s
+2D alternating/cmaes_bl_s3 0.05 0.02398 [64.02, 62.29] [1.0, 12.98] 0.042s
+2D alternating/cmaes_bl_s4 0.05 0.02385 [64.05, 62.28] [1.0, 13.04] 0.106s
+2D sequential/recipe_K5 0.025 0.01716 [54.13, 75.22] [1.0, 12.9] 0.103s
+2D lavender_first/recipe_K5 0.025 0.01663 [76.76, 61.01] [17.37, 1.0] 0.102s
+2D burst_then_sustain/recipe_K5 0.025 0.03524 [45.0, 76.81] [1.0, 15.39] 0.110s
+2D alternating/recipe_K5 0.025 0.02381 [59.76, 65.19] [1.0, 14.32] 0.084s
+2D sequential/cmaes_bl_s0 0.025 0.02221 [48.93, 76.23] [1.0, 12.29] 0.187s
+2D sequential/cmaes_bl_s1 0.025 0.02224 [48.91, 76.23] [1.0, 12.29] 0.079s
+2D sequential/cmaes_bl_s2 0.025 0.02232 [48.84, 76.19] [1.0, 12.3] 0.124s
+2D sequential/cmaes_bl_s3 0.025 0.02217 [48.99, 76.28] [1.0, 12.29] 0.123s
+2D sequential/cmaes_bl_s4 0.025 0.02245 [48.77, 76.23] [1.0, 12.29] 0.118s
+2D lavender_first/cmaes_bl_s0 0.025 0.01451 [79.51, 57.04] [16.89, 1.0] 0.097s
+2D lavender_first/cmaes_bl_s1 0.025 0.01244 [73.09, 56.68] [16.53, 1.0] 0.109s
+2D lavender_first/cmaes_bl_s2 0.025 0.01451 [79.51, 57.04] [16.89, 1.0] 0.135s
+2D lavender_first/cmaes_bl_s3 0.025 0.01448 [79.38, 56.91] [16.91, 1.0] 0.127s
+2D lavender_first/cmaes_bl_s4 0.025 0.01451 [79.51, 57.04] [16.89, 1.0] 0.101s
+2D burst_then_sustain/cmaes_bl_s0 0.025 0.04135 [39.38, 80.06] [1.0, 14.6] 0.096s
+2D burst_then_sustain/cmaes_bl_s1 0.025 0.04008 [39.38, 81.04] [1.0, 14.53] 0.100s
+2D burst_then_sustain/cmaes_bl_s2 0.025 0.03669 [39.23, 86.16] [1.0, 14.16] 0.126s
+2D burst_then_sustain/cmaes_bl_s3 0.025 0.04122 [39.42, 80.05] [1.0, 14.6] 0.094s
+2D burst_then_sustain/cmaes_bl_s4 0.025 0.04125 [39.42, 80.05] [1.0, 14.6] 0.089s
+2D alternating/cmaes_bl_s0 0.025 0.02356 [59.95, 64.93] [1.0, 14.22] 0.151s
+2D alternating/cmaes_bl_s1 0.025 0.02048 [66.16, 64.43] [1.0, 13.85] 0.092s
+2D alternating/cmaes_bl_s2 0.025 0.02362 [59.87, 64.9] [1.0, 14.19] 0.167s
+2D alternating/cmaes_bl_s3 0.025 0.02053 [66.31, 64.43] [1.0, 13.84] 0.086s
+2D alternating/cmaes_bl_s4 0.025 0.02038 [66.29, 64.5] [1.0, 13.92] 0.103s
+2D sequential/recipe_K5 0.0125 0.01846 [54.5, 73.93] [1.0, 13.44] 1.244s
+2D lavender_first/recipe_K5 0.0125 0.02157 [72.34, 60.93] [18.18, 1.0] 1.281s
+2D burst_then_sustain/recipe_K5 0.0125 0.03665 [45.31, 75.55] [1.0, 16.09] 1.217s
+2D alternating/recipe_K5 0.0125 0.0232 [60.18, 65.89] [1.0, 15.02] 1.233s
+2D sequential/cmaes_bl_s0 0.0125 0.02243 [49.21, 76.05] [1.0, 12.86] 1.181s
+2D sequential/cmaes_bl_s1 0.0125 0.02245 [49.17, 76.04] [1.0, 12.86] 1.094s
+2D sequential/cmaes_bl_s2 0.0125 0.02257 [49.07, 76.0] [1.0, 12.87] 1.052s
+2D sequential/cmaes_bl_s3 0.0125 0.02243 [49.25, 76.06] [1.0, 12.86] 1.077s
+2D sequential/cmaes_bl_s4 0.0125 0.0227 [49.0, 76.04] [1.0, 12.86] 1.047s
+2D lavender_first/cmaes_bl_s0 0.0125 0.017 [76.18, 57.33] [17.5, 1.0] 1.078s
+2D lavender_first/cmaes_bl_s1 0.0125 0.01287 [72.96, 57.0] [17.27, 1.0] 1.141s
+2D lavender_first/cmaes_bl_s2 0.0125 0.017 [76.18, 57.33] [17.5, 1.0] 1.159s
+2D lavender_first/cmaes_bl_s3 0.0125 0.01694 [76.16, 57.2] [17.52, 1.0] 1.136s
+2D lavender_first/cmaes_bl_s4 0.0125 0.017 [76.18, 57.33] [17.5, 1.0] 1.122s
+2D burst_then_sustain/cmaes_bl_s0 0.0125 0.0433 [39.56, 78.45] [1.0, 15.3] 1.169s
+2D burst_then_sustain/cmaes_bl_s1 0.0125 0.04153 [39.56, 79.59] [1.0, 15.24] 1.088s
+2D burst_then_sustain/cmaes_bl_s2 0.0125 0.03749 [39.38, 85.75] [1.0, 14.59] 1.138s
+2D burst_then_sustain/cmaes_bl_s3 0.0125 0.0432 [39.58, 78.55] [1.0, 15.29] 1.123s
+2D burst_then_sustain/cmaes_bl_s4 0.0125 0.04322 [39.58, 78.54] [1.0, 15.29] 1.089s
+2D alternating/cmaes_bl_s0 0.0125 0.02254 [60.45, 65.88] [1.0, 14.82] 1.147s
+2D alternating/cmaes_bl_s1 0.0125 0.01898 [67.41, 65.34] [1.0, 14.35] 1.131s
+2D alternating/cmaes_bl_s2 0.0125 0.02259 [60.37, 65.85] [1.0, 14.78] 1.136s
+2D alternating/cmaes_bl_s3 0.0125 0.01907 [67.58, 65.32] [1.0, 14.35] 1.147s
+2D alternating/cmaes_bl_s4 0.0125 0.01884 [67.58, 65.47] [1.0, 14.41] 1.132s
+EK2D sequential/recipe_K5 60 0.02193 [53.82, 70.8] [1.0, 14.25]
+EK2D lavender_first/recipe_K5 60 0.03074 [66.62, 60.15] [19.22, 1.0]
+EK2D burst_then_sustain/recipe_K5 60 0.04005 [44.81, 74.57] [1.0, 16.58]
+EK2D alternating/recipe_K5 60 0.02318 [60.23, 66.15] [1.0, 15.65]
+EK2D sequential/cmaes_bl_s0 60 0.02364 [48.9, 74.48] [1.0, 13.44]
+EK2D sequential/cmaes_bl_s1 60 0.02376 [48.82, 74.48] [1.0, 13.44]
+EK2D sequential/cmaes_bl_s2 60 0.02376 [48.82, 74.48] [1.0, 13.44]
+EK2D sequential/cmaes_bl_s3 60 0.02374 [48.9, 74.51] [1.0, 13.44]
+EK2D sequential/cmaes_bl_s4 60 0.02389 [48.73, 74.48] [1.0, 13.44]
+EK2D lavender_first/cmaes_bl_s0 60 0.02116 [71.93, 56.89] [18.38, 1.0]
+EK2D lavender_first/cmaes_bl_s1 60 0.01487 [70.39, 56.59] [18.3, 1.0]
+EK2D lavender_first/cmaes_bl_s2 60 0.02116 [71.93, 56.89] [18.38, 1.0]
+EK2D lavender_first/cmaes_bl_s3 60 0.02105 [71.95, 56.81] [18.38, 1.0]
+EK2D lavender_first/cmaes_bl_s4 60 0.02116 [71.93, 56.89] [18.38, 1.0]
+EK2D burst_then_sustain/cmaes_bl_s0 60 0.04939 [39.37, 78.03] [1.0, 16.03]
+EK2D burst_then_sustain/cmaes_bl_s1 60 0.04666 [39.37, 79.44] [1.0, 15.97]
+EK2D burst_then_sustain/cmaes_bl_s2 60 0.04132 [39.08, 82.81] [1.0, 15.25]
+EK2D burst_then_sustain/cmaes_bl_s3 60 0.04899 [39.37, 78.67] [1.0, 15.89]
+EK2D burst_then_sustain/cmaes_bl_s4 60 0.04899 [39.37, 78.67] [1.0, 15.89]
+EK2D alternating/cmaes_bl_s0 60 0.02178 [60.53, 66.64] [1.0, 15.55]
+EK2D alternating/cmaes_bl_s1 60 0.01798 [67.83, 66.1] [1.0, 15.09]
+EK2D alternating/cmaes_bl_s2 60 0.02192 [60.43, 66.57] [1.0, 15.46]
+EK2D alternating/cmaes_bl_s3 60 0.01803 [68.05, 66.1] [1.0, 15.09]
+EK2D alternating/cmaes_bl_s4 60 0.01788 [68.04, 66.23] [1.0, 15.15]
+EK2D sequential/recipe_K5 120 0.02203 [54.42, 70.56] [1.0, 14.3]
+EK2D lavender_first/recipe_K5 120 0.03191 [66.3, 60.53] [19.28, 1.0]
+EK2D burst_then_sustain/recipe_K5 120 0.03947 [45.22, 74.61] [1.0, 17.05]
+EK2D alternating/recipe_K5 120 0.02309 [60.43, 66.33] [1.0, 15.83]
+EK2D sequential/cmaes_bl_s0 120 0.02384 [49.04, 74.42] [1.0, 13.47]
+EK2D sequential/cmaes_bl_s1 120 0.02384 [49.04, 74.42] [1.0, 13.47]
+EK2D sequential/cmaes_bl_s2 120 0.02402 [48.9, 74.37] [1.0, 13.48]
+EK2D sequential/cmaes_bl_s3 120 0.02383 [49.11, 74.44] [1.0, 13.47]
+EK2D sequential/cmaes_bl_s4 120 0.02408 [48.86, 74.42] [1.0, 13.47]
+EK2D lavender_first/cmaes_bl_s0 120 0.02195 [71.83, 57.17] [18.41, 1.0]
+EK2D lavender_first/cmaes_bl_s1 120 0.0147 [71.03, 56.85] [18.32, 1.0]
+EK2D lavender_first/cmaes_bl_s2 120 0.02195 [71.83, 57.17] [18.41, 1.0]
+EK2D lavender_first/cmaes_bl_s3 120 0.0218 [71.67, 57.03] [18.44, 1.0]
+EK2D lavender_first/cmaes_bl_s4 120 0.02195 [71.83, 57.17] [18.41, 1.0]
+EK2D burst_then_sustain/cmaes_bl_s0 120 0.04898 [39.45, 77.4] [1.0, 16.15]
+EK2D burst_then_sustain/cmaes_bl_s1 120 0.0465 [39.45, 78.58] [1.0, 16.12]
+EK2D burst_then_sustain/cmaes_bl_s2 120 0.04068 [39.3, 83.16] [1.0, 15.25]
+EK2D burst_then_sustain/cmaes_bl_s3 120 0.04874 [39.5, 77.45] [1.0, 16.13]
+EK2D burst_then_sustain/cmaes_bl_s4 120 0.04874 [39.5, 77.45] [1.0, 16.13]
+EK2D alternating/cmaes_bl_s0 120 0.02192 [60.66, 66.65] [1.0, 15.55]
+EK2D alternating/cmaes_bl_s1 120 0.0178 [68.05, 66.22] [1.0, 15.2]
+EK2D alternating/cmaes_bl_s2 120 0.0219 [60.6, 66.63] [1.0, 15.5]
+EK2D alternating/cmaes_bl_s3 120 0.01791 [68.19, 66.16] [1.0, 15.2]
+EK2D alternating/cmaes_bl_s4 120 0.01761 [68.33, 66.37] [1.0, 15.26]
+3D sequential/recipe_K5 0.2 (32, 32, 32) 0.02185 [55.17, 73.05] [1.0, 13.91] 0.083s it 56
+3D lavender_first/recipe_K5 0.2 (32, 32, 32) 0.0314 [68.34, 61.58] [18.73, 1.0] 0.071s it 56
+3D burst_then_sustain/recipe_K5 0.2 (32, 32, 32) 0.03999 [45.5, 73.26] [1.0, 16.36] 0.178s it 56
+3D alternating/recipe_K5 0.2 (32, 32, 32) 0.02427 [62.2, 65.06] [1.0, 15.32] 0.121s it 56
+3D sequential/cmaes_bl_s0 0.2 (32, 32, 32) 0.02398 [49.9, 75.7] [1.0, 13.11] 0.211s it 56
+3D sequential/cmaes_bl_s1 0.2 (32, 32, 32) 0.02414 [49.77, 75.7] [1.0, 13.11] 0.182s it 56
+3D sequential/cmaes_bl_s2 0.2 (32, 32, 32) 0.02414 [49.77, 75.7] [1.0, 13.11] 0.030s it 56
+3D sequential/cmaes_bl_s3 0.2 (32, 32, 32) 0.02398 [49.9, 75.7] [1.0, 13.11] 0.091s it 56
+3D sequential/cmaes_bl_s4 0.2 (32, 32, 32) 0.02414 [49.77, 75.7] [1.0, 13.11] 0.058s it 56
+3D lavender_first/cmaes_bl_s0 0.2 (32, 32, 32) 0.02221 [72.85, 58.24] [18.02, 1.0] 0.075s it 56
+3D lavender_first/cmaes_bl_s1 0.2 (32, 32, 32) 0.01366 [77.27, 57.88] [17.86, 1.0] 0.087s it 56
+3D lavender_first/cmaes_bl_s2 0.2 (32, 32, 32) 0.02221 [72.85, 58.24] [18.02, 1.0] 0.055s it 56
+3D lavender_first/cmaes_bl_s3 0.2 (32, 32, 32) 0.02221 [72.85, 58.24] [18.02, 1.0] 0.077s it 56
+3D lavender_first/cmaes_bl_s4 0.2 (32, 32, 32) 0.02221 [72.85, 58.24] [18.02, 1.0] 0.156s it 56
+3D burst_then_sustain/cmaes_bl_s0 0.2 (32, 32, 32) 0.05066 [39.95, 76.63] [1.0, 15.47] 0.079s it 64
+3D burst_then_sustain/cmaes_bl_s1 0.2 (32, 32, 32) 0.0475 [39.95, 78.6] [1.0, 15.42] 0.181s it 56
+3D burst_then_sustain/cmaes_bl_s2 0.2 (32, 32, 32) 0.04071 [39.86, 86.78] [1.0, 14.74] 0.055s it 56
+3D burst_then_sustain/cmaes_bl_s3 0.2 (32, 32, 32) 0.04988 [39.95, 76.94] [1.0, 15.34] 0.052s it 56
+3D burst_then_sustain/cmaes_bl_s4 0.2 (32, 32, 32) 0.05037 [39.95, 76.69] [1.0, 15.35] 0.054s it 56
+3D alternating/cmaes_bl_s0 0.2 (32, 32, 32) 0.02319 [62.39, 65.64] [1.0, 15.16] 0.077s it 56
+3D alternating/cmaes_bl_s1 0.2 (32, 32, 32) 0.01975 [70.3, 64.66] [1.0, 14.62] 0.077s it 56
+3D alternating/cmaes_bl_s2 0.2 (32, 32, 32) 0.02314 [62.41, 65.64] [1.0, 15.16] 0.147s it 56
+3D alternating/cmaes_bl_s3 0.2 (32, 32, 32) 0.0201 [69.73, 64.66] [1.0, 14.62] 0.167s it 56
+3D alternating/cmaes_bl_s4 0.2 (32, 32, 32) 0.01922 [69.97, 65.43] [1.0, 14.73] 0.113s it 56
+3D sequential/recipe_K5 0.15 (42, 42, 42) 0.02206 [55.49, 72.81] [1.0, 14.06] 0.161s it 72
+3D lavender_first/recipe_K5 0.15 (42, 42, 42) 0.03193 [67.8, 61.64] [19.03, 1.0] 0.094s it 72
+3D burst_then_sustain/recipe_K5 0.15 (42, 42, 42) 0.03966 [45.88, 73.51] [1.0, 16.57] 0.118s it 72
+3D alternating/recipe_K5 0.15 (42, 42, 42) 0.02423 [61.98, 65.15] [1.0, 15.43] 0.108s it 72
+3D sequential/cmaes_bl_s0 0.15 (42, 42, 42) 0.02378 [49.99, 75.62] [1.0, 13.27] 0.114s it 72
+3D sequential/cmaes_bl_s1 0.15 (42, 42, 42) 0.02378 [49.99, 75.62] [1.0, 13.27] 0.137s it 72
+3D sequential/cmaes_bl_s2 0.15 (42, 42, 42) 0.02373 [49.85, 75.73] [1.0, 13.28] 0.058s it 72
+3D sequential/cmaes_bl_s3 0.15 (42, 42, 42) 0.02378 [49.99, 75.62] [1.0, 13.27] 0.084s it 76
+3D sequential/cmaes_bl_s4 0.15 (42, 42, 42) 0.02395 [49.85, 75.62] [1.0, 13.27] 0.140s it 72
+3D lavender_first/cmaes_bl_s0 0.15 (42, 42, 42) 0.02206 [72.7, 58.51] [18.16, 1.0] 0.143s it 72
+3D lavender_first/cmaes_bl_s1 0.15 (42, 42, 42) 0.01354 [76.23, 58.1] [18.06, 1.0] 0.087s it 76
+3D lavender_first/cmaes_bl_s2 0.15 (42, 42, 42) 0.02206 [72.7, 58.51] [18.16, 1.0] 0.061s it 72
+3D lavender_first/cmaes_bl_s3 0.15 (42, 42, 42) 0.02212 [72.7, 58.38] [18.16, 1.0] 0.167s it 72
+3D lavender_first/cmaes_bl_s4 0.15 (42, 42, 42) 0.02206 [72.7, 58.51] [18.16, 1.0] 0.124s it 72
+3D burst_then_sustain/cmaes_bl_s0 0.15 (42, 42, 42) 0.04965 [40.0, 77.45] [1.0, 15.75] 0.089s it 76
+3D burst_then_sustain/cmaes_bl_s1 0.15 (42, 42, 42) 0.04671 [40.0, 79.03] [1.0, 15.69] 0.146s it 72
+3D burst_then_sustain/cmaes_bl_s2 0.15 (42, 42, 42) 0.04072 [39.78, 86.88] [1.0, 14.97] 0.112s it 72
+3D burst_then_sustain/cmaes_bl_s3 0.15 (42, 42, 42) 0.04949 [40.0, 77.64] [1.0, 15.66] 0.160s it 84
+3D burst_then_sustain/cmaes_bl_s4 0.15 (42, 42, 42) 0.04949 [40.0, 77.64] [1.0, 15.66] 0.090s it 84
+3D alternating/cmaes_bl_s0 0.15 (42, 42, 42) 0.02277 [62.24, 65.99] [1.0, 15.28] 0.061s it 72
+3D alternating/cmaes_bl_s1 0.15 (42, 42, 42) 0.01893 [70.28, 65.37] [1.0, 14.86] 0.139s it 72
+3D alternating/cmaes_bl_s2 0.15 (42, 42, 42) 0.02282 [62.24, 65.91] [1.0, 15.26] 0.093s it 72
+3D alternating/cmaes_bl_s3 0.15 (42, 42, 42) 0.01913 [70.06, 65.37] [1.0, 14.86] 0.081s it 72
+3D alternating/cmaes_bl_s4 0.15 (42, 42, 42) 0.01885 [69.93, 65.74] [1.0, 14.93] 0.079s it 72
+3D sequential/recipe_K5 0.1 (62, 62, 62) 0.02201 [55.59, 72.24] [1.0, 14.17] 0.148s it 108
+3D lavender_first/recipe_K5 0.1 (62, 62, 62) 0.03291 [67.29, 61.64] [19.14, 1.0] 0.103s it 108
+3D burst_then_sustain/recipe_K5 0.1 (62, 62, 62) 0.03947 [45.95, 73.89] [1.0, 16.79] 0.112s it 108
+3D alternating/recipe_K5 0.1 (62, 62, 62) 0.02394 [61.76, 65.45] [1.0, 15.5] 0.154s it 108
+3D sequential/cmaes_bl_s0 0.1 (62, 62, 62) 0.02372 [50.03, 75.6] [1.0, 13.34] 0.108s it 108
+3D sequential/cmaes_bl_s1 0.1 (62, 62, 62) 0.02364 [49.96, 75.67] [1.0, 13.34] 0.101s it 108
+3D sequential/cmaes_bl_s2 0.1 (62, 62, 62) 0.02369 [49.91, 75.65] [1.0, 13.35] 0.139s it 108
+3D sequential/cmaes_bl_s3 0.1 (62, 62, 62) 0.02378 [50.03, 75.57] [1.0, 13.34] 0.082s it 112
+3D sequential/cmaes_bl_s4 0.1 (62, 62, 62) 0.02385 [49.79, 75.67] [1.0, 13.34] 0.104s it 108
+3D lavender_first/cmaes_bl_s0 0.1 (62, 62, 62) 0.02238 [72.43, 58.49] [18.26, 1.0] 0.092s it 108
+3D lavender_first/cmaes_bl_s1 0.1 (62, 62, 62) 0.01388 [75.13, 58.1] [18.2, 1.0] 0.183s it 108
+3D lavender_first/cmaes_bl_s2 0.1 (62, 62, 62) 0.02238 [72.43, 58.49] [18.26, 1.0] 0.088s it 108
+3D lavender_first/cmaes_bl_s3 0.1 (62, 62, 62) 0.02215 [72.55, 58.33] [18.26, 1.0] 0.150s it 108
+3D lavender_first/cmaes_bl_s4 0.1 (62, 62, 62) 0.02238 [72.43, 58.49] [18.26, 1.0] 0.129s it 108
+3D burst_then_sustain/cmaes_bl_s0 0.1 (62, 62, 62) 0.04926 [40.03, 77.54] [1.0, 16.02] 0.086s it 108
+3D burst_then_sustain/cmaes_bl_s1 0.1 (62, 62, 62) 0.04626 [40.03, 79.07] [1.0, 15.98] 0.147s it 108
+3D burst_then_sustain/cmaes_bl_s2 0.1 (62, 62, 62) 0.04038 [39.79, 86.65] [1.0, 15.09] 0.106s it 108
+3D burst_then_sustain/cmaes_bl_s3 0.1 (62, 62, 62) 0.04919 [40.03, 77.68] [1.0, 15.97] 0.125s it 108
+3D burst_then_sustain/cmaes_bl_s4 0.1 (62, 62, 62) 0.04919 [40.03, 77.68] [1.0, 15.97] 0.201s it 108
+3D alternating/cmaes_bl_s0 0.1 (62, 62, 62) 0.02242 [62.03, 66.37] [1.0, 15.38] 0.072s it 108
+3D alternating/cmaes_bl_s1 0.1 (62, 62, 62) 0.01855 [70.17, 65.69] [1.0, 15.02] 0.082s it 108
+3D alternating/cmaes_bl_s2 0.1 (62, 62, 62) 0.0225 [62.01, 66.27] [1.0, 15.35] 0.166s it 108
+3D alternating/cmaes_bl_s3 0.1 (62, 62, 62) 0.01877 [70.04, 65.62] [1.0, 15.02] 0.123s it 108
+3D alternating/cmaes_bl_s4 0.1 (62, 62, 62) 0.01845 [69.98, 65.98] [1.0, 15.08] 0.096s it 108
+3D sequential/recipe_K5 0.075 (82, 82, 82) 0.02197 [55.65, 71.84] [1.0, 14.21] 0.161s it 144
+3D lavender_first/recipe_K5 0.075 (82, 82, 82) 0.03322 [66.99, 61.66] [19.2, 1.0] 0.169s it 144
+3D burst_then_sustain/recipe_K5 0.075 (82, 82, 82) 0.03927 [45.96, 74.08] [1.0, 16.88] 0.156s it 144
+3D alternating/recipe_K5 0.075 (82, 82, 82) 0.02373 [61.64, 65.74] [1.0, 15.55] 0.118s it 144
+3D sequential/cmaes_bl_s0 0.075 (82, 82, 82) 0.0237 [49.94, 75.57] [1.0, 13.38] 0.160s it 144
+3D sequential/cmaes_bl_s1 0.075 (82, 82, 82) 0.0237 [49.89, 75.59] [1.0, 13.38] 0.240s it 144
+3D sequential/cmaes_bl_s2 0.075 (82, 82, 82) 0.02375 [49.79, 75.6] [1.0, 13.38] 0.161s it 144
+3D sequential/cmaes_bl_s3 0.075 (82, 82, 82) 0.02369 [49.98, 75.56] [1.0, 13.37] 0.268s it 144
+3D sequential/cmaes_bl_s4 0.075 (82, 82, 82) 0.02389 [49.73, 75.59] [1.0, 13.38] 0.126s it 140
+3D lavender_first/cmaes_bl_s0 0.075 (82, 82, 82) 0.02251 [72.32, 58.38] [18.3, 1.0] 0.159s it 144
+3D lavender_first/cmaes_bl_s1 0.075 (82, 82, 82) 0.01393 [74.7, 58.07] [18.24, 1.0] 0.159s it 140
+3D lavender_first/cmaes_bl_s2 0.075 (82, 82, 82) 0.02251 [72.32, 58.38] [18.3, 1.0] 0.132s it 144
+3D lavender_first/cmaes_bl_s3 0.075 (82, 82, 82) 0.02226 [72.37, 58.28] [18.32, 1.0] 0.258s it 144
+3D lavender_first/cmaes_bl_s4 0.075 (82, 82, 82) 0.02251 [72.32, 58.38] [18.3, 1.0] 0.128s it 144
+3D burst_then_sustain/cmaes_bl_s0 0.075 (82, 82, 82) 0.04921 [39.97, 77.53] [1.0, 16.08] 0.186s it 144
+3D burst_then_sustain/cmaes_bl_s1 0.075 (82, 82, 82) 0.04636 [39.97, 78.96] [1.0, 16.04] 0.211s it 144
+3D burst_then_sustain/cmaes_bl_s2 0.075 (82, 82, 82) 0.04016 [39.77, 86.64] [1.0, 15.11] 0.177s it 144
+3D burst_then_sustain/cmaes_bl_s3 0.075 (82, 82, 82) 0.04912 [40.0, 77.55] [1.0, 16.07] 0.208s it 144
+3D burst_then_sustain/cmaes_bl_s4 0.075 (82, 82, 82) 0.04912 [40.0, 77.55] [1.0, 16.07] 0.199s it 144
+3D alternating/cmaes_bl_s0 0.075 (82, 82, 82) 0.02236 [61.89, 66.46] [1.0, 15.41] 0.212s it 144
+3D alternating/cmaes_bl_s1 0.075 (82, 82, 82) 0.01836 [69.98, 65.84] [1.0, 15.06] 0.124s it 144
+3D alternating/cmaes_bl_s2 0.075 (82, 82, 82) 0.02235 [61.84, 66.42] [1.0, 15.39] 0.176s it 144
+3D alternating/cmaes_bl_s3 0.075 (82, 82, 82) 0.01851 [69.98, 65.81] [1.0, 15.06] 0.238s it 144
+3D alternating/cmaes_bl_s4 0.075 (82, 82, 82) 0.01817 [69.95, 66.19] [1.0, 15.12] 0.130s it 144
+3D sequential/recipe_K5 0.05 (122, 122, 122) 0.02204 [55.59, 71.43] [1.0, 14.25] 0.398s it 212
+3D lavender_first/recipe_K5 0.05 (122, 122, 122) 0.03352 [66.7, 61.61] [19.24, 1.0] 0.409s it 212
+3D burst_then_sustain/recipe_K5 0.05 (122, 122, 122) 0.0393 [45.87, 74.18] [1.0, 17.01] 0.396s it 212
+3D alternating/recipe_K5 0.05 (122, 122, 122) 0.02353 [61.52, 66.02] [1.0, 15.59] 0.406s it 212
+3D sequential/cmaes_bl_s0 0.05 (122, 122, 122) 0.02364 [49.87, 75.54] [1.0, 13.4] 0.399s it 212
+3D sequential/cmaes_bl_s1 0.05 (122, 122, 122) 0.02368 [49.83, 75.54] [1.0, 13.4] 0.427s it 212
+3D sequential/cmaes_bl_s2 0.05 (122, 122, 122) 0.02376 [49.71, 75.54] [1.0, 13.41] 0.432s it 212
+3D sequential/cmaes_bl_s3 0.05 (122, 122, 122) 0.0237 [49.89, 75.53] [1.0, 13.4] 0.390s it 212
+3D sequential/cmaes_bl_s4 0.05 (122, 122, 122) 0.02388 [49.66, 75.54] [1.0, 13.4] 0.492s it 212
+3D lavender_first/cmaes_bl_s0 0.05 (122, 122, 122) 0.02254 [72.18, 58.3] [18.35, 1.0] 0.382s it 212
+3D lavender_first/cmaes_bl_s1 0.05 (122, 122, 122) 0.01393 [74.27, 58.05] [18.26, 1.0] 0.376s it 212
+3D lavender_first/cmaes_bl_s2 0.05 (122, 122, 122) 0.02254 [72.18, 58.3] [18.35, 1.0] 0.381s it 212
+3D lavender_first/cmaes_bl_s3 0.05 (122, 122, 122) 0.0223 [72.25, 58.19] [18.35, 1.0] 0.441s it 212
+3D lavender_first/cmaes_bl_s4 0.05 (122, 122, 122) 0.02254 [72.18, 58.3] [18.35, 1.0] 0.413s it 212
+3D burst_then_sustain/cmaes_bl_s0 0.05 (122, 122, 122) 0.04899 [39.92, 77.44] [1.0, 16.13] 0.460s it 248
+3D burst_then_sustain/cmaes_bl_s1 0.05 (122, 122, 122) 0.04627 [39.92, 78.83] [1.0, 16.09] 0.426s it 220
+3D burst_then_sustain/cmaes_bl_s2 0.05 (122, 122, 122) 0.04005 [39.75, 86.38] [1.0, 15.14] 0.464s it 216
+3D burst_then_sustain/cmaes_bl_s3 0.05 (122, 122, 122) 0.04886 [39.95, 77.53] [1.0, 16.11] 0.430s it 212
+3D burst_then_sustain/cmaes_bl_s4 0.05 (122, 122, 122) 0.04889 [39.95, 77.53] [1.0, 16.11] 0.435s it 212
+3D alternating/cmaes_bl_s0 0.05 (122, 122, 122) 0.02225 [61.71, 66.63] [1.0, 15.43] 0.389s it 212
+3D alternating/cmaes_bl_s1 0.05 (122, 122, 122) 0.01815 [69.76, 66.05] [1.0, 15.11] 0.408s it 212
+3D alternating/cmaes_bl_s2 0.05 (122, 122, 122) 0.02226 [61.66, 66.56] [1.0, 15.41] 0.455s it 212
+3D alternating/cmaes_bl_s3 0.05 (122, 122, 122) 0.0183 [69.86, 65.98] [1.0, 15.11] 0.404s it 212
+3D alternating/cmaes_bl_s4 0.05 (122, 122, 122) 0.01802 [69.9, 66.27] [1.0, 15.17] 0.438s it 212
+3D sequential/recipe_K5 0.035 (174, 174, 174) 0.02205 [55.51, 71.24] [1.0, 14.27] 1.291s it 304
+3D lavender_first/recipe_K5 0.035 (174, 174, 174) 0.03344 [66.58, 61.57] [19.26, 1.0] 1.370s it 300
+3D burst_then_sustain/recipe_K5 0.035 (174, 174, 174) 0.03923 [45.85, 74.23] [1.0, 17.03] 1.379s it 300
+3D alternating/recipe_K5 0.035 (174, 174, 174) 0.02342 [61.45, 66.16] [1.0, 15.62] 1.193s it 300
+3D sequential/cmaes_bl_s0 0.035 (174, 174, 174) 0.0236 [49.84, 75.54] [1.0, 13.41] 1.339s it 300
+3D sequential/cmaes_bl_s1 0.035 (174, 174, 174) 0.02361 [49.8, 75.55] [1.0, 13.41] 1.390s it 300
+3D sequential/cmaes_bl_s2 0.035 (174, 174, 174) 0.02368 [49.69, 75.54] [1.0, 13.41] 1.408s it 300
+3D sequential/cmaes_bl_s3 0.035 (174, 174, 174) 0.02365 [49.87, 75.54] [1.0, 13.41] 1.438s it 304
+3D sequential/cmaes_bl_s4 0.035 (174, 174, 174) 0.02383 [49.63, 75.55] [1.0, 13.41] 1.415s it 300
+3D lavender_first/cmaes_bl_s0 0.035 (174, 174, 174) 0.02244 [72.17, 58.25] [18.36, 1.0] 1.231s it 300
+3D lavender_first/cmaes_bl_s1 0.035 (174, 174, 174) 0.01396 [74.01, 58.01] [18.26, 1.0] 1.282s it 300
+3D lavender_first/cmaes_bl_s2 0.035 (174, 174, 174) 0.02244 [72.17, 58.25] [18.36, 1.0] 1.305s it 304
+3D lavender_first/cmaes_bl_s3 0.035 (174, 174, 174) 0.02218 [72.24, 58.15] [18.37, 1.0] 1.333s it 300
+3D lavender_first/cmaes_bl_s4 0.035 (174, 174, 174) 0.02244 [72.17, 58.25] [18.36, 1.0] 1.346s it 300
+3D burst_then_sustain/cmaes_bl_s0 0.035 (174, 174, 174) 0.04886 [39.91, 77.31] [1.0, 16.16] 1.621s it 300
+3D burst_then_sustain/cmaes_bl_s1 0.035 (174, 174, 174) 0.04627 [39.91, 78.65] [1.0, 16.12] 1.366s it 300
+3D burst_then_sustain/cmaes_bl_s2 0.035 (174, 174, 174) 0.04003 [39.73, 86.2] [1.0, 15.16] 1.333s it 304
+3D burst_then_sustain/cmaes_bl_s3 0.035 (174, 174, 174) 0.04872 [39.93, 77.42] [1.0, 16.14] 1.633s it 300
+3D burst_then_sustain/cmaes_bl_s4 0.035 (174, 174, 174) 0.04875 [39.93, 77.42] [1.0, 16.14] 1.396s it 300
+3D alternating/cmaes_bl_s0 0.035 (174, 174, 174) 0.02219 [61.61, 66.71] [1.0, 15.44] 1.332s it 300
+3D alternating/cmaes_bl_s1 0.035 (174, 174, 174) 0.01809 [69.63, 66.11] [1.0, 15.12] 1.309s it 300
+3D alternating/cmaes_bl_s2 0.035 (174, 174, 174) 0.0222 [61.56, 66.65] [1.0, 15.42] 1.315s it 300
+3D alternating/cmaes_bl_s3 0.035 (174, 174, 174) 0.01824 [69.78, 66.03] [1.0, 15.12] 1.391s it 300
+3D alternating/cmaes_bl_s4 0.035 (174, 174, 174) 0.01791 [69.86, 66.32] [1.0, 15.19] 1.311s it 300
+3D sequential/recipe_K5 0.025 (242, 242, 242) 0.02201 [55.49, 71.23] [1.0, 14.28] 3.094s it 428
+3D lavender_first/recipe_K5 0.025 (242, 242, 242) 0.0333 [66.56, 61.56] [19.27, 1.0] 3.590s it 420
+3D burst_then_sustain/recipe_K5 0.025 (242, 242, 242) 0.03923 [45.84, 74.23] [1.0, 17.05] 3.131s it 420
+3D alternating/recipe_K5 0.025 (242, 242, 242) 0.02336 [61.42, 66.24] [1.0, 15.63] 3.063s it 420
+3D sequential/cmaes_bl_s0 0.025 (242, 242, 242) 0.02358 [49.81, 75.55] [1.0, 13.41] 3.250s it 420
+3D sequential/cmaes_bl_s1 0.025 (242, 242, 242) 0.02358 [49.78, 75.55] [1.0, 13.41] 3.144s it 420
+3D sequential/cmaes_bl_s2 0.025 (242, 242, 242) 0.02365 [49.67, 75.54] [1.0, 13.41] 2.998s it 420
+3D sequential/cmaes_bl_s3 0.025 (242, 242, 242) 0.02361 [49.85, 75.54] [1.0, 13.41] 4.463s it 420
+3D sequential/cmaes_bl_s4 0.025 (242, 242, 242) 0.02379 [49.61, 75.55] [1.0, 13.41] 3.109s it 420
+3D lavender_first/cmaes_bl_s0 0.025 (242, 242, 242) 0.02236 [72.17, 58.23] [18.37, 1.0] 3.201s it 420
+3D lavender_first/cmaes_bl_s1 0.025 (242, 242, 242) 0.01396 [73.8, 57.99] [18.27, 1.0] 3.406s it 424
+3D lavender_first/cmaes_bl_s2 0.025 (242, 242, 242) 0.02236 [72.17, 58.23] [18.37, 1.0] 3.303s it 420
+3D lavender_first/cmaes_bl_s3 0.025 (242, 242, 242) 0.0221 [72.23, 58.13] [18.37, 1.0] 3.078s it 420
+3D lavender_first/cmaes_bl_s4 0.025 (242, 242, 242) 0.02236 [72.17, 58.23] [18.37, 1.0] 3.313s it 420
+3D burst_then_sustain/cmaes_bl_s0 0.025 (242, 242, 242) 0.04884 [39.89, 77.21] [1.0, 16.17] 3.078s it 420
+3D burst_then_sustain/cmaes_bl_s1 0.025 (242, 242, 242) 0.04629 [39.89, 78.54] [1.0, 16.13] 2.967s it 420
+3D burst_then_sustain/cmaes_bl_s2 0.025 (242, 242, 242) 0.04004 [39.72, 86.06] [1.0, 15.17] 2.810s it 420
+3D burst_then_sustain/cmaes_bl_s3 0.025 (242, 242, 242) 0.04866 [39.92, 77.3] [1.0, 16.16] 2.910s it 420
+3D burst_then_sustain/cmaes_bl_s4 0.025 (242, 242, 242) 0.04872 [39.92, 77.29] [1.0, 16.16] 3.632s it 420
+3D alternating/cmaes_bl_s0 0.025 (242, 242, 242) 0.02214 [61.55, 66.78] [1.0, 15.44] 3.513s it 420
+3D alternating/cmaes_bl_s1 0.025 (242, 242, 242) 0.01803 [69.56, 66.17] [1.0, 15.13] 3.231s it 420
+3D alternating/cmaes_bl_s2 0.025 (242, 242, 242) 0.02215 [61.51, 66.71] [1.0, 15.42] 3.132s it 420
+3D alternating/cmaes_bl_s3 0.025 (242, 242, 242) 0.01817 [69.74, 66.1] [1.0, 15.13] 2.908s it 420
+3D alternating/cmaes_bl_s4 0.025 (242, 242, 242) 0.01786 [69.84, 66.35] [1.0, 15.2] 3.861s it 420
+wrote runs/v2/e24/validate.json
