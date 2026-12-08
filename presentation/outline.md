@@ -23,25 +23,37 @@ minutes and is tuned by hand (US patent 4,485,118, p. 6). Our case, pictured: a 
 lime first and of lavender about 11 s later. Of 2,000 random five-coat capsules, only 1 hits both onsets and
 peaks within 3 s (sim/runs/v2/e30/checkup.json, map_share 0.0005). Trial and error does not work here.
 
-## Problem statement: input and output
-items: problem, input-output
-seconds: 55
+## Problem statement
+items: problem
+seconds: 30
 math: \min_{x \in X}\; L(C(x;\theta),\, C^{*})
 math: \mathrm{s.t.}\;\; h_k \geq 0.3\,\mathrm{mm},\;\; \sum_k h_k = 6\,\mathrm{mm},\;\; \sum_k q_{k,a} = Q_a
+table:
+| Symbol | Meaning |
+| x | coats: thickness h, material, doses q |
+| C* | target lime and lavender curves |
+| θ | dissolution rates (literature) |
+notes:
+Find a capsule x, its coats, their materials and their aroma doses, whose simulated mouth-air curves C match the
+two target curves C* as closely as possible. Theta are the dissolution rates of the three materials, from the
+literature. Constraints: every coat at least 0.3 mm (what dip coating makes), the coats fill the 6 mm radius,
+and each aroma has a fixed total dose.
+
+## Input and output
+items: input-output
+seconds: 30
 flow:
 - in: Two target curves, 0–60 s
 - in: Materials and their rates
-- box: Bilevel inverse design, 3,500 simulations
+- box: Inverse design, 3,500 simulations
 - out: Recipe: coats, materials, doses
 - out: Predicted curves, print kit
+figure: figures/io_example.png
 notes:
-Given two target release curves for lime and lavender over 60 s, and the dissolution rates of three edible
-materials (isomalt, gelatin, cocoa butter, from the literature), we find a capsule of radius 6 mm made of K
-concentric coats: each coat's thickness h, its material, and how much of each aroma it carries. We minimise
-the curve loss between the simulated mouth-air concentration and the target, subject to every coat being at
-least 0.3 mm (what dip coating can make), the coats filling the capsule, and a fixed total dose per aroma.
-Budget: 3,500 simulations per run, 10 seeds. Output: the recipe (a table of coats), its predicted curves,
-onsets, f2, and a print kit with moulds. 
+Input: two target release curves over 60 s and three edible materials (isomalt, gelatin, cocoa butter) with
+literature rates. Output: the recipe, a table of coats with thickness, material and doses, its predicted curves,
+onsets and f2, and a print kit with moulds. Below, the sequential example: input on the left, output on the right.
+Budget: 3,500 simulations per run, 10 seeds.
 
 ## State of the art
 items: sota
@@ -60,7 +72,7 @@ lag by wall thickness, 2.5 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6), from an empi
 Shen et al. 2026 simulate aroma release forward only (R2 0.88, p. 19). Nobody reports our metric, a two-aroma
 timeline in seconds, so on slide 11 we run their design families and a PILL-CoDe-style method on our solver.
 
-## Design representation: concentric coats
+## The design and its representation
 items: representation
 seconds: 45
 figure: figures/representation.png
@@ -124,7 +136,7 @@ families in black, ours in blue. The shaded square is where both aromas pass. 1.
 none exceeds lime f2 57.4 (presentation/data/perfspace.json). Ours (57.3) sits at that ceiling, set by how fast
 gelatin releases lime.
 
-## Inverse design: CMA-ES outside, exact QP inside
+## Optimization / inverse design: CMA-ES + QP
 items: inverse-design
 seconds: 50
 pseudocode:
@@ -150,7 +162,7 @@ iterations). That split is the core of the method. Budget: 3,500 designs per run
 
 ## Results: the sequential capsule
 items: results
-seconds: 65
+seconds: 55
 video: figures/results_sequential.mp4 | figures/results_sequential_poster.png
 figure: figures/convergence.png | best loss vs. evaluations, 10 seeds
 notes:
@@ -161,6 +173,17 @@ lime and 75 for lavender, both pass (recipes_exact/sequential_K5.json). All four
 0.0094 / 0.0216 / 0.0201. Three pass f2, and burst fails for lime (46, at a proven bound of 47.4, E17). Right: convergence,
 median and min-max band over 10 seeds. Seeds agree within 0.0002 on sequential. Verification: under +-10%
 change of every rate all timing criteria hold (min f2 53), and the 3D solver agrees within 0.0006 in loss.
+
+## Results: within 3–10% of the best possible
+items: results
+seconds: 35
+figure: figures/certificate.png
+notes:
+CMA-ES gives no guarantee, so we proved a lower bound on the loss of every concentric capsule with coats of at
+least 0.3 mm, any number of coats: a convex relaxation, tightened by branch and bound over the outer coats. Our
+best designs are within 3.0, 3.5, 2.8 and 9.8 percent of it. The 5-coat recipes are within 5 to 9 percent on
+three targets, and alternating needs about 8 coats. Checked on 2,400 designs, no violation. Backup: the same
+bound shows lime cannot peak before about 3.7 s.
 
 ## Comparison to the state of the art
 items: comparison
@@ -175,35 +198,33 @@ beats us on burst (0.021 vs 0.025). Why: its 20 shells carry 20 graded doses. Wi
 our method wins on all four (0.017 vs 0.021 on burst, p < 1e-4). So the representation explains its burst
 win, and the discrete search plus exact QP explains ours.
 
-## Certified bound: within 3–10% of optimal
-items: results, comparison
-seconds: 40
-figure: figures/certificate.png
-notes:
-CMA-ES gives good designs but no guarantee, so we proved a lower bound on the loss of every concentric capsule
-with coats of at least 0.3 mm, any number of coats. A convex relaxation of the release, tightened by branch and
-bound over the outer coats, with each node bound an exact dual value. Our best designs are within 3.0, 3.5, 2.8
-and 9.8 percent of that bound. The 5-coat recipes are within 5 to 9 percent on three targets. Alternating needs
-about 8 coats. Checked on 2,400 designs, no violation. The same bound maps which timelines can be made at all
-(backup): lime cannot peak before about 3.7 s.
-
-## Conclusions and future work
-items: conclusions, future-work
-seconds: 40
+## Conclusions
+items: conclusions
+seconds: 25
 figure: figures/capsule3d_final.png
 text:
 - Five coats hit a **60 s** timeline
-- Wins **15 of 16**, within **10%** of optimal
-- Next: measure rates, build, taste
-- Next: a size per eater type
+- Beats baselines in **15 of 16**
+- Within **10%** of the best possible
 notes:
-A five-coat dip-coated capsule hits the sequential timeline (onsets 1.0 and 12.7 s, f2 57/75) with 3,500
+A five-coat dip-coated capsule hits the sequential timeline (onsets 1.0 and 12.7 s, f2 57 and 75) with 3,500
 simulations. It beats every same-budget baseline in 15 of 16 cases, and the certified bound puts our designs
-within 3 to 10% of the best any concentric capsule can do. Limits: the rates are from the literature, not
-measured. One capsule fits 30% of simulated mouths. Cracks at the bite triple the loss of burst and
-alternating. Dose must be metered by weight. Next: measure the three dissolution speeds and fracture on
-coupons and re-optimise (10 minutes of compute). Build the sequential capsule with the print kit and test our
-pre-registered prediction (lavender onset 12.7 s, p10-p90 8.2-26.8 s). A 3x2 size chart reaches 42% of eaters.
+within 3 to 10% of the best any concentric capsule can do.
+
+## Future work
+items: future-work
+seconds: 25
+flow:
+- in: Measure rates
+- box: Re-optimise
+- box: Build (print kit)
+- out: Taste vs. prediction
+figure: figures/future_eaters.png
+notes:
+Limits set the next steps. The rates are from the literature, not measured, so we measure the three dissolution
+speeds and fracture on coupons and re-optimise. Then we build the sequential capsule with the print kit and test
+our pre-registered prediction, lavender onset 12.7 s (p10 to p90, 8.2 to 26.8 s). One capsule fits 30% of
+simulated eaters, and a 3x2 size chart reaches 42%.
 
 # Backup
 

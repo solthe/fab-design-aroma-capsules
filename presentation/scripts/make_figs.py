@@ -139,6 +139,28 @@ def f_representation():
     save(f, "representation")
 
 
+def f_io():
+    """Input and output slide: the input (two target curves), the output recipe (half section) and its predicted
+    curves against the target, for the sequential target (recipes_exact/sequential_K5.json, exact solver)."""
+    if MODE != "slide":
+        return
+    r = recipe("sequential"); tt, Ct = target_curves("sequential")
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm, exact_bl as EB
+    pr = Cm.Problem("sequential"); Cc = np.asarray(EB.exact_curves(r["design"], pr.cfg))
+    f, (a, b, c) = fig((12.13, 3.18), ncols=3, gridspec_kw=dict(width_ratios=[1.1, 1.0, 1.1], wspace=0.3))
+    for k, col, ls in ((0, LIME, "-"), (1, LAV, "--")):
+        a.plot(tt, Ct[:, k] / Ct[:, k].max(), color=col, lw=LW, ls=ls)
+    a.text(6, 1.08, "lime", fontsize=FT); a.text(24, 0.8, "lavender", fontsize=FT)
+    a.set_title("input: target curves", fontsize=FS); a.set_xlim(0, 45); a.set_ylim(0, 1.25); a.set_xlabel("time (s)")
+    section(b, r["design"]); b.set_title("output: 5-coat recipe", fontsize=FS)
+    for k, col in ((0, LIME), (1, LAV)):
+        c.plot(tt, Ct[:, k] / Ct[:, k].max(), color="black", lw=LW * 0.5, ls="--")
+        c.plot(tt, Cc[:, k] / Ct[:, k].max(), color=col, lw=LW)
+    c.text(26, 1.0, "target (dashed)", fontsize=FT)
+    c.set_title("output: predicted curves", fontsize=FS); c.set_xlim(0, 45); c.set_ylim(0, 1.25); c.set_xlabel("time (s)")
+    save(f, "io_example")
+
 def random_designs(n, seed=0):
     sys.path.insert(0, f"{FAB}/sim")
     import common as Cm, exact_bl as EB
@@ -315,9 +337,9 @@ def f_recipes():
     save(f, "recipes_all")
 
 
-def f_eaters():
+def f_eaters(slot="right", name="backup_eaters"):
     # E30b on the exact solver, 256 fresh eaters (sim/EXPERIMENTS.md, E30b table and text)
-    f, ax = fig("right")
+    f, ax = fig(slot)
     names = ["sequential", "lavender\nfirst", "alternating"]; one = [30, 27, 18]; chart = [42, 41, 30]
     x = np.arange(3); w = 0.36
     b1 = ax.bar(x - w / 2 - 0.01, one, w, color=GR[0]); b2 = ax.bar(x + w / 2 + 0.01, chart, w, color=C["ours"])
@@ -325,8 +347,14 @@ def f_eaters():
     for xi, v in zip(x + w / 2, chart): ax.text(xi, v + 1, f"{v}%", ha="center", fontsize=FT)
     b1.set_label("one capsule"); b2.set_label("3x2 size chart"); ax.legend(loc="upper right")
     ax.set_xticks(x); ax.set_xticklabels(names); ax.set_ylim(0, 55); ax.grid(axis="x", visible=False)
-    ax.set_ylabel("simulated eaters who pass (%)")
-    save(f, "backup_eaters")
+    ax.set_ylabel("simulated eaters who pass (%)" if slot == "right" else "eaters who pass (%)")
+    save(f, name)
+
+
+def f_future_eaters():
+    """Future work slide: the same E30b data, drawn for the space under the flow diagram."""
+    if MODE == "slide":
+        f_eaters((8.0, 4.25), "future_eaters")
 
 
 def f_dosing():
@@ -499,7 +527,7 @@ def f_final3d():
 ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
            mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
            results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks,
-           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video, final3d=f_final3d)
+           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video, final3d=f_final3d, io=f_io, future_eaters=f_future_eaters)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, fn in ALL.items():

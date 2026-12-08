@@ -1,4 +1,4 @@
-\begin{thebibliography}{13}
+\begin{thebibliography}{14}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -12,6 +12,13 @@ Anastasios~N. Angelopoulos, Stephen Bates, Emmanuel~J. Cand\`es, Michael~I.
 \newblock Learn then test: Calibrating predictive algorithms to achieve risk
   control, 2021.
 \newblock URL \url{https://arxiv.org/abs/2110.01052}.
+
+\bibitem[Angeris et~al.(2018)Angeris, Vu{\v{c}}kovi{\'c}, and
+  Boyd]{angeris2019bounds}
+Guillermo Angeris, Jelena Vu{\v{c}}kovi{\'c}, and Stephen Boyd.
+\newblock Computational bounds for photonic design, 2018.
+\newblock URL \url{https://arxiv.org/abs/1811.12936}.
+\newblock Bounds on the optimal value by Lagrange duality (abstract, p.~1).
 
 \bibitem[Carroll et~al.(1984)Carroll, Feinerman, Huzinec, and
   Piccolo]{us4485118gum}
