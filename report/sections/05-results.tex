@@ -62,6 +62,44 @@ onsets and peaks within 3\,s, and the lowest f2 among the 20 changes is 53.2. An
 material sequences, with 64 starts each polished by L-BFGS-B on exact gradients, finds the same sequential optimum
 (0.0137) and puts CMA-ES within 0.1--5\% of the optimum on the other targets.
 
+\subsection{How close to the best possible}
+\label{sec:certificate}
+
+The bound of \cref{eq:bound} puts the best known designs within a factor of 1.030 (sequential), 1.035 (lavender
+first), 1.028 (burst) and 1.098 (alternating) of the lowest loss any concentric capsule with coats of at least
+0.3\,mm can reach (\cref{fig:certificate}). Those best designs have 8 coats for sequential and alternating and 6 for
+the other two. The 5-coat recipes of \cref{tab:recipes} are within 1.054, 1.065 and 1.093 on the first three
+targets and 1.526 on alternating, which needs about 8 coats. Starting the exact optimiser from the relaxed solution
+found 5-coat designs 1.7\% (sequential) and 1.3\% (lavender first) better than the recipes and a 4-coat alternating
+design 1.1\% better than before, so CMA-ES had not quite converged. The same relaxation, solved per eater, shows
+that at least 21\% of the 256 simulated eaters cannot pass the sequential target with any concentric capsule
+(12\% for lavender first, 45\% for burst, 0\% for alternating), so part of the 70\% that one capsule misses is
+physics and part is one capsule serving many mouths.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.9\linewidth]{figures/certificate.pdf}
+  \caption{Certified lower bound (black) against the best design found with any number of coats (blue) and the
+  5-coat recipe (open blue), at nominal rates, log axis. The factor is best found over the bound. No concentric
+  capsule with coats of at least 0.3\,mm can score left of the black dot.}
+  \label{fig:certificate}
+\end{figure}
+
+\Cref{fig:timing-map} applies the bound to 225 sequential-type targets, with the lime peak from 2 to 10\,s and the
+lavender peak 2 to 30\,s later. For 60 targets the relaxation's f2 upper bound is below 50, so no concentric capsule
+can pass them. All 60 have a lime peak at or before 3.7\,s. For 164 targets a 5-coat capsule from relax-and-round and
+an exact polish passes, including the proposal's target (f2 59.6 and 75.0), and one target is open. The lavender
+delay never limits: what can be made is set by how early lime must peak.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.9\linewidth]{figures/timing_map.pdf}
+  \caption{Which sequential timelines can be made. Each square is a target with a given lime peak time and lavender
+  delay. Blue: a 5-coat capsule passes f2 for both aromas. Grey: proved impossible for any concentric capsule
+  with coats of at least 0.3\,mm. Open: neither. Stars: our sequential target and the proposal's target.}
+  \label{fig:timing-map}
+\end{figure}
+
 \paragraph{Burst then sustain.} This target asks for a sharp lime burst. Its lime f2 is 46, and we showed that no
 release schedule built from these materials exceeds 47.4, so no design in the space passes. Gelatin whipped to three
 times its dissolution speed would make every seed pass, which makes aerated gelatin the material to measure next.

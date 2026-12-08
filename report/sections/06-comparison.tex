@@ -62,4 +62,5 @@ program are 7--15\% worse than our method on three targets and 36\% worse on alt
 hand design comes from solving the doses exactly. CMA-ES without the dose program matches us on its best seeds, but
 its worst seeds are 3 to 5 times worse. On our first, smeared solver the checkpoint's voxel topology optimiser and
 Bayesian optimisation also lost to the same bilevel split, and Bayesian optimisation spent 12\,s choosing each
-design that took 3\,ms to simulate (\cref{app:log}, E3).
+design that took 3\,ms to simulate (\cref{app:log}, E3). The bound of \cref{sec:certificate} limits every
+concentric method, ours included: none can lower the loss of our best designs by more than 3--9\%.

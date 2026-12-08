@@ -45,7 +45,7 @@ onsets, f2, and a print kit with moulds.
 
 ## State of the art
 items: sota
-seconds: 55
+seconds: 50
 table:
 | Publication | Does | We differ |
 | Padhy et al., CAD 2026 | pills for a release curve | seconds, 2 aromas, coats |
@@ -82,7 +82,7 @@ spacer and a gelatin core. It cannot express pockets or channels; our 3D study (
 
 ## Design space: 5 coats, 19 search variables
 items: design-space
-seconds: 45
+seconds: 40
 figure: figures/design_space.png
 text:
 - 3^5 = **243** material sequences
@@ -97,7 +97,7 @@ but only 0.05% of random designs hit the timing windows.
 
 ## Design to performance: exact erosion solver
 items: mapping
-seconds: 55
+seconds: 50
 flow:
 - in: Coats
 - box: Front arrival
@@ -132,7 +132,7 @@ gelatin can release lime.
 
 ## Inverse design: CMA-ES outside, exact QP inside
 items: inverse-design
-seconds: 55
+seconds: 50
 pseudocode:
   Input: targets C*, rates, K coats, budget 3,500
   repeat
@@ -156,7 +156,7 @@ iterations). That split is the core of the method. Budget: 3,500 designs per run
 
 ## Results: the sequential capsule
 items: results
-seconds: 65
+seconds: 55
 figure: figures/results_sequential.png | the design against the target
 figure: figures/convergence.png | best loss vs. evaluations, 10 seeds
 notes:
@@ -168,7 +168,7 @@ change of every rate all timing criteria hold (min f2 53), and the 3D solver agr
 
 ## Comparison to the state of the art
 items: comparison
-seconds: 55
+seconds: 50
 figure: figures/comparison_targets.png
 notes:
 Same exact solver, same budget, 10 seeds each (sim/runs/v2/e34/table.md). Prior design families under our model
@@ -179,9 +179,21 @@ beats us on burst (0.021 vs 0.025). Why: its 20 shells carry 20 graded doses. Wi
 our method wins on all four (0.017 vs 0.021 on burst, p < 1e-4). So the representation explains its burst
 win; the discrete search plus exact QP explains ours.
 
+## Certified bound: within 3–10% of the best possible
+items: results, comparison
+seconds: 40
+figure: figures/certificate.png
+notes:
+CMA-ES gives good designs but no guarantee, so we proved a lower bound on the loss of every concentric capsule
+with coats of at least 0.3 mm, any number of coats. A convex relaxation of the release, tightened by branch and
+bound over the outer coats, with each node bound an exact dual value. Our best designs are within 3.0, 3.5, 2.8
+and 9.8 percent of that bound. The 5-coat recipes are within 5 to 9 percent on three targets. Alternating needs
+about 8 coats. Checked on 2,400 designs, no violation. The same bound maps which timelines can be made at all
+(backup): lime cannot peak before about 3.7 s.
+
 ## Conclusions and future work
 items: conclusions, future-work
-seconds: 45
+seconds: 40
 figure: figures/title_capsule.png
 text:
 - Five 0.3 mm coats hit a **60 s** timeline
@@ -225,10 +237,17 @@ notes:
 recipes_exact/*.json. Sequential 0.0137 (f2 57/75), lavender first 0.0094 (82/60), burst 0.0216 (46/89),
 alternating 0.0201 (61/67).
 
-## Backup: every experiment, E0 to E34
+## Backup: which timelines can be made
+figure: figures/timing_map.png
+notes:
+225 sequential-type targets. Grey: the relaxation's f2 bound is under 50, so no concentric capsule can pass
+(all have lime peaking at or before 3.7 s). Blue: a 5-coat capsule passes. One open. The lavender delay never
+limits. The proposal's target passes with f2 59.6 and 75.0.
+
+## Backup: every experiment, E0 to E35
 table:
 | Group | Experiments | Outcome |
-| Search | E1–E3, E16, E34 | QP is key |
+| Search, bounds | E1–E3, E16, E34, E35 | QP is key, within 3–10% |
 | Fabrication | E4, E6, E7, E32, E33 | 0.3 mm, 4–5 coats |
 | Eaters | E5, E9–E15, E20–E28, E30b | 30% one, 42% chart |
 | Physics, 3D | E8, E14, E17, E23, E24, E29, E31 | solver fixed |

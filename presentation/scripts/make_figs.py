@@ -340,9 +340,79 @@ def f_cracks():
     save(f, "backup_cracks")
 
 
+NOV = f"{RUNS}/novelty"
+TG4 = [("sequential", "seq", "sequential"), ("lavender_first", "lav", "lavender\nfirst"),
+       ("burst_then_sustain", "bur", "burst\nthen sustain"), ("alternating", "alt", "alternating")]
+
+
+def certificate_data():
+    """Per target: certified lower bound (branch and bound), best design found (any K), 5-coat recipe loss,
+    and the bound for any release mechanism (clearance only). Source: E35, runs/v2/novelty."""
+    n1 = json.load(open(f"{NOV}/n1_nominal.json"))["nominal"]; ver = json.load(open(f"{NOV}/r2_verify.json"))
+    out = []
+    for tn, t3, lab in TG4:
+        bb = json.load(open(f"{NOV}/r2_bnb_{t3}.json"))
+        best = min([bb["UB_known"]] + [v["loss_shell_exact"] for k, v in ver.items() if k.startswith(t3)])
+        out.append(dict(target=tn, label=lab, lb=bb["global_LB"], best=best, k5=n1[tn]["recipe_K5_loss"],
+                        any_mech=n1[tn]["clearance_only"]["lb"]))
+    return out
+
+
+def f_certificate():
+    f, ax = fig((8.6, 4.6) if MODE == "slide" else "wide")
+    d = certificate_data(); ms = 12 if MODE == "slide" else 6
+    for i, r in enumerate(d):
+        y = len(d) - 1 - i
+        ax.plot([r["lb"], r["best"]], [y, y], color="black", lw=1.2)
+        ax.plot(r["lb"], y, "o", color="black", ms=ms, zorder=4)
+        ax.plot(r["k5"], y, "D", mfc="white", mec=C["ours"], mew=1.5, ms=ms * 0.85, zorder=4)
+        ax.plot(r["best"], y, "D", color=C["ours"], ms=ms * 0.85, zorder=5)
+        ax.text(r["best"] * 1.03, y + 0.22, f"×{r['best'] / r['lb']:.3f}", fontsize=sm(1), va="bottom")
+    ax.set_yticks(range(len(d))); ax.set_yticklabels([r["label"] for r in d][::-1])
+    ax.set_xscale("log"); ax.set_ylim(-0.6, len(d) - 0.3)
+    ax.set_xlabel("loss at the typical eater (lower is better)")
+    ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}"))
+    ax.xaxis.set_minor_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}" if round(v / 10 ** np.floor(np.log10(v))) in (2, 3, 5) else ""))
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], marker="o", color="black", ls="", ms=ms * 0.8, label="proved lower bound"),
+         Line2D([], [], marker="D", color=C["ours"], ls="", ms=ms * 0.7, label="best design found"),
+         Line2D([], [], marker="D", mfc="white", mec=C["ours"], ls="", ms=ms * 0.7, label="5-coat recipe")]
+    ax.legend(handles=h, loc="lower left", bbox_to_anchor=(1.01, 0.0), frameon=False, fontsize=sm(1))
+    save(f, "certificate")
+
+
+def f_timing_map():
+    rows = sum([json.load(open(x)) for x in sorted(glob.glob(f"{NOV}/r2_map_*.json"))], [])
+    g = [r for r in rows if r["kind"] == "grid"]
+    f, ax = fig((8.6, 4.8) if MODE == "slide" else "wide")
+    ms = 13 if MODE == "slide" else 6
+    for r in g:
+        if r["certified_impossible"]:
+            ax.plot(r["tL"], r["delay"], "s", color="#BDBDBD", ms=ms, mec="none")
+        elif r["achieved_pass"]:
+            ax.plot(r["tL"], r["delay"], "s", color=C["ours"], ms=ms, mec="none")
+        else:
+            ax.plot(r["tL"], r["delay"], "s", mfc="white", mec="black", ms=ms * 0.9, mew=1)
+    for r in rows:
+        if r["kind"] != "grid":
+            ax.plot(r["tL"], r["delay"], "*", color="black", mec="white", ms=ms * 1.6, zorder=5)
+            ax.annotate("proposal" if r["kind"] == "proposal" else "sequential target", (r["tL"], r["delay"]),
+                        (6, 6), textcoords="offset points", fontsize=sm(2),
+                        bbox=dict(fc="white", ec="none", pad=1))
+    ax.set_xlabel("lime peak time (s)"); ax.set_ylabel("lavender delay (s)")
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], marker="s", color=C["ours"], ls="", ms=ms * 0.7, label="a 5-coat capsule passes"),
+         Line2D([], [], marker="s", color="#BDBDBD", ls="", ms=ms * 0.7, label="proved impossible"),
+         Line2D([], [], marker="s", mfc="white", mec="black", ls="", ms=ms * 0.7, label="open")]
+    ax.legend(handles=h, loc="center left", bbox_to_anchor=(1.01, 0.5), frameon=False, fontsize=sm(1))
+    ax.grid(False)
+    save(f, "timing_map")
+
+
 ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
            mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
-           results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks)
+           results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks,
+           certificate=f_certificate, timing_map=f_timing_map)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, fn in ALL.items():

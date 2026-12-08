@@ -44,6 +44,8 @@ needs no gradients, and solve the convex dose problem exactly. Gradient density 
 optimisation~\citep{sigmund2001topopt99} and PILL-CoDe, relax discrete materials into mixtures, and
 \cref{sec:ablations} measures what that relaxation costs here. Our 3D check solver computes the arrival time of the
 erosion front from an eikonal equation, the problem that fast marching solves~\citep{sethian1996fastmarching}, by Godunov
-sweeps in each material's clock. We score designs with the f2 similarity factor of the FDA
+sweeps in each material's clock. Angeris et al.~\citep{angeris2019bounds} bound the optimal value of photonic design problems by Lagrange duality, so
+that no design can do better than the bound, and we bound capsule designs in the same spirit (\cref{sec:bound}).
+We score designs with the f2 similarity factor of the FDA
 dissolution guidance~\citep[pp.~11--12]{fda1997dissolution} and test certified pass rates with
 Learn-then-Test~\citep{angelopoulos2021ltt}.

@@ -223,6 +223,52 @@ gradient through the argmax of \cref{eq:encoding}. Each candidate is scored by $
   \end{algorithmic}
 \end{algorithm}
 
+\paragraph{Certified lower bound.}
+\label{sec:bound}
+CMA-ES returns good designs but no measure of how far they are from the best possible one. We bound that distance.
+Let $r_{j,a} \ge 0$ be the release of aroma $a$ in solver sub-step $j$, in units of the total $\bar{Q}_a/V_m$, so that
+the mouth-air curve is $C_a = A\,r_{\cdot a}$ with $A$ the exact clearance matrix of \cref{eq:mapping}. Every design in
+$\mathcal{X}$, with any $K$, gives a release in
+\begin{equation}
+  \mathcal{P}_0 = \Bigl\{ r \;:\; 0 \le r_{j,a} \le g_j,\; \textstyle\sum_j r_{j,a} \le 1 \Bigr\},
+\end{equation}
+where $g_j$ is the largest share of a coat of thickness $t_{\min}$ that the fastest material can erode in sub-step
+$j$ at any depth the front can have reached, and the budget holds because $\kappa \le 1$. Branch and bound tightens
+$\mathcal{P}_0$. A node $n$ fixes the materials and thickness intervals of the outer coats. While the front is
+certainly inside one of those coats $i$, the coat's uniform dose forces $r_{j,a} = c_{i,a}\,\Delta V_j$ for one
+concentration $c_{i,a} \ge 0$, with the eroded volume $\Delta V_j$ between bounds computed from the intervals. These
+constraints define a convex set $\mathcal{P}_n \subseteq \mathcal{P}_0$ that contains every design of the node, so
+\begin{equation}
+  \min_{\mathbf{x} \in \mathcal{X}} L\bigl(C(\mathbf{x}), C^\ast\bigr) \;\ge\; LB = \min\Bigl(U,\;
+  \min_{n \text{ open}} \;\min_{r \in \mathcal{P}_n} L(A r, C^\ast)\Bigr),
+  \label{eq:bound}
+\end{equation}
+where $U$ is the best known loss and nodes whose bound exceeds $U$ are pruned (\cref{alg:bnb}). Each node bound
+is a Lagrange dual value whose inner minimum is a linear program solved exactly (HiGHS), so it is valid however far
+the convex solver is from convergence. A node takes about 1\,s and we explore 4,000 nodes per target. A stress
+test (2,400 designs including coats of exactly 0.3\,mm, 257 eaters, 196 3D and cracked capsules for the looser
+bound that holds for any release mechanism) found no violation after it caught one bug, an invalid cap on coat
+concentration. We fixed it and reran every target, and the bounds did not change to 4 digits.
+
+\begin{algorithm}[tbp]
+  \caption{Branch and bound for a certified lower bound on the loss}
+  \label{alg:bnb}
+  \begin{algorithmic}[1]
+    \Require target $C^\ast$, rates $\theta_0$, $t_{\min}$, best known loss $U$, node budget $B$
+    \Ensure certified lower bound $LB$ on the loss of every concentric design
+    \State queue $\gets$ \{root node with no coat fixed\}, its bound from $\mathcal{P}_0$
+    \While{queue not empty and fewer than $B$ nodes explored}
+      \State take the node $n$ with the lowest bound
+      \If{bound of $n \ge U$} prune $n$ \Comment{no design in $n$ beats $U$}
+      \Else
+        \State split $n$: fix the next coat's material, or halve one thickness interval
+        \State for each child, build $\mathcal{P}_{\text{child}}$ and compute its dual bound (exact LP)
+      \EndIf
+    \EndWhile
+    \State \Return $LB \gets \min(U, \text{lowest bound in the queue})$
+  \end{algorithmic}
+\end{algorithm}
+
 \subsection{Sim-to-real gap}
 \label{sec:sim2real}
 

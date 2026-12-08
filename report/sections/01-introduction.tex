@@ -34,6 +34,9 @@ sheets for making it.
         smearing in our first simulator, and we recomputed every result (\cref{sec:simulation}).
   \item A bilevel inverse-design method: CMA-ES over coat thicknesses and materials with an exact convex program
         for the doses (\cref{sec:optimization}, \cref{alg:main}).
+  \item A certified lower bound on the loss of every concentric capsule with coats of at least 0.3\,mm, from a
+        convex relaxation and branch and bound over the outer coats. Our best designs are within 3--10\% of it, and
+        it shows which target timings no capsule can meet (\cref{sec:bound,sec:certificate}, \cref{alg:bnb}).
   \item Recipes for four target timelines, verified under $\pm 10\%$ change of every rate and with the 3D solver
         (\cref{sec:results}).
   \item A comparison at equal budget over 10 seeds with random and Sobol sampling, CMA-ES without the convex

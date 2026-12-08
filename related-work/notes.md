@@ -458,3 +458,10 @@ no numbers are given. Do not cite numbers from them until the PDF is in `papers/
 | `lee2018capsules` | Lee, Lee, Amstad, Kim, Adv. Mater. Technol. 3 (2018) 1800006 | Microfluidic capsules-in-capsules; two membranes degrade at different rates for sequential release. | not read |
 | `saltelli2010variance` | Saltelli et al., Comput. Phys. Commun. 181 (2010) 259-270 | Estimators and sampling design for first-order and total Sobol sensitivity indices (method we use for Sobol indices). | not read |
 | `moore1996f2` | Moore and Flanner, Pharm. Technol. 20(6) (1996) 64-74 | Origin of the f1/f2 dissolution-profile comparison factors. | not read |
+
+## Added 2026-12-08: bounds on the optimal design
+- Angeris, Vučković, Boyd, "Computational Bounds for Photonic Design", arXiv 1811.12936 (papers/angeris2019bounds.pdf).
+  p. 1 (abstract): computes a bound on the true optimal value of a physical design problem, "physical designs with
+  objective smaller than our bound are impossible to achieve"; the bound uses Lagrange duality. Closest prior
+  idea to our E35 certificate (we bound the loss of every concentric capsule by a convex relaxation plus branch
+  and bound).
