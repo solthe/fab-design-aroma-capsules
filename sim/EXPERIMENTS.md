@@ -1078,7 +1078,7 @@ alternating 0.0201 (f2 61/67).
 Same baselines and criteria as E25. Exact solver, sequential target (onset targets 1.0/11.4 s, peaks 5/20 s):
 mixed matrix loss 0.211 (fails every criterion), coated particle 0.110 (order and onsets pass, peaks fail),
 best-of-20 trial and error 0.64-0.94 over 5 seeds (fails), old recipe re-scored exactly 0.022 (all timing
-criteria pass, f2 55/71), new exact recipe 0.0138 (all pass, f2 57/74). Under +-10% one-at-a-time changes of
+criteria pass, f2 55/71), new exact recipe 0.0137 (all pass, f2 57/75). Under +-10% one-at-a-time changes of
 every rate, the order, onsets within 3 s and peaks within 3 s hold for every case, and min f2 is 53.2 (the old
 solver gave 47). Random designs rarely hit the timing window: 0/2000 proposal-style 4-layer designs (>= 0.5 mm),
 and 1/2000 5-coat designs (>= 0.3 mm) hit both the onset and the peak windows. H8: **holds**, more strongly than
