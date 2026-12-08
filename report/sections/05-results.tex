@@ -2,19 +2,20 @@
 \label{sec:results}
 
 \Cref{tab:recipes} lists the four recipes, each the best of 10 seeds at $K = 5$ and $t_{\min} = 0.3$\,mm, and
-\cref{fig:recipes} draws them. The sequential capsule (\cref{fig:representation,fig:results}) has a gelatin outer
+\cref{fig:recipes} draws them. The sequential capsule (\cref{fig:representation,fig:results}a) has a gelatin outer
 coat with all the lime, two thin isomalt coats with the lavender, a 4.34\,mm isomalt spacer and a gelatin core. Lime
-starts at 1.0\,s and peaks at 4\,s. Lavender starts at 12.7\,s (target 11.4\,s) and peaks at 20\,s, as the target
-does. Both aromas pass f2 (57 and 75). The lime peak is lower and wider than the target: gelatin is the fastest
-material and a 0.34\,mm coat of it still releases over several seconds, which caps lime f2 near 57 for every
-sampled design (\cref{fig:objectives}).
+starts at 1.0\,s and peaks at 4\,s. Lavender starts at 12.7\,s (target 11.4\,s) and peaks at 20\,s, as in the
+target. Both aromas pass f2 (57 and 75). The lime peak is lower and wider than the target because even a 0.34\,mm
+coat of gelatin, the fastest material, releases over several seconds, which caps lime f2 near 57 for every sampled
+design (\cref{fig:objectives}). Three of the four targets pass.
 
-\begin{table}[t]
+\begin{table}[tbp]
   \centering\small
-  \caption{The recipes (best of 10 seeds, $K = 5$, $t_{\min} = 0.3$\,mm, nominal rates). Coats from the surface inwards:
-  thickness in mm, material (iso isomalt, gel gelatin, cb cocoa butter) and aroma. Onsets and peaks in s, lime / lavender.}
+  \caption{The recipes (best of 10 seeds, $K = 5$, $t_{\min} = 0.3$\,mm, nominal rates). Coats from the surface
+  inwards: thickness in mm, material (iso isomalt, gel gelatin, cb cocoa butter) and aroma. f2, onsets (s) and
+  peaks (s) for lime / lavender.}
   \label{tab:recipes}
-  \begin{tabular}{@{}lp{6.2cm}cccc@{}}
+  \begin{tabular}{@{}lp{6.2cm}rccc@{}}
     \toprule
     Target & Coats & Loss & f2 & Onsets & Peaks \\
     \midrule
@@ -26,45 +27,46 @@ sampled design (\cref{fig:objectives}).
   \end{tabular}
 \end{table}
 
-\begin{figure}[t]
+\begin{figure}[tbp]
   \centering
-  \includegraphics[width=\linewidth]{figures/recipes_all.pdf}
+  \includegraphics[width=0.85\linewidth]{figures/recipes_all.pdf}
   \caption{The four recipes as half sections at the same scale (grey level: material, hatching: aroma, as in
   \cref{fig:representation}).}
   \label{fig:recipes}
 \end{figure}
 
-\begin{figure}[t]
+\begin{figure}[tbp]
   \centering
   \begin{subfigure}[t]{0.49\linewidth}
     \includegraphics[width=\linewidth]{figures/results_sequential.pdf}
-    \caption{Sequential recipe (blue) against the target (black dashed).}
+    \caption{Sequential recipe (blue) and target (black dashed).}
   \end{subfigure}\hfill
   \begin{subfigure}[t]{0.49\linewidth}
     \includegraphics[width=\linewidth]{figures/convergence.pdf}
     \caption{Best loss so far, sequential target.}
   \end{subfigure}
-  \caption{(a) Mouth-air curves, relative to the target's peak, with the onsets (dotted). (b) Convergence of our method
-  (blue) and of the baselines of \cref{sec:comparison} at equal budget. Lines: median over 10 seeds. Bands: minimum to
-  maximum over the seeds. Dashed black: the hand-tuned coated particle (0.110).}
+  \caption{(a) Mouth-air curves relative to the target's peak, with the onsets (dotted). (b) Convergence of our
+  method (blue) and the baselines of \cref{sec:comparison} at equal budget: median over 10 seeds (line) and minimum
+  to maximum (band). Dashed black: the hand-tuned coated particle (0.110).}
   \label{fig:results}
 \end{figure}
 
-\paragraph{Convergence and seeds.} After 500 designs the median run is 4\% above its final loss on the sequential target
-(\cref{fig:results}b) and 6--21\% on the others. After 1,000 designs all four are within 7\%. The 10 seeds end within 0.0002 of each other on sequential and lavender first
-and within 0.006 on burst and alternating (\cref{tab:comparison}).
+\paragraph{Convergence and seeds.} After 500 designs the median run is 4\% above its final loss on the sequential
+target (\cref{fig:results}b) and 6--21\% above on the others. After 1,000 designs all four are within 7\%. The final
+losses of the 10 seeds span 0.0002 on sequential, 0.0006 on lavender first, 0.005 on burst and 0.007 on alternating
+(\cref{fig:comparison}).
 
-\paragraph{Verification.} We re-simulated the recipes in three ways. The 3D voxel solver agrees within 0.0006 in loss (3\% of the burst loss)
-(\cref{sec:simulation}). Changing each of the 10 rates by $\pm 10\%$, one at a time, keeps lime first with both onsets
-and peaks within 3\,s, and the lowest f2 among the 20 changes is 53.2. An exhaustive search over all $3^5$ material sequences, 64 starts each polished by L-BFGS-B with exact gradients,
-finds the same sequential optimum (0.0137) and puts CMA-ES within 0.1--5\% of the optimum on the other targets.
+\paragraph{Verification.} The 3D voxel solver agrees with the recipes' losses within 0.0006
+(\cref{sec:simulation}). Changing each of the 10 rates by $\pm 10\%$, one at a time, keeps lime first with both
+onsets and peaks within 3\,s, and the lowest f2 among the 20 changes is 53.2. An exhaustive search over all $3^5$
+material sequences, with 64 starts each polished by L-BFGS-B on exact gradients, finds the same sequential optimum
+(0.0137) and puts CMA-ES within 0.1--5\% of the optimum on the other targets.
 
-\paragraph{Burst then sustain.} This target asks for a sharp lime burst, and its lime f2 is 46. We proved that no release
-schedule built from these materials can exceed 47.4 for this target, so no design in the space passes. A gelatin
-whipped to three times its dissolution speed makes every seed pass, which makes it a material to test, not a design to change.
+\paragraph{Burst then sustain.} This target asks for a sharp lime burst. Its lime f2 is 46, and we showed that no
+release schedule built from these materials exceeds 47.4, so no design in the space passes. Gelatin whipped to three
+times its dissolution speed would make every seed pass, which makes aerated gelatin the material to measure next.
 
-\paragraph{Fabrication.} Moulds and build sheets are generated from each recipe: two-part spherical moulds for each
-stage, with registration pins, sprue and vent, and silicone masters for food contact. All 154 meshes are watertight
-and print without supports, and every cavity is within 1.5\% of its intended volume. Only 4 of the 16 coats are
-thick enough to cast (at least 1\,mm). The other coats, 8 of them under 0.5\,mm, are dip-coated, with the mould as a
-gauge.
+\paragraph{Fabrication.} Each recipe comes with two-part spherical moulds for each stage (registration pins, sprue,
+vent) and silicone masters for food contact. All 154 meshes are watertight and print without supports, and every
+cavity is within 1.5\% of its intended volume. Only 4 of the 16 coats are at least 1\,mm thick and can be cast. The
+other 12, 8 of them under 0.5\,mm, are dip-coated, with the mould used as a gauge.

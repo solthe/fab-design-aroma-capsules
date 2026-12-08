@@ -1,16 +1,15 @@
 \section{Method overview}
 \label{sec:overview}
 
-\Cref{fig:overview} shows the pipeline. The input is two target curves and the material rates. A design is a list of
-concentric coats (\cref{sec:representation}) drawn from a space where every coat is at least 0.3\,mm thick
-(\cref{sec:design-space}). A closed-form erosion solver turns the coats into one unit response per coat and aroma,
-the mouth-air curve that one unit of aroma in that coat would give (\cref{sec:simulation}). Because the curves are
-linear in the doses, a convex program finds the best doses for those coats exactly, and the loss of
-\cref{sec:metrics} scores the result. CMA-ES proposes new coats from the scores (\cref{sec:optimization}). After
-3,500 designs the best recipe of 10 seeds is checked on a 3D solver, on simulated eaters and under fabrication errors
-(\cref{sec:sim2real}), and turned into moulds and build sheets.
+\Cref{fig:overview} shows the pipeline. A design is a list of concentric coats (\cref{sec:representation}) from
+a space where every coat is at least 0.3\,mm thick (\cref{sec:design-space}). A closed-form erosion solver turns the
+coats into unit responses, the mouth-air curve that one unit of each aroma in each coat would give
+(\cref{sec:simulation}). The curves are linear in the doses, so a convex program finds the best doses for given
+coats exactly, and the loss of \cref{sec:metrics} scores the result. CMA-ES proposes the next coats from the scores
+(\cref{sec:optimization}). After 3,500 designs the best recipe of 10 seeds is checked with a 3D solver, simulated
+eaters and fabrication errors (\cref{sec:sim2real}) and turned into moulds and build sheets.
 
-\begin{figure}[t]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}[font=\small, node distance=4mm and 5mm,
   io/.style={draw=black!40, fill=black!6, rounded corners=2pt, align=center, minimum height=9mm, text width=24mm},

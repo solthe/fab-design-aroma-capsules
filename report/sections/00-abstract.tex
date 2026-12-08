@@ -1,10 +1,11 @@
 \begin{abstract}
 Aroma in the mouth changes over a minute of chewing, but no method designs food for a chosen aroma timeline.
-We design a 12\,mm edible capsule of concentric coats carrying lime and lavender so that their mouth-air
-concentrations follow a target curve. A closed-form erosion solver maps a capsule to its curves in 1.5\,ms.
-CMA-ES searches coat thicknesses and materials, and an exact convex program sets the doses.
-For a sequential target, five dip-coated coats of at least 0.3\,mm release lime at 1.0\,s and lavender at 12.7\,s
-(target 11.4\,s), with FDA f2 similarity of 57 and 75. At 3,500 simulations and 10 seeds, the method beats
-random and Sobol sampling, CMA-ES without the convex step and a gradient density method in 15 of 16 cases.
-One capsule suits 30\% of simulated eaters and a six-variant size chart 42\%.
+We design a 12\,mm capsule of edible coats whose lime and lavender release follows target curves:
+CMA-ES searches coat thicknesses and materials, an exact convex program sets the doses, and a closed-form erosion
+solver simulates a capsule in 1.5\,ms.
+For a sequential target, five coats of at least 0.3\,mm release lime at 1.0\,s and lavender at 12.7\,s
+(target 11.4\,s), with FDA f2 similarity of 57 and 75 (pass at 50).
+With 3,500 simulations and 10 seeds, the method beats random and Sobol sampling, CMA-ES without the convex program
+and a gradient density method in 15 of 16 cases.
+With literature rates, one capsule passes for 30\% of 256 simulated eaters, so the rates must be measured first.
 \end{abstract}

@@ -1,16 +1,16 @@
 \section{Ablations}
 \label{sec:ablations}
 
-\Cref{tab:ablations} changes one component at a time, with the other settings of the full method kept (3,500 designs,
-10 seeds, exact solver).
+\Cref{tab:ablations} changes one component at a time, with the rest of the full method fixed (3,500 designs, 10
+seeds, exact solver).
 
-\begin{table}[t]
+\begin{table}[tbp]
   \centering\small
-  \caption{Ablations: final loss, median over 10 seeds, and the change of the mean of the four medians against the full
-  method.}
+  \caption{Ablations: final loss (median over 10 seeds) per target, and the change of the mean of the four medians
+  against the full method.}
   \label{tab:ablations}
   \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}lccccr@{}}
+  \begin{tabular}{@{}lrrrrr@{}}
     \toprule
     Variant & Seq. & Lav. first & Burst & Alt. & Change \\
     \midrule
@@ -35,19 +35,16 @@
   \end{tabular}
 \end{table}
 
-\begin{itemize}
-  \item \textbf{Search.} Replacing CMA-ES by random or Sobol sampling costs about 20\% on average (19 and 21\%), mostly on alternating.
-  \item \textbf{Dose program.} Searching the doses with CMA-ES costs 47\% on average and makes runs unreliable (the
-  worst seeds are 3 to 5 times worse). The convex program is the most valuable component.
-  \item \textbf{Representation.} Soft materials with gradients cost 53\%. Graded doses within a coat lower the loss by
-  27\%, but a dip bath makes uniform coats, so the deliverables keep one dose per coat.
-  \item \textbf{Number of coats.} The loss falls steeply up to 4 or 5 coats and little after. At $K \le 4$ the CMA-ES
-  medians are pessimistic: the $\pm 3$ logit bound of \cref{eq:encoding} keeps coats above about 0.55\,mm on a thick
-  core, and an exhaustive search finds 4-coat optima equal to the 5-coat ones on three targets (sequential 0.0137).
-  One dip can therefore be saved for every target except alternating.
-  \item \textbf{Minimum thickness.} The process resolution sets how sharp an aroma note can be. A layer of thickness $l$
-  eroding at speed $v$ releases over $l/v$ seconds. Going from 0.3\,mm (dip coating) to 0.8 or 1.2\,mm (extrusion
-  printing, moulding) doubles to quadruples the loss.
-  \item \textbf{Gradient polish.} Polishing each final design with L-BFGS-B and exact gradients lowers the $K = 5$ median by
-  0.2--2.8\% on three targets and 13\% on burst. CMA-ES is close to converged at this budget.
-\end{itemize}
+The dose program has the largest effect: searching the doses with CMA-ES costs 47\% on average and makes runs
+unreliable, with worst seeds 3 to 5 times worse. Replacing CMA-ES by random or Sobol sampling costs about 20\%, mostly
+on alternating. Soft materials with gradients cost 53\%. Graded doses lower the loss by 27\%, but a dip bath makes
+uniform coats, so the recipes keep one dose per coat.
+
+The loss falls steeply up to 4 or 5 coats and little after. The medians at $K \le 4$ are pessimistic, because the
+$\pm 3$ logit bound of \cref{eq:encoding} keeps coats above about 0.55\,mm on a thick core: an exhaustive search finds
+4-coat optima equal to the 5-coat ones on three targets (sequential 0.0137), so one dip can be saved on every target
+except alternating. The minimum thickness sets how sharp an aroma note can be, since a layer of thickness $l$
+eroding at speed $v$ releases over $l/v$ seconds. Going from 0.3\,mm (dip coating) to 0.8 or 1.2\,mm (extrusion
+printing, moulding) doubles to quadruples the loss. Polishing each final design with L-BFGS-B on exact gradients
+lowers the $K = 5$ median by 0.2--2.8\% on three targets and 13\% on burst, so CMA-ES is close to converged at this
+budget.

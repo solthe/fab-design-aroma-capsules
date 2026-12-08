@@ -3,51 +3,47 @@
 
 \subsection{State of the art}
 
-\paragraph{Designing for a release curve.}
-The closest method is PILL-CoDe~\citep{padhy2026pillcode}. It represents a 2D pill as a continuous phase field of
-several excipients and optimises shape and layout by automatic differentiation so that the drug release rate follows a
-prescribed curve. With several materials it reaches a normalised RMSE of 0.98\%, against 17.4\% with one
-material~\citep[p.~14]{padhy2026pillcode}. Its setting differs from ours in time scale (hours in the gut against
-seconds in the mouth), in output (one drug against two aromas and a mouth-air compartment) and in representation (a
-continuous field against a few discrete coats that can be dip-coated). We re-implemented its approach on our solver
-(\cref{sec:comparison}). Yoo et al.~\citep{yoo2026multicompartment} print PLA/PVA capsules whose wall thickness sets
-the lag before a tablet is released, from 2.51\,h at 1.2\,mm to 10.35\,h at 3.6\,mm~\citep[p.~6]{yoo2026multicompartment}.
-The relation is an empirical fit and no design is optimised. Madžarević et al.~\citep{madzarevic2019ibuprofen} fit
-neural networks to printed tablet formulations and optimise the composition for an 8\,h release. Their predictions
-reach f2 of 52.15 and 44.91 against experiment~\citep[p.~13]{madzarevic2019ibuprofen}. We use a physical model and
-need no training data.
+\paragraph{Design for a release curve.}
+PILL-CoDe~\citep{padhy2026pillcode} is the closest method. It represents a 2D pill as a continuous phase field of
+several excipients and optimises it by automatic differentiation so that the drug release rate follows a prescribed
+curve, reaching a normalised RMSE of 0.98\% with several materials against 17.4\% with
+one~\citep[p.~14]{padhy2026pillcode}. It works over hours in the gut with one drug and a continuous field, while
+we work over seconds in the mouth with two aromas, a mouth-air compartment and a few discrete coats that can be
+dip-coated. We re-implemented it on our solver (\cref{sec:comparison}). Yoo et al.~\citep{yoo2026multicompartment}
+print PLA/PVA capsules whose wall thickness sets the lag before a tablet is released, from 2.51\,h at 1.2\,mm to
+10.35\,h at 3.6\,mm~\citep[p.~6]{yoo2026multicompartment}, using an empirical fit and no optimisation.
+Madžarević et al.~\citep{madzarevic2019ibuprofen} train neural networks on printed tablet formulations and optimise
+the composition for an 8\,h release, with predictions at f2 of 52.15 and 44.91 against
+experiment~\citep[p.~13]{madzarevic2019ibuprofen}. Our model is physical and needs no training data.
 
 \paragraph{Timed flavour in food.}
 Timed-flavour gum disperses a coated second flavour in the gum base so that it appears after 2 to 3 minutes of
-chewing~\citep[p.~6--7]{us4485118gum}. The coating is chosen by hand and there is no model of release. Wang et
-al.~\citep{wang2026potatochips} measure how chip corrugation delays aroma, and Hayashi et al.~\citep{hayashi2022beefpate}
-measure release from a beef pâté in a chewing simulator, with time counted in chews. These studies observe
-how structure changes timing. They do not design structure for a target.
+chewing~\citep[pp.~6--7]{us4485118gum}. The coating is chosen by hand, with no model of release. Wang et
+al.~\citep{wang2026potatochips} measure how chip corrugation delays aroma, and Hayashi et
+al.~\citep{hayashi2022beefpate} measure release from a beef pâté in a chewing simulator, with time counted in chews.
+These studies measure how structure changes timing. None designs structure for a target.
 
 \paragraph{Models of release in the mouth.}
 Shen et al.~\citep{shen2026multiscale} couple a multiphysics simulation of chewing lamb with a neural network that
-predicts retronasal aroma (held-out $R^2 = 0.88$~\citep[p.~19]{shen2026multiscale}). The model is used forward, for a
-food that exists. Our forward model is far simpler (uniform erosion and one well-mixed volume of mouth air), and it is
-used inside an optimiser.
+predicts retronasal aroma, with held-out $R^2 = 0.88$~\citep[p.~19]{shen2026multiscale}. The model predicts
+release for an existing food. Ours is much simpler (uniform erosion, one well-mixed volume of mouth air) and runs
+inside an optimiser.
 
-\paragraph{Edible structure design.}
+\paragraph{Edible structure.}
 Souto et al.~\citep{souto2022edible} optimise the topology of printed chocolate to control how it fractures at the
-first bite. They design mechanics at one instant, and we design release over a minute.
+first bite: mechanics at one instant, where we design release over a minute.
 
-No prior work reports a result on our metric (the match to a prescribed two-aroma timeline in seconds). For the
-comparison we therefore evaluate the prior design families (mixed matrix and coated particle) under our model, and
-re-implement the PILL-CoDe method on our solver with the same budget.
+No prior work reports a result on our metric, the match to a prescribed two-aroma timeline in seconds. We therefore
+evaluate the prior design families (mixed matrix, coated particle) under our model and run the PILL-CoDe method on
+our solver with the same budget.
 
 \subsection{Related methods}
 
-\paragraph{Optimisers.} We search the discrete and multimodal part of the design with CMA-ES~\citep{hansen2016cmaes},
-which needs no gradients and copes with a rugged loss, and solve the convex part exactly. Gradient density methods, as
-in topology optimisation~\citep{sigmund2001topopt99} and PILL-CoDe, relax discrete materials into mixtures. Our
-ablation (\cref{sec:ablations}) shows what that relaxation costs here.
-
-\paragraph{Simulation.} The 3D check solver computes arrival times of the erosion front by an eikonal equation, the
-problem solved by fast marching~\citep{sethian1996fastmarching}. We use Godunov sweeps in a warped clock per material.
-
-\paragraph{Metrics and statistics.} We report the f2 similarity factor of the FDA dissolution
-guidance~\citep[p.~11--12]{fda1997dissolution}, applied to simulated cumulative aroma release, and test certified pass
-rates with Learn-then-Test~\citep{angelopoulos2021ltt}.
+The search over materials is discrete and has many local minima, so we use CMA-ES~\citep{hansen2016cmaes}, which
+needs no gradients, and solve the convex dose problem exactly. Gradient density methods, as in topology
+optimisation~\citep{sigmund2001topopt99} and PILL-CoDe, relax discrete materials into mixtures, and
+\cref{sec:ablations} measures what that relaxation costs here. Our 3D check solver computes the arrival time of the
+erosion front from an eikonal equation, the problem that fast marching solves~\citep{sethian1996fastmarching}, by Godunov
+sweeps in each material's clock. We score designs with the f2 similarity factor of the FDA
+dissolution guidance~\citep[pp.~11--12]{fda1997dissolution} and test certified pass rates with
+Learn-then-Test~\citep{angelopoulos2021ltt}.

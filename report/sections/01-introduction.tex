@@ -1,46 +1,44 @@
 \section{Introduction}
 \label{sec:introduction}
 
-Most of what we call flavour is aroma that reaches the nose from inside the mouth, and it changes over the minute
-of chewing. Structure sets that timing: changing only the corrugation of a potato chip moves the time at which its
-fried aroma dominates from 6\,s (flat) to 10\,s and 12\,s (fine and deep corrugation)~\citep[p.~9]{wang2026potatochips}.
-Yet food is not designed for a chosen aroma timeline. Timed-flavour chewing gum, an old example of the idea, coats a
-second flavour so that it appears after about 2 to 3 minutes of chewing, with the coating chosen by
-hand~\citep[p.~6]{us4485118gum}. Forward models of in-mouth release exist~\citep{shen2026multiscale}, and pharmacy
-has inverse design of drug release over hours~\citep{padhy2026pillcode}, but nothing designs edible structure for a
-two-aroma timeline in seconds.
-
-A designer, a chef or a flavour house who wants ``lime first, lavender ten seconds later'' has no way to compute such
-a capsule. Trial and error does not work: of 2,000 random five-coat capsules evaluated by our simulator, one hits
-both aroma onsets and both peaks within 3\,s (\cref{sec:design-space}). Computation helps because the physics
-(erosion by saliva, release into mouth air) is simple enough to simulate thousands of designs per minute.
+Most of what we call flavour is aroma that reaches the nose from inside the mouth, and its timing depends on the
+structure of the food: changing only the corrugation of a potato chip moves the time at which its fried aroma
+dominates from 6\,s (flat) to 10\,s and 12\,s~\citep[p.~9]{wang2026potatochips}. That structure is still chosen
+by hand. Timed-flavour chewing gum coats a second flavour so that it appears after 2 to 3 minutes of chewing, and
+the coating was found by trial~\citep[p.~6]{us4485118gum}. Pharmacy designs pills for a release curve over
+hours~\citep{padhy2026pillcode} and food science predicts aroma release for a given food~\citep{shen2026multiscale},
+but no method designs an edible structure for a two-aroma timeline in seconds. A chef or a flavour house that wants
+``lime first, lavender ten seconds later'' has to guess, and guessing rarely works: of 2,000 random five-coat
+capsules in our simulator, one hits both aroma onsets and both peaks within 3\,s (\cref{sec:design-space}). The
+physics (erosion by saliva, release into mouth air) is simple enough to simulate thousands of designs per minute,
+which makes the search computable.
 
 \paragraph{Problem.}
-Given two target curves $C^\ast_a(t)$ of aroma concentration in mouth air for lime and lavender, $t \in [0, 60]$\,s,
-and the dissolution rates of three edible materials, find a sphere of radius $R = 6$\,mm made of $K = 5$ concentric
-coats, with coat thicknesses $h_k \ge 0.3$\,mm, materials $m_k \in$ \{isomalt, gelatin, cocoa butter\} and aroma doses
-$q_{k,a} \ge 0$ with a fixed total per aroma, that minimises the curve loss $L$ between simulated and target curves,
-with 3,500 simulations per optimisation run (formal statement in \cref{eq:problem}).
+Given target curves $C^\ast_a(t)$ of lime and lavender concentration in mouth air for $t \in [0, 60]$\,s and the
+dissolution rates of three edible materials, find a sphere of radius 6\,mm made of $K = 5$ concentric coats, with
+thicknesses $h_k \ge 0.3$\,mm, materials $m_k \in \{$isomalt, gelatin, cocoa butter$\}$ and aroma doses
+$Q_{k,a} \ge 0$ of fixed total, that minimises the curve loss between simulated and target curves within 3,500
+simulations per run (\cref{eq:problem}).
 
 \paragraph{Input and output.}
-The input is two target curves (60 samples on a 1\,s grid), the materials with their rates from the literature
-(sucking speed in mm/s, chew factor after the bite, fat retention, mouth clearance in 1/s), the number of coats $K$,
-the minimum coat thickness $t_{\min}$ in mm and the evaluation budget. The output is a recipe, a list of coats from
-the surface to the centre, each with a thickness in mm, a material and a mass of each aroma, together with its
-predicted curves, onset and peak times in s, f2 similarity, and a set of moulds and build sheets for making it.
+The input is the two target curves (60 samples, 1\,s apart), the material rates from the literature (sucking speed
+in mm/s, chew factor after the bite, fat retention, mouth clearance in 1/s), $K$, the minimum thickness $t_{\min}$ in
+mm and the budget. The output is a recipe (coats from the surface inwards, each with thickness in mm, material and
+mass of each aroma), its predicted curves with onset and peak times in s and f2 scores, and moulds and build
+sheets for making it.
 
 \paragraph{Contributions.}
 \begin{itemize}
   \item A closed-form solver for the erosion of concentric multi-material coats with a bite, checked against an
-        independent 3D voxel solver (first-order convergence, losses within 0.0006). The checks exposed a front-smearing
-        error in our first simulator, which we fixed before recomputing every result (\cref{sec:simulation}).
-  \item A bilevel inverse-design method: CMA-ES over coat thicknesses and materials with an exact convex program for
-        the doses inside (\cref{sec:optimization}, \cref{alg:main}).
-  \item Recipes for four target timelines, verified by a $\pm 10\%$ change of every rate and by the 3D solver
+        independent 3D voxel solver (first-order convergence, losses within 0.0006). The check exposed front
+        smearing in our first simulator, and we recomputed every result (\cref{sec:simulation}).
+  \item A bilevel inverse-design method: CMA-ES over coat thicknesses and materials with an exact convex program
+        for the doses (\cref{sec:optimization}, \cref{alg:main}).
+  \item Recipes for four target timelines, verified under $\pm 10\%$ change of every rate and with the 3D solver
         (\cref{sec:results}).
-  \item A comparison at equal budget over 10 seeds with random and Sobol sampling, CMA-ES without the convex step and
-        a re-implementation of the PILL-CoDe gradient density method on our solver (\cref{sec:comparison}).
+  \item A comparison at equal budget over 10 seeds with random and Sobol sampling, CMA-ES without the convex
+        program and a re-implementation of the PILL-CoDe gradient density method (\cref{sec:comparison}).
   \item Ablations of the dose program, the search, the number of coats, the minimum thickness and graded doses
-        (\cref{sec:ablations}), and a sim-to-real study over 256 simulated eaters, bite cracks and coat-thickness
-        errors (\cref{sec:sim2real}).
+        (\cref{sec:ablations}), and a sim-to-real study over 256 simulated eaters, bite cracks and thickness errors
+        (\cref{sec:sim2real}).
 \end{itemize}
