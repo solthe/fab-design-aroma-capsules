@@ -853,3 +853,165 @@ optimised to compensate for the smear, so they are slightly wrong in the real (e
 rankings flip (lavender first, Kendall tau -0.93). The lab predictions also change (lavender onset 14.3 s,
 not 9.4 s). Which conclusions survive (eater spread dominating, size charts helping, the burst bound) must
 be re-established by re-optimising and re-testing with the exact solver. The plan follows in E30.
+
+## E27. The bite as a control input
+
+**Hypothesis (set in advance, from IDEAS_cross_field.md D1).** The bite time is a free control input. Telling
+each eater when to bite, from their calibration, raises the pass share of the products we already have; a
+capsule designed together with the bite cue raises it more.
+**Pass/fail criteria (pre-registered):**
+- (a) gain of at least 2 points in pass share somewhere (otherwise (b) is not run);
+- (b) success if ONE co-designed capsule + bite policy reaches the pass share of the 6-variant E13b chart
+  (38 / 39 / 26%), or if a chart + bite beats the chart by >= 5 points (paired bootstrap CI excluding 0);
+- failure if (a) gains < 2 points and (b) does not beat E13b.
+
+**End to end, for one eater.**
+1. In: the eater's measured gelatin speed v_gel and clearance lam (calibration sweet + breath puff, 10% error).
+2. Variant: the size-chart rule (`assign`) picks the variant from the measured rates (single products: no choice).
+3. Bite cue: the plug-in policy simulates the NOMINAL model (all 8 other rates at their literature values,
+   v_gel and lam at the measured values) for that variant at each bite time of the grid
+   {1.5, 3, 5, 7.5, 10, 15, 20, 25} s and picks the lowest loss.
+4. Execution: the eater bites at cue x exp(0.15 N(0,1)) (one draw per eater, seed 2057, shared by all products).
+5. Simulator at the eater's TRUE 9 rates with that bite time -> mouth-air curves of lime and lavender.
+6. Out: the checkpoint loss against the target curves, and f2 (all points; FDA rule) for both aromas;
+   "pass" = both aromas f2 >= 50.
+
+**Design choices and why.**
+- *Bite grid* 1.5-25 s: from the earliest realistic bite (the lower end of `robust.RANGES`) to well inside the
+  60 s window; the ideas probe showed fast eaters gain up to 25 s. A grid (not a continuous optimum) keeps the
+  cue speakable ("bite at the second beep") and the policy exact.
+- *Execution error 15%* (log-normal): an eater told "bite at 10 s" bites between about 7.5 and 13 s (95%).
+  It is a guess for a timed cue (no source); the oracle row shows what a perfect bite would add.
+- *Plug-in policy with nominal rates*: it uses only what the shop measures; the unmeasured rates stay
+  nominal. This is deliberately simple (no posterior averaging), so it is a lower bound on what a policy can do.
+- *Products*: the nominal 5-coat recipe (one capsule, 1 seed), E13's one robust capsule (B1) and 3-variant
+  chart (B3), and E13b's 3x2 chart (3 seeds each): the single designs and the best chart of E20.
+- *Controls*: the eater's own bite (the E20 baseline), the best FIXED bite for everybody (chosen on these same
+  eaters by pass share, so it is optimistic), and the oracle (best grid bite at the true rates, a ceiling).
+- *Paired bootstrap* over eaters (1000 resamples; seeds averaged as in E20): every product sees the same eaters,
+  calibration noise and execution errors, so differences are paired and far tighter than unpaired CIs.
+
+### E27a. Rescore of frozen products (`e27a_bite.py`, `e27a_analyse.py`, `runs/v2/e27/a_summary.json`)
+Median loss / pass share (all points) / pass share (FDA rule), means over seeds:
+
+| product | bite | sequential | lavender first | alternating |
+|---|---|---|---|---|
+| 5-coat recipe | own (E20) | 0.072 / 18% / 3% | 0.092 / 20% / 4% | 0.105 / 18% / 5% |
+| | **policy** | 0.047 / **34%** / 9% | 0.052 / **34%** / 2% | 0.068 / **27%** / 11% |
+| | fixed 15 s for all (in-sample) | 0.054 / 27% / 7% | 0.067 / 29% / 3% | 0.078 / 20% / 8% |
+| | oracle (ceiling) | 0.044 / 38% / 11% | 0.042 / 44% / 6% | 0.059 / 41% / 19% |
+| E13 one robust capsule | own | 0.056 / 26% / 2% | 0.061 / 24% / 5% | 0.080 / 4% / 0% |
+| | **policy** | 0.051 / **34%** / 7% | 0.055 / **32%** / 8% | 0.073 / **13%** / 2% |
+| | fixed (7.5-10 s) | 0.051 / 32% / 6% | 0.058 / 29% / 7% | 0.073 / 17% / 1% |
+| | oracle | 0.038 / 45% / 15% | 0.036 / 46% / 14% | 0.059 / 26% / 6% |
+| E13 3 variants | own | 0.047 / 34% / 10% | 0.048 / 33% / 9% | 0.071 / 17% / 2% |
+| | **policy** | 0.041 / **41%** / 13% | 0.046 / **36%** / 11% | 0.066 / **23%** / 4% |
+| | fixed | 0.043 / 37% / 10% | 0.047 / 37% / 11% | 0.072 / 23% / 6% |
+| | oracle | 0.031 / 49% / 22% | 0.032 / 49% / 20% | 0.052 / 38% / 14% |
+| E13b 3x2 chart | own | 0.045 / 38% / 12% | 0.043 / 39% / 12% | 0.062 / 26% / 7% |
+| | **policy** | 0.039 / **42%** / 14% | 0.039 / **43%** / 13% | 0.060 / **28%** / 8% |
+| | fixed | 0.041 / 40% / 11% | 0.040 / 40% / 10% | 0.060 / 30% / 11% |
+| | oracle | 0.027 / 53% / 21% | 0.026 / 57% / 21% | 0.046 / 48% / 24% |
+
+Paired bootstrap, policy minus own bite (pass share in points; * = 95% CI excludes 0):
+
+| product | sequential | lavender first | alternating |
+|---|---|---|---|
+| 5-coat recipe | +16.4* [+11.7, +21.5] | +14.1* [+9.0, +18.8] | +9.8* [+5.1, +14.8] |
+| E13 one robust | +7.6* [+3.8, +11.2] | +8.9* [+5.7, +12.4] | +8.7* [+6.0, +11.8] |
+| E13 3 variants | +7.2* [+4.2, +9.9] | +3.6* [+1.7, +5.9] | +6.1* [+3.9, +8.6] |
+| E13b 3x2 | +4.3* [+1.3, +7.0] | +3.5* [+0.7, +6.5] | +2.7 [+0.0, +5.3] |
+
+The median and mean loss fall significantly for every product and target (mean loss -0.004 to -0.050). The
+FDA-rule pass share rises by 1-6 points (significant for 7 of 12 cells; the recipe on lavender first falls by 2,
+n.s.).
+
+Policy minus the best fixed bite for everybody (is it *personalisation*, or just "bite later"?):
+
+| product | sequential | lavender first | alternating |
+|---|---|---|---|
+| 5-coat recipe | +7.0* | +5.5 (CI [0, +10]; p50 -0.015*) | +7.0* |
+| E13 one robust | +1.7 | +3.1* | **-4.4*** |
+| E13 3 variants | +4.4* | -0.8 | +0.1 (p50 -0.006*) |
+| E13b 3x2 | +2.0 | +2.7 | -1.6 |
+
+Policy + chart vs. the chart alone (criterion (b) preview with frozen designs): E13 B3 + policy vs E13b 3x2
+(own bite): +3.4 / -2.6 / -2.6 points, n.s.; one robust capsule + policy vs E13b: -4.2 (n.s.) / -6.6* / -12.8*.
+
+**Reading.**
+- **Criterion (a) is met on every product and target**: the bite cue adds 3-16 points of pass share; all
+  12 product x target cells are positive and 11 are significant. E27b is therefore run.
+- **The cue rescues the simplest product most.** The nominal 5-coat recipe with a bite cue (34 / 34 / 27%)
+  matches the 3-variant size chart with the usual bite (34 / 33 / 17%), with ONE product and no chart. Here the
+  gain is personalisation, not just a later bite: the policy beats the best fixed bite by 5-7 points.
+- **For the robust designs much of the gain is "bite later".** One fixed bite of 7.5-10 s for everybody gets most
+  of it (the robust designs were trained with bites of 1.5-6 s, so they are not tuned to their own best bite). On
+  alternating, the plug-in policy is significantly worse than a fixed bite for the one robust capsule (-4.4).
+- **The plug-in policy is far from the ceiling.** The oracle bite (true rates) would reach 38-57%, 10-20 points
+  above the policy. The policy picks the earliest bite (1.5 s) for 50-63% of eaters on the designed products,
+  because the nominal model with the other rates at their literature values disagrees with the true eaters; the
+  unmeasured rates (isomalt chew factor, other speeds) matter for the bite response. A policy that averages over
+  the unmeasured rates (posterior expected loss) is the obvious next step and costs no new fabrication.
+- **The size chart is still the better use of a calibration for one capsule**: one robust capsule + cue stays
+  below E13b on lavender first and alternating. A chart plus cue is the best product found so far (42 / 43 / 28%),
+  but the gain over the chart is 3-4 points, below the 5-point bar of criterion (b).
+
+Figures:
+- `runs/v2/figs/e27_rescore.png`: pass share per product and target for own bite (grey), policy (blue), best
+  fixed bite (orange) and oracle (green). Look at the grey-to-blue step: largest for the recipe; and at the
+  green bars: how much a better policy could still add.
+- `runs/v2/figs/e27_map_{seq,lav,alt}_{recipe,e13B1s0}.png`: E15's QbD pass map (v_gel x lam, other rates
+  nominal) with the usual 3 s bite and with the personal bite; third panel: which bite is chosen; fourth panel:
+  mouth-air curves of a fast and a slow gelatin eater with both bites. Look at how the pass region (white
+  contour) extends to faster dissolvers (to the right) when fast eaters bite late; slow eaters (left) gain
+  little, because the bite can only speed release up.
+  Map pass shares (other rates nominal, so the policy equals the oracle there), 3 s bite -> personal bite:
+  recipe 19 -> 30% / 20 -> 34% / 15 -> 29%; E13 one robust capsule (seed 0) 54 -> 60% / 50 -> 58% / 10 -> 39%
+  (sequential / lavender first / alternating).
+- `runs/v2/anim/e27_recipe_bite_seq.gif` (60 frames): the recipe for a fast gelatin eater, biting at 3 s vs at the cue:
+  cross-section dissolving and mouth-air curves filling in against the target. For this eater (v_gel 0.13,
+  other rates nominal) the cue is 20 s; loss 0.087 -> 0.052, min f2 38 -> 46. Look at the lavender pulse: with the
+  usual bite it comes about 7 s too early; the late bite keeps the isomalt shell slow until 20 s and moves it
+  onto the target.
+
+
+**Caveat (added after E29).** E27a ran on the old `aroma_sim` (dx 0.15), whose front diffusion releases
+buried aromas 3-4 s early. "Bite later" delays every coat after the first and so partly cancels that
+error. Part of the gain, especially the fixed "bite at 7.5-10 s" effect for the robust designs, may be a
+numerical artifact. E27 must be repeated with the exact solver (E30) before any claim. E27b and E28 are
+still running on the old solver at the user's request, to record them and compare.
+
+## E30. Plan: recompute the project with the exact solver
+The jobs running on the old solver are allowed to finish and are recorded as "old solver": BO, E16, E18,
+E19, E6b, E27b and E28. Each comparison of old against exact is itself a result: how much a numerical error
+in the simulator changes design conclusions.
+
+**Hypotheses to re-test** (pass/fail as originally stated):
+- H1: separating doses (exact QP) from coats (CMA-ES) is the best search (E3).
+- H2: the loss roughly doubles per process step (E4).
+- H3: the knee is at 4-5 coats (E6).
+- H4: no single capsule passes for most eaters, and robust objectives do not change that (E9, E20).
+- H5: gelatin speed and clearance dominate the error (E10).
+- H6: size charts add pass share, and 3 x 2 is best (E13, E13b, E20, E22).
+- H7: burst is bounded by physics (E17).
+- H8: the proposal's criteria are met (E25).
+- H9: personalised bite timing helps (E27).
+
+**Steps.**
+1. **Solver.** `shell_exact.py` replaces `bilevel.response` inside `cmaes_bl`. Coats are split into
+   sub-shells (e.g. 4 per coat) so the QP keeps graded doses within a coat, as the old QP allowed. Check:
+   exact responses against `aroma3d` at dx 0.05 on 20 random designs.
+2. **Core re-optimisation, nominal eater.** cmaes_bl for 4 targets x 10 seeds x K in {2, 3, 4, 5, 6, 8} at
+   0.3 mm (E6), and t_min in {0.1, ..., 1.2} (E4). New recipes go to `runs/v2/recipes_exact/`.
+3. **Fresh-eater test.** Rerun E9's robust objectives and E13/E13b/E22's size charts with exact responses,
+   then evaluate on E20's 256 fresh eaters with the same noise seeds, with paired bootstrap.
+4. **Information.** E10 Sobol (bias-corrected), E11 virtual lab, E26 certificate.
+5. **Proposal checkup (E25), lab predictions** (`docs/LAB_PROTOCOL.md` stage C), and animations re-rendered.
+6. **Search methods (E3).** cmaes_bl and random_bl with the exact solver. Voxel methods (checkpoint, LLM,
+   surrogate) are rescored with `aroma3d` at dx 0.1, since their designs are not concentric.
+7. **Then:** E16 (enumeration is cheap with the exact solver), E18/E19, E27 (bite policy: is the gain real?),
+   E28, and fracture-robust design in 3D (E24 next steps).
+8. **Report.** A table of every headline number, old vs exact, and which conclusions survived.
+
+**Cost.** The exact solver needs about 1.5 ms per forward run, against about 100 ms+ for `aroma_sim` at
+dx 0.15. Steps 1-6 should take hours, not days, once the CPU is free.
