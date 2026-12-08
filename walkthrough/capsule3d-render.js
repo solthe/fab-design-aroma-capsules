@@ -121,3 +121,65 @@
 
   root.Capsule3DRender = { field, mesh, sample, cutImage, PAD };
 })(typeof window !== "undefined" ? window : globalThis);
+
+/* Refine a coarse capsule mesh for display (used by the print-kit viewer). Triangles whose three corners lie on
+   one sphere about the origin and that face outward or inward are subdivided and projected back onto that
+   sphere, with exact radial normals, so the spheres look round; other triangles (cut faces, pins, pores) are
+   split along with their neighbours (edge midpoints between two points on one sphere go onto that sphere, so
+   no cracks open) and get normals averaged over neighbours within a 35 degree crease. Input: flat array of
+   triangle corners (x, y, z, ...). Output: {pos, nrm} as flat Float32Arrays of non-indexed triangles. */
+(function (root) {
+  function refine(P, levels) {
+    const T = [], len = v => Math.hypot(v[0], v[1], v[2]);
+    for (let i = 0; i < P.length; i += 9) {
+      const a = [P[i], P[i + 1], P[i + 2]], b = [P[i + 3], P[i + 4], P[i + 5]], c = [P[i + 6], P[i + 7], P[i + 8]];
+      const ra = len(a), rb = len(b), rc = len(c), rm = Math.max(ra, rb, rc);
+      const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], w = [c[0] - a[0], c[1] - a[1], c[2] - a[2]];
+      const n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]], nl = len(n) || 1;
+      const g = [(a[0] + b[0] + c[0]) / 3, (a[1] + b[1] + c[1]) / 3, (a[2] + b[2] + c[2]) / 3], gl = len(g) || 1;
+      const cosA = (n[0] * g[0] + n[1] * g[1] + n[2] * g[2]) / (nl * gl);
+      const sph = rm > 1e-6 && Math.abs(ra - rb) < 1e-3 * rm && Math.abs(ra - rc) < 1e-3 * rm && Math.abs(cosA) > 0.95;
+      T.push({v: [a, b, c], s: sph ? Math.sign(cosA) : 0, r: ra});
+    }
+    const mid = (a, b) => {
+      const m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2], ra = len(a), rb = len(b), d = Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+      if (ra > 1e-6 && Math.abs(ra - rb) < 1e-3 * ra && d < 0.6 * ra) { const k = ra / (len(m) || 1); m[0] *= k; m[1] *= k; m[2] *= k; }
+      return m;
+    };
+    let cur = T;
+    for (let l = 0; l < levels; l++) {
+      const nx = [];
+      for (const t of cur) {
+        const [a, b, c] = t.v, ab = mid(a, b), bc = mid(b, c), ca = mid(c, a);
+        for (const v of [[a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]]) nx.push({v, s: t.s, r: t.r});
+      }
+      cur = nx;
+    }
+    const nt = cur.length, pos = new Float32Array(9 * nt), nrm = new Float32Array(9 * nt), fn = new Float32Array(3 * nt);
+    for (let f = 0; f < nt; f++) {
+      const [a, b, c] = cur[f].v;
+      pos.set(a, 9 * f); pos.set(b, 9 * f + 3); pos.set(c, 9 * f + 6);
+      const u = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], w = [c[0] - a[0], c[1] - a[1], c[2] - a[2]];
+      const n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]];
+      fn[3 * f] = n[0]; fn[3 * f + 1] = n[1]; fn[3 * f + 2] = n[2];   // area-weighted
+    }
+    // crease-limited smoothing for the non-spherical triangles
+    const key = (x, y, z) => Math.round(x * 1e4) + "," + Math.round(y * 1e4) + "," + Math.round(z * 1e4), at = new Map();
+    for (let f = 0; f < nt; f++) if (!cur[f].s) for (let k = 0; k < 3; k++) {
+      const q = 9 * f + 3 * k, kk = key(pos[q], pos[q + 1], pos[q + 2]); let L = at.get(kk); if (!L) at.set(kk, L = []); L.push(f);
+    }
+    const cosC = Math.cos(35 * Math.PI / 180);
+    for (let f = 0; f < nt; f++) for (let k = 0; k < 3; k++) {
+      const q = 9 * f + 3 * k;
+      if (cur[f].s) { const l = Math.hypot(pos[q], pos[q + 1], pos[q + 2]) * cur[f].s; nrm[q] = pos[q] / l; nrm[q + 1] = pos[q + 1] / l; nrm[q + 2] = pos[q + 2] / l; continue; }
+      const fl = Math.hypot(fn[3 * f], fn[3 * f + 1], fn[3 * f + 2]) || 1; let sx = 0, sy = 0, sz = 0;
+      for (const h of at.get(key(pos[q], pos[q + 1], pos[q + 2]))) {
+        const hl = Math.hypot(fn[3 * h], fn[3 * h + 1], fn[3 * h + 2]) || 1;
+        if ((fn[3 * f] * fn[3 * h] + fn[3 * f + 1] * fn[3 * h + 1] + fn[3 * f + 2] * fn[3 * h + 2]) / (fl * hl) >= cosC) { sx += fn[3 * h]; sy += fn[3 * h + 1]; sz += fn[3 * h + 2]; }
+      }
+      const l = Math.hypot(sx, sy, sz) || 1; nrm[q] = sx / l; nrm[q + 1] = sy / l; nrm[q + 2] = sz / l;
+    }
+    return {pos, nrm};
+  }
+  root.Capsule3DRender.refine = refine;
+})(typeof window !== "undefined" ? window : globalThis);

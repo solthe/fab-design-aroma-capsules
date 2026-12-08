@@ -565,12 +565,19 @@ function viewerInit() {
   const box = $("viewer");
   if (!window.THREE || !THREE.GLTFLoader) { $("mStat").textContent = "3D viewer could not load; the STL files are on GitHub."; return; }
   const r = new THREE.WebGLRenderer({antialias: true, alpha: true}); r.setPixelRatio(Math.min(2, devicePixelRatio)); box.appendChild(r.domElement);
+  r.outputEncoding = THREE.sRGBEncoding; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.9;
+  r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
   const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(35, 1, 0.1, 500); cam.position.set(18, 14, 26);
-  sc.add(new THREE.HemisphereLight(0xffffff, 0x442255, 0.9)); const dl = new THREE.DirectionalLight(0xffffff, 0.8); dl.position.set(10, 20, 15); sc.add(dl);
+  if (THREE.RoomEnvironment) { const pm = new THREE.PMREMGenerator(r); sc.environment = pm.fromScene(new THREE.RoomEnvironment(), 0.04).texture; }
+  sc.add(new THREE.HemisphereLight(0xfff2e6, 0x2c1838, 0.35));
+  const dl = new THREE.DirectionalLight(0xffffff, 1.5); dl.position.set(8, 20, 12); dl.castShadow = true; dl.shadow.mapSize.set(2048, 2048);
+  const shc = dl.shadow.camera; shc.left = shc.bottom = -30; shc.right = shc.top = 30; shc.near = 1; shc.far = 120; dl.shadow.bias = -0.0005; dl.shadow.normalBias = 0.05; dl.shadow.radius = 4; sc.add(dl);
+  const rim = new THREE.DirectionalLight(0xe0d0ff, 0.6); rim.position.set(-14, 5, -12); sc.add(rim);
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(40, 96), new THREE.ShadowMaterial({opacity: 0.3})); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; sc.add(ground);
   const oc = new THREE.OrbitControls(cam, r.domElement); oc.enableDamping = true; oc.autoRotate = !reduce; oc.autoRotateSpeed = 1.2;
   const size = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
   const ro = new ResizeObserver(size); ro.observe(box); size();
-  V = {r, sc, cam, oc, obj: null, loader: new THREE.GLTFLoader(), kind: "capsule"};
+  V = {r, sc, cam, oc, ground, obj: null, loader: new THREE.GLTFLoader(), kind: "capsule"};
   let vis = false; const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; }); io.observe(box);
   (function loop() { if (vis) { oc.update(); r.render(sc, cam); } requestAnimationFrame(loop); })();
   viewerLoad();
@@ -581,9 +588,21 @@ function viewerLoad() {
   $("mStat").textContent = "Loading model…";
   V.loader.load(`printkit/${file}`, g => {
     if (V.obj) V.sc.remove(V.obj); V.obj = g.scene; V.sc.add(V.obj);
+    const names = [], fin = {isomalt: {roughness: 0.2, clearcoat: 1, clearcoatRoughness: 0.08, envMapIntensity: 0.45}, gelatin: {roughness: 0.38, clearcoat: 0.4, clearcoatRoughness: 0.3, envMapIntensity: 0.4},
+      "cocoa butter": {roughness: 0.7, clearcoat: 0, envMapIntensity: 0.3}};
+    V.obj.rotation.x = -Math.PI / 2; V.obj.updateMatrixWorld(true);   // print files are z-up; turn the open quadrant to the camera
+    V.obj.traverse(o => { if (!o.isMesh) return; names.push(o.name);
+      // round the coarse spheres and give smooth normals, then a finish per material
+      const g0 = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry, P = g0.attributes.position.array.slice();
+      const ref = Capsule3DRender.refine(P, V.kind === "mould" ? 1 : 2), ng = new THREE.BufferGeometry();
+      ng.setAttribute("position", new THREE.BufferAttribute(ref.pos, 3)); ng.setAttribute("normal", new THREE.BufferAttribute(ref.nrm, 3));
+      o.geometry.dispose(); o.geometry = ng;
+      const mat = o.name.split("_").slice(1, -1).join(" "), f = fin[mat] || {roughness: 0.5, clearcoat: 0, envMapIntensity: 0.35};
+      const m = new THREE.MeshPhysicalMaterial(Object.assign({color: o.material.color.clone().convertSRGBToLinear(), metalness: 0, side: THREE.DoubleSide}, f));
+      o.material.dispose(); o.material = m; o.castShadow = true; o.receiveShadow = true; });
     const b = new THREE.Box3().setFromObject(V.obj), c = b.getCenter(new THREE.Vector3()), s = b.getSize(new THREE.Vector3()).length();
-    V.obj.position.sub(c); V.cam.position.set(s * .65, s * .5, s * .95); V.oc.target.set(0, 0, 0);
-    const names = []; V.obj.traverse(o => { if (o.isMesh) { names.push(o.name); o.material.side = THREE.DoubleSide; } });
+    V.obj.position.sub(c); V.cam.position.set(s * .75, s * .55, s * 1.1); V.oc.target.set(0, 0, 0);
+    V.ground.position.y = b.min.y - c.y - 0.4;
     $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mould: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.`;
     names.sort(); $("mLeg").innerHTML = V.kind === "mould" ? "" : names.map(x => { const p = x.split("_"); const mat = p.slice(1, -1).join(" "); const aro = p[p.length - 1];
       const col = {isomalt: "#e9c46a", gelatin: "#f4a3a8", "cocoa butter": "#8d5b3e"}[mat] || "#ccc";
