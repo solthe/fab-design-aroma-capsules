@@ -29,7 +29,7 @@ C = F.COLORS; GR = F.GREYS
 
 
 def sm(k):
-    return FT - k if MODE == "slide" else FT - min(k, 1)
+    return FT if MODE == "slide" else FT - min(k, 1)   # slides: 18 pt floor for every label
 MATC = {"isomalt": "#EDEDED", "gelatin": "#BDBDBD", "cocoa_butter": "#6E6E6E"}
 MATN = {"isomalt": "isomalt", "gelatin": "gelatin", "cocoa_butter": "cocoa butter"}
 LIME, LAV = C["ours"], C["ours2"]
@@ -91,7 +91,7 @@ def f_title():
     f, ax = fig("title" if MODE == "slide" else "half")
     section(ax, recipe("sequential")["design"], theta=(0, 360)); ax.set_ylim(-6.1, 6.1)
     ax.legend(handles=legend_handles(), loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=3, fontsize=sm(2),
-              handlelength=1.2, columnspacing=0.8)
+              handlelength=1.0, handletextpad=0.4, columnspacing=0.6)
     save(f, "title_capsule")
 
 
@@ -102,14 +102,20 @@ def target_curves(t):
 
 
 def f_motivation():
+    """Target timeline with the capsule itself in the empty half of the plot (render: presentation/figures/
+    capsule3d_render.png, made by presentation/scripts/render_capsule3d.py from the print kit's web model)."""
     tt, Ct = target_curves("sequential")
     f, ax = fig("right")
-    ax.plot(tt, Ct[:, 0] / Ct[:, 0].max(), color=LIME, lw=LW, label="lime")
-    ax.plot(tt, Ct[:, 1] / Ct[:, 1].max(), color=LAV, lw=LW, ls="--", label="lavender")
-    ax.annotate("lime first", (5, 1.0), (12, 1.05), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
-    ax.annotate("lavender\n~11 s later", (20, 1.0), (30, 0.75), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
+    ax.plot(tt, Ct[:, 0] / Ct[:, 0].max(), color=LIME, lw=LW)
+    ax.plot(tt, Ct[:, 1] / Ct[:, 1].max(), color=LAV, lw=LW, ls="--")
+    ax.annotate("lime first", (5, 1.0), (8, 1.12), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
+    ax.annotate("lavender\n~11 s later", (23, 0.75), (25, 0.30), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
     ax.set_xlabel("time in the mouth (s)"); ax.set_ylabel("aroma in mouth air\n(target, normalised)")
-    ax.set_xlim(0, 60); ax.set_ylim(0, 1.25); ax.legend(loc="upper right")
+    ax.set_xlim(0, 60); ax.set_ylim(0, 1.25)
+    img = plt.imread(f"{OUT}/capsule3d_render.png")
+    al = img[..., 3] > 0.02; ys, xs = np.where(al); img = img[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    ins = ax.inset_axes([0.67, 0.30, 0.35, 0.70]); ins.imshow(img); ins.axis("off")
+    ins.text(0.5, -0.02, "12 mm capsule", transform=ins.transAxes, ha="center", va="top", fontsize=FT)
     save(f, "motivation_target")
 
 
@@ -123,10 +129,11 @@ def f_representation():
         r_in, r_out, fl, fv = c["_r"]; rm = 0.5 * (r_in + r_out)
         aro = ("lime" if fl > 0.02 else "") + (f"lavender {fv:.0%}" if fv > 0.02 else "")
         h = f"h{k+1} = {c['thickness_mm']:.2f} mm" if k < len(d) - 1 else "core"
-        txt = f"{h}\n{MATN[c['material']]}" + (f", {aro}" if aro else "")
+        txt = f"{h}\n{MATN[c['material']]}" + (f", {aro}" if aro else "") if MODE == "slide" else \
+            f"{h}\n{MATN[c['material']]}" + (f", {aro}" if aro else "")
         ax.plot([rm * np.cos(a), 6.7], [rm * np.sin(a), y], color=GR[1], lw=0.8)
         ax.plot(rm * np.cos(a), rm * np.sin(a), "o", color="black", ms=3)
-        ax.text(6.8, y, txt, fontsize=FT - (2 if MODE == "slide" else 1), va="center", linespacing=0.95)
+        ax.text(6.8, y, txt, fontsize=FT if MODE == "slide" else FT - 1, va="center", linespacing=0.95)
     ax.annotate("", (0, -0.5), (6, -0.5), arrowprops=dict(arrowstyle="<->", color="black"))
     ax.text(3, -0.6, "R = 6 mm", ha="center", va="top", fontsize=sm(2))
     save(f, "representation")
@@ -142,7 +149,7 @@ def random_designs(n, seed=0):
 
 def f_design_space():
     D, *_ = random_designs(12, seed=3)
-    f, axs = fig("right" if MODE == "slide" else "wide", nrows=3, ncols=4)
+    f, axs = fig((12.13, 2.9), nrows=2, ncols=6) if MODE == "slide" else fig("wide", nrows=3, ncols=4)
     for ax, d in zip(axs.ravel(), D):
         section(ax, d)
     save(f, "design_space")
@@ -160,10 +167,16 @@ def f_mapping():
     a.set_xlabel("time (s)"); a.set_ylabel("mouth air (rel.)"); a.set_xlim(0, 40); a.legend(fontsize=sm(2), loc="upper right")
     for k, tg in enumerate(TG):
         dx = [0.2, 0.15, 0.1]; e = [d[tg]["vox"][str(x)]["maxdiff_rel"] * 100 for x in dx]
-        b.loglog(dx, e, marker="o", color=[C["ours"], GR[1], GR[0], GR[2]][k], lw=LW * 0.6, label=TN[tg] if k == 0 else None)
-    b.loglog([0.1, 0.2], [4, 8], color="black", ls=":", lw=LW * 0.5); b.text(0.105, 1.3, "dotted: slope 1", fontsize=sm(4))
+        b.loglog(dx, e, marker="o", color=[C["ours"], GR[1], GR[0], GR[2]][k], lw=LW * 0.6)
+    b.loglog([0.1, 0.2], [4, 8], color="black", ls=":", lw=LW * 0.5)
+    if MODE == "slide":   # end labels (sequential and alternating end within 6% of each other: one label)
+        for y, lab in ((9.4, "seq., alt."), (7.0, "slope 1 (dotted)"), (5.1, "lav. first"), (3.6, "burst")):
+            b.text(0.21, y, lab, fontsize=FT, va="center")
+        b.set_xlim(0.09, 0.5)
+    else:
+        b.text(0.105, 1.3, "dotted: slope 1", fontsize=sm(4))
     b.set_xlabel("voxel size (mm)"); b.set_ylabel("max diff. (% of peak)")
-    b.set_xticks([0.1, 0.15, 0.2]); b.set_xticklabels(["0.1", "0.15", "0.2"]); b.minorticks_off()
+    b.set_xticks([0.1, 0.2] if MODE == "slide" else [0.1, 0.15, 0.2]); b.set_xticklabels(["0.1", "0.2"] if MODE == "slide" else ["0.1", "0.15", "0.2"]); b.minorticks_off()
     b.set_yticks([1, 3, 10]); b.set_yticklabels(["1", "3", "10"])
     save(f, "mapping_check")
 
@@ -240,9 +253,9 @@ def f_convergence(t="sequential", name="convergence"):
     ck = json.load(open(f"{RUNS}/e30/checkup.json"))["compare"]
     if t == "sequential":
         ax.axhline(ck["(b) coated particle"]["loss"], color="black", ls="--", lw=LW * 0.5)
-        ax.text(grid[-1], ck["(b) coated particle"]["loss"] * 1.08, "coated particle", ha="right", fontsize=sm(2))
+        ax.text(grid[-1], ck["(b) coated particle"]["loss"] * 0.88, "coated particle", ha="right", va="top", fontsize=sm(2))
     ax.set_yscale("log"); ax.set_xlabel("designs evaluated"); ax.set_ylabel("best loss so far")
-    ax.set_xlim(0, 3500); ax.legend(fontsize=sm(4) if MODE == "slide" else sm(1), loc="upper right")
+    ax.set_xlim(0, 3500); ax.legend(fontsize=sm(4) if MODE == "slide" else sm(1), loc="upper right", labelspacing=0.25, handlelength=1.6, borderaxespad=0.1)
     save(f, name)
 
 
@@ -259,7 +272,7 @@ def summary_table():
 def f_comparison():
     rows = summary_table()
     f, ax = fig("full" if MODE == "slide" else "full")
-    meths = [("ours_n4", "ours, graded doses", C["ours2"], "o"), ("ours", "ours", C["ours"], "o")] + \
+    meths = [("ours_n4", "ours, 4 doses per coat", C["ours2"], "o"), ("ours", "ours, 1 dose per coat", C["ours"], "o")] + \
         [(m, l, c, mk) for (m, l, c, _), mk in zip(METH, ["s", "D", "v", "^"])]
     for i, t in enumerate(TG):
         for j, (m, lab, col, mk) in enumerate(meths):
@@ -336,7 +349,9 @@ def f_cracks():
     ax.bar(x - w, intact, w, color=C["ours2"], label="intact")
     ax.bar(x, cracked, w, color=GR[0], label="cracked, exact optimum")
     ax.bar(x + w, robust, w, color=C["ours"], label="cracked, robust design")
-    ax.set_xticks(x); ax.set_xticklabels(names, fontsize=sm(2)); ax.set_ylabel("expected loss"); ax.legend(fontsize=sm(2))
+    ax.set_xticks(x); ax.set_xticklabels(names, fontsize=sm(2)); ax.set_ylabel("expected loss"); ax.legend(fontsize=sm(2), loc="upper left")
+    if MODE == "slide":
+        ax.set_ylim(0, 0.105)
     save(f, "backup_cracks")
 
 
@@ -471,10 +486,20 @@ def f_results_video():
     print("saved", out, f"{os.path.getsize(out) / 1e6:.1f} MB, {len(times) / fps:.1f} s")
 
 
+def f_final3d():
+    """The 3D render of the final sequential capsule, cropped, for the conclusions slide (slide mode only)."""
+    if MODE != "slide":
+        return
+    from PIL import Image
+    im = Image.open(f"{OUT}/capsule3d_render.png"); bb = im.getchannel("A").point(lambda a: 255 if a > 5 else 0).getbbox()
+    im = im.crop(bb); pad = 40; out = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (255, 255, 255, 0))
+    out.paste(im, (pad, pad)); out.save(f"{OUT}/capsule3d_final.png", dpi=(200, 200)); print("saved", f"{OUT}/capsule3d_final.png")
+
+
 ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
            mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
            results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks,
-           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video)
+           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video, final3d=f_final3d)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, fn in ALL.items():

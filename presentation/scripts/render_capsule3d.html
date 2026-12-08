@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}#v{width:1400px;height:1200px}</style></head><body><div id="v"></div>
+<script src="capsule3d-render.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+let n = 0; const go = () => { if (++n === 2) run(); };
+for (const u of ["https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/environments/RoomEnvironment.js"]) { const s = document.createElement("script"); s.src = u; s.onload = go; document.head.appendChild(s); }
+function run() {
+  const box = document.getElementById("v"), r = new THREE.WebGLRenderer({antialias: true, alpha: true, preserveDrawingBuffer: true});
+  r.setPixelRatio(1); r.setSize(1400, 1200); r.setClearColor(0x000000, 0); box.appendChild(r.domElement);
+  r.outputEncoding = THREE.sRGBEncoding; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.0;
+  r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 1400 / 1200, 0.1, 500);
+  const pm = new THREE.PMREMGenerator(r); sc.environment = pm.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
+  sc.add(new THREE.HemisphereLight(0xffffff, 0xcccccc, 0.3));
+  const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(8, 20, 12); dl.castShadow = true; dl.shadow.mapSize.set(2048, 2048);
+  const c = dl.shadow.camera; c.left = c.bottom = -12; c.right = c.top = 12; c.near = 1; c.far = 80; dl.shadow.radius = 6; dl.shadow.bias = -0.0005; dl.shadow.normalBias = 0.05; sc.add(dl);
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(30, 96), new THREE.ShadowMaterial({opacity: 0.18})); ground.rotation.x = -Math.PI / 2; ground.position.y = -6.05; ground.receiveShadow = true; sc.add(ground);
+  // deck colour code: materials grey (isomalt light, gelatin mid), lime coat blue, lavender coats light blue
+  const col = name => { const p = name.split("_"), aro = p[p.length - 1], mat = p.slice(1, -1).join(" ");
+    if (aro === "lime") return 0x0072B2; if (aro === "lavender") return 0x6BAED6; return mat === "isomalt" ? 0xEDEDED : mat === "gelatin" ? 0xBDBDBD : 0x6E6E6E; };
+  new THREE.GLTFLoader().load("sequential_capsule.gltf.json", g => {
+    const o = g.scene; o.rotation.x = -Math.PI / 2; o.updateMatrixWorld(true);
+    o.traverse(m => { if (!m.isMesh) return;
+      const g0 = m.geometry.index ? m.geometry.toNonIndexed() : m.geometry, ref = Capsule3DRender.refine(g0.attributes.position.array.slice(), 3), ng = new THREE.BufferGeometry();
+      ng.setAttribute("position", new THREE.BufferAttribute(ref.pos, 3)); ng.setAttribute("normal", new THREE.BufferAttribute(ref.nrm, 3)); m.geometry = ng;
+      m.material = new THREE.MeshPhysicalMaterial({color: new THREE.Color(col(m.name)).convertSRGBToLinear(), roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.2, metalness: 0, envMapIntensity: 0.5, side: THREE.DoubleSide});
+      m.castShadow = true; m.receiveShadow = true; });
+    sc.add(o); cam.position.set(15, 11, 21); cam.lookAt(0, -0.5, 0);
+    r.render(sc, cam); document.title = "done";
+  });
+}
+</script></body></html>
