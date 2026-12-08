@@ -8,7 +8,7 @@ cd /data/rbg/users/pblascof/compfab/fab/sim
 # Host-agnostic since 2026-12-07 19:30 (jobs were stopped on rosetta21 at the user's request).
 [ "$(hostname -s)" = "rosetta22" ] && [ "$(date +%H)" -ge 17 ] && { echo "no jobs on rosetta22 after 17:00"; exit 1; }
 PY=/data/rbg/users/pblascof/envs/aroma/bin/python
-export JAX_PLATFORMS=cpu OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
+T=${THREADS:-4}; export JAX_PLATFORMS=cpu OMP_NUM_THREADS=$T MKL_NUM_THREADS=$T OPENBLAS_NUM_THREADS=$T   # override: THREADS=2
 read -ra GPUS <<< "${GPUS:-1 5 7 0 4}"; i=0   # override: GPUS="0 1 2" bash resume_rosetta21.sh
 
 bo() {  # method target seed K
@@ -43,6 +43,6 @@ JOBS=""
 for t in sequential lavender_first burst_then_sustain alternating; do for K in 5 6; do for tm in 0.3 0.5; do
   [ -f runs/v2/e16_${t:0:3}_K${K}_t${tm}.json ] || JOBS="$JOBS $t:$K:$tm"
 done; done; done
-setsid nohup bash -c 'for j in '"$JOBS"'; do echo $j; done | xargs -P 8 -I{} bash -c '"'"'IFS=: read t K tm <<< "{}"; '"$PY"' e16_optimality.py --target $t --K $K --tmin $tm > runs/v2/e16_${t:0:3}_K${K}_t${tm}.log 2>&1'"'"'' \
+setsid nohup bash -c 'for j in '"$JOBS"'; do echo $j; done | xargs -P '"${E16_P:-8}"' -I{} bash -c '"'"'IFS=: read t K tm <<< "{}"; '"$PY"' e16_optimality.py --target $t --K $K --tmin $tm > runs/v2/e16_${t:0:3}_K${K}_t${tm}.log 2>&1'"'"'' \
   > runs/v2/e16_queue.log 2>&1 < /dev/null &
 echo "launched at $(date)"

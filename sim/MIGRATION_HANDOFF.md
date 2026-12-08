@@ -183,3 +183,10 @@ as before), E16 0/16, E18 eval 0/3, E19 0/6. Partial logs are in `runs/v2/stoppe
   then export page data, Playwright check, republish the artifact (base 1796671622-9c46), push sim-v2.
 - Already done on rosetta21 (commit 3acfe8e): E22 paired analysis and write-up; README, guide and
   page corrected for E20/E10/E11/E23.
+
+## RELAUNCHED on rosetta13 (2026-12-07, `GPUS="0 1 2 3" THREADS=2 E16_P=6 bash resume_rosetta21.sh`)
+rosetta13: 40 cores, 251 GB, 4 RTX 2080 Ti (idle before launch). Thread count and E16 parallelism are now
+settings (`THREADS`, `E16_P`), because the 4-thread / 8-wide defaults oversubscribe 40 cores.
+Verified after launch: the 15 finished BO runs were skipped; 14 BO running (GPUs 0-3: 4/4/3/3), including
+`bo_K6_alternating_s1` (the run that crashed on rosetta21); E16 6 running + 10 queued; 3 E18 eval; 6 E19
+opt (s0-s3, s10n, s11n); waiters `e18_after.sh` and `e19_after.sh` running. No tracebacks. Load ~105.
