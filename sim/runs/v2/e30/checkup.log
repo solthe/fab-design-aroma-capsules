@@ -1,2 +1,15 @@
 /data/rbg/users/pblascof/compfab/fab/sim/e30_checkup.py:35: RuntimeWarning: invalid value encountered in divide
   cum = np.cumsum(C, 0); cum = cum / cum[-1]; ov = float(np.minimum(C[:, 0] / C[:, 0].sum(), C[:, 1] / C[:, 1].sum()).sum())
+(a) mixed matrix                 loss 0.2111 onset 1.0/1.0 (tgt 1.0/11.4) peak 11/11 overlap 1.00 f2 22/41 order False on3 False pk3 False
+(b) coated particle              loss 0.1103 onset 1.0/10.9 (tgt 1.0/11.4) peak 10/20 overlap 0.25 f2 38/35 order True on3 True pk3 False
+(c) trial and error s0           loss 0.9448 onset 19.7/43.1 (tgt 1.0/11.4) peak 29/50 overlap 0.03 f2 12/8 order True on3 False pk3 False
+(c) trial and error s1           loss 0.6398 onset 32.4/10.9 (tgt 1.0/11.4) peak 41/21 overlap 0.04 f2 6/71 order False on3 False pk3 False
+(c) trial and error s2           loss 0.8448 onset 41.4/18.0 (tgt 1.0/11.4) peak 50/25 overlap 0.02 f2 3/37 order False on3 False pk3 False
+(c) trial and error s3           loss 0.9123 onset 8.1/50.3 (tgt 1.0/11.4) peak 20/60 overlap 0.00 f2 18/5 order True on3 False pk3 False
+(c) trial and error s4           loss 0.7246 onset 37.2/9.6 (tgt 1.0/11.4) peak 45/22 overlap 0.03 f2 4/55 order False on3 False pk3 False
+(d) old recipe, exact physics    loss 0.0222 onset 1.0/14.3 (tgt 1.0/11.4) peak 4/18 overlap 0.09 f2 55/71 order True on3 True pk3 True
+(d) new exact recipe             loss 0.0137 onset 1.0/12.7 (tgt 1.0/11.4) peak 4/20 overlap 0.14 f2 57/75 order True on3 True pk3 True
++-10%: all order True all onsets within 3 s True all peaks within 3 s True min f2 53.2
+proposal 4-layer (>= 0.5 mm) {'onset': 0.0, 'peak': 0.0, 'both': 0.0}
+5 coats (>= 0.3 mm) {'onset': 0.011, 'peak': 0.004, 'both': 0.0005}
+{"solver": "shell_exact", "recipe": "runs/v2/recipes_exact/sequential_K5.json", "nominal": {"onset_s": [1.0, 12.682747620979889], "peak_s": [4.0, 20.0]}, "eaters_p10_p50_p90": {"onset_lime": [1.0, 1.0, 1.0], "onset_lav": [8.162328255268422, 13.345619657180844, 26.788576377034026], "peak_lime": [3.0, 3.0, 5.0], "peak_lav": [12.0, 21.0, 41.0]}, "vs_v_gel": {"0.75": {"onset_s": [1.0, 14.039518340590599], "peak_s": [5.0, 21.0], "f2": [51.873863220214844, 61.036163330078125]}, "1.0": {"onset_s": [1.0, 12.682747620979889], "peak_s": [4.0, 20.0], "f2": [57.3115234375, 74.66850280761719]}, "1.25": {"onset_s": [1.0, 12.215476388266776], "peak_s": [3.0, 19.0], "f2": [58.737701416015625, 75.5041275024414]}}}

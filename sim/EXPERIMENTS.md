@@ -1379,6 +1379,3 @@ Hypotheses and thresholds are in `runs/v2/e31/PREREG.md`, written before any run
 
 Figures `figs/e31_robust.png`, `e31_robust_curves.png`, `e31_3d.png`, `e31_fab_*.png`; animations `anim/e31_robust_{burst_then_sustain,alternating}.gif`, `anim/e31_3d_alternating.gif`.
 
-## 2-3 sentences for the page
-
-A bite that cracks the capsule ruins the best concentric designs: the expected loss triples, because the crack exposes the inner aroma at 3 s. Designing for an assumed distribution of cracks recovers 30-65% of that loss by moving the late aroma into thick, slow layers, but it costs nominal accuracy, and the right design depends on which materials actually crack. In 3D, printable pockets and channels only act as extra dose regions: they match but do not beat a concentric capsule with more coats. Any 3D design must be optimised as the printer will build it, since a fine-grid design loses most of its accuracy when sliced at 0.4 mm.

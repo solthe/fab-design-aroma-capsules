@@ -76,3 +76,9 @@ as nuisance. Prior SD: log v_gel 0.32, log lam 0.47.
 Reading: E13's assumed 10% for v_gel is NOT met by a plain gelatin sweet (23%); a 2-coat probe nearly
 gets there and reads clearance well. [optimised result; propagation to the size chart]
 ```
+
+## Update (just before migration)
+- The pool evaluations FINISHED: `runs/v2/e18_eval_{seq,lav,alt}.npz` exist.
+- `e18_evppi.py analyze --target {sequential,lavender_first,alternating}` was launched under `timeout 900`. Logs: `runs/v2/e18_analyze_{seq,lav,alt}.log`. Output: `runs/v2/e18_evppi_{t3}.json`.
+- If those jsons are missing, the analysis was killed by the timeout or the migration. Rerun it without timeout (CPU only, a few minutes per target; greedy sets fit many kNN models):
+  `for t in sequential lavender_first alternating; do python e18_evppi.py analyze --target $t > runs/v2/e18_analyze_${t:0:3}.log 2>&1 & done`
