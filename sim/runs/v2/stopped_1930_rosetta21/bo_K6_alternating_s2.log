@@ -1,0 +1,9 @@
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py:325: RuntimeWarning: Optimization failed in `gen_candidates_scipy` with the following warning(s):
+[OptimizationWarning('Optimization failed within `scipy.optimize.minimize` with status 2 and message ABNORMAL: .')]
+Trying again with a new set of initial conditions.
+  candidate, acq_value = _optimize_acqf_batch(new_inputs)
+{"method": "bo", "target": "alternating", "seed": 2, "fse_used": 500.0, "wall_s": 7447.9078, "loss": 0.0504, "onset_err": [1.6690081568905377, 7.4711152794716735], "f2": [51.672000885009766, 51.101463317871094]}

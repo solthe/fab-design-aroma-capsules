@@ -119,5 +119,41 @@ def main():
     json.dump(res, open(f"runs/v2/e16_{tn[:3]}_K{K}_t{a.tmin}.json", "w"), indent=1)
 
 
+def report():
+    """Gap table (markdown) + figure figs/e16_gap.png from the 16 result files."""
+    import glob, matplotlib
+    matplotlib.use("Agg"); import matplotlib.pyplot as plt
+    rows = []
+    for f in sorted(glob.glob("runs/v2/e16_*_K*_t*.json")):
+        d = json.load(open(f)); s = d["summary"]; bl = np.array([b["loss"] for b in d["cmaes_bl"]])
+        best_seq = "".join(m[0].upper() for m in d["enumerated"][0]["seq"])
+        cma_seq = "".join(m[0].upper() for m in d["cmaes_bl"][int(np.argmin(bl))]["seq"])
+        rows.append(dict(target=d["target"], K=d["K"], t_min=d["t_min"], enum=s["enum_best"], cbest=float(bl.min()),
+                         cmed=float(np.median(bl)), cmax=float(bl.max()), gb=s["gap_best_pct"], gm=s["gap_median_pct"],
+                         spread=float(bl.max() - bl.min()), eseq=best_seq, cseq=cma_seq,
+                         ef2=d["enumerated"][0]["f2"], n=d["n_designs_enum"]))
+    print("| target | K | t_min | enumerated best | cmaes_bl best / median / worst (5 seeds) | gap best / median | seed spread | enum sequence | cmaes_bl sequence |")
+    print("|---|---|---|---|---|---|---|---|---|")
+    for r in rows:
+        print(f"| {r['target']} | {r['K']} | {r['t_min']} | {r['enum']:.4f} | {r['cbest']:.4f} / {r['cmed']:.4f} / {r['cmax']:.4f} | "
+              f"{r['gb']:+.1f}% / {r['gm']:+.1f}% | {r['spread']:.4f} | {r['eseq']} | {r['cseq']} |")
+    json.dump(rows, open("runs/v2/e16_summary.json", "w"), indent=1)
+    fig, axs = plt.subplots(1, 4, figsize=(14, 3.6), sharey=False)
+    for ax, tn in zip(axs, ("sequential", "lavender_first", "burst_then_sustain", "alternating")):
+        R = [r for r in rows if r["target"] == tn]
+        lab = [f"K{r['K']}\n{r['t_min']}" for r in R]; x = np.arange(len(R))
+        ax.bar(x - 0.2, [r["enum"] for r in R], 0.4, color="#f47230", label="enumeration")
+        ax.bar(x + 0.2, [r["cmed"] for r in R], 0.4, color="#9a9a9a", label="cmaes_bl median")
+        ax.errorbar(x + 0.2, [r["cmed"] for r in R], yerr=[[r["cmed"] - r["cbest"] for r in R], [r["cmax"] - r["cmed"] for r in R]],
+                    fmt="none", ecolor="k", capsize=3, lw=0.8)
+        ax.set_xticks(x); ax.set_xticklabels(lab, fontsize=8); ax.set_title(tn, fontsize=9, loc="left")
+    axs[0].set_ylabel("rescored loss"); axs[0].legend(fontsize=8, frameon=False)
+    fig.suptitle("E16: enumeration of all material sequences vs cmaes_bl (bars: median, whiskers: best-worst of 5 seeds)", x=0.01, ha="left", fontsize=10)
+    plt.tight_layout(); plt.savefig("runs/v2/figs/e16_gap.png", dpi=120)
+
+
 if __name__ == "__main__":
+    import sys
+    if "--report" in sys.argv:
+        report(); sys.exit()
     main()

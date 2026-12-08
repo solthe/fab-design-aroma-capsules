@@ -122,6 +122,8 @@ if __name__ == "__main__":
     ap.add_argument("--bank", type=int, default=M_BANK)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--evals", type=int, default=240)
+    ap.add_argument("--init", default="random", choices=["random", "naive"],
+                    help="naive: start CMA-ES at the naive 2-coat probe (1 mm lime gelatin over lavender gelatin)")
     a = ap.parse_args()
     PM = ProbeModel(seed=0, bank=a.bank)
     if a.mode == "rescore":                       # all probes on a larger bank (bank resolution check)
@@ -146,7 +148,10 @@ if __name__ == "__main__":
         print("prior SD log v_gel, log lam", prior_sd)
     else:
         import cma
-        es = cma.CMAEvolutionStrategy(np.random.default_rng(a.seed).random(23), 0.3,
+        x0 = np.random.default_rng(a.seed).random(23)
+        if a.init == "naive":
+            x0 = np.concatenate([[0.318, 0.5, 0.5], np.tile([0.2, 0.9, 0.2], 4), [1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0]])
+        es = cma.CMAEvolutionStrategy(x0, 0.3 if a.init == "random" else 0.15,
                                       dict(bounds=[0, 1], popsize=12, seed=a.seed + 1, verbose=-9))
         best = (np.inf, None, None); n = 0; hist = []
         while n < a.evals and not es.stop():
@@ -159,4 +164,4 @@ if __name__ == "__main__":
             es.tell(X, vals); hist.append(min(vals))
             print(n, round(best[0], 4), round(best[2]["v_gel_sd"], 4), round(best[2]["lam_sd"], 4), flush=True)
         json.dump(dict(seed=a.seed, objective=best[0], desc=best[1], score=best[2], hist=hist),
-                  open(f"runs/v2/e19_opt_s{a.seed}.json", "w"))
+                  open(f"runs/v2/e19_opt_s{a.seed}{'' if a.init == 'random' else 'n'}.json", "w"))

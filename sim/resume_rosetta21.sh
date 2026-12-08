@@ -5,10 +5,11 @@
 # BO on the least-used GPUs, E16 through a queue of 8 at a time (E16 handoff: <= 8 at once).
 set -u
 cd /data/rbg/users/pblascof/compfab/fab/sim
-[ "$(hostname -s)" = "rosetta21" ] || { echo "run on rosetta21"; exit 1; }
+# Host-agnostic since 2026-12-07 19:30 (jobs were stopped on rosetta21 at the user's request).
+[ "$(hostname -s)" = "rosetta22" ] && [ "$(date +%H)" -ge 17 ] && { echo "no jobs on rosetta22 after 17:00"; exit 1; }
 PY=/data/rbg/users/pblascof/envs/aroma/bin/python
 export JAX_PLATFORMS=cpu OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
-GPUS=(1 5 7 0 4); i=0
+read -ra GPUS <<< "${GPUS:-1 5 7 0 4}"; i=0   # override: GPUS="0 1 2" bash resume_rosetta21.sh
 
 bo() {  # method target seed K
   local out=runs/v2/bo2/$1_K$4_$2_s$3
@@ -31,6 +32,12 @@ done
 for s in 0 1 2 3; do
   [ -f runs/v2/e19_opt_s$s.json ] || setsid nohup $PY e19_probe.py opt --seed $s --bank 1024 --evals 180 > runs/v2/e19_opt_s$s.log 2>&1 < /dev/null &
 done
+for s in 10 11; do   # restarts from the naive 2-coat probe (added by the E18/E19 fork)
+  [ -f runs/v2/e19_opt_s${s}n.json ] || setsid nohup $PY e19_probe.py opt --seed $s --init naive --bank 1024 --evals 180 > runs/v2/e19_opt_s${s}n.log 2>&1 < /dev/null &
+done
+# post-processing waiters (run when their inputs exist)
+setsid nohup bash e18_after.sh > runs/v2/e18_after.log 2>&1 < /dev/null &
+setsid nohup bash e19_after.sh > runs/v2/e19_after.log 2>&1 < /dev/null &
 # E16: 16 configurations, 8 at a time
 JOBS=""
 for t in sequential lavender_first burst_then_sustain alternating; do for K in 5 6; do for tm in 0.3 0.5; do

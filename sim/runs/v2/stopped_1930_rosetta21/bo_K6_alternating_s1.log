@@ -1,0 +1,68 @@
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Traceback (most recent call last):
+  File "/data/rbg/users/pblascof/compfab/fab/sim/bench.py", line 282, in <module>
+    rec = run(meth, tn, s, int(a.budget), a.K, llm)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/compfab/fab/sim/bench.py", line 220, in run
+    x = METHODS_VEC[base](ev, budget, seed, x0=x0)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/compfab/fab/sim/bench.py", line 136, in m_bo
+    cand, _ = optimize_acqf(acq, bounds, q=qq, num_restarts=4, raw_samples=256, sequential=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py", line 821, in optimize_acqf
+    return _optimize_acqf(opt_inputs=opt_acqf_inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py", line 841, in _optimize_acqf
+    return _optimize_acqf_sequential_q(opt_inputs=opt_inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py", line 325, in _optimize_acqf_sequential_q
+    candidate, acq_value = _optimize_acqf_batch(new_inputs)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py", line 475, in _optimize_acqf_batch
+    batch_candidates, batch_acq_values, ws = _optimize_batch_candidates()
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/optimize.py", line 452, in _optimize_batch_candidates
+    ) = opt_inputs.gen_candidates(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/generation/gen.py", line 369, in gen_candidates_scipy
+    res = minimize_with_timeout(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/utils/timeout.py", line 86, in minimize_with_timeout
+    return optimize.minimize(
+           ^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_minimize.py", line 784, in minimize
+    res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_lbfgsb_py.py", line 420, in _minimize_lbfgsb
+    f, g = func_and_grad(x)
+           ^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 412, in fun_and_grad
+    self._update_fun()
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_differentiable_functions.py", line 362, in _update_fun
+    fx = self._wrapped_fun(self.x)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/_lib/_util.py", line 544, in __call__
+    fx = self.f(np.copy(x), *self.args)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 80, in __call__
+    self._compute_if_needed(x, *args)
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 74, in _compute_if_needed
+    fg = self.fun(x, *args)
+         ^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/generation/gen.py", line 458, in f_np_wrapper
+    gradf = _arrayify(torch.autograd.grad(loss, X)[0].contiguous().view(-1))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/rbg/users/pblascof/envs/aroma/lib/python3.12/site-packages/botorch/optim/parameter_constraints.py", line 196, in _arrayify
+    return X.cpu().detach().contiguous().double().clone().numpy()
+           ^^^^^^^
+torch.AcceleratorError: CUDA error: unspecified launch failure
+Search for `cudaErrorLaunchFailure' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Returning 719 (CUDA_ERROR_LAUNCH_FAILED) from cuMemcpyDtoHAsync_v2
+
+

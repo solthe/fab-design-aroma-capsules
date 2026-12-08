@@ -166,3 +166,20 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
   missing jobs.
 - rosetta21 is shared (128 cores; load about 140 after the launch). Other processes under the same
   account (`dispatch.py` and jobs pinned to GPU UUIDs) belong to another project; do not touch them.
+
+## STOPPED on rosetta21 (2026-12-07 19:31, user request: machine busy with other work)
+Everything of ours was stopped (`SIGTERM`, then `SIGKILL`): 14 BO, the E16 queue (8 running), 3 E18
+evaluations, 6 E19 optimisations, and the two fork waiters. Nothing had finished: BO 15/29 done (same
+as before), E16 0/16, E18 eval 0/3, E19 0/6. Partial logs are in `runs/v2/stopped_1930_rosetta21/`.
+- `bo_K6_alternating_s1` had already crashed at 19:01 with a CUDA launch failure on GPU 5 (a driver
+  fault, not a code bug); it reruns like the others.
+- **Restart on the new host:** `cd fab/sim && GPUS="<free gpu ids>" bash resume_rosetta21.sh` (the name is
+  historical; it now runs anywhere except rosetta22 after 17:00). It skips finished runs and also starts
+  E19 seeds 10n/11n (`--init naive`) and the waiters `e18_after.sh` (EVPPI analysis) and `e19_after.sh`
+  (rescore on 8192, propagation to the 3x2 chart, figures).
+- **Post-processing still to do by hand:** `e16_optimality.py --report` (gap table, `figs/e16_gap.png`);
+  `e18_evppi.py vlab` only if the EVPPI order differs from Sobol; BO 500-design table in E3; E16-E19
+  sections in EXPERIMENTS.md (drafts in the two fork handoffs); fix "seeds agree to < 0.001" in E4/E6;
+  then export page data, Playwright check, republish the artifact (base 1796671622-9c46), push sim-v2.
+- Already done on rosetta21 (commit 3acfe8e): E22 paired analysis and write-up; README, guide and
+  page corrected for E20/E10/E11/E23.
