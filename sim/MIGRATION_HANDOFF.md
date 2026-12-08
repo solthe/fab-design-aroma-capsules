@@ -204,3 +204,12 @@ After the 17:00 stop, the E18/E19 fork relaunched jobs on rosetta22, against the
 - E19 opt is not running and has no results. Rerun the 4 seeds on rosetta21. Also seed the start near
   the naive 2-coat probe; see `runs/v2/e18_e19_HANDOFF.md`.
 - No experiment jobs are running on rosetta22 as of 21:10.
+
+## 2026-12-08: aroma_sim front diffusion (E24/E29) and the E30 plan
+- **Finding:** `aroma_sim` smears the erosion front at dx 0.15, releasing buried aromas 3-4 s early.
+  Confirmed by the 3D solver (`aroma3d.py`), the 2D eikonal solver and the exact concentric solver
+  (`shell_exact.py`), which agree within 0.0004 loss. All E1-E28 numbers are old-solver numbers.
+- **User decision:** let the old-solver jobs finish (BO, E16, E18, E19, E6b, E27b, E28) and record them; then
+  recompute per E30 in EXPERIMENTS.md. The README carries a correction banner (pushed, db82e89).
+- **E27b/E28 queue:** `runs/v2/e28/queue2.sh` (6 processes max, `runs/v2/e28/MAXP`); analyse with
+  `e27b_analyse.py`, `e28_analyse.py`.
