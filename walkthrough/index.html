@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timed Aroma Capsules</title>
-<meta name="claude:search" content="An illustrated walkthrough of a 12 mm edible capsule that releases lime and then lavender on a schedule as it dissolves in the mouth. Readers drag coat thicknesses, materials and aroma doses in a live simulator, roll random eaters, turn a 3D cut-away model, and follow step-by-step mould and build instructions. Like an interactive science explainer crossed with a confectioner's recipe card.">
+<meta name="claude:search" content="An illustrated walkthrough of a 12 mm edible capsule that releases lime and then lavender on a schedule as it dissolves in the mouth. Readers drag coat thicknesses, materials and aroma doses in a live simulator, crack a voxel capsule in a 3D simulation, roll random eaters, turn a 3D cut-away model, and follow step-by-step mould and build instructions. Like an interactive science explainer crossed with a confectioner's recipe card.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -62,6 +62,9 @@ figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:0 0 14px 48px}
 .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font:600 16px Fraunces,serif}
 .warn{border-left:4px solid var(--bad);padding:8px 12px;background:var(--panel);border-radius:0 10px 10px 0;margin:10px 0}
+.lab3{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.plumband svg text{fill:#efe5f5;stroke:var(--plum2)}
+#lab3d select{max-width:100%}
 .viewer{min-height:420px;border-radius:14px;background:radial-gradient(circle at 40% 35%,#4a2c60,#1b0f24);overflow:hidden}
 .note{font-size:14px;color:var(--mut)}
 .plumband{background:var(--plum);color:#f6effa}.plumband p,.plumband li{color:#dccfe6}.plumband a{color:#fff}
@@ -69,14 +72,14 @@ figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:8px}
 .pipe div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px}.pipe b{display:block;font-family:Fraunces,serif;font-size:17px;margin-bottom:4px}
 footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
 @media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.hero .top,.stage,.two{grid-template-columns:minmax(0,1fr)}.hero .card{min-height:280px}}
+@media(max-width:760px){.hero .top,.stage,.two,.lab3{grid-template-columns:minmax(0,1fr)}.hero .card{min-height:280px}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.coat{grid-template-columns:2em minmax(0,1fr) minmax(0,1fr)}.coat .mat{grid-column:2/4}.coat .dose{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <nav><div class="scroll">
-<a href="#start">Start</a><a href="#goal">The goal</a><a href="#physics">How it dissolves</a><a href="#lab">Design one</a><a href="#design">How we optimise</a><a href="#correction">A correction</a><a href="#eaters">Every mouth</a><a href="#bite">The bite</a><a href="#model">3D model</a><a href="#build">Build it</a><a href="#next">What next</a>
+<a href="#start">Start</a><a href="#goal">The goal</a><a href="#physics">How it dissolves</a><a href="#lab">Design one</a><a href="#design">How we optimise</a><a href="#correction">A correction</a><a href="#eaters">Every mouth</a><a href="#bite">The bite</a><a href="#lab3d">3D lab</a><a href="#model">3D model</a><a href="#build">Build it</a><a href="#next">What next</a>
 </div></nav>
 
 <header class="band hero" id="start"><div class="wrap">
@@ -217,6 +220,31 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 </div>
 </div></section>
 
+<section class="band plumband" id="lab3d"><div class="wrap">
+<h2>3D lab: crack it and watch</h2>
+<p>A voxel simulator of the whole capsule, running in your browser. Intact erosion from the surface uses the exact arrival times. A crack opens at the bite and lets saliva in along its plane; erosion away from the crack faces is a time-dependent shortest-path computation on the voxel grid, in each material's own clock. Pick the cracks, then press Run and scrub time.</p>
+<div class="two lab3">
+<div>
+<div class="viewer" id="v3d" aria-label="3D voxel capsule eroding" style="min-height:440px;position:relative"></div>
+<label class="tlab" style="margin-top:10px">Time <input type="range" id="t3d" min="0" max="59" value="0" aria-label="Time in seconds"> <span id="t3dv" style="white-space:nowrap">0 s</span></label>
+<div class="ctl"><button id="p3d">Play</button><button id="cut3d" class="on" aria-pressed="true">Cut-away</button><span class="note" id="s3d" style="color:#cdbad9">Loading 3D…</span></div>
+</div>
+<div>
+<div class="ctl" style="margin-top:0">
+<label class="note" style="color:#dccfe6">Cracks <select id="nc3d" aria-label="Number of cracks"><option value="0">none</option><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label>
+<label class="note" style="color:#dccfe6">Which materials crack <select id="cm3d" aria-label="Materials that crack"><option value="all">all</option><option value="iso">brittle isomalt only</option></select></label>
+</div>
+<label class="note" style="color:#dccfe6;display:block;margin-top:8px">Crack depth from the surface <b id="cdv">100%</b><input type="range" id="cd3d" min="0.1" max="1" step="0.05" value="1"></label>
+<label class="note" style="color:#dccfe6;display:block">Crack offset from the centre <b id="cov">0.0 mm</b><input type="range" id="co3d" min="0" max="4" step="0.25" value="0"></label>
+<div class="ctl"><button id="run3d" class="on">Run 3D simulation</button></div>
+<div class="card" style="margin-top:12px"><div class="fig" style="min-height:230px"><svg id="plot3d" role="img" aria-label="3D cracked curves against intact and target"></svg></div>
+<div class="leg"><span><i style="background:#93d356"></i>lime, cracked</span><span><i style="background:#b48cf0"></i>lavender, cracked</span><span><i style="background:none;border:2px dashed #cdbad9"></i>intact (exact)</span></div></div>
+<div class="score" id="sc3d" style="color:var(--ink)"></div>
+<p class="note" style="color:#cdbad9">Checks against the exact solver (intact, dx 0.25 mm): loss within 0.0004–0.0013 on the four recipes. With every front forced through the voxel graph, within 0.001–0.006. Full-depth cracks through the centre are the worst case; the E31 study averages over random crack sets, so its losses are lower.</p>
+</div>
+</div>
+</div></section>
+
 <section class="band plumband" id="model"><div class="wrap two">
 <div>
 <h2>Hold it in 3D</h2>
@@ -282,6 +310,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <footer>MIT 6.4420 Computational Design and Fabrication, final project: timed aroma capsules. Simulations: exact concentric solver (E29) and 3D voxel solver (E24); all curves on this page are computed live from <code>capsule-sim.js</code>. Eater rates are literature ranges, not measurements.</footer>
 
 <script src="capsule-sim.js"></script>
+<script src="capsule3d.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -557,11 +586,91 @@ function viewerLoad() {
   }, undefined, () => { $("mStat").textContent = "Model file not found."; });
 }
 
+/* ---------- 3D lab ---------- */
+let L3 = null;
+const CRACKS = [{n: [1, 0, 0.15]}, {n: [0.1, 1, 0.35]}, {n: [0.6, -0.35, 1]}];
+function lab3dInit() {
+  const box = $("v3d"); if (!window.THREE) { $("s3d").textContent = "3D could not load."; return; }
+  const r = new THREE.WebGLRenderer({antialias: true, alpha: true}); r.setPixelRatio(Math.min(2, devicePixelRatio)); box.appendChild(r.domElement);
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(35, 1, 0.1, 500); cam.position.set(16, 11, 20);
+  sc.add(new THREE.HemisphereLight(0xffffff, 0x442255, 0.95)); const dl = new THREE.DirectionalLight(0xffffff, 0.7); dl.position.set(-8, 15, 12); sc.add(dl);
+  const oc = new THREE.OrbitControls(cam, r.domElement); oc.enableDamping = true;
+  const size = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+  const ro3 = new ResizeObserver(size); ro3.observe(box); size();
+  let vis = false; new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(box);
+  L3 = {r, sc, cam, oc, mesh: null, planes: [], res: null, t: 0, play: false, cut: true, worker: null, busy: false, id: 0};
+  try { L3.worker = new Worker("capsule3d-worker.js"); L3.worker.onmessage = e => lab3dDone(e.data); } catch (e) { L3.worker = null; }
+  let last = 0;
+  (function loop(ts) { if (vis) { if (L3.play && L3.res && ts - last > 140) { L3.t = (L3.t + 1) % 60; $("t3d").value = L3.t; lab3dFrame(); last = ts; } oc.update(); r.render(sc, cam); } requestAnimationFrame(loop); })(0);
+  $("run3d").onclick = lab3dRun; $("t3d").oninput = e => { L3.t = +e.target.value; L3.play = false; $("p3d").textContent = "Play"; lab3dFrame(); };
+  $("p3d").onclick = () => { L3.play = !L3.play; $("p3d").textContent = L3.play ? "Pause" : "Play"; };
+  $("cut3d").onclick = () => { L3.cut = !L3.cut; $("cut3d").classList.toggle("on", L3.cut); $("cut3d").setAttribute("aria-pressed", L3.cut); lab3dFrame(); };
+  $("cd3d").oninput = e => $("cdv").textContent = Math.round(e.target.value * 100) + "%";
+  $("co3d").oninput = e => $("cov").textContent = (+e.target.value).toFixed(2) + " mm";
+  lab3dRun();
+}
+function lab3dOpts() {
+  const nc = +$("nc3d").value, off = +$("co3d").value;
+  return {dx: 0.25, cracks: CRACKS.slice(0, nc).map(c => ({n: c.n, o: off})), crackDepth: +$("cd3d").value, crackMats: $("cm3d").value === "iso" ? [true, false, false] : [true, true, true]};
+}
+function lab3dRun() {
+  if (!L3 || L3.busy) return; const d = D.targets[tgt], opts = lab3dOpts(); L3.busy = true; L3.id++;
+  $("s3d").textContent = "Simulating " + (opts.cracks.length ? opts.cracks.length + " crack(s)" : "the intact capsule") + "…"; $("run3d").disabled = true;
+  const msg = {coats: d.coats, rates: {}, opts, id: L3.id};
+  if (L3.worker) L3.worker.postMessage(msg);
+  else setTimeout(() => { const t0 = Date.now(); const r = Capsule3D.run(d.coats, {}, opts); r.ms = Date.now() - t0; r.id = msg.id; lab3dDone(r); }, 30);
+}
+function lab3dDone(res) {
+  L3.busy = false; $("run3d").disabled = false; if (res.id !== L3.id) return;
+  L3.res = res; L3.opts = lab3dOpts(); const {N, dx} = res; const R = 6;
+  if (!L3.mesh || L3.mesh.userData.N !== N) {
+    if (L3.mesh) L3.sc.remove(L3.mesh);
+    const g = new THREE.BoxGeometry(dx * 0.97, dx * 0.97, dx * 0.97), m = new THREE.MeshLambertMaterial();
+    L3.mesh = new THREE.InstancedMesh(g, m, Math.ceil(N * N * N * 0.6)); L3.mesh.userData.N = N; L3.sc.add(L3.mesh);
+    const col = new THREE.Color(); for (let i = 0; i < L3.mesh.count; i++) L3.mesh.setColorAt(i, col.set("#ffffff"));
+  }
+  L3.planes.forEach(p => L3.sc.remove(p)); L3.planes = [];
+  for (const c of L3.opts.cracks) {
+    const n = new THREE.Vector3(...c.n).normalize(), disc = new THREE.Mesh(new THREE.CircleGeometry(6.6, 48), new THREE.MeshBasicMaterial({color: 0x8fd3ff, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false}));
+    disc.lookAt(n); disc.position.copy(n.clone().multiplyScalar(c.o)); L3.sc.add(disc); L3.planes.push(disc);
+  }
+  // per-voxel colour: material, tinted by the coat's aroma
+  const d = D.targets[tgt], totL = d.coats.reduce((a, k) => a + k.lime, 0) || 1, totV = d.coats.reduce((a, k) => a + k.lav, 0) || 1;
+  L3.coatCol = d.coats.map(k => { const c = new THREE.Color(MC[k.m]), fl = k.lime / totL, fv = k.lav / totV;
+    if (fl > 0.01 || fv > 0.01) c.lerp(new THREE.Color(fl >= fv ? LIME : LAV), Math.min(0.75, 0.25 + 0.6 * Math.max(fl, fv))); return c; });
+  const intact = S.simulate(d.coats), Ct = d.Ct;
+  const mi = metrics(intact.C, Ct, 1), mc = metrics(res.C, Ct, 1);
+  L3.intact = intact.C;
+  $("sc3d").innerHTML = `<div><b>${mc.loss.toFixed(3)}</b><span>loss with cracks (intact ${mi.loss.toFixed(3)})</span></div><div><b class="${Math.min(...mc.f2) >= 50 ? "pass" : "fail"}">${mc.f2[0].toFixed(0)} / ${mc.f2[1].toFixed(0)}</b><span>f2 lime / lavender</span></div><div><b>${mc.onset[0].toFixed(1)} / ${mc.onset[1].toFixed(1)} s</b><span>onsets (intact ${mi.onset[0].toFixed(1)} / ${mi.onset[1].toFixed(1)})</span></div>`;
+  $("s3d").textContent = `${TN[tgt]}: ${N}³ voxels at ${dx} mm, ${res.ms} ms. Drag to turn.`;
+  const s = L3.r.domElement; s.dispatchEvent(new Event("resize"));
+  lab3dFrame();
+}
+function lab3dFrame() {
+  if (!L3 || !L3.res || !L3.mesh) return; const {N, dx, arr, coat, crack} = L3.res, t = L3.t + 1, R = 6, half = N / 2;
+  const m4 = new THREE.Matrix4(), mesh = L3.mesh, cc = new THREE.Color(0x9fd8ff); let n = 0;
+  const alive = q => coat[q] >= 0 && arr[q] > t;
+  for (let i = 0; i < N; i++) { if (L3.cut && i >= half) break;
+    for (let j = 0; j < N; j++) for (let k = 0; k < N; k++) {
+      const q = (i * N + j) * N + k; if (!alive(q)) continue;
+      const ex = (L3.cut && i === half - 1) || i === 0 || j === 0 || k === 0 || i === N - 1 || j === N - 1 || k === N - 1 ||
+        !alive(q + N * N) || !alive(q - N * N) || !alive(q + N) || !alive(q - N) || !alive(q + 1) || !alive(q - 1);
+      if (!ex || n >= mesh.instanceMatrix.count) continue;
+      m4.makeTranslation((i + 0.5) * dx - R, (j + 0.5) * dx - R, (k + 0.5) * dx - R); mesh.setMatrixAt(n, m4);
+      mesh.setColorAt(n, crack[q] ? cc : L3.coatCol[coat[q]]); n++;
+    } }
+  mesh.count = n; mesh.instanceMatrix.needsUpdate = true; if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  $("t3dv").textContent = `${t} s`;
+  const d = D.targets[tgt];
+  curveSVG($("plot3d"), [{t: d.t, y: L3.intact.map(r => r[0]), c: "#b5dc8a", dash: 1, w: 1.6}, {t: d.t, y: L3.intact.map(r => r[1]), c: "#c9b0f0", dash: 1, w: 1.6},
+    {t: d.t, y: L3.res.C.map(r => r[0]), c: "#93d356", w: 3}, {t: d.t, y: L3.res.C.map(r => r[1]), c: "#b48cf0", w: 3}], {now: t, col: "#efe5f5", ylab: "aroma in mouth air"});
+}
+
 /* ---------- wiring ---------- */
 function setTgt(n) {
   tgt = n; heroRes = null; ["heroTgt", "labTgt"].forEach(id => $(id).value = n);
   const d = D.targets[n]; $("hf2").textContent = `${d.f2[0].toFixed(0)} / ${d.f2[1].toFixed(0)}`;
-  heroDraw(); depthDraw(); corrDraw(); eatRun(false); bomTable(); labLoad();
+  heroDraw(); depthDraw(); corrDraw(); eatRun(false); bomTable(); labLoad(); if (L3) lab3dRun();
   const g = $("recGif"); const src = `anim/recipe_${n}_exact.gif`; if (!g.src.endsWith(src)) { g.onerror = () => { g.onerror = null; g.src = "anim/recipe_sequential_exact.gif"; }; g.src = src; }
 }
 function init(data) {
@@ -594,7 +703,7 @@ function init(data) {
     rz = setTimeout(() => { heroDraw(); labDraw(); depthDraw(); corrDraw(); tablesDraw(); goalRedraw(); eatRun(false); }, 150); });
   if (!reduce) requestAnimationFrame(tick); else { heroPlay = false; $("heroPlay").textContent = "Play"; heroT = 20; heroDraw(); }
   const s3 = document.createElement("script"); s3.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
-  s3.onload = () => { let n = 0; const done = () => { if (++n === 2) viewerInit(); };
+  s3.onload = () => { let n = 0; const done = () => { if (++n === 2) { viewerInit(); lab3dInit(); } };
     for (const u of ["https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"]) { const x = document.createElement("script"); x.src = u; x.onload = done; x.onerror = () => { $("mStat").textContent = "3D viewer could not load."; }; document.head.appendChild(x); } };
   s3.onerror = () => { $("mStat").textContent = "3D viewer could not load; the STL files are on GitHub."; };
   document.head.appendChild(s3);
