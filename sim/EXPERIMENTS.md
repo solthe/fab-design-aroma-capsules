@@ -168,7 +168,8 @@ Same optimiser (cmaes_bl, K = 8 shells, 3500 designs, 3 seeds); t_min stands for
 | 0.8 | extrusion printing | 0.058 | 0.034 | 0.065 | 0.050 |
 | 1.2 | moulding | 0.084 | 0.064 | 0.089 | 0.058 |
 
-Seeds agree to < 0.001. **The loss roughly doubles per process step.** Below 0.2 mm nothing more is gained
+Seeds agree to within 0.003 (spread 0.000-0.0032; corrected 2026-12-07, the earlier text said < 0.001, which the
+result files do not support). **The loss roughly doubles per process step.** Below 0.2 mm nothing more is gained
 (the simulator grid, 0.05 mm, is not the limit). Both aromas pass f2 >= 50 at t_min <= 0.3 mm on
 sequential, lavender first and alternating, and on none at 1.2 mm; burst never passes (its sharp
 lime burst is harder than any coat can make). This is the temporal-resolution limit: a layer of
@@ -214,6 +215,11 @@ manufacturing steps (course L22: two-objective trade-off).
 | 6 | 0.024 | 0.016 | 0.036 | 0.037 |
 | 8 | 0.025 | 0.016 | 0.031 | 0.035 |
 
+Entries are the median of the 3 seeds. Seeds do NOT always agree at small K: sequential K = 4 gives
+0.033 / 0.049 / 0.049, alternating K = 5 gives 0.038 / 0.045 / 0.038, and burst K = 4 spreads by 0.005;
+for K >= 6 the spread is <= 0.0023. E16's 5-seed reruns confirm this (sequential K = 5, t_min 0.5: four seeds at
+0.033, one at 0.052). So at K <= 5 a single cmaes_bl run can land in a worse basin; report the best of
+several seeds. With the best seed, sequential K = 4 (0.033) is already close to K = 5.
 The knee is at 4-5 coats for every target: beyond that, extra steps buy < 0.01. Lavender first
 needs only 4. A recipe with 5 dips is the recommended operating point.
 
@@ -625,3 +631,48 @@ Paired bootstrap of per-eater loss (`runs/v2/e22_summary.json`, * = 95% CI exclu
   uses a second calibration (clearance). The recommendation stands: measure gelatin speed and clearance,
   then sell six variants. With only one calibration available, use learned bands plus the standard
   recipe.
+
+## E17. Printed beads with dilution inks for the burst target, and a physical bound (`e17_bead_burst.py`)
+Burst (lime burst, then sustained lavender) is the one target no coat design passes (E4, E6). Can finer
+printing fix it? Each 0.8 x 0.4 mm (or 0.6 x 0.3 mm) bead carries one material and one aroma at 1, 2 or 3
+dilution levels (L). Designs are refined with E2b's safe refinement, warm-started from the 6-coat
+designs, 3 seeds each.
+
+Nominal eater (mean over 3 seeds; f2 is the similarity score, pass >= 50):
+
+| bead | L = 1 | L = 2 | L = 3 |
+|---|---|---|---|
+| 0.8 x 0.4 mm | 0.033, lime f2 41-43 | 0.031, lime 42-43 | 0.031, lime 42-43 |
+| 0.6 x 0.3 mm | 0.036, lime 42-43 | 0.034, lime 42-44 | 0.035, lime 42-44 |
+
+Dilution changes nothing. Lavender always passes (f2 61-82) and lime never does, so no design passes at
+the nominal eater and no G-code was exported (the pre-set success criterion failed).
+
+**Physical bound** (`runs/v2/e17_bound.json`). Take any non-negative lime release schedule whose
+shortest note lasts l / v (layer thickness over erosion speed), pass it through the mouth's first-order
+clearance, and maximise lime f2 exactly (NNLS):
+
+| shortest layer l (mm) | 0 (instant) | 0.1 | 0.2 | 0.3 | 0.4 | 0.8 |
+|---|---|---|---|---|---|---|
+| best lime f2 at nominal clearance (0.2 /s) | 56.2 | 55.2 | 51.5 | 47.4 | 43.6 | 33.3 |
+
+The bead designs reach 43.3, right at the bound for their 0.4 mm layers. **Burst is limited by physics,
+not by the design representation.** The target puts 84.5% of the cumulative lime exposure in the first 5 s,
+but a 5 s clearance time constant allows at most 63%, even for an instant release. Passing needs the lime
+in a gelatin layer of 0.22 mm or less (panning), and only for typical or faster clearance. With slow clearance
+(0.1 /s) even an instant release reaches only 36.5; at 0.3 /s it reaches 78.9.
+The bound is slightly optimistic: it uses gelatin's speed, while isomalt after the bite is slower.
+
+**Fresh held-out eaters** (n = 256, `RB.sample_cfgs(256, 2027)`, `runs/v2/e17_heldout.json`):
+
+| design | median loss | pass both | lime passes |
+|---|---|---|---|
+| beads 0.6 mm, L = 1-3 (9 designs) | 0.089-0.144 | 9-16% | 39-44% |
+| beads 0.8 mm, L = 1-3 (9 designs) | 0.121-0.139 | 5-9% | 34-43% |
+| 6 coats, cmaes_bl seeds 0-2 | 0.110-0.143 | 1-6% | 22% |
+| 5-coat recipe | 0.103 | 12% | 38% |
+
+Off-nominal, eaters with fast clearance do pass, and small beads pass more often (up to 16%) than the
+6-coat designs (1-6%). The 5-coat recipe is about as good, though, and no paired test was run. The
+conclusion stands: burst needs either a thinner lime layer than dip coating can make, or eaters with
+fast clearance. A size chart (E13) is the realistic route.
