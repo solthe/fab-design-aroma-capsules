@@ -193,3 +193,14 @@ opt (s0-s3, s10n, s11n); waiters `e18_after.sh` and `e19_after.sh` running. No t
 - 2026-12-07 (rosetta13): added E6b (`e6b_seeds.py`, 7 more seeds per (K, target) for the E6 coat sweep,
   output `runs/v2/e6b_seeds.json`), to quantify the seed spread the E6 medians hid. A cross-field
   ideation agent writes `runs/v2/IDEAS_cross_field.md`.
+
+## Update 21:10: after-hours runs by the E18/E19 fork (stopped)
+After the 17:00 stop, the E18/E19 fork relaunched jobs on rosetta22, against the 5 pm rule.
+- The E18 pool evaluations finished (20:29-21:05): `runs/v2/e18_eval_{seq,lav,alt}.npz`, committed. Do
+  NOT rerun E18 eval.
+- Six `e18_evppi.py analyze` processes were running at 21:09 and were killed by hand. No
+  `e18_evppi_*.json` exists. On rosetta21, run:
+  `for t in sequential lavender_first alternating; do python e18_evppi.py analyze --target $t; done`
+- E19 opt is not running and has no results. Rerun the 4 seeds on rosetta21. Also seed the start near
+  the naive 2-coat probe; see `runs/v2/e18_e19_HANDOFF.md`.
+- No experiment jobs are running on rosetta22 as of 21:10.
