@@ -4,3 +4,5 @@ cmaes_bl seed 2 0.0451 ['gelatin', 'gelatin', 'gelatin', 'gelatin', 'isomalt', '
 cmaes_bl seed 3 0.0467 ['gelatin', 'isomalt', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
 cmaes_bl seed 4 0.0467 ['gelatin', 'isomalt', 'gelatin', 'gelatin', 'isomalt', 'gelatin']
 stage 1 done: 186624 designs, 11697s, best 0.0446
+stage 2 done: 61440 designs, 13883s
+{"enum_best": 0.04455672204494476, "cmaes_best": 0.045065987855196, "cmaes_median": 0.046667151153087616, "gap_best_pct": 1.1429606732235262, "gap_median_pct": 4.7364999292677865}

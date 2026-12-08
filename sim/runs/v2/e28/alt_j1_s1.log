@@ -3,3 +3,7 @@ Matplotlib created a temporary cache directory at /tmp/matplotlib-x4ja52nx becau
 j=1 evals 320 best 0.6534 t 695
 j=1 evals 640 best 0.5312 t 1235
 j=1 evals 960 best 0.5140 t 1754
+j=1 evals 1280 best 0.5010 t 2271
+j=1 evals 1600 best 0.5008 t 2784
+j=1 evals 1920 best 0.5007 t 3288
+{"target": "alternating", "seed": 1, "j": 1, "train_obj": 0.5006639957427979, "test_p50": 0.08419660478830338, "test_p90": 0.16138531267642975, "pass_all": 0.08984375, "pass_fda": 0.00390625, "wall_s": 3462.172575235367}

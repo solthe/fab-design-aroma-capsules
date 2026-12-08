@@ -1,0 +1,24 @@
+{
+ "n": 600,
+ "cap_max_ratio": 0.9451088697577554,
+ "cap_sum_max": 0.9999999999990004,
+ "node_max_violation": 9.174952464441333e-15,
+ "node_ub_max_violation": 0.0,
+ "loss_minus_nodeLB_min": Infinity,
+ "loss_minus_r1LB_min": Infinity,
+ "worst": {
+  "i": 595,
+  "a": 0,
+  "th": [
+   0.3112547935688084,
+   5.688745206431192
+  ],
+  "mats": [
+   1,
+   1
+  ],
+  "eater": 81,
+  "v": 9.174952464441333e-15
+ },
+ "wall_s": 37.48754286766052
+}

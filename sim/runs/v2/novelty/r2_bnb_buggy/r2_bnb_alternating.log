@@ -1,0 +1,10 @@
+265 global LB 0.011946 UB/LB 1.208 open 20 pruned 222 104s
+570 global LB 0.012373 UB/LB 1.166 open 74 pruned 460 225s
+854 global LB 0.013138 UB/LB 1.098 open 188 pruned 612 331s
+1161 global LB 0.013143 UB/LB 1.098 open 309 pruned 784 443s
+1397 global LB 0.013140 UB/LB 1.098 open 360 pruned 944 524s
+1720 global LB 0.013141 UB/LB 1.098 open 421 pruned 1184 633s
+2018 global LB 0.013140 UB/LB 1.098 open 482 pruned 1396 732s
+2337 global LB 0.013140 UB/LB 1.098 open 533 pruned 1644 834s
+2600 global LB 0.013140 UB/LB 1.098 open 584 pruned 1833 918s
+2948 global LB 0.013141 UB/LB 1.098 open 632 pruned 2114 1025s

@@ -1,0 +1,7 @@
+j=6 evals 320 best 0.6286 t 483
+j=6 evals 640 best 0.4263 t 952
+j=6 evals 960 best 0.3916 t 1423
+j=6 evals 1280 best 0.3254 t 1883
+j=6 evals 1600 best 0.3211 t 2335
+j=6 evals 1920 best 0.2934 t 2777
+{"target": "lavender_first", "seed": 2, "j": 6, "train_obj": 0.29342859983444214, "test_p50": 0.04419494979083538, "test_p90": 0.10230115801095963, "pass_all": 0.3515625, "pass_fda": 0.0390625, "wall_s": 2924.53954577446}

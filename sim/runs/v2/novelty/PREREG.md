@@ -25,3 +25,47 @@ optimal K-segment piecewise-constant fit by dynamic programming (segments >= 0.3
 exact dose QP on those thicknesses. No sampling, no CMA-ES.
 - H-N2: at K = 5 the rounded design is within 20% of the E32a enumerated optimum on >= 2 of 4 targets, in
   < 2 s per target. Fail if > 50% worse on >= 3 targets.
+
+# Round 2 (written 2026-12-08 ~05:30, before any round-2 run except two diagnostics listed here)
+
+Diagnostics seen before writing this section:
+- All-gelatin designs of 15-20 uniform 0.3-0.4 mm coats with exact doses do not beat the E32a optima
+  (lavender first 0.0099, alternating 0.0155). So the gap to the round-1 bound is not closed by adding coats.
+- Per-aroma split of the E32a K = 6 optima: most of the gap is in the EARLY aroma (lavender first: lavender
+  0.0080 vs bound 0.0065; alternating: lime 0.0094 vs 0.0074). Reading: the round-1 relaxation lets the first
+  release take any shape under the rate cap, while a real outer coat releases a near-constant pulse.
+
+## R2-1. Branch-and-bound bound with exact outer-coat structure
+Node = materials and thickness intervals of the outer L coats. While the front is surely inside prefix coat i,
+release of aroma a is c_ia * dV_j with dV_j bounded above and below (entry depth and time uncertain within the
+node). Elsewhere the round-1 cap applies. Budget sum r <= M and sum of prefix doses <= M. Node bound = convex QP,
+solved approximately (PDHG), CERTIFIED by one exact LP (Frank-Wolfe inequality, HiGHS); valid for any iterate.
+Global LB = min(best known loss, min over leaves of the partition). Branching on coat 1 (level 1), then coat 2.
+- H-R2-1 (coordinator target): best known / LB <= 1.10 on all 4 targets. FAIL if any target > 1.10.
+- Secondary: LB rises on every target versus round 1 (any amount); fail if not.
+
+## R2-2. Close the gap from above
+Warm starts from relax-and-round (K 3..6, several material sequences) and from the B&B leaves, polished with
+L-BFGS-B and exact gradients (e32_gap machinery). H-R2-2: at least one target gets a design better than the
+E32a/E30 optimum at the same K by > 1%. (Prediction: fail; E32a was exhaustive over materials.)
+
+## R2-3. Fast relax-and-round with materials
+DP vectorised, QP jitted and batched, materials enumerated (3^K) with a front fixed-point. H-R2-3a: < 2 s per
+(target, K) after compilation. H-R2-3b: within 10% of the E32a optimum at K = 4..6 on all 4 targets, and within
+20% at K = 3. Fail otherwise.
+
+## R2-4. Validity stress test
+>= 2,000 designs (K 1-8, coats exactly 0.3 mm, all-isomalt, all-cocoa-butter, random), each of the 256 test
+eaters, plus the recipes. Check round-1 caps AND the R2-1 node constraints for the node containing each design.
+H-R2-4: zero violations (relative tolerance 1e-6).
+
+## R2-5. Timing map
+15 x 15 sequential-type targets: lime peak 2-9 s (sigma 2 s), lavender delay after lime 2-30 s (sigma 4 s),
+built like targets/sequential.json. For each: certified f2 upper bound per aroma (round-1 relaxation, h 0.3),
+and relax-and-round + polish f2. Prediction (not pass/fail): the "certified impossible" region is the short
+lime-peak band (lime peak <= 3 s) and the short-delay band (delay <= 4 s). H-R2-5: the original proposal target
+(lime onset 5 s, lavender onset 20 s) is in the achieved-pass region.
+
+## R2-6. Tolerance and eaters for the all-gelatin sequential design
+E32b model (15% thickness CV, 2% core), bath vs metered, nominal eater, 4096 draws, and 256 fresh eaters.
+H-R2-6: metered P(pass) >= the E30 recipe's 94%, and bath P(pass) >= 2x the recipe's 8%.

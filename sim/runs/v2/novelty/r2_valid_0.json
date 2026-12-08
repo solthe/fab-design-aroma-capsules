@@ -1,0 +1,29 @@
+{
+ "n": 600,
+ "cap_max_ratio": 0.9919396176999438,
+ "cap_sum_max": 0.9999999999990008,
+ "node_max_violation": 1.5079951176666384e-14,
+ "node_ub_max_violation": 0.0,
+ "loss_minus_nodeLB_min": 0.06387548282014288,
+ "loss_minus_r1LB_min": 0.2187169724402066,
+ "worst": {
+  "i": 1048,
+  "a": 1,
+  "th": [
+   0.3,
+   5.7
+  ],
+  "mats": [
+   1,
+   2
+  ],
+  "eater": 20,
+  "v": 1.5079951176666384e-14
+ },
+ "wall_s": 48.05953931808472,
+ "clearance_tier": {
+  "n_curves": 196,
+  "min_q_over_M": -1.111499424166773e-07,
+  "max_sum_q_over_M": 0.9108864113093893
+ }
+}

@@ -5,6 +5,76 @@ Pre-registration (written before any bound or rounding run): `sim/runs/v2/novelt
 Every number below comes from those files. Citations are marked **[verified]** (checked this session),
 **[db]** (in `papers.db`, summary only, full text not read) or **[unverified]** (from memory, check before citing).
 
+## 0. Round 2 results (2026-12-08, E35 in `sim/EXPERIMENTS.md`; pre-registered in `runs/v2/novelty/PREREG.md`)
+
+All results are model-only. Verdicts against the round-2 pre-registration:
+
+| item | target | result | verdict |
+|---|---|---|---|
+| R2-1 branch-and-bound bound | best / LB <= 1.10 on all 4 | 1.030 / 1.035 / 1.028 / 1.098 (seq / lav / burst / alt) | pass |
+| R2-2 close from above | > 1% better than E32a at the same K on >= 1 target | seq K5 -1.7%, lav K5 -1.3%, alt K4 -1.1% | pass |
+| R2-3a fast relax-and-round | < 2 s per (target, K) | 0.2 s (K3), 0.6-0.7 s (K4), 1.9-2.2 s (K5), 7 s (K6) | fail (K >= 5) |
+| R2-3b rounded quality | within 10% at K4-6, 20% at K3 | burst K4/5 1.16/1.12, alt K5 1.21 over; with polish all <= 1.032 | fail (rounded only) |
+| R2-4 validity | 0 violations on >= 2,000 designs | 2,400 designs, 257 eaters, 196 3D/cracked curves: 0 | pass after a bug fix |
+| R2-5 timing map | proposal target reachable | yes (f2 59.6 / 75.0); 60 targets certified impossible, 164 passed, 1 open | pass |
+| R2-6 tolerance | all-gelatin: metered >= 93.7%, bath >= 2 x 8.5% | 95.4%, 19.2% | pass |
+
+**Certificate, with the K each number refers to.**
+- Best known: sequential and alternating at K 8 (E30); lavender first and burst at K 6 (new in round 2).
+- 5-coat columns: the E30 recipes, and the best 5-coat designs now on file.
+
+| target | B&B lower bound (any K) | best known / LB | E30 5-coat recipe / LB | best 5-coat / LB |
+|---|---|---|---|---|
+| sequential | 0.01301 | 1.030 (K 8) | 1.054 | 1.036 |
+| lavender first | 0.00879 | 1.035 (K 6) | 1.065 | 1.039 |
+| burst then sustain | 0.01976 | 1.028 (K 6) | 1.093 | 1.037 |
+| alternating | 0.01314 | 1.098 (K 8) | 1.526 | 1.535 |
+
+**What changed since round 1.**
+- The round-1 relaxation let the first release take any shape under the rate cap. The branch and bound
+  forces each outer coat's release to be one concentration times its eroded volume. Most of the round-1 gap
+  was the early aroma, so this closes it.
+- Node bounds are solved by fully corrective Frank-Wolfe with a Lagrange dual certificate, about 1 s each.
+- The stress test found a real bug in the first version (an invalid cap on coat concentration). It was fixed
+  and every B&B run redone; the old runs are archived in `runs/v2/novelty/r2_bnb_buggy/`. The global
+  bounds did not change at 4 digits.
+
+**New designs.**
+- Polished relax-and-round gives new bests at fixed K. For sequential, the 5-coat design is gelatin 0.34,
+  isomalt 0.33, gelatin 0.36, isomalt 0.30 mm, then a gelatin core (loss 0.01348).
+- On the 256 test eaters it passes 27.7% against the recipe's 22.7% (+5.1 points [+0.8, +9.4]). It is also
+  better under 15% thickness error with bath (20.6% vs 8.5%) or metered doses (96.1% vs 93.7%).
+- It was one of 3 candidates scored, so this is a lead.
+
+**Timing map.** The reachable set of sequential-type targets has a single boundary, set by lime: a lime peak
+before about 4 s is certified impossible, whatever the lavender delay. Every target with a lime peak of 4.3 s
+or later is met by a 5-coat capsule, except one open cell. The predicted short-delay impossible band does not
+exist.
+
+**Files.**
+- Code: `sim/novelty/bnb.py`, `bnb_run.py`, `r2_round.py`, `r2_verify.py`, `r2_validity.py`, `r2_map.py`,
+  `r2_tol.py`, `r2_figs.py`.
+- Data in `runs/v2/novelty/`: `r2_bnb_{seq,lav,bur,alt}.json`, `r2_round_*.json`, `r2_verify.json`,
+  `r2_nodecheck.json`, `r2_valid_*.json`, `r2_map_*.json`, `r2_tol.json`.
+- Draft figures: `fig_r2_certificate.png`, `fig_r2_timing_map.png`.
+
+**Caveats.**
+- These are bounds of the model.
+- They assume dose regions of at least 0.3 mm. Graded doses (thinner dose regions, E30 n4, E34) score below
+  them, which is consistent.
+- The bound tier "any release mechanism" is the round-1 clearance-only bound. The branch and bound applies
+  to concentric capsules only.
+
+**Recommendation for the talk and report.** Use one slide each for:
+1. the certificate figure: "no concentric capsule can beat ours by more than 3-10%";
+2. the timing map: the proposal's promised map, with a certified impossible region and the proposal target
+   inside the reachable region;
+3. optionally, the eater-share upper bound ("at least 21% of mouths cannot be served by any capsule").
+
+In the report, put the method (relaxation, branch and bound, dual certificate) in methods, and the stress
+test, including the bug it caught, in validation. Keep relax-and-round as a fast initialiser (0.2-2 s for
+K <= 5, then a 1-6 s polish), not as "search-free".
+
 ## 1. What is already novel, and what a grader will attack
 
 **Already genuinely new (relative to `papers.db` and the proposal's 12 references):**
@@ -80,7 +150,7 @@ made from these materials can pass the burst target.
 - (ii) A bar chart of burst lime f2: the bound against gelatin speed multiplier, with the 50 line and E32c's
   achieved points.
 - (iii) A reachability map, with "impossible" shaded.
-- (iv) A population ceiling bar on the E30 size-chart figure.
+- (iv) A bar on the E30 size-chart figure: the share of eaters no concentric capsule can serve.
 
 **Risks.**
 - The bounds are bounds *of the model*, not of reality.
@@ -288,23 +358,23 @@ upper bounds on f2 per aroma, at concentric h 0.3 and for any mechanism. The lar
 in mean-d^2 units, against the threshold of 99, so it is negligible. Run time is about 30 min per target on
 2 threads.
 
-| target | best single capsule (E30) | 3x2 chart (E30) | **ceiling, any concentric capsule** | ceiling, any mechanism | median clearance of unservable eaters (all: 0.227 /s) |
-|---|---|---|---|---|---|
-| sequential | 30% | 42% | **79%** | 93% | 0.128 |
-| lavender first | 27% | 41% | **88%** | 96% | 0.113 |
-| burst then sustain | 16% (5-coat recipe, E32a table) | n/a | **55%** | 76% | 0.155 |
-| alternating | 18% | 30% | **100%** | 100% | n/a |
+Wording (corrected in round 2): the relaxation can only over-estimate what is possible, so the result is an
+upper bound on the servable share. It is stated as the share of eaters that **no** concentric capsule can serve.
 
-**H-N1d: PASS** (sequential ceiling 79%, more than 2x the 30% single capsule).
-- **Physics is not what limits us.** About 4 in 5 mouths could be served by *some* concentric capsule. The
-  single capsule serves 30% and the chart 42%. For sequential, the remaining 37 points are an
-  *information / personalisation* gap, not a physics gap.
+| target | best single capsule (E30) | 3x2 chart (E30) | **at least this share cannot be served by any concentric capsule** | ... by any release mechanism | median clearance of those eaters (all: 0.227 /s) |
+|---|---|---|---|---|---|
+| sequential | 30% | 42% | **21%** | 7% | 0.128 |
+| lavender first | 27% | 41% | **12%** | 4% | 0.113 |
+| burst then sustain | 16% (5-coat recipe, E32a table) | n/a | **45%** | 24% | 0.155 |
+| alternating | 18% | 30% | **0%** (bound loose here) | 0% | n/a |
+
+**H-N1d: PASS** as pre-registered (the upper bound on the servable share for sequential is 79%, at least 60%).
+- What it shows: at least 21% of sequential eaters (12% lavender first, 45% burst) are out of reach for any
+  concentric capsule, so part of the 70% failure is physics. What it does not show: that the other 79% can be
+  served. The gap between the chart (42%) and 79% is an upper bound on what better personalisation could add.
 - The unservable eaters are the slow-clearance ones (median 0.11-0.16 /s), consistent with E30's eater map.
-- Alternating's 100% is suspicious. The relaxation decouples the two aromas, and alternating is exactly the
-  target where the two aromas compete for one front. So treat it as loose (its nominal gap was also the
-  largest, 1.26).
-- Caveat: the ceiling uses true rates (an oracle), so a real personalised capsule will land between the
-  chart and the ceiling. The P2-per-eater run would measure where.
+- Alternating's 0% is loose. The relaxation decouples the two aromas, and alternating is the target where the
+  two compete for one front.
 
 ## 4. Recommendation for Thursday
 

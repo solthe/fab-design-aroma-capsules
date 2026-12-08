@@ -1,0 +1,7 @@
+j=0 evals 320 best 0.4465 t 485
+j=0 evals 640 best 0.4052 t 964
+j=0 evals 960 best 0.3970 t 1442
+j=0 evals 1280 best 0.3967 t 1919
+j=0 evals 1600 best 0.3962 t 2399
+j=0 evals 1920 best 0.3961 t 2878
+{"target": "sequential", "seed": 2, "j": 0, "train_obj": 0.39609259366989136, "test_p50": 0.05208352394402027, "test_p90": 0.11742815002799034, "pass_all": 0.296875, "pass_fda": 0.03125, "wall_s": 3036.3243765830994}

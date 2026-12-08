@@ -1638,3 +1638,150 @@ PILL-CoDe-style method (0.0212 vs 0.0246). The cause is the representation, not 
   f2. Annealing to a high sharpness fixes the gap only partly.
 - Not like for like: the PILL-CoDe-style design has 20 dose shells, which needs 20 dips (or printing), against
   5 for ours; its budget counts a gradient step as one evaluation (generous to it).
+
+## E35. Certified bounds, search-free design and a timing map (`novelty/*.py`; outputs `runs/v2/novelty/`; pre-registration `runs/v2/novelty/PREREG.md`; overview `runs/v2/NOVELTY_PROPOSALS.md`)
+
+**Question.** How far are our capsules from the best any concentric capsule could do? Can the inverse problem
+be solved without search? Which timing targets are physically reachable? All results are model-only (exact
+concentric solver, literature rates, typical eater unless stated).
+
+**Hypotheses.** Round 1 and round 2 targets were written in `PREREG.md` before the runs they cover. The two
+diagnostics seen before round 2 are listed there.
+
+**Input -> output.**
+- Bound (round 1, `novelty/bound.py`). Target curves and an eater go in. The design is replaced by the
+  release of each aroma per solver sub-step (2,400 values). Constraints: release >= 0, total <= dose, and per
+  sub-step <= dose x (largest share of a 0.3 mm coat that the fastest material can erode then). Mouth air is
+  the exact clearance of that release. The minimum loss over this convex set is a lower bound for every
+  concentric capsule (any K, materials, doses, coats >= 0.3 mm). Without the rate cap it holds for any release
+  mechanism (3D, cracks). The certificate is a Lagrange dual value (one LP per step).
+- Branch and bound (round 2, `novelty/bnb.py`, `bnb_run.py`). A node fixes the material and a thickness
+  interval for the outer coats. While the front is surely inside such a coat, release must equal one
+  concentration times the eroded volume (bounded above and below). In transition sub-steps it is capped by
+  the coats that can hold the front. Node bounds are solved by fully corrective Frank-Wolfe with the dual
+  certificate (LP by HiGHS). Global bound = min over open leaves and the best known loss. 4,000 nodes per
+  target, 3 workers.
+- Relax-and-round (`novelty/r2_round.py`). Relaxed release, then every material sequence (3^K), then a
+  dynamic programme for coat thicknesses (0.05 mm grid, coats >= 0.3 mm) with the sequence's own front, then
+  the exact dose QP for all sequences at once, then an L-BFGS polish with exact gradients for the best 5.
+- Timing map (`novelty/r2_map.py`). 15 x 15 sequential-type targets (lime peak 2-10 s, sigma 2 s; lavender
+  peak delay 2-30 s, sigma 4 s) plus the proposal target and the project target. For each: certified f2
+  upper bounds and a relax-and-round + polish design with K = 5.
+
+**Design choices and rationale.**
+- The bounds use the solver's own sub-step grid, so the comparison with designs is exact, not approximate.
+- The dual certificate is valid for any iterate. A badly converged solver can only make the bound weaker,
+  never invalid.
+- Branching on the outer coats was chosen because the per-aroma split showed that most of the round-1 gap was
+  the early aroma, which the outer coats release.
+- Best known losses come from every source on file (E30 K <= 8, E32a enumeration K <= 6, and the round-2
+  polish), each with uniform doses and coats >= 0.3 mm.
+
+**Results.**
+
+| target | round-1 LB | **B&B LB** | best known (K) | best / LB | E30 5-coat recipe / LB | best 5-coat found / LB |
+|---|---|---|---|---|---|---|
+| sequential | 0.01191 | **0.01301** | 0.01340 (K 8, E30) | **1.030** | 0.01372 -> 1.054 | 0.01348 (R2) -> 1.036 |
+| lavender first | 0.00727 | **0.00879** | 0.00910 (K 6, R2) | **1.035** | 0.00936 -> 1.065 | 0.00913 (R2) -> 1.039 |
+| burst then sustain | 0.01796 | **0.01976** | 0.02032 (K 6, R2) | **1.028** | 0.02159 -> 1.093 | 0.02048 (E32a) -> 1.037 |
+| alternating | 0.01150 | **0.01314** | 0.01443 (K 8, E30) | **1.098** | 0.02006 -> 1.526 | 0.02017 (E32a) -> 1.535 |
+
+- **H-R2-1 (best / LB <= 1.10 on all 4): PASS,** just, on alternating (1.098). The bound rose on every target
+  (secondary: pass).
+- Reading: no concentric capsule with coats >= 0.3 mm can beat our best designs by more than 3-10%. The 5-coat
+  recipes are within 5-9% of that limit, except alternating, where 5 coats cost about 50% and 8 coats are
+  needed.
+- **Bug found and fixed during the run.** The first B&B version capped a coat's concentration with the
+  largest possible slice volume, which is not valid. The R2-4 stress test caught it (bound violated by up to 27
+  in concentration units). The cap now uses the smallest slice volume. All four B&B runs were redone with
+  the fixed code. The buggy runs are kept in `runs/v2/novelty/r2_bnb_buggy/`. The fixed and buggy global
+  bounds agree to 4 digits.
+- Consistency check (`r2_nodecheck.json`): for every polished design, the bound of the narrow node containing
+  it is below its loss (48 of 48). With the whole design fixed (K = 3, L = 3), the bound is within 1.3-2.3% of
+  the loss, so the node relaxation itself is tight.
+
+**R2-2, closing the gap from above: PASS.** The polish from relax-and-round beats the E32a enumeration at the
+same K by more than 1% on 3 cells:
+- sequential K 5: 0.01348 vs 0.01372 (-1.7%);
+- lavender first K 5: 0.00913 vs 0.00924 (-1.3%);
+- alternating K 4: 0.02743 vs 0.02774 (-1.1%).
+
+It also sets new overall bests for lavender first (0.00910, K 6) and burst (0.02032, K 6). All were re-scored
+with `shell_exact` and an exact NNLS dose solve (`r2_verify.json`).
+
+**R2-3, fast relax-and-round.** Time = DP plus scoring of all sequences, after compilation. The relaxed solve
+(about 1 s) is excluded.
+
+| K | time (s) | rounded / E32a (seq, lav, burst, alt) | polished / E32a |
+|---|---|---|---|
+| 3 | 0.2 | 1.16, 1.10, 1.07, 1.10 | 1.00, 1.00, 1.00, 1.01 |
+| 4 | 0.6-0.7 | 1.03, 1.03, 1.16, 1.01 | 1.00, 1.00, 1.00, 0.99 |
+| 5 | 1.9-2.2 | 1.02, 1.01, 1.12, 1.21 | 0.98, 0.99, 1.03, 1.01 |
+| 6 | 6.9-7.4 | 1.02, 1.02, 1.09, 1.09 | 1.00, 1.00, 1.00, 1.02 |
+
+- H-R2-3a (< 2 s): **FAIL** at K 5 (2 of 4 targets just over) and K 6 (about 7 s). It passes at K <= 4.
+- H-R2-3b (rounded within 10% at K 4-6): **FAIL** for burst (K 4, 5) and alternating (K 5). Within 20% at
+  K 3: pass. With the polish (a further 1-6 s), every cell is within 3.2% of the enumerated optimum, against
+  E32a's 0.5-40 min per cell.
+
+**R2-4, validity stress test: PASS** (`r2_valid_*.json`; after the fix above). The test covered 2,400
+designs:
+- K 1-8, all coats at exactly 0.3 mm, all-isomalt, all-cocoa-butter, all-gelatin, random, one-hot doses;
+- the nominal eater and all 256 test eaters.
+
+Results:
+- Round-1 cap: max ratio 0.992, no violation.
+- Node constraints: max violation 1.5e-14 (rounding).
+- On the subset checked (1 in 10 nominal designs), design losses are above their node and round-1 bounds.
+- Clearance-only tier: 196 E31 3D and cracked curves. Clearance-weighted release >= -1.1e-7 of the dose
+  (float32 noise) and total <= 0.91 of the dose.
+
+**R2-5, timing map** (`r2_map_*.json`, `fig_r2_timing_map.png`). 224 of 225 grid targets are decided:
+- 60 are certified impossible: every target with lime peak <= 3.7 s (the lime aroma's f2 bound is < 50);
+- 164 have a 5-coat capsule that passes f2 for both aromas;
+- 1 is open (lime peak 4.3 s, delay 30 s);
+- 0 contradictions.
+
+The pre-registered prediction of a short-delay impossible band was wrong: delays down to 2 s are reachable.
+The boundary is set by lime alone, between a lime peak of 3.7 and 4.3 s. **H-R2-5: PASS.** The proposal's
+target (lime onset 5 s, lavender onset 20 s) passes with a 5-coat capsule (f2 59.6 / 75.0; bound 66.6 / 82.6).
+
+**R2-6, tolerance and eaters for relax-and-round sequential designs** (`r2_tol.json`). Settings: E32b error
+model, 4,096 draws, and the 256 test eaters.
+
+| design (outside in) | nominal loss | bath 15%: P(pass) | metered 15%: P(pass) | eaters pass | eaters, paired diff vs recipe |
+|---|---|---|---|---|---|
+| E30 recipe (gel, iso, iso, iso, gel) | 0.0137 | 8.5% | 93.7% | 22.7% | n/a |
+| round-1 all-gelatin (0.35/0.75/0.30/0.55/4.05) | 0.0139 | 19.2% | 95.4% | 20.3% | -2.3 [-9.0, +4.3] |
+| round-2 polished (gel 0.34, iso 0.33, gel 0.36, iso 0.30, gel core) | 0.0135 | 20.6% | 96.1% | 27.7% | **+5.1 [+0.8, +9.4]** |
+
+- **H-R2-6: PASS** for the all-gelatin design: metered 95.4% >= 93.7%, and bath 19.2% >= 2 x 8.5%.
+- The polished design also raises the fresh-eater pass share by 5 points. The interval excludes 0 under
+  bath and metered errors too. It was one of 3 candidates scored, so treat this as a lead, not a confirmed
+  gain.
+
+**Verdicts.**
+
+| hypothesis | verdict |
+|---|---|
+| R2-1 | pass |
+| R2-2 | pass |
+| R2-3a | fail |
+| R2-3b | fail (rounded), pass with polish |
+| R2-4 | pass, after a bug fix that the test itself found |
+| R2-5 | pass |
+| R2-6 | pass |
+
+**Caveats.**
+- Every bound is a bound of the model.
+- The bounds assume dose regions of at least 0.3 mm. Graded doses (E30 n4, E34) use thinner dose regions
+  and score below these bounds (sequential 0.0127 < 0.0130), which is consistent, not a contradiction.
+- The population ceiling (round 1, N1d) is an upper bound on servable eaters. It says that at least 21%
+  (sequential), 12% (lavender first), 45% (burst) and 0% (alternating) of the 256 test eaters cannot be served
+  by any concentric capsule. It does not say that the rest can.
+
+Figures:
+- `runs/v2/novelty/fig_r2_certificate.png`: per target, best capsule (blue), branch-and-bound bound (black),
+  round-1 bound (open grey), any-mechanism bound (grey tick). Look at how close blue and black sit.
+- `runs/v2/novelty/fig_r2_timing_map.png`: grey = certified impossible, blue = a capsule passes, open = not
+  decided. Look at the sharp lime-peak boundary at about 4 s.

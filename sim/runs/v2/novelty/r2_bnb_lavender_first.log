@@ -1,0 +1,16 @@
+255 global LB 0.008238 UB/LB 1.105 open 8 pruned 229 97s
+531 global LB 0.008509 UB/LB 1.069 open 6 pruned 493 202s
+807 global LB 0.008785 UB/LB 1.036 open 50 pruned 711 295s
+1008 global LB 0.008790 UB/LB 1.035 open 105 pruned 834 372s
+1267 global LB 0.008790 UB/LB 1.035 open 168 pruned 1009 465s
+1547 global LB 0.008790 UB/LB 1.035 open 214 pruned 1227 567s
+1833 global LB 0.008790 UB/LB 1.035 open 265 pruned 1443 685s
+2121 global LB 0.008790 UB/LB 1.035 open 319 pruned 1657 795s
+2374 global LB 0.008790 UB/LB 1.035 open 364 pruned 1847 898s
+2606 global LB 0.008790 UB/LB 1.035 open 413 pruned 2007 981s
+2888 global LB 0.008790 UB/LB 1.035 open 461 pruned 2224 1102s
+3149 global LB 0.008790 UB/LB 1.035 open 521 pruned 2403 1203s
+3371 global LB 0.008790 UB/LB 1.035 open 562 pruned 2566 1285s
+3661 global LB 0.008790 UB/LB 1.035 open 614 pruned 2783 1392s
+3974 global LB 0.008790 UB/LB 1.035 open 667 pruned 3026 1526s
+{'target': 'lavender_first', 'UB_known': 0.0091, 'global_LB': 0.008790239895568841, 'ratio': 1.0352390956459914, 'n_eval': 4021, 'pruned': 3053, 'open': 679, 'wall_s': 1544.8236665725708}

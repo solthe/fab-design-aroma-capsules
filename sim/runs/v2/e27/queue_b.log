@@ -16,3 +16,4 @@
 03:38:07 start: /data/rbg/users/pblascof/envs/aroma/bin/python e27b_codesign.py sequential 2 3 > runs/v2/e27/b_seq_B3_s2.log 2>&1  # OUT=runs/v2/e27/b_seq_B3_s2.json
 03:46:57 start: /data/rbg/users/pblascof/envs/aroma/bin/python e27b_codesign.py lavender_first 2 3 > runs/v2/e27/b_lav_B3_s2.log 2>&1  # OUT=runs/v2/e27/b_lav_B3_s2.json
 04:16:20 start: /data/rbg/users/pblascof/envs/aroma/bin/python e27b_codesign.py alternating 2 3 > runs/v2/e27/b_alt_B3_s2.log 2>&1  # OUT=runs/v2/e27/b_alt_B3_s2.json
+05:24:12 queue runs/v2/e27/jobs_b.txt done
