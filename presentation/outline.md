@@ -157,9 +157,11 @@ iterations). That split is the core of the method. Budget: 3,500 designs per run
 ## Results: the sequential capsule
 items: results
 seconds: 55
-figure: figures/results_sequential.png | the design against the target
+video: figures/results_sequential.mp4 | figures/results_sequential_poster.png
 figure: figures/convergence.png | best loss vs. evaluations, 10 seeds
 notes:
+Left, the video: the capsule dissolves from the outside in (front depth from the exact solver), and the curves draw
+in against the dashed target as each coat goes; the plain isomalt core is what is left at 45 s.
 The sequential recipe: lime onset 1.0 s, lavender onset 12.7 s (target 11.4), peaks at 4 and 20 s; f2 57 for
 lime and 75 for lavender, both pass (recipes_exact/sequential_K5.json). All four targets: losses 0.0137 /
 0.0094 / 0.0216 / 0.0201; three pass f2; burst fails for lime (46, at a proven bound of 47.4, E17). Right: convergence,

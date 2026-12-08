@@ -409,10 +409,72 @@ def f_timing_map():
     save(f, "timing_map")
 
 
+def f_results_video():
+    """Results slide video (slide mode only): the sequential capsule erodes (half cross-section, cut at the exact
+    front depth) while its mouth-air curves draw in against the target. 0 to 45 s of mouth time in 12 s of video,
+    then a 2.5 s hold on the finished figure (also the poster). Writes figures/results_sequential.mp4 + _poster.png."""
+    if MODE != "slide":
+        return
+    import dataclasses, imageio_ffmpeg
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm, exact_bl as EB, shell_exact as SE
+    r = recipe("sequential"); desc0 = r["design"]
+    pr = Cm.Problem("sequential", dataclasses.replace(Cm.Problem("sequential").cfg, n_out=360)); cfg = pr.cfg
+    tt = np.asarray(pr.t); Ct = np.asarray(pr.Ct); Cc = np.asarray(EB.exact_curves(desc0, cfg))
+    th = np.array([c["thickness_mm"] for c in desc0], np.float32); mats = np.array([SE.MATS.index(c["material"]) for c in desc0])
+    dep = np.asarray(SE.front_depth(th, mats, SE.rates_of(cfg), cfg)); R = cfg.R_cap
+    nl, nv = Ct[:, 0].max(), Ct[:, 1].max()
+    D = np.minimum(np.concatenate([[0], np.cumsum(th)]), R); D[-1] = R
+
+    def left_desc(d):   # coats still there when the front is d mm deep (the core keeps its key 'thickness' = rest)
+        out = []
+        for k, c in enumerate(desc0):
+            if D[k + 1] <= d and k < len(desc0) - 1:
+                continue
+            c2 = dict(c); c2["thickness_mm"] = D[k + 1] - max(d, D[k]); out.append(c2)
+        return out
+
+    fps, T_end, play, hold = 25, 45.0, 12.0, 2.5
+    times = list(np.linspace(0, T_end, int(play * fps))) + [T_end] * int(hold * fps)
+    F.style(); f = plt.figure(figsize=(5.92, 5.0))
+    gs = f.add_gridspec(2, 1, height_ratios=[1.0, 1.45], hspace=0.12, left=0.15, right=0.97, top=0.98, bottom=0.14)
+    axs, axc = f.add_subplot(gs[0]), f.add_subplot(gs[1])
+    dpi = 200; W, H = int(5.92 * dpi) // 2 * 2, int(5.0 * dpi) // 2 * 2
+    out = f"{OUT}/results_sequential.mp4"
+    wr = imageio_ffmpeg.write_frames(out, (W, H), fps=fps, codec="libx264", pix_fmt_out="yuv420p", quality=8, macro_block_size=2,
+                                     output_params=["-movflags", "+faststart"])
+    wr.send(None)
+
+    def draw(t):
+        axs.clear(); axc.clear()
+        d = float(np.interp(t, np.concatenate([[0], tt]), np.concatenate([[0], dep]))) if t > 0 else 0.0
+        if d < R - 1e-3:
+            section(axs, left_desc(d), R=R - d)
+        axs.add_patch(Wedge((0, 0), R, 0, 180, width=0.0001, facecolor="none", edgecolor=GR[0] if isinstance(GR, list) else "#7F7F7F", lw=1.2, ls="--"))
+        axs.set_xlim(-R * 1.02, R * 1.02); axs.set_ylim(-0.2, R * 1.08); axs.set_aspect("equal"); axs.axis("off")
+        axs.text(-R * 1.6, R * 0.85, f"t = {t:4.1f} s", fontsize=FS, family="monospace" if False else None)
+        m = tt <= t + 1e-9
+        axc.plot(tt, Ct[:, 0] / nl, color="black", lw=LW * 0.5, ls="--"); axc.plot(tt, Ct[:, 1] / nv, color="black", lw=LW * 0.5, ls="--")
+        axc.plot(tt[m], Cc[m, 0] / nl, color=LIME, lw=LW); axc.plot(tt[m], Cc[m, 1] / nv, color=LAV, lw=LW)
+        axc.axvline(t, color="#B3B3B3", lw=1.2)
+        axc.text(6.5, 0.62, "lime", fontsize=FT); axc.text(26, 0.62, "lavender", fontsize=FT); axc.text(27, 0.97, "target (dashed)", fontsize=sm(2))
+        axc.set_xlim(0, T_end); axc.set_ylim(0, 1.25); axc.set_xlabel("time in mouth (s)", fontsize=FS); axc.set_ylabel("mouth air", fontsize=FS)
+        axc.tick_params(labelsize=FT); axc.spines[["top", "right"]].set_visible(False)
+
+    for i, t in enumerate(times):
+        if i > 0 and t == times[i - 1]:
+            wr.send(frame); continue
+        draw(t); f.set_dpi(dpi); f.canvas.draw()
+        frame = np.ascontiguousarray(np.asarray(f.canvas.buffer_rgba())[:H, :W, :3]); wr.send(frame)
+    wr.close()
+    f.savefig(f"{OUT}/results_sequential_poster.png", dpi=dpi); plt.close(f)
+    print("saved", out, f"{os.path.getsize(out) / 1e6:.1f} MB, {len(times) / fps:.1f} s")
+
+
 ALL = dict(title=f_title, motivation=f_motivation, representation=f_representation, design_space=f_design_space,
            mapping=f_mapping, objectives=f_objectives, convergence=f_convergence, comparison=f_comparison,
            results=f_results, recipes=f_recipes, eaters=f_eaters, dosing=f_dosing, cracks=f_cracks,
-           certificate=f_certificate, timing_map=f_timing_map)
+           certificate=f_certificate, timing_map=f_timing_map, results_video=f_results_video)
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for k, fn in ALL.items():
