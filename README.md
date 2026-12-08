@@ -41,6 +41,14 @@ cumulative exposure as a share of the target, which f2 scores.*
 | ![lavender first](sim/runs/v2/anim/recipe_lavender_first_exact.gif) | ![alternating](sim/runs/v2/anim/recipe_alternating_exact.gif) | ![burst](sim/runs/v2/anim/recipe_burst_then_sustain_exact.gif) |
 | *Lavender first: 0.0094, f2 82/60* | *Alternating: 0.0201, f2 61/67* | *Burst then sustain: 0.0216, lime f2 46 fails (physics bound, E17)* |
 
+![one capsule, three gelatin eaters](sim/runs/v2/anim/eaters_sequential_exact.gif)
+
+*The new sequential recipe for a slow (×0.7), typical and fast (×1.4) gelatin eater, exact solver. Unlike the
+old recipe (lavender f2 69 → 33 and 44), all three pass (lavender f2 58 / 74 / 74). The lavender now sits in
+slow isomalt, so gelatin speed hardly matters, and this recipe's sensitivity has moved to the isomalt chew
+factor (E30b, Sobol). The animation's title, "why a size chart is needed", was written for the old recipe;
+across all 10 rates the size chart still adds +14 points (E30b).*
+
 ## 1. From input to output
 
 ```mermaid
