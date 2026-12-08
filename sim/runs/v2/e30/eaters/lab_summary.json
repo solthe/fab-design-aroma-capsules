@@ -1,0 +1,154 @@
+{
+ "table": {
+  "seq": {
+   "none k0": {
+    "n": 16,
+    "median_loss": 0.06847414746880531,
+    "mean_loss": 0.08416050183586776,
+    "pass_share": 0.0625
+   },
+   "sensitivity k1": {
+    "n": 16,
+    "median_loss": 0.06543345935642719,
+    "mean_loss": 0.08627078862627968,
+    "pass_share": 0.0625
+   },
+   "random k1": {
+    "n": 16,
+    "median_loss": 0.06266975030303001,
+    "mean_loss": 0.08048499771393836,
+    "pass_share": 0.125
+   },
+   "sensitivity k2": {
+    "n": 16,
+    "median_loss": 0.037852851673960686,
+    "mean_loss": 0.04642748081823811,
+    "pass_share": 0.375
+   },
+   "random k2": {
+    "n": 16,
+    "median_loss": 0.05196994170546532,
+    "mean_loss": 0.0521246328135021,
+    "pass_share": 0.375
+   },
+   "sensitivity k4": {
+    "n": 16,
+    "median_loss": 0.033556943759322166,
+    "mean_loss": 0.037137196864932775,
+    "pass_share": 0.375
+   },
+   "random k4": {
+    "n": 16,
+    "median_loss": 0.05445248261094093,
+    "mean_loss": 0.054710036143660545,
+    "pass_share": 0.25
+   },
+   "all k10": {
+    "n": 16,
+    "median_loss": 0.03212577383965254,
+    "mean_loss": 0.031821625627344474,
+    "pass_share": 0.4375
+   }
+  },
+  "lav": {
+   "none k0": {
+    "n": 16,
+    "median_loss": 0.08636763319373131,
+    "mean_loss": 0.08751158637460321,
+    "pass_share": 0.0625
+   },
+   "sensitivity k1": {
+    "n": 16,
+    "median_loss": 0.039964351803064346,
+    "mean_loss": 0.06557671504560858,
+    "pass_share": 0.3125
+   },
+   "random k1": {
+    "n": 16,
+    "median_loss": 0.07050464302301407,
+    "mean_loss": 0.08864802483003587,
+    "pass_share": 0.0625
+   },
+   "sensitivity k2": {
+    "n": 16,
+    "median_loss": 0.047890231013298035,
+    "mean_loss": 0.06390685308724642,
+    "pass_share": 0.25
+   },
+   "random k2": {
+    "n": 16,
+    "median_loss": 0.06487953662872314,
+    "mean_loss": 0.06646405579522252,
+    "pass_share": 0.3125
+   },
+   "sensitivity k4": {
+    "n": 16,
+    "median_loss": 0.03437170945107937,
+    "mean_loss": 0.0338292118976824,
+    "pass_share": 0.5
+   },
+   "random k4": {
+    "n": 16,
+    "median_loss": 0.044853560626506805,
+    "mean_loss": 0.051061331178061664,
+    "pass_share": 0.25
+   },
+   "all k10": {
+    "n": 16,
+    "median_loss": 0.027758191339671612,
+    "mean_loss": 0.029817442351486534,
+    "pass_share": 0.5625
+   }
+  }
+ },
+ "tests": [
+  {
+   "target": "seq",
+   "k": 1,
+   "n": 16,
+   "share_targeted_better": 0.625,
+   "p": 0.47735377710913834,
+   "p_holm": 0.820892333984375
+  },
+  {
+   "target": "seq",
+   "k": 2,
+   "n": 16,
+   "share_targeted_better": 0.625,
+   "p": 0.2165985107421875,
+   "p_holm": 0.6497955322265625
+  },
+  {
+   "target": "seq",
+   "k": 4,
+   "n": 16,
+   "share_targeted_better": 0.75,
+   "p": 0.0106964111328125,
+   "p_holm": 0.0534820556640625
+  },
+  {
+   "target": "lav",
+   "k": 1,
+   "n": 16,
+   "share_targeted_better": 0.5,
+   "p": 0.11044944533389939,
+   "p_holm": 0.44179778133559755
+  },
+  {
+   "target": "lav",
+   "k": 2,
+   "n": 16,
+   "share_targeted_better": 0.5625,
+   "p": 0.4104461669921875,
+   "p_holm": 0.820892333984375
+  },
+  {
+   "target": "lav",
+   "k": 4,
+   "n": 16,
+   "share_targeted_better": 0.875,
+   "p": 0.0013427734375,
+   "p_holm": 0.008056640625
+  }
+ ]
+}

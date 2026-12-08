@@ -1,0 +1,89 @@
+sequential recipe K5 (nominal) 1 seeds median loss 0.0919
+sequential E9 lossnominal 3 seeds median loss 0.0726
+sequential E9 f2nominal 3 seeds median loss 0.0674
+sequential E9 lossrobust 3 seeds median loss 0.0741
+sequential E9 f2pass 3 seeds median loss 0.0817
+sequential E13 B1 3 seeds median loss 0.059
+sequential E13 B2 3 seeds median loss 0.0483
+sequential E13 B3 3 seeds median loss 0.0471
+sequential E13 B4 3 seeds median loss 0.0436
+sequential E13 B3x2 3 seeds median loss 0.0395
+sequential E13 B3a 3 seeds median loss 0.0456
+sequential E22 lloyd3 3 seeds median loss 0.0467
+sequential old| E22 lloyd3 3 seeds median loss 0.0691
+sequential E22 lloyd3std 3 seeds median loss 0.0486
+sequential old| E22 lloyd3std 3 seeds median loss 0.0614
+sequential old| recipe K5 (nominal) 1 seeds median loss 0.1027
+sequential old| E9 lossnominal 3 seeds median loss 0.1024
+sequential old| E9 f2nominal 3 seeds median loss 0.0999
+sequential old| E9 lossrobust 3 seeds median loss 0.0791
+sequential old| E9 f2pass 3 seeds median loss 0.0827
+sequential old| E13 B1 3 seeds median loss 0.0664
+sequential old| E13 B2 3 seeds median loss 0.0534
+sequential old| E13 B3 3 seeds median loss 0.0607
+sequential old| E13 B4 3 seeds median loss 0.0631
+sequential old| E13 B3x2 3 seeds median loss 0.06
+sequential old| E13 B3a 3 seeds median loss 0.0615
+lavender_first recipe K5 (nominal) 1 seeds median loss 0.1071
+lavender_first E9 lossnominal 3 seeds median loss 0.08
+lavender_first E9 f2nominal 3 seeds median loss 0.0889
+lavender_first E9 lossrobust 3 seeds median loss 0.0843
+lavender_first E9 f2pass 3 seeds median loss 0.0904
+lavender_first E13 B1 3 seeds median loss 0.0689
+lavender_first E13 B2 3 seeds median loss 0.0523
+lavender_first E13 B3 3 seeds median loss 0.051
+lavender_first E13 B4 3 seeds median loss 0.0531
+lavender_first E13 B3x2 3 seeds median loss 0.0415
+lavender_first E13 B3a 3 seeds median loss 0.0505
+lavender_first E22 lloyd3 3 seeds median loss 0.0516
+lavender_first old| E22 lloyd3 3 seeds median loss 0.0766
+lavender_first E22 lloyd3std 3 seeds median loss 0.048
+lavender_first old| E22 lloyd3std 3 seeds median loss 0.0779
+lavender_first old| recipe K5 (nominal) 1 seeds median loss 0.1613
+lavender_first old| E9 lossnominal 3 seeds median loss 0.1518
+lavender_first old| E9 f2nominal 3 seeds median loss 0.1581
+lavender_first old| E9 lossrobust 3 seeds median loss 0.1266
+lavender_first old| E9 f2pass 3 seeds median loss 0.1205
+lavender_first old| E13 B1 3 seeds median loss 0.097
+lavender_first old| E13 B2 3 seeds median loss 0.0846
+lavender_first old| E13 B3 3 seeds median loss 0.076
+lavender_first old| E13 B4 3 seeds median loss 0.0664
+lavender_first old| E13 B3x2 3 seeds median loss 0.0634
+lavender_first old| E13 B3a 3 seeds median loss 0.0682
+burst_then_sustain recipe K5 (nominal) 1 seeds median loss 0.1212
+burst_then_sustain E9 lossnominal 3 seeds median loss 0.123
+burst_then_sustain E9 f2nominal 3 seeds median loss 0.1269
+burst_then_sustain E9 lossrobust 3 seeds median loss 0.1177
+burst_then_sustain E9 f2pass 3 seeds median loss 0.1312
+burst_then_sustain old| recipe K5 (nominal) 1 seeds median loss 0.1814
+burst_then_sustain old| E9 lossnominal 3 seeds median loss 0.1798
+burst_then_sustain old| E9 f2nominal 3 seeds median loss 0.192
+burst_then_sustain old| E9 lossrobust 3 seeds median loss 0.157
+burst_then_sustain old| E9 f2pass 3 seeds median loss 0.165
+alternating recipe K5 (nominal) 1 seeds median loss 0.1307
+alternating E9 lossnominal 3 seeds median loss 0.109
+alternating E9 f2nominal 3 seeds median loss 0.1235
+alternating E9 lossrobust 3 seeds median loss 0.1032
+alternating E9 f2pass 3 seeds median loss 0.0986
+alternating E13 B1 3 seeds median loss 0.0879
+alternating E13 B2 3 seeds median loss 0.0697
+alternating E13 B3 3 seeds median loss 0.0681
+alternating E13 B4 3 seeds median loss 0.0612
+alternating E13 B3x2 3 seeds median loss 0.0594
+alternating E13 B3a 3 seeds median loss 0.0685
+alternating E22 lloyd3 3 seeds median loss 0.0691
+alternating old| E22 lloyd3 3 seeds median loss 0.0745
+alternating E22 lloyd3std 3 seeds median loss 0.0657
+alternating old| E22 lloyd3std 3 seeds median loss 0.0715
+alternating old| recipe K5 (nominal) 1 seeds median loss 0.1318
+alternating old| E9 lossnominal 3 seeds median loss 0.1371
+alternating old| E9 f2nominal 3 seeds median loss 0.1396
+alternating old| E9 lossrobust 3 seeds median loss 0.1014
+alternating old| E9 f2pass 3 seeds median loss 0.1187
+alternating old| E13 B1 3 seeds median loss 0.0937
+alternating old| E13 B2 3 seeds median loss 0.0735
+alternating old| E13 B3 3 seeds median loss 0.0804
+alternating old| E13 B4 3 seeds median loss 0.0726
+alternating old| E13 B3x2 3 seeds median loss 0.0698
+alternating old| E13 B3a 3 seeds median loss 0.0767
+ALLDONE

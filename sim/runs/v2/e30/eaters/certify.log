@@ -1,0 +1,72 @@
+## sequential | recipe K5 (nominal) | pass without selling rule 23% | AUC 0.58
+   certify >= 40%: serve   0.0%  realised pass among served   0.0%  valid 0.00
+   certify >= 50%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## sequential | E13 B3 | pass without selling rule 36% | AUC 0.71
+   certify >= 40%: serve   1.6%  realised pass among served  51.2%  valid 0.75
+   certify >= 50%: serve   0.1%  realised pass among served  56.6%  valid 0.62
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## sequential | E13 B3x2 | pass without selling rule 42% | AUC 0.70
+   certify >= 40%: serve   5.3%  realised pass among served  51.6%  valid 0.87
+   certify >= 50%: serve   1.0%  realised pass among served  55.0%  valid 0.43
+   certify >= 60%: serve   0.1%  realised pass among served  45.2%  valid 0.22
+   certify >= 70%: serve   0.0%  realised pass among served  20.0%  valid 0.00
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## lavender_first | recipe K5 (nominal) | pass without selling rule 20% | AUC 0.80
+   certify >= 40%: serve   0.8%  realised pass among served  53.2%  valid 0.91
+   certify >= 50%: serve   0.1%  realised pass among served  50.0%  valid 1.00
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## lavender_first | E13 B3 | pass without selling rule 33% | AUC 0.64
+   certify >= 40%: serve   0.4%  realised pass among served  39.1%  valid 0.56
+   certify >= 50%: serve   0.0%  realised pass among served  10.0%  valid 0.00
+   certify >= 60%: serve   0.0%  realised pass among served   0.0%  valid 0.00
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## lavender_first | E13 B3x2 | pass without selling rule 41% | AUC 0.58
+   certify >= 40%: serve   1.2%  realised pass among served  38.3%  valid 0.46
+   certify >= 50%: serve   0.1%  realised pass among served  18.7%  valid 0.17
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## alternating | recipe K5 (nominal) | pass without selling rule 21% | AUC 0.75
+   certify >= 40%: serve   0.6%  realised pass among served  39.2%  valid 0.50
+   certify >= 50%: serve   0.2%  realised pass among served  38.0%  valid 0.25
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## alternating | E13 B3 | pass without selling rule 22% | AUC 0.57
+   certify >= 40%: serve   0.0%  realised pass among served  18.4%  valid 0.00
+   certify >= 50%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan
+## alternating | E13 B3x2 | pass without selling rule 30% | AUC 0.59
+   certify >= 40%: serve   0.1%  realised pass among served  39.3%  valid 0.50
+   certify >= 50%: serve   0.0%  realised pass among served  50.0%  valid 1.00
+   certify >= 60%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 70%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 80%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 85%: serve   0.0%  realised pass among served   nan%  valid nan
+   certify >= 90%: serve   0.0%  realised pass among served   nan%  valid nan

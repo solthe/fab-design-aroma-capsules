@@ -1,0 +1,40 @@
+sequential 0 0.0138 ['gel', 'coc', 'iso', 'iso', 'iso'] {'v_cb': np.float64(0.13), 'c_cb': np.float64(0.06), 'lam': np.float64(0.07)}
+sequential 1 0.0138 ['gel', 'iso', 'iso', 'iso', 'iso'] {'v_iso': np.float64(0.08), 'c_iso': np.float64(0.18)}
+sequential 2 0.0137 ['gel', 'iso', 'iso', 'gel', 'iso'] {'v_iso': np.float64(0.08), 'c_iso': np.float64(0.17)}
+sequential 3 0.0138 ['gel', 'coc', 'iso', 'iso', 'iso'] {'v_cb': np.float64(0.13), 'c_cb': np.float64(0.06), 'lam': np.float64(0.07)}
+sequential 4 0.0138 ['gel', 'iso', 'iso', 'iso', 'iso'] {'v_iso': np.float64(0.08), 'c_iso': np.float64(0.17)}
+sequential 5 0.0138 ['gel', 'coc', 'iso', 'coc', 'iso'] {'v_cb': np.float64(0.14), 'c_cb': np.float64(0.06), 'lam': np.float64(0.07)}
+sequential 6 0.0138 ['gel', 'iso', 'gel', 'gel', 'iso'] {'v_iso': np.float64(0.1), 'c_iso': np.float64(0.19)}
+sequential 7 0.0139 ['gel', 'coc', 'gel', 'coc', 'iso'] {'v_gel': np.float64(0.05), 'v_cb': np.float64(0.09), 'lam': np.float64(0.06)}
+sequential 8 0.0137 ['gel', 'iso', 'iso', 'iso', 'gel'] {'v_iso': np.float64(0.08), 'c_iso': np.float64(0.17)}
+sequential 9 0.0138 ['gel', 'coc', 'iso', 'gel', 'gel'] {'v_cb': np.float64(0.13), 'c_cb': np.float64(0.06), 'lam': np.float64(0.07)}
+lavender_first 0 0.0097 ['gel', 'gel', 'gel', 'gel', 'gel'] {'v_gel': np.float64(0.34)}
+lavender_first 1 0.0098 ['gel', 'gel', 'gel', 'gel', 'gel'] {'v_gel': np.float64(0.33)}
+lavender_first 2 0.01 ['gel', 'coc', 'gel', 'gel', 'gel'] {'v_gel': np.float64(0.07), 'v_cb': np.float64(0.09), 'lam': np.float64(0.03)}
+lavender_first 3 0.0099 ['gel', 'iso', 'gel', 'gel', 'coc'] {'v_iso': np.float64(0.08), 'v_gel': np.float64(0.04), 'c_iso': np.float64(0.13)}
+lavender_first 4 0.0098 ['gel', 'gel', 'gel', 'gel', 'iso'] {'v_gel': np.float64(0.34)}
+lavender_first 5 0.0097 ['gel', 'iso', 'gel', 'coc', 'gel'] {'v_iso': np.float64(0.09), 'c_iso': np.float64(0.17)}
+lavender_first 6 0.0098 ['gel', 'gel', 'gel', 'iso', 'coc'] {'v_gel': np.float64(0.15)}
+lavender_first 7 0.0094 ['gel', 'gel', 'gel', 'gel', 'coc'] {'v_gel': np.float64(0.33)}
+lavender_first 8 0.0096 ['gel', 'iso', 'gel', 'coc', 'iso'] {'v_iso': np.float64(0.09), 'v_gel': np.float64(0.03), 'c_iso': np.float64(0.17)}
+lavender_first 9 0.0095 ['gel', 'iso', 'iso', 'iso', 'gel'] {'v_iso': np.float64(0.06), 'c_iso': np.float64(0.15)}
+burst_then_sustain 0 0.0265 ['gel', 'iso', 'iso', 'gel', 'gel'] {'v_iso': np.float64(0.03), 'c_iso': np.float64(0.11)}
+burst_then_sustain 1 0.0225 ['gel', 'coc', 'iso', 'gel', 'gel'] {'c_iso': np.float64(0.07)}
+burst_then_sustain 2 0.0216 ['gel', 'coc', 'iso', 'gel', 'iso'] {'v_cb': np.float64(0.04), 'c_iso': np.float64(0.07)}
+burst_then_sustain 3 0.0265 ['gel', 'gel', 'iso', 'gel', 'iso'] {'v_iso': np.float64(0.03), 'c_iso': np.float64(0.08)}
+burst_then_sustain 4 0.0242 ['gel', 'coc', 'iso', 'gel', 'coc'] {'c_iso': np.float64(0.07)}
+burst_then_sustain 5 0.0258 ['gel', 'coc', 'iso', 'gel', 'iso'] {'v_cb': np.float64(0.08), 'c_iso': np.float64(0.06), 'c_cb': np.float64(0.03)}
+burst_then_sustain 6 0.022 ['gel', 'coc', 'iso', 'gel', 'iso'] {'v_cb': np.float64(0.04), 'c_iso': np.float64(0.07)}
+burst_then_sustain 7 0.0261 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.06), 'v_gel': np.float64(0.1), 'c_iso': np.float64(0.1)}
+burst_then_sustain 8 0.025 ['gel', 'iso', 'iso', 'gel', 'coc'] {'v_iso': np.float64(0.03), 'c_iso': np.float64(0.11)}
+burst_then_sustain 9 0.0224 ['gel', 'iso', 'iso', 'gel', 'gel'] {'v_iso': np.float64(0.03), 'c_iso': np.float64(0.1)}
+alternating 0 0.0274 ['gel', 'coc', 'iso', 'gel', 'iso'] {'v_cb': np.float64(0.14), 'c_cb': np.float64(0.06)}
+alternating 1 0.0216 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.11), 'c_iso': np.float64(0.19)}
+alternating 2 0.0201 ['gel', 'gel', 'gel', 'gel', 'gel'] {'v_gel': np.float64(0.3)}
+alternating 3 0.0215 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.11), 'c_iso': np.float64(0.18)}
+alternating 4 0.0274 ['gel', 'iso', 'iso', 'gel', 'coc'] {'v_iso': np.float64(0.11), 'c_iso': np.float64(0.2)}
+alternating 5 0.0218 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.11), 'c_iso': np.float64(0.19)}
+alternating 6 0.0215 ['gel', 'gel', 'gel', 'gel', 'gel'] {'v_gel': np.float64(0.3)}
+alternating 7 0.0216 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.11), 'c_iso': np.float64(0.18)}
+alternating 8 0.0274 ['gel', 'coc', 'iso', 'gel', 'coc'] {'v_cb': np.float64(0.15), 'c_cb': np.float64(0.07)}
+alternating 9 0.0217 ['gel', 'iso', 'gel', 'gel', 'gel'] {'v_iso': np.float64(0.1), 'c_iso': np.float64(0.17)}

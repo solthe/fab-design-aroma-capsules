@@ -1,0 +1,102 @@
+e13 sequential 3 2 0 0
+e13 sequential 3 2 0 1
+e13 sequential 3 2 0 2
+e13 lavender_first 3 2 0 0
+e13 lavender_first 3 2 0 1
+e13 lavender_first 3 2 0 2
+e13 alternating 3 2 0 0
+e13 alternating 3 2 0 1
+e13 alternating 3 2 0 2
+e13 sequential 4 1 0 0
+e13 sequential 3 1 0 0
+e13 sequential 3 1 1 0
+e13 sequential 4 1 0 1
+e13 sequential 3 1 0 1
+e13 sequential 3 1 1 1
+e13 sequential 4 1 0 2
+e13 sequential 3 1 0 2
+e13 sequential 3 1 1 2
+e13 lavender_first 4 1 0 0
+e13 lavender_first 3 1 0 0
+e13 lavender_first 3 1 1 0
+e13 lavender_first 4 1 0 1
+e13 lavender_first 3 1 0 1
+e13 lavender_first 3 1 1 1
+e13 lavender_first 4 1 0 2
+e13 lavender_first 3 1 0 2
+e13 lavender_first 3 1 1 2
+e13 alternating 4 1 0 0
+e13 alternating 3 1 0 0
+e13 alternating 3 1 1 0
+e13 alternating 4 1 0 1
+e13 alternating 3 1 0 1
+e13 alternating 3 1 1 1
+e13 alternating 4 1 0 2
+e13 alternating 3 1 0 2
+e13 alternating 3 1 1 2
+e9 sequential f2pass 0
+e9 sequential f2pass 1
+e9 sequential f2pass 2
+e9 lavender_first f2pass 0
+e9 lavender_first f2pass 1
+e9 lavender_first f2pass 2
+e9 burst_then_sustain f2pass 0
+e9 burst_then_sustain f2pass 1
+e9 burst_then_sustain f2pass 2
+e9 alternating f2pass 0
+e9 alternating f2pass 1
+e9 alternating f2pass 2
+e13 sequential 2 1 0 0
+e13 sequential 1 1 0 0
+e13 sequential 2 1 0 1
+e13 sequential 1 1 0 1
+e13 sequential 2 1 0 2
+e13 sequential 1 1 0 2
+e13 lavender_first 2 1 0 0
+e13 lavender_first 1 1 0 0
+e13 lavender_first 2 1 0 1
+e13 lavender_first 1 1 0 1
+e13 lavender_first 2 1 0 2
+e13 lavender_first 1 1 0 2
+e13 alternating 2 1 0 0
+e13 alternating 1 1 0 0
+e13 alternating 2 1 0 1
+e13 alternating 1 1 0 1
+e13 alternating 2 1 0 2
+e13 alternating 1 1 0 2
+e9 sequential lossrobust 0
+e9 sequential lossrobust 1
+e9 sequential lossrobust 2
+e9 sequential lossnominal 0
+e9 sequential lossnominal 1
+e9 sequential lossnominal 2
+e9 sequential f2nominal 0
+e9 sequential f2nominal 1
+e9 sequential f2nominal 2
+e9 lavender_first lossrobust 0
+e9 lavender_first lossrobust 1
+e9 lavender_first lossrobust 2
+e9 lavender_first lossnominal 0
+e9 lavender_first lossnominal 1
+e9 lavender_first lossnominal 2
+e9 lavender_first f2nominal 0
+e9 lavender_first f2nominal 1
+e9 lavender_first f2nominal 2
+e9 burst_then_sustain lossrobust 0
+e9 burst_then_sustain lossrobust 1
+e9 burst_then_sustain lossrobust 2
+e9 burst_then_sustain lossnominal 0
+e9 burst_then_sustain lossnominal 1
+e9 burst_then_sustain lossnominal 2
+e9 burst_then_sustain f2nominal 0
+e9 burst_then_sustain f2nominal 1
+e9 burst_then_sustain f2nominal 2
+e9 alternating lossrobust 0
+e9 alternating lossrobust 1
+e9 alternating lossrobust 2
+e9 alternating lossnominal 0
+e9 alternating lossnominal 1
+e9 alternating lossnominal 2
+e9 alternating f2nominal 0
+e9 alternating f2nominal 1
+e9 alternating f2nominal 2

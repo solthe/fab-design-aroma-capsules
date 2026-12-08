@@ -1,0 +1,2 @@
+/data/rbg/users/pblascof/compfab/fab/sim/e30_checkup.py:35: RuntimeWarning: invalid value encountered in divide
+  cum = np.cumsum(C, 0); cum = cum / cum[-1]; ov = float(np.minimum(C[:, 0] / C[:, 0].sum(), C[:, 1] / C[:, 1].sum()).sum())

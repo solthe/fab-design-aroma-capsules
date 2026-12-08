@@ -1,0 +1,7 @@
+{
+ "recipe K5 (nominal)": {
+  "n_core_seeds": 10,
+  "chosen_seed": 2,
+  "nominal_loss": 0.020064691081643105
+ }
+}

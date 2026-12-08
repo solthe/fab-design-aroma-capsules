@@ -1,0 +1,9 @@
+sequential 0 lloyd3std
+sequential 1 lloyd3std
+sequential 2 lloyd3std
+lavender_first 0 lloyd3std
+lavender_first 1 lloyd3std
+lavender_first 2 lloyd3std
+alternating 0 lloyd3std
+alternating 1 lloyd3std
+alternating 2 lloyd3std

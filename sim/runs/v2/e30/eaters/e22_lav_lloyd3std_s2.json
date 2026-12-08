@@ -1,0 +1,320 @@
+{
+ "target": "lavender_first",
+ "seed": 2,
+ "mode": "lloyd3std",
+ "solver": "exact",
+ "history": [
+  {
+   "round": 0,
+   "train_mean": 0.060141073539853096,
+   "cuts": [
+    0.0613776462193731,
+    0.08560865491794115,
+    0.12164537664622009
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "round": 1,
+   "train_mean": 0.04977578017860651,
+   "cuts": [
+    0.0613776462193731,
+    0.08560865491794115,
+    0.12164537664622009
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "round": 2,
+   "train_mean": 0.05309635400772095,
+   "cuts": [
+    0.0613776462193731,
+    0.08560865491794115,
+    0.12164537664622009
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "round": 3,
+   "train_mean": 0.049435561522841454,
+   "cuts": [
+    0.0613776462193731,
+    0.08560865491794115,
+    0.12164537664622009
+   ],
+   "order": [
+    0,
+    3,
+    1,
+    2
+   ]
+  }
+ ],
+ "cuts": [
+  0.0613776462193731,
+  0.08560865491794115,
+  0.12164537664622009
+ ],
+ "order": [
+  0,
+  3,
+  1,
+  2
+ ],
+ "designs": [
+  [
+   {
+    "depth_mm": [
+     0.0,
+     0.3103
+    ],
+    "thickness_mm": 0.3103,
+    "material": "gelatin",
+    "lime_mass": 7.163382387265216e-11,
+    "lavender_mass": 1.0
+   },
+   {
+    "depth_mm": [
+     0.3103,
+     1.2134
+    ],
+    "thickness_mm": 0.9031,
+    "material": "gelatin",
+    "lime_mass": 0.1459735780954361,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.2134,
+     1.5236
+    ],
+    "thickness_mm": 0.3101,
+    "material": "isomalt",
+    "lime_mass": 0.5791032910346985,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.5236,
+     1.9905
+    ],
+    "thickness_mm": 0.467,
+    "material": "gelatin",
+    "lime_mass": 0.2749231159687042,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.9905,
+     5.501
+    ],
+    "thickness_mm": 3.5104,
+    "material": "isomalt",
+    "lime_mass": 2.2646398645242982e-11,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     5.501,
+     6.0
+    ],
+    "thickness_mm": 0.499,
+    "material": "isomalt",
+    "lime_mass": 0.0,
+    "lavender_mass": 0.0
+   }
+  ],
+  [
+   {
+    "depth_mm": [
+     0.0,
+     0.636
+    ],
+    "thickness_mm": 0.636,
+    "material": "gelatin",
+    "lime_mass": 0.030178191140294075,
+    "lavender_mass": 1.0
+   },
+   {
+    "depth_mm": [
+     0.636,
+     1.3815
+    ],
+    "thickness_mm": 0.7455,
+    "material": "gelatin",
+    "lime_mass": 0.03173782303929329,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.3815,
+     1.9442
+    ],
+    "thickness_mm": 0.5627,
+    "material": "gelatin",
+    "lime_mass": 0.12621837854385376,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.9442,
+     2.9372
+    ],
+    "thickness_mm": 0.9929,
+    "material": "gelatin",
+    "lime_mass": 0.49694958329200745,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     2.9372,
+     5.1929
+    ],
+    "thickness_mm": 2.2557,
+    "material": "gelatin",
+    "lime_mass": 0.30437371134757996,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     5.1929,
+     6.0
+    ],
+    "thickness_mm": 0.8071,
+    "material": "gelatin",
+    "lime_mass": 0.010542270727455616,
+    "lavender_mass": 0.0
+   }
+  ],
+  [
+   {
+    "depth_mm": [
+     0.0,
+     0.4412
+    ],
+    "thickness_mm": 0.4412,
+    "material": "gelatin",
+    "lime_mass": 0.003901086747646332,
+    "lavender_mass": 0.4709067940711975
+   },
+   {
+    "depth_mm": [
+     0.4412,
+     0.7763
+    ],
+    "thickness_mm": 0.3351,
+    "material": "gelatin",
+    "lime_mass": 0.0,
+    "lavender_mass": 0.5290932655334473
+   },
+   {
+    "depth_mm": [
+     0.7763,
+     2.3511
+    ],
+    "thickness_mm": 1.5748,
+    "material": "gelatin",
+    "lime_mass": 0.05763591080904007,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     2.3511,
+     3.2711
+    ],
+    "thickness_mm": 0.9201,
+    "material": "gelatin",
+    "lime_mass": 0.28637269139289856,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     3.2711,
+     5.5969
+    ],
+    "thickness_mm": 2.3257,
+    "material": "gelatin",
+    "lime_mass": 0.6520904302597046,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     5.5969,
+     6.0
+    ],
+    "thickness_mm": 0.4031,
+    "material": "gelatin",
+    "lime_mass": 0.0,
+    "lavender_mass": 0.0
+   }
+  ],
+  [
+   {
+    "depth_mm": [
+     0.0,
+     0.4527
+    ],
+    "thickness_mm": 0.4527,
+    "material": "gelatin",
+    "lime_mass": 0.0,
+    "lavender_mass": 1.0
+   },
+   {
+    "depth_mm": [
+     0.4527,
+     1.2973
+    ],
+    "thickness_mm": 0.8447,
+    "material": "gelatin",
+    "lime_mass": 0.012091699056327343,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.2973,
+     1.788
+    ],
+    "thickness_mm": 0.4907,
+    "material": "gelatin",
+    "lime_mass": 0.21815571188926697,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     1.788,
+     2.634
+    ],
+    "thickness_mm": 0.8459,
+    "material": "gelatin",
+    "lime_mass": 0.769752562046051,
+    "lavender_mass": 0.0
+   },
+   {
+    "depth_mm": [
+     2.634,
+     6.0
+    ],
+    "thickness_mm": 3.366,
+    "material": "cocoa_butter",
+    "lime_mass": 0.0,
+    "lavender_mass": 0.0
+   }
+  ]
+ ],
+ "wall_s": 1661.085143327713
+}
