@@ -200,6 +200,7 @@ Figures, report and talk (from the project folder):
 ```bash
 (cd sim && python ../presentation/scripts/make_figs.py report)   # report/figures/*.pdf (run from sim/: it reads targets/)
 (cd sim && python ../presentation/scripts/make_figs.py slide)    # presentation/figures/*.png and the results video
+python presentation/scripts/make_sota_fig.py                              # slide 5: prior designs, cropped from related-work/papers
 python .claude/skills/final-report/scripts/build_report.py report        # report/main.pdf (tectonic or latexmk)
 python .claude/skills/final-presentation/scripts/build_deck.py presentation/outline.md presentation/deck.pptx
 python presentation/scripts/add_qr.py presentation/deck.pptx             # title-slide QR code (needs node)

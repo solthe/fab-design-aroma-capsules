@@ -12,6 +12,9 @@ from pptx.util import Inches, Pt
 FAB = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CITES = {   # slide title -> short-form sources (bib keys in brackets)
     "Motivation": "Wang et al., CRFS 2026 [wang2026potatochips]; Carroll et al., patent 1984 [us4485118gum]",
+    "State of the art": "Images: Padhy et al., CAD 2026, Fig. 1 [padhy2026pillcode]; Yoo et al., DDTR 2026, "
+                        "Fig. 2 [yoo2026multicompartment]; Meng et al., Food Hydrocoll. 2026, Fig. 9 [meng2026emulsions]; "
+                        "Carroll et al., US patent 4,485,118, 1984 [us4485118gum]",
     "Problem statement": "Rates θ: Peltier et al., bioRxiv 2026 [peltier2026digimouth]; others in sim/PARAMS.md",
     "Design to performance: exact erosion solver": "3D check solves the eikonal equation of Sethian, PNAS 1996 "
                                                    "[sethian1996fastmarching]",
@@ -19,7 +22,7 @@ CITES = {   # slide title -> short-form sources (bib keys in brackets)
                               "Carroll et al. 1984 [us4485118gum], Yoo et al. 2026 [yoo2026multicompartment]",
     "Optimization / inverse design: CMA-ES + QP": "CMA-ES: Hansen, arXiv 2016 [hansen2016cmaes]",
     "Results: the sequential capsule": "f2 pass at 50: FDA dissolution guidance 1997 [fda1997dissolution]",
-    "Results: within 3–10% of the best possible": "Bound in the spirit of Angeris, Vučković and Boyd, arXiv 2018 "
+    "Results: 6–8 coats come within 3–10% of best": "Bound in the spirit of Angeris, Vučković and Boyd, arXiv 2018 "
                                                   "[angeris2019bounds]",
 }
 GREY = RGBColor(0x59, 0x59, 0x59)
@@ -34,7 +37,9 @@ for s in prs.slides:
     if title not in CITES:
         continue
     text = re.sub(r"\s*\[[^\]]+\]", "", CITES[title])   # keys are for checking, not shown
-    tb = s.shapes.add_textbox(Inches(0.6), Inches(6.98), Inches(11.2), Inches(0.38)); tb.name = "Citation"
+    two = len(text) > 75                                                   # long lists take two lines
+    tb = s.shapes.add_textbox(Inches(0.6), Inches(6.6 if two else 6.98), Inches(11.2), Inches(0.76 if two else 0.38))
+    tb.name = "Citation"
     tf = tb.text_frame; tf.word_wrap = True
     for m in ("margin_left", "margin_right", "margin_top", "margin_bottom"):
         setattr(tf, m, 0)
