@@ -198,11 +198,12 @@ python demo.py                           # one capsule: curves and snapshots
 Figures, report and talk (from the project folder):
 
 ```bash
-python presentation/scripts/make_figs.py report      # report/figures/*.pdf
-python presentation/scripts/make_figs.py slide       # presentation/figures/*.png and the results video
+(cd sim && python ../presentation/scripts/make_figs.py report)   # report/figures/*.pdf (run from sim/: it reads targets/)
+(cd sim && python ../presentation/scripts/make_figs.py slide)    # presentation/figures/*.png and the results video
 python .claude/skills/final-report/scripts/build_report.py report        # report/main.pdf (tectonic or latexmk)
 python .claude/skills/final-presentation/scripts/build_deck.py presentation/outline.md presentation/deck.pptx
 python presentation/scripts/add_qr.py presentation/deck.pptx             # title-slide QR code (needs node)
+python presentation/scripts/add_citations.py presentation/deck.pptx      # short-form sources at the foot of slides
 ```
 
 The interactive results page is built by `sim/export_page_data.py` into `page/`, and the website by

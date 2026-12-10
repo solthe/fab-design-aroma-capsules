@@ -1,4 +1,4 @@
-\begin{thebibliography}{14}
+\begin{thebibliography}{24}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -30,10 +30,28 @@ Thomas~J. Carroll, Deborah Feinerman, Robert~J. Huzinec, and Dominic~J.
   \url{https://patentimages.storage.googleapis.com/cb/f7/d5/1eb0020f6919dc/US4485118.pdf}.
 \newblock Assignee: Warner-Lambert Company.
 
+\bibitem[Gupta et~al.(2015)Gupta, Meng, Johnson, Kong, Tian, Yeh,
+  et~al.]{gupta2015printed}
+Maneesh~K. Gupta, Fanben Meng, Blake~N. Johnson, Yong~Lin Kong, Limei Tian,
+  Yao-Wen Yeh, et~al.
+\newblock {3D} printed programmable release capsules.
+\newblock \emph{Nano Letters}, 15:\penalty0 5321--5329, 2015.
+\newblock \doi{10.1021/acs.nanolett.5b01688}.
+\newblock URL \url{https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4536147/}.
+
 \bibitem[Hansen(2016)]{hansen2016cmaes}
 Nikolaus Hansen.
 \newblock The {CMA} evolution strategy: A tutorial, 2016.
 \newblock URL \url{https://arxiv.org/abs/1604.00772}.
+
+\bibitem[Harrison et~al.(1998)Harrison, Campbell, and
+  Hills]{harrison1998simulation}
+Marcus Harrison, Steven Campbell, and Brian~P. Hills.
+\newblock Computer simulation of flavor release from solid foods in the mouth.
+\newblock \emph{Journal of Agricultural and Food Chemistry}, 46:\penalty0
+  2736--2743, 1998.
+\newblock \doi{10.1021/jf980090f}.
+\newblock URL \url{https://doi.org/10.1021/jf980090f}.
 
 \bibitem[Hayashi et~al.(2022)Hayashi, Nakada, S\'emon, and
   Salles]{hayashi2022beefpate}
@@ -42,6 +60,23 @@ Kazuhiro Hayashi, Yuji Nakada, Etienne S\'emon, and Christian Salles.
 \newblock \emph{Molecules}, 27:\penalty0 3259, 2022.
 \newblock \doi{10.3390/molecules27103259}.
 \newblock URL \url{https://www.mdpi.com/1420-3049/27/10/3259/pdf}.
+
+\bibitem[Lee et~al.(2018)Lee, Lee, Amstad, and Kim]{lee2018capsules}
+Sangmin Lee, Tae~Yong Lee, Esther Amstad, and Shin-Hyun Kim.
+\newblock Microfluidic production of capsules-in-capsules for programed release
+  of multiple ingredients.
+\newblock \emph{Advanced Materials Technologies}, 3:\penalty0 1800006, 2018.
+\newblock \doi{10.1002/admt.201800006}.
+\newblock URL \url{http://infoscience.epfl.ch/record/256164}.
+
+\bibitem[Li et~al.(2025)Li, Wang, Xiong, Chen, Yan, et~al.]{li2025aromabite}
+Yucheng Li, Yanan Wang, Mengyuan Xiong, Max Chen, Yifan Yan, et~al.
+\newblock {AromaBite}: Augmenting flavor experiences through edible retronasal
+  scent release.
+\newblock In \emph{Extended Abstracts of the CHI Conference on Human Factors in
+  Computing Systems (CHI EA)}, pages 1--8, 2025.
+\newblock \doi{10.1145/3706599.3720200}.
+\newblock URL \url{https://dl.acm.org/doi/pdf/10.1145/3706599.3720200}.
 
 \bibitem[Mad\v{z}arevi\'c et~al.(2019)Mad\v{z}arevi\'c, Medarevi\'c, Vulovi\'c,
   \v{S}u\v{s}ter\v{s}i\v{c}, Djuri\v{s}, Filipovi\'c,
@@ -54,6 +89,44 @@ Marijana Mad\v{z}arevi\'c, Djordje~P. Medarevi\'c, Aleksandra Vulovi\'c, Tijana
 \newblock \doi{10.3390/pharmaceutics11100544}.
 \newblock URL \url{https://www.mdpi.com/1999-4923/11/10/544/pdf}.
 
+\bibitem[Meng et~al.(2026)Meng, Chen, Yang, and Zhu]{meng2026emulsions}
+Weina Meng, Jianshe Chen, Kun Yang, and Yang Zhu.
+\newblock Controlled oral destabilization of food emulsions for sequential
+  aroma release and profiled flavour perception.
+\newblock \emph{Food Hydrocolloids}, 172:\penalty0 111929, 2026.
+\newblock \doi{10.1016/j.foodhyd.2025.111929}.
+\newblock URL \url{https://doi.org/10.1016/j.foodhyd.2025.111929}.
+
+\bibitem[Mercad\'e-Prieto et~al.(2012)Mercad\'e-Prieto, Allen, Zhang, York,
+  Preece, and Goodwin]{mercadeprieto2011failure}
+Ruben Mercad\'e-Prieto, Rachael Allen, Zhibing Zhang, David York, Jon~A.
+  Preece, and Ted~E. Goodwin.
+\newblock Failure of elastic-plastic core-shell microcapsules under
+  compression.
+\newblock \emph{AIChE Journal}, 58:\penalty0 2674--2681, 2012.
+\newblock \doi{10.1002/aic.12804}.
+\newblock URL \url{https://doi.org/10.1002/aic.12804}.
+
+\bibitem[Miyatake et~al.(2026)Miyatake, Yamada, Peng, and
+  Punpongsanon]{miyatake2026chewtect}
+Yamato Miyatake, Aoi Yamada, Huaishu Peng, and Parinya Punpongsanon.
+\newblock {ChewTect}: Designing temporal food texture via computational
+  molding.
+\newblock In \emph{Proceedings of the 2026 ACM Designing Interactive Systems
+  Conference (DIS)}, pages 3060--3073, 2026.
+\newblock \doi{10.1145/3800645.3812893}.
+\newblock URL \url{https://dl.acm.org/doi/pdf/10.1145/3800645.3812893}.
+
+\bibitem[Nov\'ak et~al.(2018)Nov\'ak, Boleslavsk\'a, Grof, Wan\v{e}k,
+  Zadra\v{z}il, Ber\'anek, et~al.]{novak2018virtual}
+Mat\v{e}j Nov\'ak, Tereza Boleslavsk\'a, Zden\v{e}k Grof, Adam Wan\v{e}k,
+  Ale\v{s} Zadra\v{z}il, Josef Ber\'anek, et~al.
+\newblock Virtual prototyping and parametric design of {3D}-printed tablets
+  based on the solution of inverse problem.
+\newblock \emph{AAPS PharmSciTech}, 19:\penalty0 3414--3424, 2018.
+\newblock \doi{10.1208/s12249-018-1176-z}.
+\newblock URL \url{https://doi.org/10.1208/s12249-018-1176-z}.
+
 \bibitem[Padhy et~al.(2026)Padhy, Chandrasekhar, and
   Mirzendehdel]{padhy2026pillcode}
 Rahul~Kumar Padhy, Aaditya Chandrasekhar, and Amir~M. Mirzendehdel.
@@ -62,6 +135,27 @@ Rahul~Kumar Padhy, Aaditya Chandrasekhar, and Amir~M. Mirzendehdel.
 \newblock \emph{Computer-Aided Design}, 199:\penalty0 104136, 2026.
 \newblock \doi{10.1016/j.cad.2026.104136}.
 \newblock URL \url{https://arxiv.org/abs/2512.09154}.
+
+\bibitem[Peltier et~al.(2026)Peltier, Mourabit, Coulibaly, Andriot, and
+  Trelea]{peltier2026digimouth}
+Caroline Peltier, O.~Mourabit, K.~Coulibaly, I.~Andriot, and I.~C. Trelea.
+\newblock Modeling aroma release during in vivo food oral processing using
+  digimouth.
+\newblock \emph{bioRxiv}, 2026.
+\newblock \doi{10.64898/2026.10.01.755679}.
+\newblock URL
+  \url{https://www.biorxiv.org/content/biorxiv/early/2026/10/07/2026.10.01.755679.full.pdf}.
+
+\bibitem[Sadovoy et~al.(2013)Sadovoy, Lomova, Antipina, Braun, Sukhorukov, and
+  Kiryukhin]{sadovoy2013lbl}
+Anton~V. Sadovoy, Maria~V. Lomova, Maria~N. Antipina, Norbert~A. Braun, Gleb~B.
+  Sukhorukov, and Maxim~V. Kiryukhin.
+\newblock Layer-by-layer assembled multilayer shells for encapsulation and
+  release of fragrance.
+\newblock \emph{ACS Applied Materials \& Interfaces}, 5:\penalty0 8948--8954,
+  2013.
+\newblock \doi{10.1021/am401871u}.
+\newblock URL \url{https://doi.org/10.1021/am401871u}.
 
 \bibitem[Sethian(1996)]{sethian1996fastmarching}
 James~A. Sethian.

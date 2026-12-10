@@ -121,7 +121,10 @@ def f_motivation():
 
 def f_representation():
     d = recipe("sequential")["design"]
-    f, ax = fig("right" if MODE == "slide" else "wide")
+    if MODE == "slide":
+        f, ax = fig("right")
+    else:   # drawn at its printed size (the report includes it unscaled), so the 8 pt labels stay 8 pt
+        F.style(); f, ax = plt.subplots(figsize=(4.3, 2.2))
     section(ax, d, theta=(0, 90))
     ax.set_xlim(-0.4, 15.2); ax.set_ylim(-1.0, 6.4)
     ys = np.linspace(6.0, 0.6, len(d)); angs = np.radians(np.linspace(75, 15, len(d)))
@@ -133,7 +136,7 @@ def f_representation():
             f"{h}\n{MATN[c['material']]}" + (f", {aro}" if aro else "")
         ax.plot([rm * np.cos(a), 6.7], [rm * np.sin(a), y], color=GR[1], lw=0.8)
         ax.plot(rm * np.cos(a), rm * np.sin(a), "o", color="black", ms=3)
-        ax.text(6.8, y, txt, fontsize=FT if MODE == "slide" else FT - 1, va="center", linespacing=0.95)
+        ax.text(6.8, y, txt, fontsize=FT, va="center", linespacing=0.95)
     ax.annotate("", (0, -0.5), (6, -0.5), arrowprops=dict(arrowstyle="<->", color="black"))
     ax.text(3, -0.6, "R = 6 mm", ha="center", va="top", fontsize=sm(2))
     save(f, "representation")
@@ -331,9 +334,25 @@ def f_results():
 
 
 def f_recipes():
-    f, axs = fig("full" if MODE == "slide" else "full", ncols=4)
-    for ax, t in zip(axs, TG):
-        r = recipe(t); section(ax, r["design"]); ax.set_title(f"{TN[t]}\nloss {r['loss']:.4f}", fontsize=sm(2))
+    if MODE != "slide":
+        f, axs = fig("full", ncols=4)
+        for ax, t in zip(axs, TG):
+            r = recipe(t); section(ax, r["design"]); ax.set_title(f"{TN[t]}\nloss {r['loss']:.4f}", fontsize=sm(2))
+        save(f, "recipes_all")
+        return
+    # slide: each recipe's half section above its predicted curves (exact solver) against the dashed target
+    sys.path.insert(0, f"{FAB}/sim")
+    import common as Cm, exact_bl as EB
+    f, axs = fig("full", nrows=2, ncols=4, gridspec_kw=dict(height_ratios=[1, 1.3]))
+    for k, t in enumerate(TG):
+        r = recipe(t); section(axs[0, k], r["design"]); axs[0, k].set_title(f"{TN[t]}\nloss {r['loss']:.4f}", fontsize=sm(2))
+        tt, Ct = target_curves(t); Cc = np.asarray(EB.exact_curves(r["design"], Cm.Problem(t).cfg)); a = axs[1, k]
+        for j, col in ((0, LIME), (1, LAV)):
+            a.plot(tt, Cc[:, j] / Ct[:, j].max(), color=col, lw=LW * 0.8)
+            a.plot(tt, Ct[:, j] / Ct[:, j].max(), color="black", lw=LW * 0.4, ls="--")
+        a.set_xlim(0, 45); a.set_ylim(0, 1.25); a.set_xticks([0, 20, 40]); a.set_xlabel("time (s)")
+        a.set_yticks([0, 1] if k == 0 else []); a.spines[["top", "right"]].set_visible(False)
+    axs[1, 0].set_ylabel("mouth air")
     save(f, "recipes_all")
 
 
@@ -484,17 +503,19 @@ def f_timing_map():
             ax.plot(r["tL"], r["delay"], "s", color=C["ours"], ms=ms, mec="none")
         else:
             ax.plot(r["tL"], r["delay"], "s", mfc="white", mec="black", ms=ms * 0.9, mew=1)
+    # the two named targets get their own markers, named in the legend, so no label covers a square
+    MK = {"proposal": ("D", 1.1), "sequential": ("*", 1.6)}
     for r in rows:
         if r["kind"] != "grid":
-            ax.plot(r["tL"], r["delay"], "*", color="black", mec="white", ms=ms * 1.6, zorder=5)
-            ax.annotate("proposal" if r["kind"] == "proposal" else "sequential target", (r["tL"], r["delay"]),
-                        (6, 6), textcoords="offset points", fontsize=sm(2),
-                        bbox=dict(fc="white", ec="none", pad=1))
+            mk, s = MK["proposal" if r["kind"] == "proposal" else "sequential"]
+            ax.plot(r["tL"], r["delay"], mk, color="black", mec="white", ms=ms * s, zorder=5)
     ax.set_xlabel("lime peak time (s)"); ax.set_ylabel("lavender delay (s)")
     from matplotlib.lines import Line2D
     h = [Line2D([], [], marker="s", color=C["ours"], ls="", ms=ms * 0.7, label="a 5-coat capsule passes"),
          Line2D([], [], marker="s", color="#BDBDBD", ls="", ms=ms * 0.7, label="proved impossible"),
-         Line2D([], [], marker="s", mfc="white", mec="black", ls="", ms=ms * 0.7, label="open")]
+         Line2D([], [], marker="s", mfc="white", mec="black", ls="", ms=ms * 0.7, label="open"),
+         Line2D([], [], marker="*", color="black", ls="", ms=ms * 1.1, label="sequential target"),
+         Line2D([], [], marker="D", color="black", ls="", ms=ms * 0.7, label="proposal's target")]
     ax.legend(handles=h, loc="center left", bbox_to_anchor=(1.01, 0.5), frameon=False, fontsize=sm(1))
     ax.grid(False)
     save(f, "timing_map")

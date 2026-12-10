@@ -26,7 +26,7 @@ peaks within 3 s (sim/runs/v2/e30/checkup.json, map_share 0.0005). Trial and err
 ## Problem statement
 items: problem
 seconds: 30
-math: \min_{x \in X}\; L(C(x;\theta),\, C^{*})
+math: \min_{x \in X}\; L(C(x;\theta),\, C^{*})\quad \mathrm{within}\ 3{,}500\ \mathrm{simulations}
 math: \mathrm{s.t.}\;\; h_k \geq 0.3\,\mathrm{mm},\;\; \sum_k h_k = 6\,\mathrm{mm},\;\; \sum_k q_{k,a} = Q_a
 table:
 | Symbol | Meaning |
@@ -37,7 +37,7 @@ notes:
 Find a capsule x, its coats, their materials and their aroma doses, whose simulated mouth-air curves C match the
 two target curves C* as closely as possible. Theta are the dissolution rates of the three materials, from the
 literature. Constraints: every coat at least 0.3 mm (what dip coating makes), the coats fill the 6 mm radius,
-and each aroma has a fixed total dose.
+and each aroma has a fixed total dose. Budget: 3,500 simulations per run.
 
 ## Input and output
 items: input-output
@@ -63,14 +63,14 @@ table:
 | Padhy et al., CAD 2026 | pill, hours, NRMSE 1% | seconds, 2 aromas |
 | Yoo et al., DDTR 2026 | lag 2.5–10 h | full timeline |
 | Carroll et al., patent 1984 | gum, 2–3 min, by hand | optimised |
-| Shen et al., Adv. Sci. 2026 | forward, R² 0.88 | inverse |
+| Meng et al., FH 2026 | order by emulsifier | designed |
 notes:
 Closest method: PILL-CoDe (Padhy et al., CAD 2026), differentiable phase-field design of a 2D pill for a drug
 release curve over hours, normalised RMSE 0.98% with several materials (p. 14). Yoo et al. 2026 set a capsule's
 lag by wall thickness, 2.5 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6), from an empirical fit. Timed-flavour gum
 (Carroll et al., US patent 4,485,118, 1984) releases a second flavour after 2 to 3 minutes, tuned by hand (p. 6).
-Shen et al. 2026 simulate aroma release forward only (R2 0.88, p. 19). Nobody reports our metric, a two-aroma
-timeline in seconds, so on slide 11 we run their design families and a PILL-CoDe-style method on our solver.
+Shen et al. 2026 simulate aroma release forward only (R2 0.88, p. 19). Meng et al. 2026 get two aromas in sequence from emulsifiers that break down in saliva at different rates, with no model. Nobody reports our metric, a two-aroma
+timeline in seconds, so on slide 13 we run their design families and a PILL-CoDe-style method on our solver.
 
 ## The design and its representation
 items: representation
@@ -187,10 +187,10 @@ bound shows lime cannot peak before about 3.7 s.
 ## Comparison to the state of the art
 items: comparison
 seconds: 50
-figure: figures/comparison_targets.png | as built we lose on burst to graded doses, with 4 doses per coat we win all four
+figure: figures/comparison_targets.png | we lose only on burst, to Padhy et al. 2026; with 4 doses per coat we win all four
 notes:
 Same exact solver, same budget, 10 seeds each (sim/runs/v2/e34/table.md). Dark blue: ours as built, light blue: 4
-doses per coat. Prior design families (sequential): mixed matrix 0.211, coated particle 0.110, ours 0.0137. Baselines: random and Sobol sampling
+doses per coat. Prior design families (sequential): mixed matrix 0.211, coated particle 0.110, our best recipe 0.0137 (median of 10 seeds 0.0138). Baselines: random and Sobol sampling
 with the same exact dose QP are 7 to 36% worse. CMA-ES without the QP has seeds 3 to 5 times worse. The
 PILL-CoDe-style gradient method, re-implemented on our solver, is 1.2 to 2.4 times worse on three targets but
 beats us on burst (0.021 vs 0.025). Why: its 20 shells carry 20 graded doses. With the same 20 dose regions
@@ -260,6 +260,28 @@ notes:
 225 sequential-type targets. Grey: the relaxation's f2 bound is under 50, so no concentric capsule can pass
 (all have lime peaking at or before 3.7 s). Blue: a 5-coat capsule passes. One open. The lavender delay never
 limits. The proposal's target passes with f2 59.6 and 75.0.
+
+## Backup: references
+table:
+| Mouth and model | State of the art | Search and scoring |
+| Wang et al., CRFS 2026 | Padhy et al., CAD 2026 | Hansen, arXiv 2016 |
+| Peltier et al., bioRxiv 2026 | Yoo et al., DDTR 2026 | FDA guidance 1997 |
+| Sethian, PNAS 1996 | Carroll et al., 1984 | Angeris et al., arXiv 2018 |
+| Shen et al., Adv. Sci. 2026 | Meng et al., FH 2026 | Angelopoulos et al., 2021 |
+notes:
+Full references (all downloaded in related-work/papers; the report cites 24 works).
+Padhy, R. K., Chandrasekhar, A., Mirzendehdel, A. M. PILL-CoDe: Inverse design of polypills via automatic differentiation for prescribed drug-release kinetics. Computer-Aided Design 199, 104136 (2026). doi:10.1016/j.cad.2026.104136
+Yoo, S.-D., An, Y., Kim, G., Shin, B. S., Shin, S. A multi-compartment pulsatile drug delivery system for sequential release: in vitro and in vivo evaluation. Drug Delivery and Translational Research 16, 3804-3816 (2026). doi:10.1007/s13346-026-02071-3
+Carroll, T. J., Feinerman, D., Huzinec, R. J., Piccolo, D. J. Gum composition with plural time releasing flavors and method of preparation. US Patent 4,485,118 (1984).
+Shen, C. et al. Multiscale Coupling From Mastication to Retronasal Aroma Perception: The PG-DTCFN Model and Multiphysics Simulation. Advanced Science 13 (2026). doi:10.1002/advs.76523
+Meng, W., Chen, J., Yang, K., Zhu, Y. Controlled oral destabilization of food emulsions for sequential aroma release and profiled flavour perception. Food Hydrocolloids 172, 111929 (2026). doi:10.1016/j.foodhyd.2025.111929
+Wang, Y. et al. Structural design dictates flavor release kinetics in potato chips: Unraveling the mechanism by integrated temporal sensory and chemical analysis. Current Research in Food Science 12, 101432 (2026). doi:10.1016/j.crfs.2026.101432
+Peltier, C., Mourabit, O., Coulibaly, K., Andriot, I., Trelea, I. C. Modeling aroma release during in vivo food oral processing using digimouth. bioRxiv (2026). doi:10.64898/2026.10.01.755679
+Sethian, J. A. A fast marching level set method for monotonically advancing fronts. PNAS 93(4), 1591-1595 (1996). doi:10.1073/pnas.93.4.1591
+U.S. FDA, CDER. Guidance for Industry: Dissolution Testing of Immediate Release Solid Oral Dosage Forms (1997).
+Hansen, N. The CMA Evolution Strategy: A Tutorial. arXiv:1604.00772 (2016).
+Angeris, G., Vučković, J., Boyd, S. Computational Bounds for Photonic Design. arXiv:1811.12936 (2018).
+Angelopoulos, A. N., Bates, S., Candès, E. J., Jordan, M. I., Lei, L. Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control. arXiv:2110.01052 (2021).
 
 ## Backup: every experiment, E0 to E35
 table:

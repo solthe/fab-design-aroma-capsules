@@ -18,9 +18,11 @@ the total mass of each aroma are fixed.
 
 The optimiser searches $\mathbf{z} \in [0,1]^{(K-1) + 3K}$, mapped to coats by
 \begin{equation}
-  \mathbf{w} = \operatorname{softmax}\bigl(6(z_1 - \tfrac12), \dots, 6(z_{K-1} - \tfrac12), 0\bigr), \qquad
+  \begin{gathered}
+  \mathbf{w} = \operatorname{softmax}\bigl(6(z_1 - \tfrac12), \dots, 6(z_{K-1} - \tfrac12), 0\bigr), \\
   h_k = t_{\min} + (R - K t_{\min})\, w_k, \qquad
   m_k = \operatorname*{arg\,max}_{j} z_{K-1+3(k-1)+j},
+  \end{gathered}
   \label{eq:encoding}
 \end{equation}
 and the doses are solved for each $(\mathbf{h}, \mathbf{m})$ (\cref{sec:optimization}). Every $\mathbf{z}$ gives a
@@ -33,7 +35,7 @@ which turned out to prevent thin coats on a thick core at $K \le 4$ (\cref{sec:a
 
 \begin{figure}[tbp]
   \centering
-  \includegraphics[width=0.62\linewidth]{figures/representation.pdf}
+  \includegraphics{figures/representation.pdf}
   \caption{The sequential recipe: a quarter section through the centre with each coat's thickness $h_k$, material
   (grey level) and aroma (blue dots: lime, light blue lines: lavender, with its share of the lavender total). The
   4.34\,mm isomalt coat carries no aroma and delays the core.}
@@ -110,7 +112,8 @@ retention $\kappa_{j,a}$ of the coat's material, and is cleared at rate $\lambda
 \end{equation}
 The literature rates are $v = (0.005, 0.080, 0.015)$\,mm/s and $c = (10, 1.25, 2.5)$ for isomalt, gelatin and cocoa
 butter, $\kappa = 0.2$ (lime) and 0.67 (lavender) in cocoa butter and 1 elsewhere, and $\lambda = 0.2$\,s$^{-1}$
-(sources in the repository's \texttt{PARAMS.md}). We integrate \cref{eq:mapping} exactly over 40 sub-steps per
+(sources in the repository's \texttt{PARAMS.md}; the digimouth model uses 0.15\,mm/s for gelatin gummy
+discs~\citep[p.~15]{peltier2026digimouth}, the top of the range we sample in \cref{sec:sim2real}). We integrate \cref{eq:mapping} exactly over 40 sub-steps per
 second and sample $C_a$ every second up to 60\,s. Because \cref{eq:mapping} is linear in the doses, the curve of any
 dose matrix is
 \begin{equation}
