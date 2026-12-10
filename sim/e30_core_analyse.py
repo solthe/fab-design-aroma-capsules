@@ -1,4 +1,4 @@
-"""E30 step 2 analysis: nominal-eater re-optimisation on the exact solver (runs/v2/e30/core/*.json).
+"""E30 step 2 analysis: nominal-eater re-optimization on the exact solver (runs/v2/e30/core/*.json).
 Re-tests H2 (loss roughly doubles per process step, E4) and H3 (knee at 4-5 coats, E6), reports the seed
 spread (E6b question: does one cmaes_bl run find the best basin?), whether graded doses within a coat help
 (nsub 4 vs 1), and writes the new recipes (best of 10 seeds, K = 5, t_min 0.3) to runs/v2/recipes_exact/.

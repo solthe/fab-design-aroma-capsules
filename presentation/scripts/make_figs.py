@@ -1,6 +1,6 @@
 """Figures for the final talk (mode 'slide', presentation/figures/) and report (mode 'report', report/figures/),
-drawn from the project's data at the size they are shown. Blue = our method, grey = baselines, black = state of the
-art / references / targets. Materials are drawn as greys (isomalt light, gelatin mid, cocoa butter dark); aroma
+drawn from the project's data at the size they are shown. Blue = our method, gray = baselines, black = state of the
+art / references / targets. Materials are drawn as grays (isomalt light, gelatin mid, cocoa butter dark); aroma
 as blue hatching (lime: dense blue dots, lavender: light-blue diagonal lines).
 
     python make_figs.py slide|report [names...]
@@ -110,7 +110,7 @@ def f_motivation():
     ax.plot(tt, Ct[:, 1] / Ct[:, 1].max(), color=LAV, lw=LW, ls="--")
     ax.annotate("lime first", (5, 1.0), (8, 1.12), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
     ax.annotate("lavender\n~11 s later", (23, 0.75), (25, 0.30), fontsize=FS, arrowprops=dict(arrowstyle="->", color="black"))
-    ax.set_xlabel("time in the mouth (s)"); ax.set_ylabel("aroma in mouth air\n(target, normalised)")
+    ax.set_xlabel("time in the mouth (s)"); ax.set_ylabel("aroma in mouth air\n(target, normalized)")
     ax.set_xlim(0, 60); ax.set_ylim(0, 1.25)
     img = plt.imread(f"{OUT}/capsule3d_render.png")
     al = img[..., 3] > 0.02; ys, xs = np.where(al); img = img[ys.min():ys.max() + 1, xs.min():xs.max() + 1]

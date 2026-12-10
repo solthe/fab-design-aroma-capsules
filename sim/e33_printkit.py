@@ -1,4 +1,4 @@
-"""E33: a ready-to-print kit for the concentric aroma capsules (moulds, silicone masters, a cut-away display
+"""E33: a ready-to-print kit for the concentric aroma capsules (molds, silicone masters, a cut-away display
 model, build sheets and web assets).
 
 Input  : runs/v2/recipes_exact/{target}_K5.json (falls back to runs/v2/recipes/, marked OLD SOLVER),
@@ -7,14 +7,14 @@ Input  : runs/v2/recipes_exact/{target}_K5.json (falls back to runs/v2/recipes/,
 Output : runs/v2/printkit/<target>/ {direct/, silicone/, model/, BUILD.md, recipe.json}, web/, checks.json, README.md.
 
 A capsule is built from the inside out: stage 0 = the core sphere, stage s = coat s cast around the stage s-1
-part in a two-part spherical cavity of the coat's outer diameter. Every mould is built with manifold3d
+part in a two-part spherical cavity of the coat's outer diameter. Every mold is built with manifold3d
 (exact mesh booleans; output is manifold by construction) and checked again with trimesh (watertight,
 consistent winding), for cavity volume (assembled halves, measured from the meshes) and for overhangs in
 the print orientation (faces steeper than 45 deg that are not on the bed would need support).
 
 Geometry conventions (mm): capsule radius R = 6; coat k from the surface spans depth [d0, d1], so its outer
 radius is R - d0. Spheres are tessellated with a radius scaled so the faceted volume equals the ideal
-sphere volume (volume-preserving tessellation), so cavity volume errors measure the mould, not the facets.
+sphere volume (volume-preserving tessellation), so cavity volume errors measure the mold, not the facets.
 
 usage: python e33_printkit.py   (needs manifold3d + trimesh, pip-installed into the aroma env for E33)
 """
@@ -69,7 +69,7 @@ COL_ARO = dict(lime="#7CC242", lavender="#9B6FD6")
 class P:
     wall: float = 3.0          # side wall around the cavity (>= 2 mm)
     back: float = 3.0          # material behind the cavity pole (flat back)
-    min_box: float = 22.0      # smallest mould block (handling)
+    min_box: float = 22.0      # smallest mold block (handling)
     pin_d: float = 3.0
     pin_h: float = 3.0
     pin_clear: float = 0.3     # diametral clearance of the pin holes (FDM); 0.15 for resin
@@ -167,9 +167,9 @@ def to_hex(c):
     return "#" + "".join(f"{int(round(255 * min(1, max(0, v)))):02X}" for v in c)
 
 
-# ---------------------------------------------------------------- moulds
+# ---------------------------------------------------------------- molds
 def mould(r_out, r_core, material, stage, p=PP):
-    """Two-half mould for a sphere of radius r_out around a core of radius r_core (0 for the core stage).
+    """Two-half mold for a sphere of radius r_out around a core of radius r_core (0 for the core stage).
     Returns dict with print-oriented half A (bottom: pins, needle hole, standoffs), half B (top: pin holes,
     sprue, vent, standoffs), the assembled halves, cavity check and metadata."""
     s, _ = ALLOW[material]
@@ -177,7 +177,7 @@ def mould(r_out, r_core, material, stage, p=PP):
     W = max(p.min_box, 2 * rc + 2 * p.wall + 2 * (p.pin_d + 2.0))
     H = rc + p.back
     n = nseg(rc)
-    a = W / 2 - p.pin_d / 2 - 1.5                      # pin centres (diagonal corners)
+    a = W / 2 - p.pin_d / 2 - 1.5                      # pin centers (diagonal corners)
     gap = rc - r_core
     cav = vsphere(rc, n)
     sprue_d = min(float(np.clip(0.5 * rc, p.sprue_min, p.sprue_max)), rc)      # never wider than half the cavity
@@ -227,7 +227,7 @@ def mould(r_out, r_core, material, stage, p=PP):
     for i in range(stage + 1):
         B = B - cyl(a - 2.5 * (i + 1) + 1.0, a, -0.1, 0.6, 1.2, n=12)
     if stage > 0 and not (okA or okB):
-        centring.append("no standoffs fit (core or gap too small): centre on the needle only")
+        centring.append("no standoffs fit (core or gap too small): center on the needle only")
     # --- cavity check from the assembled meshes
     shell = box(-W / 2, W / 2, -W / 2, W / 2, -H, H) - (A + B)
     cavity = shell ^ vsphere(rc * 1.01 + 0.002, 128)          # 1% margin keeps sprue/vent stubs negligible
@@ -241,7 +241,7 @@ def mould(r_out, r_core, material, stage, p=PP):
                                 err_without_standoffs_pct=round(100 * (vc + v_posts_in - v_ideal) / v_ideal, 3),
                                 cavity_vs_nominal_coat_sphere_pct=round(100 * (vc - 4 / 3 * math.pi * r_out ** 3)
                                                                         / (4 / 3 * math.pi * r_out ** 3), 3))
-    meta["centring"] = centring or ["core stage: nothing to centre"]
+    meta["centring"] = centring or ["core stage: nothing to center"]
     A_print = A.translate((0, 0, H))                    # back on the bed, parting face up (cavity opens up)
     B_print = B.rotate((180, 0, 0)).translate((0, 0, H))
     return dict(A=A_print, B=B_print, A_asm=A, B_asm=B, meta=meta, W=W, H=H, rc=rc, n=n,
@@ -315,8 +315,8 @@ def shells_model(radii_pairs, scale=4.0, cut="half"):
 
 
 def write_3mf(bodies, names, colours, path):
-    """3MF with one coloured mesh object per body and a parent object holding them as components (slicers
-    import it as one multi-part object; assign one filament per colour)."""
+    """3MF with one colored mesh object per body and a parent object holding them as components (slicers
+    import it as one multi-part object; assign one filament per color)."""
     objs, comps = [], []
     mats = "".join(f'<base name="{nm}" displaycolor="{to_hex(c)}FF"/>' for nm, c in zip(names, colours))
     for i, b in enumerate(bodies):
@@ -382,19 +382,19 @@ def stages_of(design):
 def method_for(t, stage, material, r_out):
     if stage == 0:
         if 2 * r_out < 3.0:
-            return ("core", "drop-form or resin/silicone mould",
-                    f"a {2 * r_out:.2f} mm core is below FDM resolution: cast it in a resin-printed or silicone mould, or "
+            return ("core", "drop-form or resin/silicone mold",
+                    f"a {2 * r_out:.2f} mm core is below FDM resolution: cast it in a resin-printed or silicone mold, or "
                     "form it as a drop (gelatin: drip warm solution into chilled oil; cocoa butter/isomalt: a drop on a "
                     "cold non-stick sheet, then roll) and check the diameter [ASSUMPTION: technique choice]")
-        return ("core", "cast", "cast the core sphere in the stage-0 mould")
+        return ("core", "cast", "cast the core sphere in the stage-0 mold")
     if t >= 1.0:
-        return ("cast", "cast", "cast around the previous stage in this stage's mould")
+        return ("cast", "cast", "cast around the previous stage in this stage's mold")
     if t >= 0.5:
-        return ("cast or dip", "cast (resin/silicone mould) or dip",
-                "thin enough that a printed FDM mould is too coarse: cast in a resin-printed or silicone mould, or dip-coat "
-                "and use the mould cavity as a go/no-go gauge")
-    return ("dip", "dip coat; mould = gauge",
-            "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: "
+        return ("cast or dip", "cast (resin/silicone mold) or dip",
+                "thin enough that a printed FDM mold is too coarse: cast in a resin-printed or silicone mold, or dip-coat "
+                "and use the mold cavity as a go/no-go gauge")
+    return ("dip", "dip coat; mold = gauge",
+            "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, molding ~1.2 mm]: "
             "dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)")
 
 
@@ -525,16 +525,16 @@ def write_build_md(tn, rec, path, solver, rows, pred, d, tot, names, cols):
          "`sim/fabricate.py` (E7: isomalt 1.45, gelatin 1.25, cocoa butter 0.91 g/cm^3); a hydrated gelatin gel is closer",
          "to ~1.05 g/cm^3 [ASSUMPTION], so weigh a blank gelatin sphere first and rescale the gelatin masses.",
          f"Aroma: {AROMA_TOTAL_MG[0]} mg lime + {AROMA_TOTAL_MG[1]} mg lavender per capsule (E7 convention), on a pure-compound basis",
-         "(d-limonene / linalool); scale by the assay of the flavour oil you use.", "",
-         "## Two ways to make the moulds", "",
+         "(d-limonene / linalool); scale by the assay of the flavor oil you use.", "",
+         "## Two ways to make the molds", "",
          "1. **Food-safe (recommended): silicone from printed masters.** Print `silicone/*_master_A.stl`, `*_master_B.stl` and",
          "   `*_frame.stl` (PLA, PETG or resin; 0.1-0.2 mm layers; sand or coat the dome smooth). Put the frame over master A,",
          "   pour degassed food-grade platinum-cure silicone (rated for food contact, e.g. compliant with FDA 21 CFR 177.2600,",
-         "   and for >= 150 C if the stage is isomalt) to the frame top, cure, demould. Repeat on master B (it carries the sprue",
+         "   and for >= 150 C if the stage is isomalt) to the frame top, cure, demold. Repeat on master B (it carries the sprue",
          "   and vent rods). The two silicone halves are identical in their keys (bump + dimple), so either one mates with the",
          "   other when flipped. Printed plastic is porous and scratches; do not use it in repeated food contact.",
          "   Platinum silicone shrinks < 0.1% linear [ASSUMPTION: typical datasheet value].",
-         "2. **Quick prototype: print the mould directly** (`direct/*_half_A.stl`, `*_half_B.stl`). Only for one-off tests with",
+         "2. **Quick prototype: print the mold directly** (`direct/*_half_A.stl`, `*_half_B.stl`). Only for one-off tests with",
          "   food you do not eat. PLA softens near 60 C and PETG near 80 C, so neither takes isomalt (120-130 C); use a",
          "   high-temperature resin or the silicone path for isomalt. Both halves print flat back down, parting face up, no",
          "   supports (checked: no overhang > 45 deg off the bed). Half A has the pins, the needle hole and the lower",
@@ -543,7 +543,7 @@ def write_build_md(tn, rec, path, solver, rows, pred, d, tot, names, cols):
          "Cavity diameters include a linear shrinkage allowance per material: " +
          "; ".join(f"**{k}** +{100 * v[0]:.1f}% ({v[1]})" for k, v in ALLOW.items()) + ".",
          "FDM holes and cavities print ~0.1-0.2 mm undersize and resin ~0.05 mm, which is larger than these allowances for",
-         "small parts: print the stage's mould, cast one blank sphere, measure it, and correct the scale in the slicer.", "",
+         "small parts: print the stage's mold, cast one blank sphere, measure it, and correct the scale in the slicer.", "",
          "## Bill of materials (per capsule)", "",
          "| stage | coat (from surface) | material | aroma | outer D mm | thickness mm | volume mm^3 | mass mg | lime mg (share) | lavender mg (share) | conc. mg aroma / g |",
          "|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -569,11 +569,11 @@ def write_build_md(tn, rec, path, solver, rows, pred, d, tot, names, cols):
               + (f" around the {2 * r['r_in']:.3f} mm stage-{r['stage'] - 1} part" if r['stage'] else "") + f"); "
               f"cavity D = {r['cavity_d']:.3f} mm (allowance +{100 * r['allowance']:.1f}%).",
               f"- Method: **{r['method'][1]}**. {r['method'][2]}.",
-              f"- Mould: `{f[0]}` + `{f[1]}` (direct) or silicone from `{f[2]}`, `{f[3]}`, `{f[4]}`"
+              f"- Mold: `{f[0]}` + `{f[1]}` (direct) or silicone from `{f[2]}`, `{f[3]}`, `{f[4]}`"
               f" (about {r['silicone_ml']:.0f} mL silicone per half); block {r['block'][0]:.0f} x {r['block'][1]:.0f} x {r['block'][2]:.1f} mm."
               + (f" Isomalt cup alternative: `{f[5]}`." if len(f) > 5 else ""),
               f"- Material prep: {PROCESS[r['material']]['prep']}; pour: {PROCESS[r['material']]['pour']}.",
-              f"- Centring: {'; '.join(r['centring'])}.",
+              f"- Centering: {'; '.join(r['centring'])}.",
               f"- Set: {PROCESS[r['material']]['set']}.",
               f"- Check: weigh the part, expect +{r['mass_mg']:.1f} mg (cumulative {r['cum_mass_mg']:.1f} mg, density-dependent); "
               f"calipers: D = {r['outer_d']:.3f} mm, {fmt_tol(r['tol_mm'])} mm for timing (onsets +-1 s), and the coat within "
@@ -616,14 +616,14 @@ def write_build_md(tn, rec, path, solver, rows, pred, d, tot, names, cols):
             L += [f"The pre-registered stage C comparison (`sim/{lp}`, 128 eaters): lavender onset "
                   f"{'/'.join(f'{v:.1f}' for v in j['eaters_p10_p50_p90']['onset_lav'])} s (p10/p50/p90); vs gelatin speed "
                   + ", ".join(f"{k}x: {v['onset_s'][1]:.1f} s" for k, v in j["vs_v_gel"].items()) + ".", ""]
-    L += ["## Display model (4x, multi-colour FDM)", "",
-          f"`model/{tn}_cutaway_x4.3mf`: the capsule at 4x (48 mm) cut in half, one body per coat, coloured by material",
-          "and aroma; the same bodies as separate STLs in `model/`. Load the 3MF as one multi-part object, give each colour",
-          "a filament, print flat (cut) face down, no supports. Colour key:", "",
-          "| coat | body | colour |", "|---|---|---|"]
+    L += ["## Display model (4x, multi-color FDM)", "",
+          f"`model/{tn}_cutaway_x4.3mf`: the capsule at 4x (48 mm) cut in half, one body per coat, colored by material",
+          "and aroma; the same bodies as separate STLs in `model/`. Load the 3MF as one multi-part object, give each color",
+          "a filament, print flat (cut) face down, no supports. Color key:", "",
+          "| coat | body | color |", "|---|---|---|"]
     for k, (nm, c) in enumerate(zip(names, cols)):
         L.append(f"| {k + 1} | {nm} | {to_hex(c)} |")
-    L += ["", "Material base colours: " + ", ".join(f"{k} {v}" for k, v in COL_MAT.items()) + "; aroma tints: " +
+    L += ["", "Material base colors: " + ", ".join(f"{k} {v}" for k, v in COL_MAT.items()) + "; aroma tints: " +
           ", ".join(f"{k} {v}" for k, v in COL_ARO.items()) + " (tint strength grows with the coat's share of that aroma).", ""]
     open(f"{d}/BUILD.md", "w").write("\n".join(L))
 
@@ -733,25 +733,25 @@ def e31_models(checks, web_index):
 def write_readme(summary, checks, e31):
     sm = checks["summary"]
     L = ["# E33 print kit for the timed aroma capsules", "",
-         "Generated by `sim/e33_printkit.py` (moulds, masters, models, build sheets), `sim/e33_predict.py` (release timing and",
+         "Generated by `sim/e33_printkit.py` (molds, masters, models, build sheets), `sim/e33_predict.py` (release timing and",
          "build tolerances, `predictions.json`) and `sim/e33_figs.py`. Notes and assumptions: `sim/runs/v2/E33_PRINTKIT_NOTE.md`.", "",
          "Each capsule (12 mm, 5 concentric coats) is built from the inside out: cast the core, then cast or dip each coat",
-         "around the previous part, one mould per coat. Start with the build sheet.", "",
+         "around the previous part, one mold per coat. Start with the build sheet.", "",
          "| recipe | build sheet | whole kit (zip) | capsule mass |", "|---|---|---|---|"]
     for tn, rows in summary.items():
         L.append(f"| {tn.replace('_', ' ')} | [{tn}/BUILD.md]({tn}/BUILD.md) | [{tn}_kit.zip]({tn}_kit.zip) | {rows[-1]['cum_mass_mg']:.0f} mg |")
     L += ["", "Per recipe folder:", "",
           "- `silicone/` **food-safe path (recommended)**: printed masters (`*_master_A.stl`, `*_master_B.stl`) and a pouring",
-          "  frame (`*_frame.stl`) for casting two food-grade platinum-silicone mould halves per stage;",
-          "- `direct/` quick-test path: the two mould halves printed directly (`*_half_A.stl` with pins, needle hole and",
+          "  frame (`*_frame.stl`) for casting two food-grade platinum-silicone mold halves per stage;",
+          "- `direct/` quick-test path: the two mold halves printed directly (`*_half_A.stl` with pins, needle hole and",
           "  standoffs; `*_half_B.stl` with pin holes, sprue, vent and standoffs), plus an isomalt cup plug where useful.",
           "  Printed plastic is not food-safe for repeated contact, and PLA/PETG cannot take molten isomalt;",
-          "- `model/` a 4x cut-away teaching model, one body per coat (STL each, and a coloured multi-body 3MF);",
+          "- `model/` a 4x cut-away teaching model, one body per coat (STL each, and a colored multi-body 3MF);",
           "- `recipe.json` every number on the build sheet.", "",
           "File names: `stage<k>_<material>_D<outer diameter mm>_...`; stage 0 is the core.", "",
           f"Checks (`checks.json`): {sm['meshes_ok']}/{sm['meshes']} meshes watertight, consistently wound, manifold and (for",
           "printed parts) free of > 45 deg overhangs off the bed; assembled cavity volume within "
-          f"{sm['max_abs_cavity_err_pct']:.2f}% of the intended sphere for all {sm['cavities']} moulds.", "",
+          f"{sm['max_abs_cavity_err_pct']:.2f}% of the intended sphere for all {sm['cavities']} molds.", "",
           "`web/`: compact JSON per recipe for a three.js viewer, GLB models (< 300 KB each), and `web/index.json`."]
     if e31:
         L += ["", "`e31/`: display models of the non-concentric E31b designs (" + ", ".join(e31) + "); these are printed,",

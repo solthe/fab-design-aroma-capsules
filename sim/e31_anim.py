@@ -25,7 +25,7 @@ MCOL = np.array([matplotlib.colors.to_rgb(c) for c in ("#e8d9a8", "#f2a6a6", "#7
 
 
 def section_rgb(T, mat, reg, dose, t, ax_i, idx):
-    """Section of the field at index idx along axis ax_i; colour = material, tinted by the region's dominant aroma."""
+    """Section of the field at index idx along axis ax_i; color = material, tinted by the region's dominant aroma."""
     sl = [slice(None)] * 3; sl[ax_i] = idx; sl = tuple(sl)
     Tm, M, Rg = T[sl], mat[sl], reg[sl]
     img = np.ones(Tm.shape + (3,))

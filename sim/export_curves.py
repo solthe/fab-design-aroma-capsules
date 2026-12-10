@@ -1,7 +1,7 @@
 """Export release curves of representative designs -> runs/v2/curves.json (for figures and the web page).
 
 For each target: the target curves, and the as-built curves of seed 0 of
-  topo      checkpoint method E (voxel topology optimisation)
+  topo      checkpoint method E (voxel topology optimization)
   cmaes     CMA-ES over 6 hard shells
   cmaes_bl  CMA-ES + exact aroma placement (ours)
 all at the 3500-FSE budget, simulated without the design filter (as built).

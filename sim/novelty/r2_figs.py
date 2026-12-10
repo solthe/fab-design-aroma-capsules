@@ -1,4 +1,4 @@
-"""Draft figures for round 2 (course style: white background, blue = our designs, grey = bounds / rest, black
+"""Draft figures for round 2 (course style: white background, blue = our designs, gray = bounds / rest, black
 accents). Model-only results; every figure says so.
 Input: runs/v2/novelty/{n1_nominal, r2_bnb_*, r2_verify, r2_map_*}.json
 Output: runs/v2/novelty/fig_r2_certificate.png, fig_r2_timing_map.png"""

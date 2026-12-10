@@ -1,12 +1,12 @@
 """E8: re-simulate final shell designs with two independent solvers (no shared code with aroma_sim).
 
-  main      aroma_sim (Godunov level-set time stepping), the simulator every optimiser used
+  main      aroma_sim (Godunov level-set time stepping), the simulator every optimizer used
   eikonal   indep/eikonal.py: the same physics solved as a static arrival-time (eikonal) problem
-            with a 16-neighbour label-correcting solver, sharp bite at 3 s, h = 0.1 mm
+            with a 16-neighbor label-correcting solver, sharp bite at 3 s, h = 0.1 mm
   ca+diff   indep/hifi_ca.py: cellular-automaton erosion (explicit, dt 0.02 s) PLUS aroma diffusion
             inside hydrated gelatin (D = 5e-10 m^2/s) and leakage ahead of the front
-If a design only works because of an artefact of the main simulator, it fails here.
-Mouth air: eikonal/CA output I (rate-normalised) relates to aroma_sim's C by C = I / lam.
+If a design only works because of an artifact of the main simulator, it fails here.
+Mouth air: eikonal/CA output I (rate-normalized) relates to aroma_sim's C by C = I / lam.
 """
 import json, sys, glob
 import numpy as np

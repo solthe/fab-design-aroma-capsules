@@ -13,7 +13,7 @@ Eaters: the foam speed scales with each eater's gelatin speed; the blend interpo
 
 usage: python e32_palette.py run TARGET PALETTE SEED -> runs/v2/e32/pal/{t3}_{palette}_s{seed}.json
        python e32_palette.py grad -> runs/v2/e32/pal_grad.json: d(loss*)/d log(rate) of the E30 recipes (doses
-             re-optimised, envelope theorem): which material property would pay off to engineer."""
+             re-optimized, envelope theorem): which material property would pay off to engineer."""
 import json, sys, time, os
 import numpy as np
 import jax, jax.numpy as jnp
@@ -128,7 +128,7 @@ def grad():
         l0, m0 = J(p0)
         g = jax.grad(lambda p: J(p, m0)[0])(p0)
         names = ["v_iso", "v_gel", "v_cb", "c_iso", "c_gel", "c_cb", "lam", "t_bite"]
-        # check against re-optimised finite difference (+-5%)
+        # check against re-optimized finite difference (+-5%)
         fd = []
         for i in range(8):
             e = np.zeros(8); e[i] = 0.05

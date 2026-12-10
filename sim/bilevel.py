@@ -1,4 +1,4 @@
-"""Bilevel design: exact convex aroma placement inside a gradient material optimiser (NEW in v2).
+"""Bilevel design: exact convex aroma placement inside a gradient material optimizer (NEW in v2).
 
 Observation. With the material field fixed, each region r (a shell, a bead or a voxel) has a fixed
 dissolution history: the fraction F_r(t) of its solid that is gone at time t. Aroma leaves with the
@@ -61,7 +61,7 @@ def response(mat_logits, regions, cfg, grid, sub=4):
 
 
 def place_aroma(G, Ct, dt, amounts, iters=500):
-    """Exact convex QP: masses m (R, 2) >= 0, sum_r m[:, i] = amount_i, minimising curve_loss."""
+    """Exact convex QP: masses m (R, 2) >= 0, sum_r m[:, i] = amount_i, minimizing curve_loss."""
     R = G.shape[0]
 
     def loss_i(m, i):
@@ -97,7 +97,7 @@ def place_aroma(G, Ct, dt, amounts, iters=500):
 
 
 def aroma_logits_from_masses(m, regions, grid, beta=8.0):
-    """Per-cell aroma logits that reproduce masses m (R, 2) in the simulator's normalisation."""
+    """Per-cell aroma logits that reproduce masses m (R, 2) in the simulator's normalization."""
     w0 = grid["phi0"] * grid["Vw"]
     vol_r = jnp.einsum("rnz,nz->r", regions, w0) + 1e-12
     conc = jnp.einsum("rnz,ra->anz", regions, m / vol_r[:, None])     # mass per volume, (2, nr, nz)

@@ -1,6 +1,6 @@
-"""E19: design the calibration sweet (Bayesian optimal experimental design).
+"""E19: design the calibration candy (Bayesian optimal experimental design).
 
-The size chart (E13, E13b) assumes a 1-minute calibration sweet reads gelatin speed v_gel (and the
+The size chart (E13, E13b) assumes a 1-minute calibration candy reads gelatin speed v_gel (and the
 mouth clearance lam) with 10% error. Here we design that probe. Observable: for each aroma, the times
 the mouth-air concentration rises above and falls below a fixed absolute detection threshold
 ("I smell lime now" / "lime is gone"), with Gaussian timing noise sigma = 1 s; censored at 60 s.
@@ -12,7 +12,7 @@ the posterior over the bank is p(theta_m | y) ~ N(y | y_m, sigma^2) (the true dr
 nested Monte Carlo (Rainforth et al. 2018; review Rainforth, Foster, Ivanova & Bickford Smith,
 Stat. Sci. 2024). We report the posterior SD of log v_gel and log lam (about relative SD) and the
 NMC estimate of the EIG on all rates. The design objective is the posterior variance of (log v_gel,
-log lam) scaled by the success thresholds (10% and 20%), minimised by CMA-ES over the probe.
+log lam) scaled by the success thresholds (10% and 20%), minimized by CMA-ES over the probe.
 
 Probe: 3 coats + core on the 6 mm sphere, each with a material (isomalt / gelatin / cocoa butter)
 and a lime / lavender loading. Baselines: a plain gelatin sphere with lime throughout ("gelatin
@@ -130,7 +130,7 @@ if __name__ == "__main__":
         import glob
         probes = dict(baselines())
         for f in sorted(glob.glob("runs/v2/e19_opt_s*.json")):
-            probes["optimised " + f.split("_")[-1][:-5]] = json.load(open(f))["desc"]
+            probes["optimized " + f.split("_")[-1][:-5]] = json.load(open(f))["desc"]
         res = {}
         for name, desc in probes.items():
             s = PM.score(desc); res[name] = dict(desc=desc, **s)

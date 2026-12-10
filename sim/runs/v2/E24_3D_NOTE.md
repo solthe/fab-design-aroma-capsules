@@ -19,7 +19,7 @@ validation and before any fracture run.
 |---|---|---|
 | V1 | 3D released fraction within 0.005 of the closed form at dx <= 0.1 mm; first-order convergence | **pass** (0.0035 at dx 0.1; error halves per halving) |
 | V2 | 3D loss on the 5-coat recipes changes by < 0.001 between the two finest grids | **pass** (<= 0.0001) |
-| V3a | \|loss_3D - loss_2D\| < 0.003 against `aroma_sim` **as used by the optimisers** (dx 0.15) | **FAIL** (max 0.019, median 0.009; onsets up to 6.2 s apart) |
+| V3a | \|loss_3D - loss_2D\| < 0.003 against `aroma_sim` **as used by the optimizers** (dx 0.15) | **FAIL** (max 0.019, median 0.009; onsets up to 6.2 s apart) |
 | V3b | same, against the converged axisymmetric reference (independent 2D eikonal solver, h 0.05) | **pass** (max 0.0014; onsets within 0.19 s) |
 | D1 | a clean fracture at the bite moves the inner aroma's onset by > 2 s, or the loss by > 0.01, in >= half of 8 designs | **pass** (onset moves 7-14 s in 8/8 with ONE plane; loss +0.01 or more in 4/8) |
 
@@ -33,7 +33,7 @@ released-air fraction are identical by construction.
 **Input.** A voxel grid at cell size dx covers the 12 mm capsule (R = 6 mm sphere, anti-aliased surface,
 the same `phi0` rule as `aroma_sim`). Each voxel holds:
 - one material index m (isomalt, gelatin or cocoa butter: what a multi-material printer deposits);
-- two aroma loadings (lime, lavender), each normalised so every design carries the same total mass.
+- two aroma loadings (lime, lavender), each normalized so every design carries the same total mass.
 
 The rates are `literature_config`, not re-fitted:
 - sucking speeds v_m = 0.005 / 0.080 / 0.015 mm/s;
@@ -48,9 +48,9 @@ g_m(t) = 1 + (chew_m - 1) sigmoid((t - 3)/0.25).
 - *Time warp.* The speed depends on time, but only through a per-material factor. In each voxel's own warped
   clock W_m(t) = integral of g_m (closed form, softplus) the equation is a static eikonal equation,
   |grad W_m(T)| = 1/v_m. So the smooth bite is exact, with no time stepping. `indep/eikonal.py` does the same
-  thing for a sharp bite via exact piecewise edge costs; here it is generalised to the smooth bite and
+  thing for a sharp bite via exact piecewise edge costs; here it is generalized to the smooth bite and
   per-material clocks.
-- *Solver.* Neighbour times are mapped into the voxel's clock and the 3D Godunov upwind quadratic is solved.
+- *Solver.* Neighbor times are mapped into the voxel's clock and the 3D Godunov upwind quadratic is solved.
   The result is mapped back with W_m^-1 (6 Newton steps). Jacobi iterations run until nothing changes
   (about 2 x cells across, convergence-checked in a `while_loop`).
 - *Sources.* The outer surface starts at depth/v. A fracture plane becomes a source at the bite time.
@@ -71,14 +71,14 @@ simply {T > t} (used for the slices and the animation).
 - **Arrival time, not time-stepping a level set.** One static solve gives the whole history. Any output
   time resolution is free, a crack is just one more source term, and the field is what the rendering and
   the fabrication check need. A level-set time-stepper would need more than 1200 steps at a CFL-limited dt.
-- **Godunov 6-neighbour update, not a 26-neighbour graph (Dijkstra / min-plus).** Graph distances on any
+- **Godunov 6-neighbor update, not a 26-neighbor graph (Dijkstra / min-plus).** Graph distances on any
   finite stencil have a direction-dependent "metrication" bias that does not shrink with dx (several % for
-  26 neighbours). The Godunov update is exact for plane fronts in every direction and converges at O(h).
+  26 neighbors). The Godunov update is exact for plane fronts in every direction and converges at O(h).
   Measured: first order, error halves per halving of dx (V1).
 - **Hard materials per voxel.** This is what is fabricated. It is not differentiable in the material;
   see the next steps.
 - **Mirror symmetry option (octant / quarter / half).** It is exact (octant vs full domain: 3e-7 relative
-  difference) and 8x / 4x / 2x cheaper. Used for concentric designs and centred cracks; the off-centre crack
+  difference) and 8x / 4x / 2x cheaper. Used for concentric designs and centered cracks; the off-center crack
   uses a quarter domain.
 - **Resolution: dx = 0.1 mm for design work, 0.05 mm for reported numbers.** On the 24 designs, dx 0.1 is
   within 0.0006 loss / 0.26 s onset / 1.3 f2 points of dx 0.025, at 0.1 s per forward run. Even dx 0.2
@@ -119,7 +119,7 @@ dx 0.025 is 113 M voxels.
 
 | 2D reference | max \|d loss\| | median | max \|d onset\| (s) | max \|d f2\| |
 |---|---|---|---|---|
-| `aroma_sim` dx 0.15 (the optimisation grid) | 0.0194 | 0.0088 | 6.18 | 11.9 |
+| `aroma_sim` dx 0.15 (the optimization grid) | 0.0194 | 0.0088 | 6.18 | 11.9 |
 | `aroma_sim` dx 0.05 | 0.0206 | 0.0056 | 3.06 | 14.6 |
 | `aroma_sim` dx 0.0125 | 0.0117 | 0.0019 | 1.09 | 5.8 |
 | independent 2D eikonal (`indep/`), h 0.1 | 0.0026 | 0.0003 | 0.47 | 3.4 |
@@ -128,7 +128,7 @@ dx 0.025 is 113 M voxels.
 **Finding: the reference simulator has an error.** `aroma_sim` is a first-order upwind scheme on the
 volume fraction phi. Its numerical diffusion (about v dx / 2) smears the front over sqrt(v dx t), roughly
 0.35 mm by 10 s at dx 0.15. A buried aroma layer therefore starts releasing **3 s early** at the
-optimisation grid, and the error converges only slowly (still 0.4 s at dx 0.0125). Two solvers that share no
+optimization grid, and the error converges only slowly (still 0.4 s at dx 0.0125). Two solvers that share no
 code (3D arrival time; 2D eikonal) agree with each other within 0.0014 loss and with the analytic layer
 onset within 0.05 s.
 
@@ -155,12 +155,12 @@ is a smaller perturbation. Both are supported by `aroma3d` (`exposed=` mask, arb
 are left as next steps.
 
 **Setup.** At t_bite = 3 s the capsule splits along clean planes through every material: one plane through
-the centre (half), two planes (quarter), three planes (octant), or one plane 2 mm off-centre. The faces are
+the center (half), two planes (quarter), three planes (octant), or one plane 2 mm off-center. The faces are
 free surfaces from then on, with the same chew factors. Designs: the four 5-coat recipes and the best
 cmaes_bl design per target (dx 0.05). For each case we also re-run the exact convex dosing with the cracked
 responses (coats fixed) to see whether dosing can absorb a known crack.
 
-| target / design | intact (= 2D assumption) | half | quarter | octant | off-centre | inner-aroma onset, intact -> half (s) |
+| target / design | intact (= 2D assumption) | half | quarter | octant | off-center | inner-aroma onset, intact -> half (s) |
 |---|---|---|---|---|---|---|
 | sequential recipe | 0.022 (f2 56/71) | 0.023 (56/64) | 0.036 | 0.054 | 0.023 | 14.3 -> 6.4 |
 | lavender_first recipe | 0.034 (67/62) | 0.034 (51/62) | 0.076 | 0.129 | 0.032 | 19.2 -> 5.6 |
@@ -172,7 +172,7 @@ responses (coats fixed) to see whether dosing can absorb a known crack.
 | alternating cmaes_bl s3 | 0.018 | **0.099** | 0.145 | 0.179 | 0.060 | 15.1 -> 5.4 |
 
 - **How wrong is the 2D bite model, and when?** The outer aroma (0-10 s) is unaffected, with deviation
-  below 3% of its peak. Everything buried is wrong from the crack onwards. The inner aroma appears 7-14 s
+  below 3% of its peak. Everything buried is wrong from the crack onward. The inner aroma appears 7-14 s
   early, as a slow shoulder from 3 s fed by the crack faces, and its peak is about 17% lower with one crack
   and about 45% lower with three. The largest deviation is at 11-23 s, which is exactly the window the sequential, lavender-first and alternating
   targets reward. Alternating's late lime pulse (about 40 s) loses up to 85% of its peak.
@@ -181,9 +181,9 @@ responses (coats fixed) to see whether dosing can absorb a known crack.
   one crack, because the cumulative term forgives early leakage. But their inner-aroma f2 drops by
   7-22 points, and lavender_first lime falls to 50-51, at the pass line. With two cracks only the sequential
   designs still pass f2 (borderline, 50-53); with three cracks every design fails.
-- **Can dosing absorb it?** Partly, and only for some designs. Exact re-dosing for a known off-centre crack
+- **Can dosing absorb it?** Partly, and only for some designs. Exact re-dosing for a known off-center crack
   repairs burst (0.104 to 0.048 recipe; 0.125 to 0.060 cmaes_bl; lavender f2 back to 58-60). It recovers
-  little for centred cracks (half-fracture burst: 0.136 to 0.136; alternating: 0.099 to 0.085). The coat
+  little for centered cracks (half-fracture burst: 0.136 to 0.136; alternating: 0.099 to 0.085). The coat
   layout itself must change.
 - **Fabrication reading.** A brittle isomalt timer probably cracks (isomalt has a chew factor of 10 because it
   shatters). The designs most likely to crack are the ones the crack hurts most.
@@ -192,12 +192,12 @@ responses (coats fixed) to see whether dosing can absorb a known crack.
 
 - `figs/e24_validation.png`. (a) Error vs dx for the analytic spheres and the buried layer: 3D lines fall
   with slope 1, while 2D `aroma_sim` sits 10x higher. (b) Onset error of a buried layer: 3D within 0.3 s at
-  every dx, 2D `aroma_sim` 3 s early at its optimisation grid and converging slowly. (c) Loss of each of the
+  every dx, 2D `aroma_sim` 3 s early at its optimization grid and converging slowly. (c) Loss of each of the
   24 designs in 2D vs 3D: the independent eikonal crosses sit on the diagonal, and `aroma_sim` points spread
-  off it, moving towards it as dx shrinks.
+  off it, moving toward it as dx shrinks.
 - `figs/e24_fracture_curves.png`. Mouth-air curves of the four 5-coat recipes, lime (top) and lavender
-  (bottom), with the target in grey, the 2D curve dashed, 3D intact in black and the cracks in colour. Look
-  at the inner aroma: the coloured curves start rising at the dotted 3 s line, long before the black one,
+  (bottom), with the target in gray, the 2D curve dashed, 3D intact in black and the cracks in color. Look
+  at the inner aroma: the colored curves start rising at the dotted 3 s line, long before the black one,
   and with three cracks burst's lavender reservoir (third column, bottom) is used up by about 30 s. Also compare dashed vs black:
   the 2D front is visibly smeared (the numerical-diffusion finding).
 - `figs/e24_slices.png`. Sequential recipe, section at y = 1 mm, at 0 / 3.5 / 8 / 15 / 30 s for intact,
@@ -207,7 +207,7 @@ responses (coats fixed) to see whether dosing can absorb a known crack.
   nothing is left at 30 s, while the intact isomalt timer still stands.
 - `anim/e24_sequential.gif`, `anim/e24_alternating.gif`. Left: the capsule section eroding, intact (top)
   vs one crack at 3 s (bottom). Right: lime and lavender mouth-air curves drawn as time runs, black intact,
-  red cracked, grey target. Look at the moment the crack opens and how the red inner-aroma curve departs
+  red cracked, gray target. Look at the moment the crack opens and how the red inner-aroma curve departs
   from the black one.
 
 ## 6. Runtime, memory, limits
@@ -234,17 +234,17 @@ responses (coats fixed) to see whether dosing can absorb a known crack.
    Alternatively, replace `aroma_sim`'s phi-upwind scheme with an arrival-time core. This is the most
    important consequence of E24.
 2. **Fracture-robust design.** CMA-ES over coat thickness and material plus exact convex dosing, with the
-   objective an expectation over crack scenarios (none / half / off-centre, weighted by a fracture
+   objective an expectation over crack scenarios (none / half / off-center, weighted by a fracture
    probability per material; isomalt cracks, gelatin does not). Each evaluation costs K+1 3D solves at
    dx 0.1, about 0.7 s. Measure fracture patterns in the lab (bite tests on isomalt- vs gelatin-shelled
    capsules) before weighting.
-3. **Non-axisymmetric multi-material voxel design at printer resolution.** Optimise per-voxel material
-   (0.1-0.2 mm, the solver's working resolution) with CMA-ES on a low-dimensional parametrisation (beads,
+3. **Non-axisymmetric multi-material voxel design at printer resolution.** Optimize per-voxel material
+   (0.1-0.2 mm, the solver's working resolution) with CMA-ES on a low-dimensional parametrization (beads,
    lattices), or gradients via a relaxed (soft-min) Jacobi solver or the adjoint of the eikonal. Check
    option (b): off-axis beads for burst must stay below the E17 bound, which is a good test of the
-   optimiser.
+   optimizer.
 4. **Couple to `fabricate.py`.** Export the voxel material and aroma fields as per-layer multi-material
-   slices or G-code for the multi-nozzle printer. Re-simulate the as-printed voxelisation (bead
+   slices or G-code for the multi-nozzle printer. Re-simulate the as-printed voxelization (bead
    width x layer height) in 3D as the final check before printing.
 5. One-sided contact (palate): `exposed=` mask plus a per-side speed; this needs a contact model.
 

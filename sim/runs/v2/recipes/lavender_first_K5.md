@@ -2,11 +2,11 @@
 
 | # | operation | material | outer Ø mm | thickness mm | lime mg | lavender mg | aroma % w/w |
 |---|---|---|---|---|---|---|---|
-| 1 | mould a sphere | cocoa_butter | 0.93 | 0.466 | 0.0 | 0.0 | 0.0 / 0.0 |
-| 2 | dip coating (repeat dips to build thickness) or a two-part shell mould | isomalt | 7.66 | 3.366 | 0.0 | 0.0 | 0.0 / 0.0 |
-| 3 | dip coating (repeat dips to build thickness) or a two-part shell mould | gelatin | 8.28 | 0.308 | 2.0 | 0.0 | 2.601 / 0.0 |
-| 4 | dip coating (repeat dips to build thickness) or a two-part shell mould | gelatin | 11.37 | 1.544 | 0.0 | 0.0 | 0.0 / 0.0 |
-| 5 | dip coating (repeat dips to build thickness) or a two-part shell mould | gelatin | 12.0 | 0.316 | 0.0 | 2.0 | 0.0 / 1.18 |
+| 1 | mold a sphere | cocoa_butter | 0.93 | 0.466 | 0.0 | 0.0 | 0.0 / 0.0 |
+| 2 | dip coating (repeat dips to build thickness) or a two-part shell mold | isomalt | 7.66 | 3.366 | 0.0 | 0.0 | 0.0 / 0.0 |
+| 3 | dip coating (repeat dips to build thickness) or a two-part shell mold | gelatin | 8.28 | 0.308 | 2.0 | 0.0 | 2.601 / 0.0 |
+| 4 | dip coating (repeat dips to build thickness) or a two-part shell mold | gelatin | 11.37 | 1.544 | 0.0 | 0.0 | 0.0 / 0.0 |
+| 5 | dip coating (repeat dips to build thickness) or a two-part shell mold | gelatin | 12.0 | 0.316 | 0.0 | 2.0 | 0.0 / 1.18 |
 
 Process notes:
 - cocoa_butter: temper cocoa butter (melt 45 C, cool 27 C, rework 31-32 C); aroma dissolved in the fat; dip or spray, set at 15-18 C

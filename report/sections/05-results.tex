@@ -12,7 +12,7 @@ design (\cref{fig:objectives}). Three of the four targets pass.
 \begin{table}[tbp]
   \centering\small
   \caption{The recipes (best of 10 seeds, $K = 5$, $t_{\min} = 0.3$\,mm, nominal rates). Coats from the surface
-  inwards: thickness in mm, material (iso isomalt, gel gelatin, cb cocoa butter) and aroma. f2, onsets (s) and
+  inward: thickness in mm, material (iso isomalt, gel gelatin, cb cocoa butter) and aroma. f2, onsets (s) and
   peaks (s) for lime / lavender.}
   \label{tab:recipes}
   \begin{tabular}{@{}lp{6.2cm}rccc@{}}
@@ -30,7 +30,7 @@ design (\cref{fig:objectives}). Three of the four targets pass.
 \begin{figure}[tbp]
   \centering
   \includegraphics[width=0.85\linewidth]{figures/recipes_all.pdf}
-  \caption{The four recipes as half sections at the same scale (grey level: material, hatching: aroma, as in
+  \caption{The four recipes as half sections at the same scale (gray level: material, hatching: aroma, as in
   \cref{fig:representation}).}
   \label{fig:recipes}
 \end{figure}
@@ -69,7 +69,7 @@ The bound of \cref{eq:bound} puts the best known designs within a factor of 1.03
 first), 1.028 (burst) and 1.098 (alternating) of the lowest loss any concentric capsule with coats of at least
 0.3\,mm can reach (\cref{fig:certificate}). Those best designs have 8 coats for sequential and alternating and 6 for
 the other two. The 5-coat recipes of \cref{tab:recipes} are within 1.054, 1.065 and 1.093 on the first three
-targets and 1.526 on alternating, which needs about 8 coats. Starting the exact optimiser from the relaxed solution
+targets and 1.526 on alternating, which needs about 8 coats. Starting the exact optimizer from the relaxed solution
 found 5-coat designs 1.7\% (sequential) and 1.3\% (lavender first) better than the recipes and a 4-coat alternating
 design 1.1\% better than before, so CMA-ES had not quite converged. The same relaxation, solved per eater, shows
 that at least 21\% of the 256 simulated eaters cannot pass the sequential target with any concentric capsule
@@ -95,7 +95,7 @@ delay never limits: what can be made is set by how early lime must peak.
   \centering
   \includegraphics[width=0.9\linewidth]{figures/timing_map.pdf}
   \caption{Which sequential timelines can be made. Each square is a target with a given lime peak time and lavender
-  delay. Blue: a 5-coat capsule passes f2 for both aromas. Grey: proved impossible for any concentric capsule
+  delay. Blue: a 5-coat capsule passes f2 for both aromas. Gray: proved impossible for any concentric capsule
   with coats of at least 0.3\,mm. Open: neither. Star: our sequential target; diamond: the proposal's target.}
   \label{fig:timing-map}
 \end{figure}
@@ -104,7 +104,7 @@ delay never limits: what can be made is set by how early lime must peak.
 release schedule built from these materials exceeds 47.4, so no design in the space passes. Gelatin whipped to three
 times its dissolution speed would make every seed pass, which makes aerated gelatin the material to measure next.
 
-\paragraph{Fabrication.} Each recipe comes with two-part spherical moulds for each stage (registration pins, sprue,
+\paragraph{Fabrication.} Each recipe comes with two-part spherical molds for each stage (registration pins, sprue,
 vent) and silicone masters for food contact. All 154 meshes are watertight and print without supports, and every
 cavity is within 1.5\% of its intended volume. Only 4 of the 16 coats are at least 1\,mm thick and can be cast. The
-other 12, 8 of them under 0.5\,mm, are dip-coated, with the mould used as a gauge.
+other 12, 8 of them under 0.5\,mm, are dip-coated, with the mold used as a gauge.

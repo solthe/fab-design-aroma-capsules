@@ -1,13 +1,13 @@
 /* In-browser 3D voxel simulator for the timed aroma capsule, with bite cracks (a light port of the ideas in
    sim/aroma3d.py and sim/e31_core.py; not the same code).
-   Geometry: the capsule is voxelised (dx ~0.25 mm). Each voxel has the material and aroma doses of the coat its
-   centre falls in.
+   Geometry: the capsule is voxelized (dx ~0.25 mm). Each voxel has the material and aroma doses of the coat its
+   center falls in.
    Arrival time of saliva at each voxel:
      - intact erosion from the surface is EXACT: the closed-form concentric arrival time at the voxel's depth
        (same physics as capsule-sim.js / shell_exact.py);
      - cracks: planes that open at the bite and let saliva in along them (a fast channel, 50 mm/s, through the
        materials allowed to crack, up to a chosen depth). Erosion away from a crack face is computed by a
-       time-dependent Dijkstra on the 26-neighbour voxel graph, where each step advances in the warped clock of
+       time-dependent Dijkstra on the 26-neighbor voxel graph, where each step advances in the warped clock of
        the material it crosses: t -> W^-1(W(t) + L / v). Arrival = the earliest of the two.
    Release: each voxel's dose leaves over the time the front needs to cross it; fat retention kappa; mouth air
    dC/dt = release / V - lambda C, as in the 1D solver.
@@ -54,7 +54,7 @@
       const push = (t, q) => { let i = hn++; while (i > 0) { const p = (i - 1) >> 1; if (hk[p] <= t) break; hk[i] = hk[p]; hv[i] = hv[p]; i = p; } hk[i] = t; hv[i] = q; };
       const pop = () => { const t = hk[0], q = hv[0]; const lt = hk[--hn], lq = hv[hn]; let i = 0; for (;;) { let c = 2 * i + 1; if (c >= hn) break; if (c + 1 < hn && hk[c + 1] < hk[c]) c++; if (hk[c] >= lt) break; hk[i] = hk[c]; hv[i] = hv[c]; i = c; } hk[i] = lt; hv[i] = lq; return [t, q]; };
       for (let q = 0; q < NN; q++) if (coat[q] >= 0 && arr[q] < Infinity) push(arr[q], q);
-      // neighbour stencil: all offsets up to |2| per axis with no common divisor (98 directions; 26-neighbour
+      // neighbor stencil: all offsets up to |2| per axis with no common divisor (98 directions; 26-neighbor
       // Dijkstra over-estimates oblique paths by up to ~13%, this stencil by a few %)
       const gcd = (x, y) => (y ? gcd(y, x % y) : Math.abs(x)), S2 = opts.stencil || 2, nb = [];
       for (let a = -S2; a <= S2; a++) for (let b = -S2; b <= S2; b++) for (let c = -S2; c <= S2; c++) if ((a || b || c) && gcd(gcd(a, b), c) === 1) nb.push([a, b, c, Math.hypot(a, b, c) * dx]);

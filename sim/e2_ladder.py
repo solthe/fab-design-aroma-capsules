@@ -5,7 +5,7 @@ For each target/seed, start from the best K=6 shell design found by cmaes_bl in 
   bead08  printable bead grid 0.8 x 0.4 mm (multi-nozzle extrusion, one aroma per bead)
   bead12  1.2 x 0.6 mm
   voxel   free voxels, 0.45 mm filter (checkpoint E; not directly buildable)
-plus the same three from the checkpoint's random-layer initialisation (no shell warm start).
+plus the same three from the checkpoint's random-layer initialization (no shell warm start).
 All final designs are snapped to one material and one aroma per cell/bead and re-simulated.
 """
 import json, sys, time

@@ -18,7 +18,7 @@ on the cumulative curve, f2 >= 50 means "similar" (about 10% mean difference).
 ## E0. Verification of the v2 additions
 - Team tests (`pytest`, 6 tests: analytic sphere, conservation, dt convergence, gradient) still pass
   after the v2 changes to `aroma_sim.py` (defaults reproduce v1 exactly).
-- Cost on one A6000: forward 11 ms, forward+backward 63 ms on the optimisation grid (dx 0.15 mm):
+- Cost on one A6000: forward 11 ms, forward+backward 63 ms on the optimization grid (dx 0.15 mm):
   ratio 5.8. This defines the budget unit: 1 forward = 1 FSE, 1 gradient step = 5.8 FSE.
 - An independent eikonal (arrival-time) simulator written first (`../repo` scratch, not in this repo
   yet) matched the exact shrinking sphere to 0.08-0.16 s mean error and its float64 gradients matched
@@ -39,12 +39,12 @@ Same five methods, same budgets as the checkpoint, only `literature_config()` in
 (full table in `runs/v2/e1_checkpoint_lit.json`.) **Finding: with realistic physics the checkpoint's
 win disappears** (E loses to the hand-tuned coated particle B on all 4 targets) and losses are 5-10x
 higher than with placeholders. Cause: before the first bite only gelatin is fast; isomalt barely
-moves (5 um/s) and the voxel optimiser with 200 steps gets stuck in poor local minima.
+moves (5 um/s) and the voxel optimizer with 200 steps gets stuck in poor local minima.
 
 ## E2-pre. First bilevel run (`bilevel.py`, gradient outer)
-- Exact convex aroma placement inside an Adam material optimiser works mechanically.
+- Exact convex aroma placement inside an Adam material optimizer works mechanically.
 - First version: soft loss 0.024 but 0.060 after snapping materials -> continuation too weak. Fixed
-  with a longer continuation and a straight-through hard phase (soft = hard = 0.120 afterwards).
+  with a longer continuation and a straight-through hard phase (soft = hard = 0.120 afterward).
 - But 0.120 is a poor basin: **random search over 6 shells (700 evals, 7 s) reached 0.058, CMA-ES
   0.049**. Material choice is discrete; gradients cannot switch it. -> L9 recipe: global search for
   the discrete part, exact/convex solve for the aroma, gradients only for refinement.
@@ -67,9 +67,9 @@ re-simulated without the filter. Run on CPU (about 1 min per run). Medians over 
 
 - **Global then local works**: printable beads refined from coats improve every target (burst
   0.047 -> 0.030, -36%), and the 0.8 mm printable grid is as good as free voxels where both work.
-- From random layers the same optimiser stays 10x worse: gradients cannot change a cell's material.
+- From random layers the same optimizer stays 10x worse: gradients cannot change a cell's material.
 - Snapping the soft design to a buildable one can collapse it (voxel burst 0.97, one bead-1.2 seed
-  0.68). The soft-to-hard gap is worst for free voxels, which also optimise a blurred (filtered)
+  0.68). The soft-to-hard gap is worst for free voxels, which also optimize a blurred (filtered)
   design. Refinement therefore needs a final check of the built design, keeping the start if it
   is worse (not done in this run).
 
@@ -121,7 +121,7 @@ also run at 1000 because their own overhead (GP refits, ensemble training) domin
 
 | method (budget 3500 FSE) | sequential | lavender first | burst | alternating |
 |---|---|---|---|---|
-| checkpoint topology optimisation (voxels, 3 x 200 Adam steps) | 0.351 | 0.354 | 0.178 | 0.357 |
+| checkpoint topology optimization (voxels, 3 x 200 Adam steps) | 0.351 | 0.354 | 0.178 | 0.357 |
 | random search, 6 shells | 0.056 | 0.062 | 0.073 | 0.069 |
 | CMA-ES, 6 shells | 0.039 | 0.055 | 0.048 | 0.058 |
 | MLP-ensemble surrogate + guarded CMA, 6 shells | 0.050 | 0.045 | 0.056 | 0.062 |
@@ -140,7 +140,7 @@ Same budget, 500 designs (best-so-far read from the traces; BO could not afford 
 | cmaes_bl (QP inner loss, before rescoring) | 0.031 | 0.018 | 0.044 | 0.040 | 3 ms |
 
 Reading:
-- The voxel topology optimiser of the checkpoint is now the WORST method by a factor 5-10 under
+- The voxel topology optimizer of the checkpoint is now the WORST method by a factor 5-10 under
   literature physics: its gradients cannot switch a cell's material, and the slow isomalt
   (5 um/s before the bite) makes most of the landscape flat. The checkpoint's win came from the
   placeholder rates.
@@ -157,7 +157,7 @@ Reading:
   BO burst seed, BO without LLM at K = 4, 3 seeds of LLM->BO alternating.
 
 ## E4. Price of fabricability: loss vs. minimum shell thickness (`e4_resolution.py`)
-Same optimiser (cmaes_bl, K = 8 shells, 3500 designs, 3 seeds); t_min stands for the process.
+Same optimizer (cmaes_bl, K = 8 shells, 3500 designs, 3 seeds); t_min stands for the process.
 
 | t_min (mm) | process | sequential | lavender first | burst | alternating |
 |---|---|---|---|---|---|
@@ -166,7 +166,7 @@ Same optimiser (cmaes_bl, K = 8 shells, 3500 designs, 3 seeds); t_min stands for
 | 0.3 | dip coating | 0.025 | 0.016 | 0.031 | 0.035 |
 | 0.5 | proposal's minimum layer | 0.033 | 0.020 | 0.045 | 0.036 |
 | 0.8 | extrusion printing | 0.058 | 0.034 | 0.065 | 0.050 |
-| 1.2 | moulding | 0.084 | 0.064 | 0.089 | 0.058 |
+| 1.2 | molding | 0.084 | 0.064 | 0.089 | 0.058 |
 
 Seeds agree to within 0.003 (spread 0.000-0.0032; corrected 2026-12-07, the earlier text said < 0.001, which the
 result files do not support). **The loss roughly doubles per process step.** Below 0.2 mm nothing more is gained
@@ -178,7 +178,7 @@ bite: 10 s), so the process resolution sets how sharp an aroma "note" can be.
 
 ## E5. Robust design under parameter uncertainty (`robust.py`)
 Uncertain inputs (dissolution speeds, chew factors, fat retention, clearance, bite time) are sampled
-log-uniformly over the ranges in `PARAMS.md`. The robust design minimises the mean loss over S = 8
+log-uniformly over the ranges in `PARAMS.md`. The robust design minimizes the mean loss over S = 8
 samples (exact robust QP for the aroma); both designs are judged on 64 held-out samples. 3 seeds,
 budget 1500.
 
@@ -195,7 +195,7 @@ budget 1500.
 
 Reading (a mostly negative result, reported as such):
 - **Parameter uncertainty dominates design quality**: every design's held-out median is 2-5x its
-  nominal loss. With literature ranges as wide as they are, improving the optimiser further is
+  nominal loss. With literature ranges as wide as they are, improving the optimizer further is
   pointless until the rates are measured: this motivates the measurement step of the proposal.
 - The robust design trades nominal fit for a better tail (p90 lower on all 4 targets, barely on sequential; median
   lower on 3 of 4), but the f2 pass rate gets WORSE on 3 of 4: averaging the loss flattens the
@@ -240,7 +240,7 @@ hydrated gelatin (D = 5e-10 m^2/s) and leakage ahead of the front (extra physics
 | alternating | cmaes_bl s0 / s1 | 0.039 / 0.037 | 0.022 / 0.018 | 0.054 / 0.061 |
 | | CMA-ES s0 | 0.058 | 0.046 | 0.090 |
 
-- No design relies on an artefact of the main solver: the eikonal solver gives the same or lower
+- No design relies on an artifact of the main solver: the eikonal solver gives the same or lower
   loss everywhere.
 - The CA solver gives losses 0.01-0.04 higher, and on burst it ranks the cmaes_bl design slightly
   behind CMA-ES (0.084 vs 0.079). **Correction (E14):** we first attributed this to gel diffusion. It is
@@ -253,10 +253,10 @@ hydrated gelatin (D = 5e-10 m^2/s) and leakage ahead of the front (extra physics
 ## E7. From design to manufacturing instructions (`fabricate.py`)
 The recommended operating point (E6: 5 dip coats at t_min = 0.3 mm) converted to inside-out
 coating recipes with per-coat aroma dose and process notes: `runs/v2/recipes/<target>_K5.md`
-(simulated loss 0.027 / 0.016 / 0.037 / 0.038). Example (sequential): moulded gelatin core,
+(simulated loss 0.027 / 0.016 / 0.037 / 0.038). Example (sequential): molded gelatin core,
 3.1 mm isomalt coat (the "timer"), 0.35 mm gelatin coat with 2 mg lavender, 1.0 mm blank gelatin
 delay coat, 0.37 mm outer gelatin coat with 2 mg lime. The isomalt timer is the same idea as the
-lag layer of pulsatile pharma capsules (Bussemer & Bodmeier 2003), found by the optimiser rather
+lag layer of pulsatile pharma capsules (Bussemer & Bodmeier 2003), found by the optimizer rather
 than designed. `bead_gcode()` writes multi-tool ring G-code for bead-grid designs (two hemispheres
 printed flat side down, then joined).
 
@@ -277,7 +277,7 @@ CMA-ES over 6 coats, budget 1500, 3 seeds, judged on the same 64 held-out draws 
 (held-out share of draws where BOTH aromas pass f2). Held-out median loss, same order:
 0.074 / 0.081 / 0.126 / 0.097 (nominal), 0.059 / 0.064 / 0.094 / 0.086 (mean over draws).
 
-- Optimising f2 at nominal gives the same designs as the checkpoint loss: the loss was already aligned.
+- Optimizing f2 at nominal gives the same designs as the checkpoint loss: the loss was already aligned.
 - The robust mean-loss design lowers the held-out median and 90th percentile by 15-25% on every
   target, but no objective lifts the pass rate above about 28%.
 - Risk measures that chase the pass line do WORSE: the entropic risk is dominated by draws in which no
@@ -333,7 +333,7 @@ Paired over truths: sequential: k=1 sensitivity better in 56% of truths (Wilcoxo
   experiments chosen by E10 the loss at the truth is lower than with 4 random ones in 75% (sequential,
   Wilcoxon p = 0.01) and 81% (lavender first, p < 0.01) of truths, and reaches the measure-everything
   level (0.046 vs 0.045 mean on sequential; 0.039 vs 0.041 median on lavender first).
-- With 1-2 experiments the medians favour the targeted choice (sequential: measuring the gelatin speed
+- With 1-2 experiments the medians favor the targeted choice (sequential: measuring the gelatin speed
   alone gives median 0.056 vs 0.081 random and 0.077 with no measurement), but the paired difference is
   not significant (p = 0.33-0.82 over 16 truths). We claim the 4-experiment result only.
 - Pass shares rest on 16 truths each (one truth = 0.06), so differences under about 0.2 are noise;
@@ -342,7 +342,7 @@ Paired over truths: sequential: k=1 sensitivity better in 56% of truths (Wilcoxo
   is the process resolution at 0.3 mm (E4) for eaters with extreme parameters, plus 10% measurement error.
 
 ## E12. Designing for what is smelled (`e12_perception.py`)
-Perception model (flavour-science forms, parameters approximate): adaptation a' = (C - a)/tau,
+Perception model (flavor-science forms, parameters approximate): adaptation a' = (C - a)/tau,
 perceived P = max(C - beta a, 0)^n with n = 0.5, tau = 20 s, beta = 0.6. It is exactly invertible, so
 a sketched PERCEIVED target can be turned into the mouth-air target that produces it ("perceptual
 pre-compensation", as gamma correction does for displays) and the exact convex dosing reused.
@@ -365,7 +365,7 @@ rescaling to the target's area (perceived units are arbitrary).
   concentration space is good enough; a perception panel would be needed to say more.
 
 ## E13. A capsule size chart (`e13_sizes.py`)
-Mass customisation: B variants, each designed robustly (mean loss over 8 draws, 6 coats at 0.3 mm,
+Mass customization: B variants, each designed robustly (mean loss over 8 draws, 6 coats at 0.3 mm,
 budget 1500) for one equiprobable band of the gelatin sucking speed (E10's top parameter); each of the
 64 held-out eaters gets the variant of the band their MEASURED speed falls in (a calibration with 10%
 error). 3 seeds, means.
@@ -383,7 +383,7 @@ error). 3 seeds, means.
 - The remaining spread is from the parameters that are not banded (clearance, bite time, ...) and the
   0.3 mm resolution: a size chart in one variable cannot reach the measure-everything level of E11.
 - Product reading: sell 3 variants ("slow / medium / fast dissolver") with a 1-minute calibration
-  sweet; this is cheaper than one fully personalised capsule and captures most of the gain.
+  sweet; this is cheaper than one fully personalized capsule and captures most of the gain.
 
 ## E14. Diffusion-aware exact dosing, and a correction to E8 (`diffusion.py`, `e14_attrib.py`)
 Gel diffusion is linear in the aroma field, so the mouth-air curve stays linear in the per-coat doses
@@ -392,7 +392,7 @@ diffusion in the intact solid (D as in the CA solver; cells under 20% solid act 
 the explicit scheme stable), one unit-dose channel per coat, so the exact convex dosing applies
 unchanged (`make_vec_eval_bld`). Check: with D = 0 it reproduces aroma_sim to 1e-6.
 
-Before optimising with it, we measured how much diffusion matters (the 12 E8 designs):
+Before optimizing with it, we measured how much diffusion matters (the 12 E8 designs):
 
 | solver | loss change from switching diffusion on (median, range) |
 |---|---|
@@ -405,9 +405,9 @@ E8 is numerical: on a uniform gelatin sphere (analytic released fraction 1 - ((R
 CA releases 0.456 at 10 s and 0.764 at 20 s versus 0.400 and 0.690 analytic, i.e. its front runs
 10-15% fast (its diagonal-exposure rule); aroma_sim gives 0.395 and 0.681 (within 1.5%). A 10-15%
 faster front is equivalent to a faster eater, which E5 shows costs this much.
-Consequences: we did not run the diffusion-aware optimisation (expected gain < 0.005); E8's
-conclusion is that two independent discretisations agree (main, eikonal) and the third (CA) is off by
-a known front-speed artefact; earlier statements that "diffusion costs 0.01-0.04" are withdrawn.
+Consequences: we did not run the diffusion-aware optimization (expected gain < 0.005); E8's
+conclusion is that two independent discretizations agree (main, eikonal) and the third (CA) is off by
+a known front-speed artifact; earlier statements that "diffusion costs 0.01-0.04" are withdrawn.
 
 ## E15. Design space in the QbD sense (`e15_design_space.py`, `runs/v2/figs/design_space.png`)
 Where does each capsule meet the spec (f2 >= 50, both aromas)? 20 x 20 log grid over the two
@@ -428,10 +428,10 @@ parameters that matter most (E10), gelatin sucking speed (0.05-0.15 mm/s) x mout
   E4's resolution argument. We have not proved it is a hard limit.
 - The size charts more than double the pass region, but they have a hole at the typical eater (the
   grid cell nearest nominal fails for every chart on all three targets, losses 0.042-0.073). We guessed
-  this came from randomising clearance inside each variant's training draws. E13b tested that and the
+  this came from randomizing clearance inside each variant's training draws. E13b tested that and the
   guess was wrong: banding on clearance too leaves the hole. The likelier cause is that each variant is
-  trained with the OTHER 8 rates randomised, while the map holds them at nominal, so the typical eater
-  is not where any variant is centred. E15b tests the obvious fix below; it only partly works.
+  trained with the OTHER 8 rates randomized, while the map holds them at nominal, so the typical eater
+  is not where any variant is centered. E15b tests the obvious fix below; it only partly works.
 
 ## E13b. A 2D size chart: gelatin speed x clearance (`e13_sizes.py --B 3 --Blam 2`)
 Six variants (3 gelatin-speed bands x 2 clearance bands, each measured with 10% error), otherwise as
@@ -449,7 +449,7 @@ as many variants.
 
 ## E15b. Anchoring the typical eater in each size variant (`e13_sizes.py --anchor 1`)
 Same as the 3-variant chart (E13, B = 3), but 1 of each variant's 8 training draws is the typical
-eater: nominal rates, with gelatin speed at the band centre. 3 seeds per target.
+eater: nominal rates, with gelatin speed at the band center. 3 seeds per target.
 
 | | sequential | lavender first | alternating |
 |---|---|---|---|
@@ -459,7 +459,7 @@ eater: nominal rates, with gelatin speed at the band centre. 3 seeds per target.
 | map pass share (seed 0), E13 -> anchored | 47% -> 50% | 44% -> 48% | 34% -> 34% |
 
 Partial: the loss at the typical eater falls on two targets but still fails f2, and held-out results
-barely move. One draw in eight is too little weight against the other seven, which all randomise the
+barely move. One draw in eight is too little weight against the other seven, which all randomize the
 remaining rates. A cheaper practical fix is to keep the nominal 5-coat recipe as a fourth "standard"
 variant. It passes at the typical eater on lavender first and alternating (E15 maps). We have not run
 that, or a higher weight on the anchor.
@@ -512,7 +512,7 @@ excludes 0:
 Corrections to earlier sections:
 - **E9's "cap near 28%" was optimistic.** Fresh eaters give 2-23% for any single design under the
   same ranges. The robust mean-loss objective lowers the median and p90 loss (significant on all 4
-  targets) but does not raise the pass share; on alternating it lowers it (15% -> 2%). Optimising
+  targets) but does not raise the pass share; on alternating it lowers it (15% -> 2%). Optimizing
   the pass share directly is significantly WORSE on 3 of 4 targets: selection on 16 draws overfits.
 - **E13's gains hold but are smaller.** The median falls by 11-21% with 3 variants (not 21-26%). The
   pass share rises by 8-13 points, all significant.
@@ -590,12 +590,12 @@ A pre-registered plan for the first real data:
 It fixes the predictions in advance: lavender onset 9.4 s at nominal rates, 5.6-11.9 s across eaters,
 and 12.1 s / 7.8 s at 0.75x / 1.25x gelatin speed. It also fixes the failure criteria.
 
-## E22. Jointly optimised size charts, with an optional "standard" variant (`e22_lloyd.py`, `e22_analyse.py`)
+## E22. Jointly optimized size charts, with an optional "standard" variant (`e22_lloyd.py`, `e22_analyse.py`)
 E13 cut gelatin speed into equal log bands and then designed one variant per band. Here the bands and
-the variants are optimised together on 64 training eaters, never the test set. The procedure is
+the variants are optimized together on 64 training eaters, never the test set. The procedure is
 Lloyd-style:
 1. Simulate every training eater with every variant.
-2. Choose the band cut points on the MEASURED gelatin speed that minimise the summed loss. This is an
+2. Choose the band cut points on the MEASURED gelatin speed that minimize the summed loss. This is an
    exact dynamic program over contiguous bands, trying every order of the variants.
 3. Redesign each variant on the eaters of its band.
 
@@ -650,7 +650,7 @@ the nominal eater and no G-code was exported (the pre-set success criterion fail
 
 **Physical bound** (`runs/v2/e17_bound.json`). Take any non-negative lime release schedule whose
 shortest note lasts l / v (layer thickness over erosion speed), pass it through the mouth's first-order
-clearance, and maximise lime f2 exactly (NNLS):
+clearance, and maximize lime f2 exactly (NNLS):
 
 | shortest layer l (mm) | 0 (instant) | 0.1 | 0.2 | 0.3 | 0.4 | 0.8 |
 |---|---|---|---|---|---|---|
@@ -688,7 +688,7 @@ test thirds:
 - the score is the pass share of the 15 nearest training eaters in (measured gelatin speed, measured
   clearance);
 - the selling threshold is chosen on the calibration third by fixed-sequence binomial tests;
-- the test third reports the share served and the realised pass share among them.
+- the test third reports the share served and the realized pass share among them.
 
 **Result: nothing useful can be certified.** Across all targets and products, certifying >= 40% serves at
 most 4% of eaters, >= 50% serves <= 0.4%, and >= 60% serves nobody. The base pass share is 17-39%.
@@ -708,7 +708,7 @@ better (AUC 0.61-0.76): with 256 eaters, kNN in 10 dimensions is data-starved, s
 Sample size also hurts. About 85 calibration eaters per split make the binomial tests weak: certifying
 50% needs roughly 20 served eaters at a true pass share of 70% or more.
 
-**Consequences.** A certificate needs a better predictor (E19's designed calibration sweet, or measuring
+**Consequences.** A certificate needs a better predictor (E19's designed calibration candy, or measuring
 more rates, E11) and more calibration eaters (about 1000). It is a falsifiable target for the lab study:
 with 2 calibrations, a guarantee cannot be sold.
 
@@ -760,7 +760,7 @@ time, overlap, f2, loss.
 - **Timing map** (`figs/e25_timing_map.png`). No random design in the proposal's 4-layer space lands in
   the target window (0 of 2000, onset or peak). Of random 5-coat designs, 2.1% hit the onset window, 0.8%
   the peak window and 0.1% both; cmaes_bl hits both on every seed. Random search, the proposal's planned
-  map-then-BO route, would rarely find the target. This is the quantitative case for the optimiser.
+  map-then-BO route, would rarely find the target. This is the quantitative case for the optimizer.
 - **Changed from the proposal:**
   - the FEM crack rule was replaced by a bite model with per-material chew factors (`sim/README.md`, v1
     scope);
@@ -785,18 +785,18 @@ Targets set in advance (runs/v2/e24/PREREG.md) and outcome:
 - V1 analytic spheres (no bite, bite, two materials): max error 0.0035 at dx 0.1, first order. PASS.
 - V2 grid convergence (24 concentric designs): dx 0.1 within 0.0006 loss / 0.26 s onset of dx 0.025. PASS.
 - V3 agreement within 0.003 loss on the same concentric designs: vs the independent 2D eikonal max 0.0014
-  (PASS); vs aroma_sim at the optimisation grid max 0.019, onsets up to 6 s apart (FAIL).
+  (PASS); vs aroma_sim at the optimization grid max 0.019, onsets up to 6 s apart (FAIL).
 - Diagnosis of the FAIL: aroma_sim's first-order upwind scheme on phi has numerical diffusion. A buried
   aroma layer starts releasing 3.1 s early at dx 0.15 (exact t10 13.55 s; 3D -0.05 s), and the error
   converges slowly (-0.43 s at dx 0.0125). Converged losses differ: lavender_first recipe 0.016 -> 0.033,
   sequential 0.027 -> 0.022, alternating 0.038 -> 0.023, burst 0.037 -> 0.039; within-target ranking of
   lavender_first designs reversed (Kendall tau -0.93). Exact re-dosing with converged responses lowers
   losses (e.g. lavender_first cmaes_bl 0.0225 -> 0.0117). Earlier E-series numbers need re-scoring.
-- D1 demonstration: the first bite as a clean fracture at 3 s (2D cannot represent it). One centred
+- D1 demonstration: the first bite as a clean fracture at 3 s (2D cannot represent it). One centered
   crack moves the inner aroma's onset 7-14 s earlier in 8/8 designs; loss rises > 0.01 in 4/8 (burst
   0.039 -> 0.136, alternating 0.024 -> 0.099); with 3 cracks every design fails f2 (loss 0.05-0.53). The outer
   aroma is unaffected (< 3% of peak); errors are largest at 12-22 s. Exact re-dosing repairs an
-  off-centre crack for burst (0.104 -> 0.048) but not centred cracks. PASS (3D matters).
+  off-center crack for burst (0.104 -> 0.048) but not centered cracks. PASS (3D matters).
 Next: re-score v2 on a converged solver; fracture-robust coat design (expected loss over crack
 scenarios); non-axisymmetric voxel design at printer resolution coupled to fabricate.py.
 ```
@@ -806,7 +806,7 @@ over time), `figs/e24_fracture_curves.png` (curves with and without a crack); an
 
 ## E29. An exact solver for concentric coats, and what E24's finding changes (`shell_exact.py`)
 **Hypothesis.** E24's diagnosis is right: `aroma_sim` smears the erosion front, so buried aromas start
-releasing several seconds early at the grids we optimised on.
+releasing several seconds early at the grids we optimized on.
 
 **Independent check (written without E24's code).** All gelatin, literature bite, lavender only in a
 coat 1.2-1.3 mm deep. The exact front reaches 1.2 / 1.25 / 1.3 mm at 12.60 / 13.10 / 13.60 s.
@@ -849,10 +849,10 @@ Three independent methods agree to within 0.0004 loss and 0.1 s onset. The exact
 per run on a loaded CPU core.
 
 **What this changes.** Every number from E1-E28 was computed with the smeared solver. Designs were
-optimised to compensate for the smear, so they are slightly wrong in the real (exact) physics, and some
+optimized to compensate for the smear, so they are slightly wrong in the real (exact) physics, and some
 rankings flip (lavender first, Kendall tau -0.93). The lab predictions also change (lavender onset 14.3 s,
 not 9.4 s). Which conclusions survive (eater spread dominating, size charts helping, the burst bound) must
-be re-established by re-optimising and re-testing with the exact solver. The plan follows in E30.
+be re-established by re-optimizing and re-testing with the exact solver. The plan follows in E30.
 
 ## E27. The bite as a control input
 
@@ -866,7 +866,7 @@ capsule designed together with the bite cue raises it more.
 - failure if (a) gains < 2 points and (b) does not beat E13b.
 
 **End to end, for one eater.**
-1. In: the eater's measured gelatin speed v_gel and clearance lam (calibration sweet + breath puff, 10% error).
+1. In: the eater's measured gelatin speed v_gel and clearance lam (calibration candy + breath puff, 10% error).
 2. Variant: the size-chart rule (`assign`) picks the variant from the measured rates (single products: no choice).
 3. Bite cue: the plug-in policy simulates the NOMINAL model (all 8 other rates at their literature values,
    v_gel and lam at the measured values) for that variant at each bite time of the grid
@@ -926,7 +926,7 @@ The median and mean loss fall significantly for every product and target (mean l
 FDA-rule pass share rises by 1-6 points (significant for 7 of 12 cells; the recipe on lavender first falls by 2,
 n.s.).
 
-Policy minus the best fixed bite for everybody (is it *personalisation*, or just "bite later"?):
+Policy minus the best fixed bite for everybody (is it *personalization*, or just "bite later"?):
 
 | product | sequential | lavender first | alternating |
 |---|---|---|---|
@@ -943,7 +943,7 @@ Policy + chart vs. the chart alone (criterion (b) preview with frozen designs): 
   12 product x target cells are positive and 11 are significant. E27b is therefore run.
 - **The cue rescues the simplest product most.** The nominal 5-coat recipe with a bite cue (34 / 34 / 27%)
   matches the 3-variant size chart with the usual bite (34 / 33 / 17%), with ONE product and no chart. Here the
-  gain is personalisation, not just a later bite: the policy beats the best fixed bite by 5-7 points.
+  gain is personalization, not just a later bite: the policy beats the best fixed bite by 5-7 points.
 - **For the robust designs much of the gain is "bite later".** One fixed bite of 7.5-10 s for everybody gets most
   of it (the robust designs were trained with bites of 1.5-6 s, so they are not tuned to their own best bite). On
   alternating, the plug-in policy is significantly worse than a fixed bite for the one robust capsule (-4.4).
@@ -957,8 +957,8 @@ Policy + chart vs. the chart alone (criterion (b) preview with frozen designs): 
   but the gain over the chart is 3-4 points, below the 5-point bar of criterion (b).
 
 Figures:
-- `runs/v2/figs/e27_rescore.png`: pass share per product and target for own bite (grey), policy (blue), best
-  fixed bite (orange) and oracle (green). Look at the grey-to-blue step: largest for the recipe; and at the
+- `runs/v2/figs/e27_rescore.png`: pass share per product and target for own bite (gray), policy (blue), best
+  fixed bite (orange) and oracle (green). Look at the gray-to-blue step: largest for the recipe; and at the
   green bars: how much a better policy could still add.
 - `runs/v2/figs/e27_map_{seq,lav,alt}_{recipe,e13B1s0}.png`: E15's QbD pass map (v_gel x lam, other rates
   nominal) with the usual 3 s bite and with the personal bite; third panel: which bite is chosen; fourth panel:
@@ -995,13 +995,13 @@ in the simulator changes design conclusions.
 - H6: size charts add pass share, and 3 x 2 is best (E13, E13b, E20, E22).
 - H7: burst is bounded by physics (E17).
 - H8: the proposal's criteria are met (E25).
-- H9: personalised bite timing helps (E27).
+- H9: personalized bite timing helps (E27).
 
 **Steps.**
 1. **Solver.** `shell_exact.py` replaces `bilevel.response` inside `cmaes_bl`. Coats are split into
    sub-shells (e.g. 4 per coat) so the QP keeps graded doses within a coat, as the old QP allowed. Check:
    exact responses against `aroma3d` at dx 0.05 on 20 random designs.
-2. **Core re-optimisation, nominal eater.** cmaes_bl for 4 targets x 10 seeds x K in {2, 3, 4, 5, 6, 8} at
+2. **Core re-optimization, nominal eater.** cmaes_bl for 4 targets x 10 seeds x K in {2, 3, 4, 5, 6, 8} at
    0.3 mm (E6), and t_min in {0.1, ..., 1.2} (E4). New recipes go to `runs/v2/recipes_exact/`.
 3. **Fresh-eater test.** Rerun E9's robust objectives and E13/E13b/E22's size charts with exact responses,
    then evaluate on E20's 256 fresh eaters with the same noise seeds, with paired bootstrap.
@@ -1016,13 +1016,13 @@ in the simulator changes design conclusions.
 **Cost.** The exact solver needs about 1.5 ms per forward run, against about 100 ms+ for `aroma_sim` at
 dx 0.15. Steps 1-6 should take hours, not days, once the CPU is free.
 
-## E30 results, step 2: core re-optimisation on the exact solver (`e30_run.py`, `e30_core_analyse.py`; `runs/v2/e30/core_tables.md`, `figs/e30_core.png`)
+## E30 results, step 2: core re-optimization on the exact solver (`e30_run.py`, `e30_core_analyse.py`; `runs/v2/e30/core_tables.md`, `figs/e30_core.png`)
 **Input -> output.** For each target, coat count K and minimum coat thickness, 10 seeds of cmaes_bl on the
 exact solver (3,500 designs each, ~4 ms per design) -> best-of-seeds and median loss, f2, onsets, and the new
 recipes (`runs/v2/recipes_exact/{target}_K5.json`, best of 10 seeds at K 5, t_min 0.3).
 **Design choices.** Same design vector, softmax depth map and dose QP as the old cmaes_bl, so differences come
 from the physics alone. 10 seeds instead of 3 (E6b asked whether one run finds the best basin). The old designs
-are also re-scored with the exact solver, which separates "old optimiser on smeared physics" from "the old
+are also re-scored with the exact solver, which separates "old optimizer on smeared physics" from "the old
 numbers were optimistic".
 **Correction during the run.** The first E4 grid used K 8 at t_min 0.8 and 1.2 mm. Eight coats of >= 1.2 mm do
 not fit in R = 6 mm, so the softmax map allowed thinner coats than t_min, which made "no price of fabricability"
@@ -1068,12 +1068,12 @@ alternating 0.0201 (f2 61/67).
 - H2 (loss roughly doubles per process step): **holds only above 0.3 mm.** From 0.1 to 0.3 mm the loss is
   flat for every target (the old solver said 0.015 -> 0.025 for sequential; that rise was front smear, which
   hurts thin coats most). From 0.3 mm up it climbs 1.1-1.6x to 0.5 mm, 1.6-2.4x to 0.8 mm and 1.4-2.4x to
-  1.2 mm. Dip coating (0.3 mm) therefore loses nothing against panning (0.1-0.2 mm); moulding (1.2 mm)
+  1.2 mm. Dip coating (0.3 mm) therefore loses nothing against panning (0.1-0.2 mm); molding (1.2 mm)
   costs 3.5-6x.
 - Seed reliability (E6b question): from K 5 up, 10 seeds agree within 0.002 in most cells. At K 3-4, single
   runs still land in worse basins (sequential K 4: 0.019 to 0.037), so best-of-seeds matters for small K.
-- Old against exact: optimised capsules are 1.5-2x better than the old numbers. Old designs re-scored exactly
-  are worse than the re-optimised ones by up to 3.6x (lavender first K 5: 0.033 against 0.009), so designs
+- Old against exact: optimized capsules are 1.5-2x better than the old numbers. Old designs re-scored exactly
+  are worse than the re-optimized ones by up to 3.6x (lavender first K 5: 0.033 against 0.009), so designs
   tuned on the smeared solver partly exploited the smear (E29).
 - Graded doses help on the exact solver (7-38%), most for alternating. Uniform-dose recipes are kept as the
   deliverable because a graded dose within a 0.3-0.5 mm coat is hard to make; graded variants are logged.
@@ -1089,18 +1089,18 @@ and 1/2000 5-coat designs (>= 0.3 mm) hit both the onset and the peak windows. H
 on the old solver.
 
 ## E33. A print kit for the capsules (`e33_printkit.py`, `e33_predict.py`, `e33_figs.py`; note `runs/v2/E33_PRINTKIT_NOTE.md`)
-The four 5-coat exact recipes turned into files a fab lab can use: one two-part spherical mould per coat for
-building the capsule inside out, as printed masters for food-grade platinum-silicone moulds (recommended) or as
-directly printed test moulds. Each mould has registration pins, a sprue with funnel, a vent, a needle hole and
-3-point standoffs that centre the previous part and hold it against buoyancy. Both halves print flat back down
+The four 5-coat exact recipes turned into files a fab lab can use: one two-part spherical mold per coat for
+building the capsule inside out, as printed masters for food-grade platinum-silicone molds (recommended) or as
+directly printed test molds. Each mold has registration pins, a sprue with funnel, a vent, a needle hole and
+3-point standoffs that center the previous part and hold it against buoyancy. Both halves print flat back down
 with no supports. Cavities carry a linear shrinkage allowance: gelatin 0.3% (water density, assumption),
-isomalt 0.3% (assumption), cocoa butter 2% (Lovegren & Feuge 1965). There is also a coloured multi-body 3MF
+isomalt 0.3% (assumption), cocoa butter 2% (Lovegren & Feuge 1965). There is also a colored multi-body 3MF
 cut-away teaching model at 4x, and a build sheet per recipe (BOM with masses and aroma doses, temperatures and
 set times from E7, risks, checks, predicted timing). Meshes are made with manifold3d booleans.
 Checks: 154/154 meshes watertight, manifold and support-free; assembled cavity volume within 1.5% of the intended
-sphere for all 20 moulds (0.31% without the standoffs).
+sphere for all 20 molds (0.31% without the standoffs).
 Findings: (1) most coats are thin. Of 16 coats only 4 are clearly castable (>= 1 mm), and 8 are < 0.5 mm and
-should be dip-coated with the mould as a gauge. The sequential and burst cores are about 1 mm across. (2) Pouring
+should be dip-coated with the mold as a gauge. The sequential and burst cores are about 1 mm across. (2) Pouring
 isomalt (about 125 C) onto a gelatin or cocoa-butter part is a real process risk. Isomalt cups joined around
 the part are offered as the alternative. (3) Build tolerance (exact solver, one boundary at a time): onsets stay
 within 1 s for boundary errors of 0.025 to >= 0.3 mm, tightest next to the inner aroma coat. f2 is far more
@@ -1111,7 +1111,7 @@ Figures: figs/e33_printkit.png, anim/e33_build.gif. Kit: runs/v2/printkit/ (READ
 ## E30b. Eaters, robustness and size charts on the exact solver (`e30_lib.py`, `e30_robust.py`, `e30_lloyd.py`, `e30_fresh.py`, `e30_analyse.py`, `e30_sobol.py`, `e30_lab.py`, `e30_certify.py`, `e30_figs.py`)
 
 **Why.** E24/E29 found that `aroma_sim` smears the erosion front: buried aromas release 3-4 s early. Every
-robust design, size chart and fresh-eater number in E9-E26 was optimised and scored in that smeared
+robust design, size chart and fresh-eater number in E9-E26 was optimized and scored in that smeared
 physics. This part re-establishes them with the exact concentric-coat solver.
 
 **Hypotheses** (from E30; pass/fail as originally stated):
@@ -1144,7 +1144,7 @@ physics. This part re-establishes them with the exact concentric-coat solver.
   - **old**: old design, old solver (E20);
   - **old design, exact physics**: the frozen E20 design rescored exactly, which shows what the smear did
     to the old claims;
-  - **re-optimised exact**: E30b's own design, which shows whether the conclusions hold once designs are
+  - **re-optimized exact**: E30b's own design, which shows whether the conclusions hold once designs are
     made for the real physics.
 - *"5-coat recipe" product.* Per target, the lowest nominal loss among the 10 seeds of the main session's
   core queue (`runs/v2/e30/core/{t3}_K5_t0.3_n1_s*.json`; chosen seeds: seq 8, lav 7, burst 2, alt 2).
@@ -1182,7 +1182,7 @@ single designs (E13 never banded burst).
 Each cell is median loss / pass share (all points). The exact column also gives the [95% CI] and the FDA-rule
 pass share.
 
-| product | target | old (E20) | old design, exact physics | re-optimised exact |
+| product | target | old (E20) | old design, exact physics | re-optimized exact |
 |---|---|---|---|---|
 | 5-coat recipe | seq | 0.072 / 18% | 0.103 / 18% | 0.092 / 23% [18-28] / 5% |
 | | lav | 0.092 / 20% | 0.161 / 16% | 0.107 / 20% [15-25] / 6% |
@@ -1217,7 +1217,7 @@ Paired differences on the same eaters, exact (old in brackets):
 | E9 mean-loss - loss-at-nominal, pass | -6* (+1) | -8* (-2) | -13* (-14*) | -4* (+3*) |
 | E9 mean-loss - loss-at-nominal, p90 | -0.070* | -0.027* | -0.080* | +0.017 |
 | E9 pass-share - mean-loss objective, pass | -5* (-5*) | -3* (-7*) | -1 (+1) | -4* (-7*) |
-| re-optimised - old design (both exact), 3 x 2 pass | +7* | +5* | +2 | – |
+| re-optimized - old design (both exact), 3 x 2 pass | +7* | +5* | +2 | – |
 
 **H4: PASS (confirmed).**
 - The best single capsule passes for 30% [25-34] (sequential, f2-at-nominal), 27% (lavender first), 18%
@@ -1225,7 +1225,7 @@ Paired differences on the same eaters, exact (old in brackets):
 - The robust mean-loss objective again cuts the p90 loss (significant on 3 of 4 targets) but does not
   raise the pass share. On the exact solver it LOWERS it significantly on all four targets (-4 to -13
   points; old: only alternating).
-- Optimising the pass share over 16 draws is still significantly worse on 3 of 4 targets.
+- Optimizing the pass share over 16 draws is still significantly worse on 3 of 4 targets.
 - The exact solver raises single-design pass shares modestly (old max 23% -> 30%). It does not change the
   conclusion: about 70% of eaters fail whatever the single design.
 
@@ -1247,7 +1247,7 @@ Paired differences on the same eaters, exact (old in brackets):
   0.161, chart medians up by 0.01-0.03.
 - Old pass shares mostly change by 4 points or less. The exception is alternating, where low old shares
   rise (E9 robust 2 -> 10%, 1 variant 4 -> 16%).
-- Re-optimising on the exact solver recovers the old medians and adds 0-7 points of pass share to the
+- Re-optimizing on the exact solver recovers the old medians and adds 0-7 points of pass share to the
   charts (3 x 2: +7*/+5*/+2; 3 variants +3*/+3*/+2).
 - One old claim flips. "One robust variant beats the 5-coat recipe" (E13 B1 - recipe, sequential +8*)
   becomes -1 (n.s.).
@@ -1304,10 +1304,10 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
   product and target, with 95% bootstrap CIs. The black ticks are the old E20 values. Look at the
   orange-to-red bars rising to the 6-variant chart on every target, and the right panel: charts cut the
   p90 roughly in half against single capsules, more than the old solver showed.
-- `figs/e30_old_vs_exact.png`. One row per product; grey circle = old (E20), light square = old design in
-  exact physics, red diamond = re-optimised exact. Look at the bottom row: squares sit right of the circles
+- `figs/e30_old_vs_exact.png`. One row per product; gray circle = old (E20), light square = old design in
+  exact physics, red diamond = re-optimized exact. Look at the bottom row: squares sit right of the circles
   (old designs are worse in true physics), and diamonds come back to or below the circles. In the top row
-  the charts gain pass share after re-optimisation.
+  the charts gain pass share after re-optimization.
 - `figs/e30_sobol.png`. Bias-corrected first-order indices of log loss for the exact recipes (bars, 95%
   CI) with the old E10 values as black ticks. Look at sequential: the bar moved from gelatin speed to the
   isomalt rates, because the recipe's spacer material changed.
@@ -1315,7 +1315,7 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
   passes, sequential. Look at how failures concentrate at low clearance for every product, and at how the
   charts fill in the passing region left by single capsules.
 - `figs/e30_lab.png`. E11: median loss at the hidden truth vs number of experiments, targeted (red) vs
-  random (grey), exact (solid) vs old (dotted). Look at k = 2-4, where the targeted curve drops to the
+  random (gray), exact (solid) vs old (dotted). Look at k = 2-4, where the targeted curve drops to the
   measure-everything level.
 - `figs/e30_certify.png`. E26: share of eaters servable with a certified pass rate (delta 0.1). It is near
   zero above 40%.
@@ -1339,7 +1339,7 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
 | E26 certify >= 50% | serves <= 0.4% | serves <= 1% | yes (negative) |
 
 **Negatives and caveats.**
-- The 5-coat recipe product is chosen by nominal loss among near-ties. Its fresh-eater behaviour depends
+- The 5-coat recipe product is chosen by nominal loss among near-ties. Its fresh-eater behavior depends
   on the inert-coat material that the nominal loss ignores. A robustness-aware tie-break (e.g. fresh pass
   on training eaters) would be a better product rule (not run).
 - 3 seeds per product, as originally. Seed spread is visible in `fresh_summary.json` (`pass_seeds`).
@@ -1372,14 +1372,14 @@ Hypotheses and thresholds are in `runs/v2/e31/PREREG.md`, written before any run
 - *3D features* (pocket and channel sets, min feature 0.3 mm): on a fine grid they match but do not beat the best concentric design with up to 8 coats (alternating 0.0145 vs 0.0144; H7 FAIL, as predicted). They add nothing under fracture (H8 FAIL). Burst lime f2 stays at 45.6-46.5, under the E17 bound (H9 pass).
 - *Printing*:
   - a fine-grid 3D design exported at 0.4 x 0.3 mm loses +0.052 (H10 FAIL);
-  - optimising the as-printed voxels fixes this; the export reproduces the optimiser bit-exactly at the same dx, and within 0.0003-0.006 at dx 0.05;
+  - optimizing the as-printed voxels fixes this; the export reproduces the optimizer bit-exactly at the same dx, and within 0.0003-0.006 at dx 0.05;
   - printed 3D beats printed K5 by 12-32% (H11b pass), but against a printed K8 concentric design the gain is -15% to +4.5% depending on solver resolution, i.e. unresolved.
   - G-code and ink tables: `runs/v2/e31/c/`.
 
 **Conclusion.**
 - Fracture robustness comes from geometry, not doses, and it costs nominal accuracy.
 - 3D features are a way to add dose regions, not a new mechanism.
-- What gets printed must be optimised as printed.
+- What gets printed must be optimized as printed.
 
 Figures `figs/e31_robust.png`, `e31_robust_curves.png`, `e31_3d.png`, `e31_fab_*.png`; animations `anim/e31_robust_{burst_then_sustain,alternating}.gif`, `anim/e31_3d_alternating.gif`.
 
@@ -1422,7 +1422,7 @@ re-scored with the same QP, and the same 10 designs polished. Cost: 0.5-40 min p
 The dense grids agree with the polished optimum to within 0.0005 for every K <= 3 cell.
 
 **H-a1 fails.** CMA-ES is 13-63% above the optimum in 4 cells (sequential K 2 and 4, burst K 3 and 4), and 2-5% in 4
-more. The cause is not the search but the parametrisation. `exact_bl` maps x in [0,1] to logits in [-3, 3]. When
+more. The cause is not the search but the parametrization. `exact_bl` maps x in [0,1] to logits in [-3, 3]. When
 the core is thick and K is small, no coat can then be thinner than about 0.55 mm. The optima need logits of -4.6
 to -9: a 0.30-0.34 mm lime coat on a 4-5 mm core.
 
@@ -1450,7 +1450,7 @@ The 4-coat sequential recipe, outside in:
 
 This is E30's 5-coat design with the two inner coats merged.
 
-Fix for the pipeline: widen the logit box (for example (x - 0.5) x 18) or parametrise the thicknesses directly. E6/E30
+Fix for the pipeline: widen the logit box (for example (x - 0.5) x 18) or parametrize the thicknesses directly. E6/E30
 K <= 4 entries are pessimistic.
 
 Figures:
@@ -1460,7 +1460,7 @@ Figures:
 
 ### E32b. Manufacturing tolerance: coat-thickness errors (`e32_tol.py`)
 **Error model.**
-- The moulded core has a radius CV of 2%.
+- The molded core has a radius CV of 2%.
 - Each dipped coat has an independent log-normal thickness error with CV s.
 - The outer radius follows from the build.
 
@@ -1484,7 +1484,7 @@ baseline is the same code with s = 0.
   typical eater, and 5% CV already halves it on sequential.
 - The damage is almost all **dose** error, not timing error:
   - with metered doses the loss rises only 1.3-1.8x and the pass probability stays 82-95%;
-  - f2 normalises by the target's total, so a coat 15% too thick that carries 15% too much aroma fails f2 by
+  - f2 normalizes by the target's total, so a coat 15% too thick that carries 15% too much aroma fails f2 by
     itself.
 - **H-b3 fails for the dip bath** (-15 to -19 points of eater pass share, all CIs exclude 0) and **holds with metered
   doses** (0 to -3 points).
@@ -1586,7 +1586,7 @@ the E30 single, 3-variant and 3x2 chart levels. Look at the two lines converging
 
 ### What E32 changes
 - Use **4 coats** for sequential, lavender first and burst. Widen the cmaes_bl logit box: the E6/E30 knee at 5
-  was a parametrisation artefact.
+  was a parametrization artifact.
 - **Meter the aroma per coat.** Bath-concentration dosing with 10-20% dip-coat variation destroys the pass rate
   (100% -> 8-25% at the typical eater). This is the largest fabrication risk found so far, and it is cheap to
   avoid.
@@ -1627,7 +1627,7 @@ runs use it. The first runs are kept in `runs/v2/e34/pill_b16_lr005/`.
 | ours with graded doses (5 coats × 4 dose sub-shells = 20 dose regions; E30 n4) | 0.0127 | 0.0086 | 0.0168 | 0.0126 |
 
 **Verdict: holds in 15 of 16 cells** (p ≤ 0.04). The exception is burst then sustain against the
-PILL-CoDe-style method (0.0212 vs 0.0246). The cause is the representation, not the optimiser: its 20 shells carry
+PILL-CoDe-style method (0.0212 vs 0.0246). The cause is the representation, not the optimizer: its 20 shells carry
 20 dose values, a graded dose. With the same number of dose regions, our method beats it on all four targets
 (0.0127 / 0.0086 / 0.0168 / 0.0126 vs 0.0224 / 0.0113 / 0.0212 / 0.0515, p < 1e-4 each).
 - **The exact dose QP is the main ingredient.** Random sampling with the QP is only 7–14% worse than CMA-ES with
@@ -1662,7 +1662,7 @@ diagnostics seen before round 2 are listed there.
   certificate (LP by HiGHS). Global bound = min over open leaves and the best known loss. 4,000 nodes per
   target, 3 workers.
 - Relax-and-round (`novelty/r2_round.py`). Relaxed release, then every material sequence (3^K), then a
-  dynamic programme for coat thicknesses (0.05 mm grid, coats >= 0.3 mm) with the sequence's own front, then
+  dynamic program for coat thicknesses (0.05 mm grid, coats >= 0.3 mm) with the sequence's own front, then
   the exact dose QP for all sequences at once, then an L-BFGS polish with exact gradients for the best 5.
 - Timing map (`novelty/r2_map.py`). 15 x 15 sequential-type targets (lime peak 2-10 s, sigma 2 s; lavender
   peak delay 2-30 s, sigma 4 s) plus the proposal target and the project target. For each: certified f2
@@ -1782,6 +1782,6 @@ model, 4,096 draws, and the 256 test eaters.
 
 Figures:
 - `runs/v2/novelty/fig_r2_certificate.png`: per target, best capsule (blue), branch-and-bound bound (black),
-  round-1 bound (open grey), any-mechanism bound (grey tick). Look at how close blue and black sit.
-- `runs/v2/novelty/fig_r2_timing_map.png`: grey = certified impossible, blue = a capsule passes, open = not
+  round-1 bound (open gray), any-mechanism bound (gray tick). Look at how close blue and black sit.
+- `runs/v2/novelty/fig_r2_timing_map.png`: gray = certified impossible, blue = a capsule passes, open = not
   decided. Look at the sharp lime-peak boundary at about 4 s.

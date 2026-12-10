@@ -1,4 +1,4 @@
-"""E27a: the bite time as a personalised control input, on FROZEN products (no redesign).
+"""E27a: the bite time as a personalized control input, on FROZEN products (no redesign).
 
 Eaters, calibration noise and products as E20 (256 fresh eaters, seed 2027; measured v_gel / lam with
 10% log-normal error, seeds 2055 / 2056; variant assigned with e20_fresh.assign).

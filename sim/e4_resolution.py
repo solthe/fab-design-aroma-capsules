@@ -1,6 +1,6 @@
 """E4: price of fabricability = loss vs. minimum shell thickness t_min (the process resolution).
 
-t_min ~ panning 0.1 mm, dip coating 0.3 mm, extrusion printing 0.4-0.8 mm, moulding 1.2 mm.
+t_min ~ panning 0.1 mm, dip coating 0.3 mm, extrusion printing 0.4-0.8 mm, molding 1.2 mm.
 Same method everywhere (CMA-ES over thickness+material, exact convex graded-aroma placement),
 K = 8 shells, 3 seeds, budget 3500 designs. Grid dx = 0.15 mm for t_min >= 0.3, dx = 0.05 for 0.1-0.2.
 Scored on the hard design in the full simulator.

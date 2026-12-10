@@ -1,5 +1,5 @@
 /* Exact concentric-coat aroma simulator (JavaScript port of sim/shell_exact.py; E29).
-   Input: coats from the surface inwards [{t: thickness mm, m: 0 isomalt | 1 gelatin | 2 cocoa butter,
+   Input: coats from the surface inward [{t: thickness mm, m: 0 isomalt | 1 gelatin | 2 cocoa butter,
    lime: dose share, lav: dose share}], eater rates {speeds[3] mm/s, chew[3], kappa[3][2], lam 1/s, tBite s}.
    Physics: the front advances inside a coat of material j at v_j (1 + (c_j - 1) sigmoid((t - tBite)/w));
    W_j(t) is its closed-form integral, so coat crossing times are exact. A sphere eroded to depth d has lost

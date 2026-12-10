@@ -16,7 +16,7 @@ TARGETS = ["sequential", "lavender_first", "burst_then_sustain", "alternating"]
 
 
 def lit_fast(**kw):
-    """Literature parameters on the optimisation grid used at the checkpoint (dx 0.15, dt 0.05)."""
+    """Literature parameters on the optimization grid used at the checkpoint (dx 0.15, dt 0.05)."""
     base = dict(dx=0.15, dt=0.05, n_out=60, filter_radius=0.45)
     base.update(kw)
     return A.literature_config(**base)
@@ -41,7 +41,7 @@ class Problem:
         self.loss_hard = jax.jit(lambda p: L(DS.hard(p)))
         self.batch_hard = jax.jit(jax.vmap(lambda p: L(DS.hard(p))))
         self.vg = jax.jit(jax.value_and_grad(L), static_argnums=())
-        # evaluation of a FINISHED design: no design filter (the filter is part of the optimiser's
+        # evaluation of a FINISHED design: no design filter (the filter is part of the optimizer's
         # model, not of the fabricated part); see EXPERIMENTS.md E3 note
         import dataclasses
         self.sim_eval, _ = A.make_simulator(dataclasses.replace(self.cfg, filter_radius=0.0))

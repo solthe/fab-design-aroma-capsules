@@ -1,6 +1,6 @@
 """E30b figures (no simulation; from runs/v2/e30/fresh_summary.json, eaters/sobol.json, eaters/fresh/*.json).
   figs/e30_sizechart.png     readme_sizechart layout, exact solver: pass share and p90 loss on 256 fresh eaters
-  figs/e30_old_vs_exact.png  per product: old (E20) vs old design in exact physics vs re-optimised exact
+  figs/e30_old_vs_exact.png  per product: old (E20) vs old design in exact physics vs re-optimized exact
   figs/e30_sobol.png         E10 redo: bias-corrected first-order index, exact recipe (bars) vs old E10 (ticks)
   figs/e30_eatermap.png      which fresh eaters pass, in (measured gelatin speed, measured clearance), sequential"""
 import json, os, numpy as np, matplotlib
@@ -48,7 +48,7 @@ for c, tn in enumerate(T):
             a.plot([sc * min(vals), sc * max(vals)], [k, k], color="0.85", lw=3, zorder=1)
             if o is not None: a.scatter(sc * o, k, color="#8f8f8f", s=30, zorder=3, label="old design, old solver (E20)" if k == 0 else None)
             if od is not None: a.scatter(sc * od, k, color="#f4a070", s=30, marker="s", zorder=3, label="old design, exact physics" if k == 0 else None)
-            a.scatter(sc * ex, k, color="#c2410c", s=40, marker="D", zorder=4, label="re-optimised, exact" if k == 0 else None)
+            a.scatter(sc * ex, k, color="#c2410c", s=40, marker="D", zorder=4, label="re-optimized, exact" if k == 0 else None)
         a.set_yticks(range(len(names))); a.set_yticklabels(names, fontsize=7); a.invert_yaxis(); a.tick_params(labelsize=7)
         a.set_xlabel(lab, fontsize=8)
         if r == 0: a.set_title(tn.replace("_", " "), loc="left", fontsize=9)

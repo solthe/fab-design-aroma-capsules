@@ -1,4 +1,4 @@
-"""Animation for E27/E28: capsule cross-section dissolving over time (material colours, solid fraction as
+"""Animation for E27/E28: capsule cross-section dissolving over time (material colors, solid fraction as
 opacity) with the mouth-air curves filling in, for two (design, eater) cases side by side.
 Usage (python API): make_gif(target, [(title, desc, theta), (title, desc, theta)], out_path)"""
 import numpy as np

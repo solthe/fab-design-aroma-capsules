@@ -14,7 +14,7 @@ lavender_first, burst_then_sustain, alternating. Fresh eaters = `RB.sample_cfgs(
   0.0586) against 0.0662 for all 10 E30 cmaes_bl seeds. Likely cause: the exact_bl logit box [-3, 3] cannot reach
   a thin outer coat when K = 2 (minimum thickness about 0.56 mm). K = 2 is therefore excluded from H-a1.
 - Tiny tests (budgets 64-128) of the other scripts: they run; their numbers are not used.
-- Envelope gradients of the recipe losses w.r.t. material rates (`pal_grad.json`) disagree with +-5% re-optimised
+- Envelope gradients of the recipe losses w.r.t. material rates (`pal_grad.json`) disagree with +-5% re-optimized
   finite differences for some rates (kinks/active-set changes), so they are NOT used as evidence.
 
 ## E32a. Does CMA-ES leave loss on the table? (`e32_gap.py`)
@@ -56,7 +56,7 @@ E30's E9 pipeline unchanged (`e30_lib.design_shells`, K 6, t_min 0.3, budget 150
 eaters S in {8, 64, 512} (nested sets `RB.sample_cfgs(512, 6000 + seed)[:S]`), kinds lossrobust and f2pass,
 3 seeds, targets sequential, lavender_first, alternating (those with E30 size charts). Test: 256 fresh eaters
 (paired with E30) and 2048 further fresh eaters (seed 7777).
-- **H-d1** (overfitting is a sample-size artefact): for f2pass, the train-minus-test2048 pass-share gap falls by
+- **H-d1** (overfitting is a sample-size artifact): for f2pass, the train-minus-test2048 pass-share gap falls by
   >= 10 points from S = 8 to S = 512 (mean over seeds and targets).
 - **H-d2** (a better single capsule): the S = 512 design (best kind, mean over seeds) beats the best E30 single
   design on test256 pass share (E9 lossnominal / f2nominal: 30 / 27 / 18% for seq / lav / alt) by >= 5 points on

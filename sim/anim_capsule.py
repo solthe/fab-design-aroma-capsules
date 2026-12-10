@@ -1,9 +1,9 @@
 """Animations of candidate deliverables: a capsule eroding in the mouth, and the aroma it releases.
 
 Input -> output, end to end:
-  design (coats from the surface inwards: thickness, material, lime / lavender dose; e.g. runs/v2/recipes/*.json)
+  design (coats from the surface inward: thickness, material, lime / lavender dose; e.g. runs/v2/recipes/*.json)
   + eater rates (sucking speeds, chew factors after the bite at t_bite, fat retention, clearance lambda)
-  -> aroma_sim: the solid front moves inwards at each material's speed (level set, axisymmetric r-z slice);
+  -> aroma_sim: the solid front moves inward at each material's speed (level set, axisymmetric r-z slice);
      cells that dissolve release their aroma; mouth air is one well-mixed volume, dC/dt = release - lambda C
   -> per frame: the cross-section (mirrored to a full slice), the mouth-air curves C(t) so far, and the
      cumulative share released against the target (the quantity f2 scores).

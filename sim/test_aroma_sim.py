@@ -28,7 +28,7 @@ def test_shrinking_sphere_analytic():
     exact = 1 - np.clip(1 - 0.15 * t / 3.0, 0, 1) ** 3
     err = np.abs(np.asarray(out["M"][:, 0]) - exact).max()
     assert err < 0.03, err
-    # (lavender is not asserted zero: by design its tiny softmax residue is renormalised to the full amount)
+    # (lavender is not asserted zero: by design its tiny softmax residue is renormalized to the full amount)
 
 
 def test_mass_conservation():

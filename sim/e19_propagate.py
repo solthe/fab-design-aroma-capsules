@@ -1,4 +1,4 @@
-"""E19b: does a better calibration sweet improve the size chart?
+"""E19b: does a better calibration candy improve the size chart?
 
 Held-out eaters RB.sample_cfgs(256, 2027). Each eater "tastes" a probe; the probe's noisy on/off times
 give posterior means of log v_gel and log lam (bank of 8192 prior draws, as in e19_probe.score). The eater
@@ -6,7 +6,7 @@ gets the E13b 3x2 variant (gelatin speed x clearance bands, seeds 0-2) of those 
 score that variant at the eater's TRUE rates. Compared assignments:
   oracle        true v_gel and lam
   assumed 10%   E13b's assumption: each rate read with 10% log-normal error
-  probe: <name> posterior means from the probe (gelatin disc, naive 2-coat, best optimised)
+  probe: <name> posterior means from the probe (gelatin disc, naive 2-coat, best optimized)
 Usage: python e19_propagate.py [--bank 8192]
 """
 import argparse, glob, json
@@ -35,7 +35,7 @@ if __name__ == "__main__":
     for f in glob.glob("runs/v2/e19_opt_s*.json"):
         r = json.load(open(f)); opt.append((r["objective"], f, r["desc"]))
     if opt:
-        opt.sort(key=lambda z: z[0]); probes["optimised (" + opt[0][1].split("_")[-1][:-5] + ")"] = opt[0][2]
+        opt.sort(key=lambda z: z[0]); probes["optimized (" + opt[0][1].split("_")[-1][:-5] + ")"] = opt[0][2]
     est = {"oracle": TH[:, [IV, IL]].copy()}
     rng = np.random.default_rng(55)
     est["assumed 10%"] = TH[:, [IV, IL]] + 0.1 * rng.standard_normal((len(TH), 2))

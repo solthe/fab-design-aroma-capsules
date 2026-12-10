@@ -3,7 +3,7 @@ numerical front diffusion (E24 found aroma_sim at dx 0.15 releases a buried laye
 +-0.5 s; see EXPERIMENTS.md E29).
 
 Physics (identical to aroma_sim / aroma3d):
-- The solid surface recedes inwards; inside a coat of material j the front moves at
+- The solid surface recedes inward; inside a coat of material j the front moves at
   v_j * (1 + (c_j - 1) * sigmoid((t - t_bite) / w)): sucking speed v_j, chew factor c_j after the bite.
   With W_j(t) = integral_0^t (1 + (c_j - 1) sigmoid((s - t_bite)/w)) ds (closed form, softplus), the front
   crosses a coat of thickness h entered at time T_in when v_j (W_j(T_out) - W_j(T_in)) = h. Exact.
@@ -14,7 +14,7 @@ Physics (identical to aroma_sim / aroma3d):
 - Total mass of each aroma = cfg.amounts (as in aroma_sim); coat doses are shares of it.
 Output sampled at t = (k + 1) T / n_out, like aroma_sim.
 
-Input: thicknesses (K,) from the surface inwards (the last coat is extended to the centre), materials (K,)
+Input: thicknesses (K,) from the surface inward (the last coat is extended to the center), materials (K,)
 in {0 isomalt, 1 gelatin, 2 cocoa butter}, doses (K, 2) (lime, lavender), cfg (aroma_sim.Config).
 Output: C (n_out, 2) mouth-air curves; also unit responses G (K, n_out, 2) for the dose QP."""
 import numpy as np
@@ -53,7 +53,7 @@ def responses_r(th, mats, rates, cfg):
     th = jnp.asarray(th, jnp.float32); mats = jnp.asarray(mats)
     R = cfg.R_cap; K = th.shape[0]; w = cfg.chew_width; tb = rates["t_bite"]
     D = jnp.concatenate([jnp.zeros(1), jnp.cumsum(th)])
-    D = jnp.minimum(D, R).at[-1].set(R)                       # the innermost coat reaches the centre
+    D = jnp.minimum(D, R).at[-1].set(R)                       # the innermost coat reaches the center
     v = rates["speeds"][mats]; c = rates["chew"][mats]; kap = rates["kappa"][mats]
     def cross(T_in, k):
         return _W_inv(_W(T_in, c[k], tb, w) + (D[k + 1] - D[k]) / v[k], c[k], tb, w), T_in
@@ -81,7 +81,7 @@ def responses(th, mats, cfg):
 
 
 def curves(th, mats, doses, cfg):
-    """Mouth-air curves (n_out, 2) for coat doses (K, 2); each aroma normalised to cfg.amounts."""
+    """Mouth-air curves (n_out, 2) for coat doses (K, 2); each aroma normalized to cfg.amounts."""
     doses = jnp.asarray(doses, jnp.float32)
     doses = doses / (doses.sum(0, keepdims=True) + 1e-12) * jnp.asarray(cfg.amounts)[None]
     G = responses(th, mats, cfg)

@@ -6,8 +6,8 @@ The solid recedes along its normal at the local material speed v(x, t)
 (level-set erosion  d(phi)/dt = -v |grad phi|).  Its exact (viscosity) solution is the
 first-arrival time T(x) of the dissolution front, which solves the eikonal equation
 v |grad T| = 1 with T = 0 on the outer surface.  We compute T with a Bellman-Ford
-label-correcting sweep on a 16-neighbour r-z stencil (mirror at the axis), so there is
-no time loop at all: one forward run is ~150 vectorised min-plus sweeps.
+label-correcting sweep on a 16-neighbor r-z stencil (mirror at the axis), so there is
+no time loop at all: one forward run is ~150 vectorized min-plus sweeps.
 
 Chewing: the first bite at t_bite multiplies every material's speed by its own chewing
 factor (brittle isomalt shatters, gelatin is elastic, cocoa butter smears and melts).
@@ -67,7 +67,7 @@ class Grid:
         self.depth = np.clip(p.R - rho, 0.0, None)          # distance to surface
         self.surface = self.inside & (self.depth < 1.5 * h)
         self.t = np.arange(0.0, p.t_end + 1e-9, p.dt_out)
-        # 16-neighbour stencil
+        # 16-neighbor stencil
         offs = [(1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (1, -1), (-1, 1), (-1, -1),
                 (1, 2), (1, -2), (-1, 2), (-1, -2), (2, 1), (2, -1), (-2, 1), (-2, -1)]
         self.offs = offs
@@ -89,7 +89,7 @@ def _shift(a, di, dj, fill):
 
 
 def edge_arrival(tau, d, s0, s1, tb):
-    """Arrival after travelling distance d from departure tau, slowness s0 before tb, s1 after."""
+    """Arrival after traveling distance d from departure tau, slowness s0 before tb, s1 after."""
     t_pre = tau + d * s0
     rem = jnp.clip(d - (tb - tau) / s0, 0.0, None)
     t_cross = tb + rem * s1
@@ -156,7 +156,7 @@ def simulate(p_mat, p_aro, grid: Grid, T=None):
     """Return dict with release-time field, cumulative release R (2, nt) and air intensity I (2, nt).
 
     p_mat: (nz, nr, 3) material probabilities;  p_aro: (nz, nr, 3) aroma probs (none, lime, lav).
-    Each aroma's total mass is normalised to 1 (equal amounts in every design).
+    Each aroma's total mass is normalized to 1 (equal amounts in every design).
     """
     p = grid.p
     slow0, slow1, kap = mix_props(p_mat, p)
@@ -189,7 +189,7 @@ def washout(q, p: Params):
         return c, c
 
     _, I = jax.lax.scan(step, jnp.zeros(q.shape[0]), q.T)
-    return I.T / p.tau_wash   # normalised so that a constant rate q gives I -> q
+    return I.T / p.tau_wash   # normalized so that a constant rate q gives I -> q
 
 
 # ---------------------------------------------------------------- metrics

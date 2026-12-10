@@ -5,7 +5,7 @@ thickness logits with the exact aroma QP inside (same evaluator as cmaes_bl, bil
   stage 1  Sobol scan, N1 thickness vectors per sequence (all 3^K sequences)
   stage 2  local CMA-ES on the thicknesses only (lock-step batched), for the TOP sequences of
            stage 1: 4 starts each (best stage-1 points), sigma 0.08, G generations of 12
-No pruning of sequences with equal neighbours: two adjacent coats of the same material may carry
+No pruning of sequences with equal neighbors: two adjacent coats of the same material may carry
 different aroma doses, so they are distinct designs.
 Baseline: cmaes_bl (3500 designs, IPOP restarts), 5 seeds, same evaluator and t_min.
 All final designs rescored like the benchmark: params_of -> pr.sim_j -> metrics_from_out.

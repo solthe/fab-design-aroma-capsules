@@ -1,7 +1,7 @@
-"""Re-optimised with a bite vs. optimised without one, then crossed.
+"""Re-optimized with a bite vs. optimized without one, then crossed.
 
 For each bite setting b in {1 (off), 2, 3}: designs come from baselines.py run with BITE=b.
-Table 1: loss of E (and best baseline) when optimised AND scored under the same physics.
+Table 1: loss of E (and best baseline) when optimized AND scored under the same physics.
 Table 2: E designs scored under the other physics (what a wrong bite assumption costs).
 Table 3: composition of the E designs (share of isomalt / gelatin / cocoa butter, outer aroma).
 Run after:  BITE=3 python baselines.py ; BITE=2 python baselines.py
@@ -58,14 +58,14 @@ if __name__ == "__main__":
         print("done", tg, flush=True)
     json.dump(out, open("runs/compare_bite.json", "w"), indent=1)
 
-    print("\nTable 1: E and best baseline, optimised and scored under the same bite")
+    print("\nTable 1: E and best baseline, optimized and scored under the same bite")
     print("%-20s %-6s %8s %14s" % ("target", "bite", "E", "best baseline"))
     for tg in TARGETS:
         for b in SETTINGS:
             r = out[tg][str(b)]
             print("%-20s x%-5g %8.3f %14.3f" % (tg, b, r["own_loss"], r["best_baseline"]))
-    print("\nTable 2: E designs optimised for one bite (rows) scored under another (columns), mean over targets")
-    print("%-14s" % "optimised for" + "".join("   scored x%-4g" % b for b in SETTINGS))
+    print("\nTable 2: E designs optimized for one bite (rows) scored under another (columns), mean over targets")
+    print("%-14s" % "optimized for" + "".join("   scored x%-4g" % b for b in SETTINGS))
     for bt in SETTINGS:
         print("x%-13g" % bt + "".join("%12.3f" % np.mean([out[tg][str(bt)]["under"][str(be)] for tg in TARGETS]) for be in SETTINGS))
     print("\nTable 3: E design composition (isomalt/gelatin/cocoa share; aroma in shell, in core)")

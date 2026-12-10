@@ -4,8 +4,8 @@ Sensitivity here = how much the RESULT moves when one assumed parameter is chang
 Two readings, both reported:
   1. Design robustness: take each fixed design (from baselines.py), re-simulate it with a parameter scaled,
      and measure (a) change in loss against the same sketch, (b) shift of each aroma's onset (time to 10% of its peak).
-  2. Ranking stability: with the parameter scaled, does topology optimisation (E) still beat the best baseline?
-     (fixed designs, so this is a conservative test: nobody re-optimises.)
+  2. Ranking stability: with the parameter scaled, does topology optimization (E) still beat the best baseline?
+     (fixed designs, so this is a conservative test: nobody re-optimizes.)
 Run after baselines.py:  python sensitivity.py  ->  runs/sensitivity.json
 """
 import dataclasses

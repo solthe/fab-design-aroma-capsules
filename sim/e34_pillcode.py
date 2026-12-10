@@ -1,7 +1,7 @@
 """E34-SOTA: the closest state-of-the-art method, transplanted onto our exact physics.
 
 PILL-CoDe (Padhy et al. 2026, CAD) designs a pill as a continuous multi-material density (phase) field and
-optimises it with gradients (autodiff + Adam) for a target release curve. Our checkpoint method (Nov 17) was the
+optimizes it with gradients (autodiff + Adam) for a target release curve. Our checkpoint method (Nov 17) was the
 same family (density field, softmax sharpening, Adam). Here the field is radial: N = 20 shells of 0.3 mm (the
 minimum coat), each with a soft material mix p_k = softmax(beta * a_k) and soft aroma shares (softmax over shells
 per aroma). Mixed properties are interpolated linearly (speed, chew factor, fat retention), as density methods do.

@@ -62,7 +62,7 @@ if __name__ == "__main__":
         base = json.load(open(bf)); base["file"] = bf
     th0, mats0, d0 = SE.from_desc(base["design"]); d0 = d0 / d0.sum(0, keepdims=True)
     designs = {"exact": (th0, mats0, d0)}
-    # robust re-dosing of the exact coats, at the training resolution (as the optimiser does)
+    # robust re-dosing of the exact coats, at the training resolution (as the optimizer does)
     S2 = E.Solver(E.Geom(dx=0.2), n_reg=len(th0))
     mat, reg = E.coat_fields(th0, mats0, S2.depth)
     sc, w, ns = sets["train"]

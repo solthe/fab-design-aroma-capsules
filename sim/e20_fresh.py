@@ -5,7 +5,7 @@ Why: the 64 held-out draws (seed 777) were used both to choose between objective
 charts (E13, E13b, E15b) and to report them, so the reported winners were selected on the test set,
 and with 64 eaters a pass share has a standard error of about 6 points.
 Here: 256 new eaters (seed 2027), new measurement noise for the size-chart calibration (seeds
-2055/2056, same 10% log-normal error). Every design is frozen; nothing is re-optimised.
+2055/2056, same 10% log-normal error). Every design is frozen; nothing is re-optimized.
 
 Two f2 versions per aroma:
   f2_all  as before: cumulative mouth-air release every 5 s from t = 0 (includes the plateau)

@@ -1,4 +1,4 @@
-"""E13: a capsule 'size chart' (mass customisation): B variants, one per band of gelatin sucking speed.
+"""E13: a capsule 'size chart' (mass customization): B variants, one per band of gelatin sucking speed.
 
 E9: no single design passes f2 for more than about 28% of eaters; E10: the gelatin dissolution speed
 v_gel explains most of the spread. So: split the v_gel range into B equiprobable bands (log scale),
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     ap.add_argument("--budget", type=int, default=1500)
     ap.add_argument("--Blam", type=int, default=1, help="also band the clearance (2D size chart, E13b)")
     ap.add_argument("--anchor", type=int, default=0, help="E15b: make 1 of the 8 training draws the typical "
-                    "eater (nominal rates, gelatin speed / clearance at the band centre)")
+                    "eater (nominal rates, gelatin speed / clearance at the band center)")
     a = ap.parse_args()
     test = RB.sample_cfgs(64, 777)
     vg_true = np.array([c.speeds[1] for c in test])

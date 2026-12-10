@@ -51,7 +51,7 @@ if __name__ == "__main__":
                 rows = [r[str(a)] for r in R[tn][name]["seeds"]]
                 sv = np.mean([r["served"] for r in rows]); ps = [r["pass_served"] for r in rows if r["pass_served"] is not None]
                 va = [r["valid"] for r in rows if r["valid"] is not None]
-                print(f"   certify >= {100 * (1 - a):.0f}%: serve {100 * sv:5.1f}%  realised pass among served "
+                print(f"   certify >= {100 * (1 - a):.0f}%: serve {100 * sv:5.1f}%  realized pass among served "
                       f"{100 * np.mean(ps) if ps else float('nan'):5.1f}%  valid {np.mean(va) if va else float('nan'):.2f}")
     json.dump(R, open("runs/v2/e30/eaters/certify.json", "w"), indent=1)
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

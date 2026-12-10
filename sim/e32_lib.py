@@ -1,4 +1,4 @@
-"""E32 shared pieces: a DIFFERENTIABLE, generalised copy of shell_exact (exact concentric-coat solver) and an
+"""E32 shared pieces: a DIFFERENTIABLE, generalized copy of shell_exact (exact concentric-coat solver) and an
 explicit-quadratic dose QP.
 
 Why a copy: shell_exact._W_inv inverts the bite clock by bisection, which has zero/meaningless gradient with
@@ -6,7 +6,7 @@ respect to its inputs. Here W_inv carries an implicit-function JVP (dT = (du - d
 mouth-air curves are differentiable in coat thicknesses, the capsule radius and every eater/material rate.
 The forward values are identical to shell_exact (checked in e32_check.py).
 
-Generalisations (all needed by E32):
+Generalizations (all needed by E32):
 - per-coat rates (v, c, kappa) instead of material indices, so new materials (aerated gelatin, mixtures)
   are just other numbers;
 - the outer radius R is an input (coat-thickness errors change it).
@@ -56,7 +56,7 @@ def _W_inv_jvp(p, tg):
 
 
 def resp(th, v, c, kap, lam, tb, R, w=BASE.chew_width, n_out=BASE.n_out, T=BASE.T, Vm=BASE.V_mouth, sub=SE.SUB):
-    """Unit-dose responses G (K, n_out, 2). th (K,) from the surface inwards (last coat runs to the centre),
+    """Unit-dose responses G (K, n_out, 2). th (K,) from the surface inward (last coat runs to the center),
     v/c (K,) per-coat speed and chew factor, kap (K, 2) per-coat fat retention, lam, tb scalars, R radius."""
     K = th.shape[0]
     D = jnp.concatenate([jnp.zeros(1, th.dtype), jnp.cumsum(th)])
@@ -107,7 +107,7 @@ def G_mats(th, mats, er, R=BASE.R_cap):
 
 # ------------------------------------------------------------------ explicit quadratic dose program
 def features(G, Ct):
-    """G (..., K, T) of one aroma, Ct (..., T) -> Phi (..., K, 2T), y (..., 2T) with loss = mean_T-normalised
+    """G (..., K, T) of one aroma, Ct (..., T) -> Phi (..., K, 2T), y (..., 2T) with loss = mean_T-normalized
     ||Phi^T m - y||^2 / T (exactly optimize.curve_loss for that aroma)."""
     cumt = jnp.cumsum(Ct, -1) * DT
     sc = cumt.max(-1, keepdims=True) + 1e-9; sp = Ct.max(-1, keepdims=True) + 1e-9
@@ -176,7 +176,7 @@ def f2_np(C, Ct):
 
 
 def depths_from_logits(z, K, R=BASE.R_cap, t_min=0.3):
-    """exact_bl / bench mapping: K-1 logits -> K thicknesses (the last runs to the centre), all >= t_min."""
+    """exact_bl / bench mapping: K-1 logits -> K thicknesses (the last runs to the center), all >= t_min."""
     frac = jax.nn.softmax(jnp.concatenate([z, jnp.zeros(1, z.dtype)]))
     th = t_min + (R - K * t_min) * frac[:-1]
     b = jnp.cumsum(th)

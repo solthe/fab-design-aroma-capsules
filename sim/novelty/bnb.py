@@ -1,7 +1,7 @@
 """R2-1: branch-and-bound lower bound with exact structure for the outer coats.
 
 Node: a prefix of L outer coats, each with a material m_i and a thickness interval [lo_i, hi_i]
-(hi_i may equal R for a coat that can run to the centre). A design belongs to the node if its first L coats
+(hi_i may equal R for a coat that can run to the center). A design belongs to the node if its first L coats
 have these materials and thicknesses in these intervals (any K >= L, anything deeper).
 
 Why the node bound is valid (per aroma a, release r_j per solver sub-step, in units of M_a / V_mouth):
@@ -133,7 +133,7 @@ def qp_bound(B, y, ub, K, d, L, iters=6000, x0=None):
     grad = lambda x: 2 * (Bx.T @ (Bx @ x - y))
     Lf = 2 * np.linalg.norm(B, 2) ** 2
     nK = sp.linalg.norm(K) if K.nnz else 1.0
-    # row-normalise K for conditioning
+    # row-normalize K for conditioning
     rn = np.sqrt(np.asarray(K.multiply(K).sum(1)).ravel()) + 1e-12
     Kn = sp.diags(1 / rn) @ K; dn = d / rn
     nK = np.sqrt(sp.linalg.eigsh(Kn @ Kn.T, k=1, return_eigenvectors=False)[0]) if Kn.shape[0] > 1 else 1.0

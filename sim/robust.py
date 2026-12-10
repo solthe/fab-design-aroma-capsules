@@ -4,7 +4,7 @@ pharma QbD 'design space'; Kan et al. 2026 robust drug design).
 Uncertain inputs (ranges in PARAMS.md), sampled log-uniformly:
   sucking speeds (3), chewing factors (3), lime/lavender fat retention, clearance, bite time.
 * evaluate(design) on N held-out samples -> loss distribution, f2 pass rate (both aromas f2 >= 50)
-* robust shell design: CMA-ES outer, aroma placed by ONE convex QP that minimises the MEAN loss over
+* robust shell design: CMA-ES outer, aroma placed by ONE convex QP that minimizes the MEAN loss over
   S training samples (a sum of convex quadratics is convex), judged on held-out samples.
 """
 import dataclasses, json, time, argparse
@@ -49,7 +49,7 @@ def evaluate(params_list, target, cfgs):
         pr = Cm.Problem(target, cfg)
         for i, p in enumerate(params_list):
             C = np.asarray(pr.sim_j(p)["C"])
-            # target area scales with this eater's clearance (optimize.target_curves normalisation)
+            # target area scales with this eater's clearance (optimize.target_curves normalization)
             L[i, j] = float(O.curve_loss(jnp.asarray(C), pr.Ct, pr.dt))
             F[i, j] = f2_of(C, np.asarray(pr.Ct), pr.t, pr.dt)
     return L, F
@@ -99,7 +99,7 @@ def robust_shells(target, K=6, S=8, budget=1500, seed=0, nominal=False):
 
 
 def place_multi(G, Ct, probs, amounts, iters=300):
-    """Convex QP for the mean over samples: each sample's loss is normalised by its own target scale."""
+    """Convex QP for the mean over samples: each sample's loss is normalized by its own target scale."""
     nS = len(probs); T = probs[0].Ct.shape[0]; dt = probs[0].dt
     R = G.shape[0]
 

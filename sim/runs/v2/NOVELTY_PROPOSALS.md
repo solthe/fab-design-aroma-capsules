@@ -72,7 +72,7 @@ exist.
 3. optionally, the eater-share upper bound ("at least 21% of mouths cannot be served by any capsule").
 
 In the report, put the method (relaxation, branch and bound, dual certificate) in methods, and the stress
-test, including the bug it caught, in validation. Keep relax-and-round as a fast initialiser (0.2-2 s for
+test, including the bug it caught, in validation. Keep relax-and-round as a fast initializer (0.2-2 s for
 K <= 5, then a 1-6 s polish), not as "search-free".
 
 ## 1. What is already novel, and what a grader will attack
@@ -92,7 +92,7 @@ K <= 5, then a 1-6 s polish), not as "search-free".
 **Weakest points (what Matusik or a grader would attack), most damaging first:**
 1. *No physical validation.* Every number is model against model. Rates come from the literature, and no
    capsule was built or measured. We cannot fix this by Thursday, so we have to say so plainly.
-2. *"Is the optimiser any good, and is the problem even hard?"* E32a showed that CMA-ES missed the optimum by
+2. *"Is the optimizer any good, and is the problem even hard?"* E32a showed that CMA-ES missed the optimum by
    13–63% in four small-K cells, and that the enumeration is not a certificate. After a simulator correction,
    readers will also ask how much to trust any "optimal" claim. We have no statement of how far from the
    best possible capsule we are.
@@ -125,7 +125,7 @@ made from these materials can pass the burst target.
   volume) times the aroma's total mass. Mouth-air clearance is linear, so the problem becomes a box- and
   budget-constrained QP, and a Frank–Wolfe gap certifies it.
 - We found no bounds of this kind in `papers.db` (searches for "bound*", "fundamental limit*",
-  "reachab*/achievab*" return nothing relevant). PILL-CoDe [db] reports optimised designs without
+  "reachab*/achievab*" return nothing relevant). PILL-CoDe [db] reports optimized designs without
   optimality bounds (from its summary; full text not checked).
 - Our own E17 is the precursor. It was a heuristic, lime-only, f2-only bound for one target, and it was not
   certified (it says "slightly optimistic").
@@ -155,7 +155,7 @@ made from these materials can pass the burst target.
 **Risks.**
 - The bounds are bounds *of the model*, not of reality.
 - The relaxation decouples the two aromas, so the alternating LB may be loose.
-- Discretisation: the bound uses the solver's own sub-step grid (validated, section 3).
+- Discretization: the bound uses the solver's own sub-step grid (validated, section 3).
 
 ### P2. Relax-and-round: inverse design without search (RECOMMENDED; prototyped)
 **Claim.** The time-to-depth map is closed form (the warped bite clock). So the relaxed optimal release
@@ -168,7 +168,7 @@ The rounded designs land within 1–20% of the exhaustively enumerated optimum. 
 from below.
 
 **Why it is new.** This is the standard "relax, then round, with a certificate" pattern from combinatorial
-optimisation, applied to fabrication-constrained release design. Pharma inverse design (PILL-CoDe [db];
+optimization, applied to fabrication-constrained release design. Pharma inverse design (PILL-CoDe [db];
 "Computational design of personalized drugs via robust optimization under uncertainty", arXiv 2507.16470
 [db]) uses gradient or sampling search. The caller's idea of "onset times as explicit functions of thickness"
 is used here: thickness = v·(W(t_out) − W(t_in)). But inverting the onsets alone would ignore curve shape, so
@@ -180,7 +180,7 @@ in under 2 s.
 **Experiment.** `novelty/n2_round.py` (done for the nominal eater). For Thursday:
 - also round per material sequence (the front is no longer all-gelatin);
 - time the DP and QP alone, without JIT;
-- run the same pipeline per eater, which gives a "personalised capsule in one shot" (feeds P3).
+- run the same pipeline per eater, which gives a "personalized capsule in one shot" (feeds P3).
 
 Compute: minutes.
 
@@ -194,7 +194,7 @@ optimum, and the cross-section from the DP. This makes a good talk slide on the 
 
 ### P3. Where the 70% failures come from: physics vs. one-size-fits-all (prototyped as N1d)
 **Claim.** For each fresh eater, the per-eater bound says whether *any* capsule could pass for that mouth.
-The share of servable eaters is a ceiling for every product (single capsule, size chart, personalised
+The share of servable eaters is a ceiling for every product (single capsule, size chart, personalized
 capsule). Comparing single (30%), 3×2 chart (42%) and the ceiling splits the failures into three parts:
 "physics" (unservable eaters), "information" (servable but not served by the chart) and "one size"
 (the rest).
@@ -205,7 +205,7 @@ None of them says what is achievable. We found no counterpart in `papers.db`.
 **Hypothesis.** H-N1d, pre-registered: ceiling ≥ 60% for sequential.
 
 **Experiment.** `novelty/n1_pop.py`, 256 eaters × 4 targets, about 35 min on 8 cores. For Thursday, add
-P2-per-eater ("personalised oracle capsule"): the achieved pass share, which lies between the chart and the
+P2-per-eater ("personalized oracle capsule"): the achieved pass share, which lies between the chart and the
 ceiling.
 
 **Figure.** A stacked bar per target: served by single / added by chart / servable but unserved / impossible.
@@ -239,11 +239,11 @@ Compute: about 2 CPU-hours for 4096 draws × 4 targets.
   therefore irreducible, and the gain may be small for lime.
 - Metered dosing already works (82–95%), so the impact is "nice to have".
 
-### P5. Personalisation from one calibration bite as optimal experimental design (not prototyped)
-**Claim.** We choose the calibration sweet's geometry to maximise Fisher information on the rates that P3
-shows decide servability. Then we personalise by P2 (one-shot design).
+### P5. Personalization from one calibration bite as optimal experimental design (not prototyped)
+**Claim.** We choose the calibration candy's geometry to maximize Fisher information on the rates that P3
+shows decide servability. Then we personalize by P2 (one-shot design).
 
-**Novelty.** Moderate. It overlaps E11, E19 and E26 (targeted measurement, calibration sweet), so it is not
+**Novelty.** Moderate. It overlaps E11, E19 and E26 (targeted measurement, calibration candy), so it is not
 new in spirit.
 
 **Feasibility.** Medium: a jacfwd Fisher matrix through `e32_lib`, about 1 day of work.
@@ -256,7 +256,7 @@ chart under oracle assignment, with a (1 − 1/e) guarantee for greedy. A curve 
 shows how many variants serve 80% of mouths.
 
 **Novelty.** Low to moderate. This is assortment or product-line design in operations research
-[unverified as a citation]. E22 and E30 already optimise charts (Lloyd).
+[unverified as a citation]. E22 and E30 already optimize charts (Lloyd).
 
 **Feasibility.** Good: library from P2-per-eater, then a pass matrix at 1.5 ms per design × eater.
 
@@ -267,7 +267,7 @@ shows how many variants serve 80% of mouths.
 E26 and E32d show that certification serves ≤ 1% of eaters at ≥ 50%, and that more training eaters do not
 raise the pass share. Expected outcome: negative. Low value for Thursday.
 
-### P8. Density-based topology optimisation on the exact or 3D solver (not recommended)
+### P8. Density-based topology optimization on the exact or 3D solver (not recommended)
 The checkpoint already did density TO (old solver). E31b shows that 3D features add only dose regions and do
 not beat 8 concentric coats. P1's clearance-only bound *proves* the headroom left for any 3D design. For
 sequential, that headroom is about 18% of loss at the nominal eater (LB 0.0110 against 0.0135; see below).
@@ -371,7 +371,7 @@ upper bound on the servable share. It is stated as the share of eaters that **no
 **H-N1d: PASS** as pre-registered (the upper bound on the servable share for sequential is 79%, at least 60%).
 - What it shows: at least 21% of sequential eaters (12% lavender first, 45% burst) are out of reach for any
   concentric capsule, so part of the 70% failure is physics. What it does not show: that the other 79% can be
-  served. The gap between the chart (42%) and 79% is an upper bound on what better personalisation could add.
+  served. The gap between the chart (42%) and 79% is an upper bound on what better personalization could add.
 - The unservable eaters are the slow-clearance ones (median 0.11-0.16 /s), consistent with E30's eater map.
 - Alternating's 0% is loose. The relaxation decouples the two aromas, and alternating is the target where the
   two compete for one front.

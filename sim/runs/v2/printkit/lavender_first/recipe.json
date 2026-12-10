@@ -23,12 +23,12 @@
    "method": [
     "core",
     "cast",
-    "cast the core sphere in the stage-0 mould"
+    "cast the core sphere in the stage-0 mold"
    ],
    "tol_mm": 0.3,
    "warnings": [],
    "centring": [
-    "core stage: nothing to centre"
+    "core stage: nothing to center"
    ],
    "files": [
     "direct/stage0_cocoa_butter_D6.73_half_A.stl",
@@ -66,8 +66,8 @@
    "lav_mg": 0.0,
    "method": [
     "cast or dip",
-    "cast (resin/silicone mould) or dip",
-    "thin enough that a printed FDM mould is too coarse: cast in a resin-printed or silicone mould, or dip-coat and use the mould cavity as a go/no-go gauge"
+    "cast (resin/silicone mold) or dip",
+    "thin enough that a printed FDM mold is too coarse: cast in a resin-printed or silicone mold, or dip-coat and use the mold cavity as a go/no-go gauge"
    ],
    "tol_mm": 0.3,
    "warnings": [
@@ -115,8 +115,8 @@
    "lav_mg": 0.0,
    "method": [
     "dip",
-    "dip coat; mould = gauge",
-    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+    "dip coat; mold = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, molding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
    ],
    "tol_mm": 0.1,
    "warnings": [
@@ -163,8 +163,8 @@
    "lav_mg": 0.0,
    "method": [
     "cast or dip",
-    "cast (resin/silicone mould) or dip",
-    "thin enough that a printed FDM mould is too coarse: cast in a resin-printed or silicone mould, or dip-coat and use the mould cavity as a go/no-go gauge"
+    "cast (resin/silicone mold) or dip",
+    "thin enough that a printed FDM mold is too coarse: cast in a resin-printed or silicone mold, or dip-coat and use the mold cavity as a go/no-go gauge"
    ],
    "tol_mm": 0.3,
    "warnings": [
@@ -211,8 +211,8 @@
    "lav_mg": 1.9999999999979998,
    "method": [
     "dip",
-    "dip coat; mould = gauge",
-    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
+    "dip coat; mold = gauge",
+    "below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, molding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it)"
    ],
    "tol_mm": 0.1,
    "warnings": [

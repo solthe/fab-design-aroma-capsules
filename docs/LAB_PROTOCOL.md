@@ -8,7 +8,7 @@ fact. Simulation evidence for each choice is cited by experiment number (`sim/EX
 gelatin rate is outside the literature range, we redesign before building anything.
 
 **Safety and approvals:** use food-grade gelatin, isomalt, cocoa butter and food-grade lime and lavender
-flavour oils at flavouring levels. Any step where people taste or sniff (stage C, panel option) involves
+flavor oils at flavoring levels. Any step where people taste or sniff (stage C, panel option) involves
 human participants. Check with course staff whether it needs review by MIT's human-subjects committee
 (COUHES) before running it. Stages A and B, and the headspace option of C, involve no participants.
 
@@ -37,7 +37,7 @@ before stage C.
 ## Stage B: mouth-air clearance, the second-ranked rate (E10)
 
 1. In a chewing simulator, or a 37 mL closed headspace with a 250 mL/s air exchange as the model assumes:
-   inject one puff of lime oil vapour and sample headspace (SPME or a PID) every 0.5 s for 30 s.
+   inject one puff of lime oil vapor and sample headspace (SPME or a PID) every 0.5 s for 30 s.
 2. Fit an exponential decay rate λ.
 
 | quantity | prediction | the model is wrong if |
@@ -53,7 +53,7 @@ not reachable, and the target needs to be slowed rather than the capsule changed
 > old-solver ones (lavender onset 9.4 s, band 5.6-11.9 s), which were biased early by front smear in `aroma_sim`.
 
 Build the 5-coat exact recipe at 0.3 mm minimum coat (`sim/runs/v2/recipes_exact/sequential_K5.json`;
-build sheet and moulds in `sim/runs/v2/printkit/sequential/BUILD.md`), listed from the outside in:
+build sheet and molds in `sim/runs/v2/printkit/sequential/BUILD.md`), listed from the outside in:
 
 1. gelatin + all the lime, 0.34 mm;
 2. isomalt + 5% of the lavender, 0.44 mm;

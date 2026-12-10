@@ -89,7 +89,7 @@ Refinement is E2b's safe refinement, warm-started from the 6-coat designs, 3 see
 - No design passes at nominal; 0.6 mm beads are no better.
 
 Bound: route any non-negative release schedule whose shortest note lasts l / v through the mouth's
-first-order clearance and maximise lime f2 exactly (NNLS). The results are 56.2 for an instant release,
+first-order clearance and maximize lime f2 exactly (NNLS). The results are 56.2 for an instant release,
 51.5 at l = 0.2 mm, 47.4 at 0.3 and 43.6 at 0.4. The bead designs reach 43.3, at the bound for their
 0.4 mm layer height. Burst is limited by physics, not by the representation: the target wants 84.5% of the
 cumulative lime exposure within 5 s, while a 5 s clearance constant allows at most 63% even for an instant

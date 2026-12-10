@@ -1,6 +1,6 @@
 """E32 checks of e32_lib.
   python e32_check.py fwd   (float32) forward = shell_exact on the 4 exact recipes and 50 random designs/eaters;
-                            the explicit QP re-optimises the recipes' doses (must give <= the stored loss)
+                            the explicit QP re-optimizes the recipes' doses (must give <= the stored loss)
   python e32_check.py grad  (float64) gradients in thickness, radius and rates vs central finite differences."""
 import json, sys
 import numpy as np

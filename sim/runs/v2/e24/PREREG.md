@@ -7,7 +7,7 @@ Hypotheses / pass-fail targets
 - V1 analytic: 3D released-fraction error vs. closed form < 0.005 at dx <= 0.1 mm, first-order convergence (error halves per halving of dx).
 - V2 grid convergence: 3D loss on the 5-coat recipes changes by < 0.001 between the two finest grids.
 - V3 agreement (task target): on the same concentric designs, |loss_3D - loss_2D| < 0.003, where 2D is (a) aroma_sim as used by the
-  optimisers (dx 0.15) and (b) the converged axisymmetric reference (independent 2D eikonal; aroma_sim at finest dx).
+  optimizers (dx 0.15) and (b) the converged axisymmetric reference (independent 2D eikonal; aroma_sim at finest dx).
   Expected from the quick run: (a) FAILS, because aroma_sim at dx 0.15 is not converged; (b) passes.
 - D1 fracture demo: a clean fracture plane opened at the bite (3 s) changes the onset of the inner aroma by MORE than 2 s, or
   the loss by more than 0.01, for at least half of the 8 designs (4 recipes + best cmaes_bl per target). If not, the 2D

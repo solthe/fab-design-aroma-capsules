@@ -6,14 +6,14 @@ partial perfect information) does: with a pool of candidate designs d and uncert
     EVPPI(S) = min_d E[L_d] - E_{theta_S}[ min_d E[L_d | theta_S] ]
 (loss reduction when the design may be chosen after learning theta_S). Estimated from one Monte-Carlo
 sample by nonparametric regression of each design's loss on theta_S (Strong, Oakley & Brennan 2014),
-here k-nearest-neighbour / gradient-boosted regression with cross-fitting. EVSI: the same with a
+here k-nearest-neighbor / gradient-boosted regression with cross-fitting. EVSI: the same with a
 10% log-normal measurement of theta_S instead of theta_S itself.
 
-The pool stands in for "redesign after measuring": 48 designs optimised (exact cmaes_bl dosing,
+The pool stands in for "redesign after measuring": 48 designs optimized (exact cmaes_bl dosing,
 0.3 mm coats) each for one random eater, plus the E9 robust and nominal designs and the E13 variants.
 
 Usage:
-  python e18_evppi.py pool --target sequential --ids 0 1 2 ...   # design pool members (parallelisable)
+  python e18_evppi.py pool --target sequential --ids 0 1 2 ...   # design pool members (parallelizable)
   python e18_evppi.py eval --target sequential                    # evaluate pool on 1024 draws + EVPPI
 """
 import argparse, dataclasses, glob, json, os, sys, time
@@ -26,7 +26,7 @@ POOL_SEED, EVAL_SEED, N_EVAL = 31337, 2718, 1024
 SIG = 0.1
 
 
-# ------------------------------------------------------------------ simulator vectorised over theta
+# ------------------------------------------------------------------ simulator vectorized over theta
 def make_theta_sim(target):
     """Returns f(params, theta (10,) log-rates) -> (loss, f2 (2,), C (T,2)); jit/vmap friendly.
     Same physics as aroma_sim with literature cfg, filter 0, no leak; theta enters as traced values."""
@@ -103,7 +103,7 @@ def eval_pool(target, designs, TH, chunk=64):
 
 # ------------------------------------------------------------------ EVPPI estimators
 def cond_mean(X, Y, method="knn", k=40, folds=5, seed=0):
-    """Out-of-fold estimate of E[Y_d | X] for every design d (Y: (N, D)). X: (N, p), standardised."""
+    """Out-of-fold estimate of E[Y_d | X] for every design d (Y: (N, D)). X: (N, p), standardized."""
     from sklearn.neighbors import KNeighborsRegressor
     from sklearn.ensemble import HistGradientBoostingRegressor
     N = len(X); out = np.zeros_like(Y)
@@ -144,7 +144,7 @@ def evppi(TH, L, S, noise=0.0, method="knn", seed=0, utility=False):
     g = cond_mean(X, Y, method=method, seed=seed)
     if utility:
         return float(np.mean(g.max(1)) - Y.mean(0).max())
-    # use the cross-fitted g to choose, but score the choice on the realised losses (no optimism bias)
+    # use the cross-fitted g to choose, but score the choice on the realized losses (no optimism bias)
     choice = g.argmin(1)
     return float(Y.mean(0).min() - Y[np.arange(len(Y)), choice].mean())
 
@@ -193,7 +193,7 @@ if __name__ == "__main__":
     ap.add_argument("--tag", default="evppi")
     a = ap.parse_args()
     tn, t3 = a.target, a.target[:3]
-    if a.mode == "check":                                           # vectorised sim == RB.evaluate
+    if a.mode == "check":                                           # vectorized sim == RB.evaluate
         import e15_design_space as E15
         pr = Cm.Problem(tn)
         p = E15.desc_to_params(json.load(open(f"runs/v2/recipes/{tn}_K5.json"))["design"], pr.grid)
@@ -239,7 +239,7 @@ if __name__ == "__main__":
         out["greedy"] = greedy_sets(TH, L, 4)
         out["greedy_noisy"] = greedy_sets(TH, L, 4, noise=SIG)
         out["all_noisy"] = evppi_se(TH, L, list(range(len(KEYS))), noise=SIG)[:2]
-        # pass utility for P: maximise pass share; evppi() with loss=-P
+        # pass utility for P: maximize pass share; evppi() with loss=-P
         out["greedy_pass"] = greedy_sets(TH, -P, 3)
         E10 = json.load(open("runs/v2/e10_sensitivity.json"))[tn]["S"]
         out["sobol"] = {k: E10[k][0] for k in KEYS}

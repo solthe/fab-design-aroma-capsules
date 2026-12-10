@@ -3,7 +3,7 @@
 The FDA similarity factor f2 = 50 log10(100 / sqrt(1 + msd)) on the cumulative release (sampled every
 5 s, in % of the total) passes (f2 >= 50) iff msd <= 99. With the coats fixed, the cumulative curve is
 linear in the aroma doses m, so X_s(m) = msd_s(m) / 99 is a convex quadratic for every parameter draw
-s, and pass <=> X_s <= 1. We minimise, per aroma and over the dose simplex,
+s, and pass <=> X_s <= 1. We minimize, per aroma and over the dose simplex,
 
     J(m) = rho_tau(X_1(m), ..., X_S(m)) + w * mean_s loss_s(m),
     rho_tau(X) = tau * log mean_s exp(X_s / tau)          (entropic risk: convex, tail-seeking)
@@ -17,7 +17,7 @@ from "robustness"), and the E5 objectives for comparison at any t_min: lossnomin
 nominal parameters) and lossrobust (mean checkpoint loss over the S draws).
 Result of the first version (entropic risk, kind f2risk): WORSE pass rates (0-6%), because the risk
 measure is dominated by draws where no design can pass. Second version, kind f2pass: the inner dose
-problem minimises the expected excess over the pass line, E[(X - 1)+] (smoothed hinge, convex, hopeless
+problem minimizes the expected excess over the pass line, E[(X - 1)+] (smoothed hinge, convex, hopeless
 draws only count linearly), and the outer CMA-ES ranks coat designs by the share of 16 training draws
 that pass both aromas (the outer search is black-box, so it can use the discrete pass count directly).
 """

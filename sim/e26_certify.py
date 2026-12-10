@@ -9,8 +9,8 @@ Per random 3-way split (train / calibration / test, 200 splits):
   serve(eater) = score >= lambda
   LTT: for lambda from strict to lax, H0: P(fail | served) > alpha, binomial p-value on the calibration
   third; fixed-sequence testing stops at the first non-rejection (family-wise error <= delta = 0.1).
-Reported on the test third: fraction served, realised pass share among the served, and how often the
-realised share is >= 1 - alpha (validity check; finite-sample noise on ~85 test eaters).
+Reported on the test third: fraction served, realized pass share among the served, and how often the
+realized share is >= 1 - alpha (validity check; finite-sample noise on ~85 test eaters).
 Writes runs/v2/e26_certify.json and figs/e26_certify.png."""
 import glob, json
 import numpy as np
@@ -81,7 +81,7 @@ if __name__ == "__main__":
                 rows = [r[str(a)] for r in R[tn][name]["seeds"]]
                 sv = np.mean([r["served"] for r in rows]); ps = [r["pass_served"] for r in rows if r["pass_served"] is not None]
                 va = [r["valid"] for r in rows if r["valid"] is not None]
-                print(f"   certify >= {100 * (1 - a):.0f}%: serve {100 * sv:5.1f}%  realised pass among served "
+                print(f"   certify >= {100 * (1 - a):.0f}%: serve {100 * sv:5.1f}%  realized pass among served "
                       f"{100 * np.mean(ps) if ps else float('nan'):5.1f}%  valid {np.mean(va) if va else float('nan'):.2f}")
     json.dump(R, open("runs/v2/e26_certify.json", "w"), indent=1)
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

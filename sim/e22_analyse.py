@@ -1,4 +1,4 @@
-"""E22 analysis: jointly optimised size charts vs the fixed-band charts of E13/E13b on the SAME 256 fresh
+"""E22 analysis: jointly optimized size charts vs the fixed-band charts of E13/E13b on the SAME 256 fresh
 eaters and calibration noise (E20). Paired bootstrap over eaters (seeds paired: E22 seed s was
 warm-started from E13 B3 seed s), 1000 resamples. Loss statistics only (E22 stores per-eater losses;
 pass shares are reported as point values)."""

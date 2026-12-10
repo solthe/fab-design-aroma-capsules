@@ -3,19 +3,19 @@
 
 No prior work reports a result on our metric, so we compared on our exact solver, metric and nominal rates in two
 ways. First, the prior design families on the sequential target: a mixed matrix (both aromas in one material, as in
-dispersed-flavour gum) reaches a loss of 0.211 (f2 22 / 41), and a hand-tuned coated particle (one aroma per shell,
-as in coated flavour particles and lag capsules~\citep{us4485118gum,yoo2026multicompartment}) reaches 0.110 (38 / 35),
+dispersed-flavor gum) reaches a loss of 0.211 (f2 22 / 41), and a hand-tuned coated particle (one aroma per shell,
+as in coated flavor particles and lag capsules~\citep{us4485118gum,yoo2026multicompartment}) reaches 0.110 (38 / 35),
 against 0.0137 (57 / 75) for our recipe. Trial and error with the proposal's design space (the best of 20 random
 four-layer designs) reaches 0.64 to 0.94 over 5 seeds. Second, the methods, at the same budget of 3,500 designs,
 $K = 5$, $t_{\min} = 0.3$\,mm and 10 seeds (\cref{tab:comparison,fig:comparison}). The baselines are random and
 scrambled Sobol sampling of $\mathbf{z}$, each with the same dose program, and CMA-ES over thicknesses, materials and
 doses (doses as softmax logits) without the dose program. The state of the art is a PILL-CoDe-style gradient
 method~\citep{padhy2026pillcode} run on our solver, which uses 20 shells of 0.3\,mm, each a soft mix of the three
-materials (speed, chew factor and retention interpolated linearly) with soft dose shares, optimised by Adam (step
+materials (speed, chew factor and retention interpolated linearly) with soft dose shares, optimized by Adam (step
 0.1) while the mix is sharpened from 1 to 64, in 3 restarts of 1,150 steps, then hardened to one material per shell.
 The bisection in our solver has no useful gradient, so we added one Newton step around a stop-gradient solution,
 which gives the implicit-function derivative (it matches finite differences to $10^{-10}$). Counting one gradient
-step as one design favours this method.
+step as one design favors this method.
 
 \begin{table}[tbp]
   \centering\small
@@ -42,7 +42,7 @@ step as one design favours this method.
   \centering
   \includegraphics[width=\linewidth]{figures/comparison_targets.pdf}
   \caption{Final loss of each method at equal budget: median (marker) and minimum to maximum (line) over 10 seeds,
-  log axis. Blue: our method with one dose per coat and with graded doses. Grey: baselines. Black: the
+  log axis. Blue: our method with one dose per coat and with graded doses. Gray: baselines. Black: the
   PILL-CoDe-style method.}
   \label{fig:comparison}
 \end{figure}
@@ -60,7 +60,7 @@ lose accuracy. With the mix sharpened only to 16 (our first setting) the hardene
 and on alternating no hardened run passes f2 even with the final setting. Random and Sobol sampling with the dose
 program are 7--15\% worse than our method on three targets and 36\% worse on alternating, so most of the gain over
 hand design comes from solving the doses exactly. CMA-ES without the dose program matches us on its best seeds, but
-its worst seeds are 3 to 5 times worse. On our first, smeared solver the checkpoint's voxel topology optimiser and
-Bayesian optimisation also lost to the same bilevel split, and Bayesian optimisation spent 12\,s choosing each
+its worst seeds are 3 to 5 times worse. On our first, smeared solver the checkpoint's voxel topology optimizer and
+Bayesian optimization also lost to the same bilevel split, and Bayesian optimization spent 12\,s choosing each
 design that took 3\,ms to simulate (\cref{app:log}, E3). The bound of \cref{sec:certificate} limits every
 concentric method, ours included: none can lower the loss of our best designs by more than 3--9\%.

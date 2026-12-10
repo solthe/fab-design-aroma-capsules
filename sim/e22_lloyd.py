@@ -1,10 +1,10 @@
-"""E22: a jointly optimised size chart (Lloyd / k-medoids style), with an optional fixed "standard"
+"""E22: a jointly optimized size chart (Lloyd / k-medoids style), with an optional fixed "standard"
 variant (the nominal 5-coat recipe).
 
 E13 cut the gelatin-speed range into equal log bands and designed one variant per band. Here the bands
-and the variants are optimised together on 64 training eaters (their own draws, never the test set):
+and the variants are optimized together on 64 training eaters (their own draws, never the test set):
   1. loss matrix: every training eater x every variant (simulated)
-  2. bands: cut points on the MEASURED gelatin speed (10% error) that minimise the summed training loss,
+  2. bands: cut points on the MEASURED gelatin speed (10% error) that minimize the summed training loss,
      contiguous bands, any order of variants (exact dynamic program; empty bands allowed)
   3. redesign every learned variant on the eaters of its band (mean loss, at most 12 eaters), warm-started
      from E13's designs for the first round

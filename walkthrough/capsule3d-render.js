@@ -1,5 +1,5 @@
 /* Smooth rendering for the 3D lab (three.js r128).
-   The simulator (capsule3d.js) gives the time saliva reaches each voxel centre. The capsule left at time t is the
+   The simulator (capsule3d.js) gives the time saliva reaches each voxel center. The capsule left at time t is the
    region where that arrival time is later than t, so its surface is the level set {arrival = t}. We extract that
    level set with surface nets (one vertex per grid cell that the surface crosses, placed at the mean of the edge
    crossings, quads across every crossed grid edge) and light it with normals from the field gradient.
@@ -10,7 +10,7 @@
 (function (root) {
   const PAD = 2;
 
-  /* Padded field F (M^3 nodes, node centre = voxel centre) of arrival times in s; large where never reached. */
+  /* Padded field F (M^3 nodes, node center = voxel center) of arrival times in s; large where never reached. */
   function field(res, coats, speeds) {
     const { N, dx, arr, coat } = res, R = 6, M = N + 2 * PAD, F = new Float32Array(M * M * M);
     const vs = speeds[coats[0].m];
@@ -100,7 +100,7 @@
       + a * ((1 - b) * ((1 - c) * f(1, 0, 0) + c * f(1, 0, 1)) + b * ((1 - c) * f(1, 1, 0) + c * f(1, 1, 1)));
   }
 
-  /* Paint the cut face (the plane through the centre spanned by unit vectors u, w) into an RGBA image of S x S
+  /* Paint the cut face (the plane through the center spanned by unit vectors u, w) into an RGBA image of S x S
      pixels: exact coat rings, cracks as a tint, eroded parts transparent. Pixel (qx, py) is the point a u + b w with
      a = -R..R left to right and b = R..-R top to bottom. */
   function cutImage(img, fd, res, t, coatRGB, crackRGB, D, u, w) {
@@ -125,8 +125,8 @@
 /* Refine a coarse capsule mesh for display (used by the print-kit viewer). Triangles whose three corners lie on
    one sphere about the origin and that face outward or inward are subdivided and projected back onto that
    sphere, with exact radial normals, so the spheres look round; other triangles (cut faces, pins, pores) are
-   split along with their neighbours (edge midpoints between two points on one sphere go onto that sphere, so
-   no cracks open) and get normals averaged over neighbours within a 35 degree crease. Input: flat array of
+   split along with their neighbors (edge midpoints between two points on one sphere go onto that sphere, so
+   no cracks open) and get normals averaged over neighbors within a 35 degree crease. Input: flat array of
    triangle corners (x, y, z, ...). Output: {pos, nrm} as flat Float32Arrays of non-indexed triangles. */
 (function (root) {
   function refine(P, levels) {

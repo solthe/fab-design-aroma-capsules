@@ -1,5 +1,5 @@
 """E27 figure: the QbD pass map of E15 (gelatin speed x clearance, other rates nominal) for one capsule,
-with its fixed nominal bite (3 s) and with the personalised bite (best of the E27a grid at that eater;
+with its fixed nominal bite (3 s) and with the personalized bite (best of the E27a grid at that eater;
 on the map the nominal model IS the eater, so the plug-in policy equals the oracle; no execution error).
 Plus mouth-air curves of a fast, a typical and a slow eater with and without their bite cue.
 Usage: python e27_map.py TARGET [design json path] [label]  -> runs/v2/e27/map_TAR_label.json and figs/e27_map_TAR_label.png"""
@@ -63,5 +63,5 @@ if __name__ == "__main__":
     axs[3].plot(ps.t, Ctg[:, 1], "-", color="m", lw=3, alpha=0.3, label="target lavender")
     axs[3].set_xlim(0, 40); axs[3].set_xlabel("time (s)"); axs[3].set_ylabel("mouth air (thin: lime, thick: lavender)"); axs[3].legend(fontsize=6)
     axs[3].set_title("dotted = bite at 3 s, solid = personal bite", fontsize=9)
-    fig.suptitle(f"E27: pass map of one capsule ({label}, {tn}); white contour = f2 pass region; colour = log10 loss (yellow = low)", fontsize=10)
+    fig.suptitle(f"E27: pass map of one capsule ({label}, {tn}); white contour = f2 pass region; color = log10 loss (yellow = low)", fontsize=10)
     fig.tight_layout(); fig.savefig(f"runs/v2/figs/e27_map_{tn[:3]}_{label}.png", dpi=140)

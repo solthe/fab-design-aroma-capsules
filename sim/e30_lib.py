@@ -98,7 +98,7 @@ def to_desc(th, mats, m):
 
 
 def desc_arrays(desc):
-    """(th, mats, doses) flattened over sub_doses; doses normalised to the total amounts."""
+    """(th, mats, doses) flattened over sub_doses; doses normalized to the total amounts."""
     th, mats, doses = [], [], []
     for r in desc:
         sd = r.get("sub_doses")
@@ -108,7 +108,7 @@ def desc_arrays(desc):
             th.append(r["thickness_mm"]); mats.append(SE.MATS.index(r["material"]))
             doses.append([r.get("lime_mass", 0.0), r.get("lavender_mass", 0.0)])
     th = np.asarray(th, np.float32)
-    # the last coat runs to the centre (shell_exact does the same); keep depths consistent with the description
+    # the last coat runs to the center (shell_exact does the same); keep depths consistent with the description
     doses = np.asarray(doses, np.float32)
     doses = doses / (doses.sum(0, keepdims=True) + 1e-12) * np.asarray(BASE.amounts, np.float32)[None]
     return th, np.asarray(mats), doses

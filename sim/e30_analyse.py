@@ -3,7 +3,7 @@
 Exactly e20_analyse.py's estimators: per product, median / p90 loss (per seed, averaged over seeds), pass
 share (all points, FDA rule) pooled over seeds; percentile bootstrap over eaters (rng 0, 500 resamples for
 the CIs, 1000 for paired differences on the same eaters). Extra paired comparisons: H6 (B3x2 against B4/B2/B1),
-and every re-optimised product against the same old (aroma_sim) design scored with exact physics ("old| ...").
+and every re-optimized product against the same old (aroma_sim) design scored with exact physics ("old| ...").
 Writes runs/v2/e30/fresh_summary.json and runs/v2/e30/eaters/old_vs_exact.md; prints the tables."""
 import json, glob, numpy as np
 T = ["sequential", "lavender_first", "burst_then_sustain", "alternating"]
@@ -48,7 +48,7 @@ for tn in T:
     pairs = [(a, b, k) for a, b in base_pairs + extra + reopt for k in ("p50", "p90", "pass")]
     res[tn] = dict(n_eaters=n, products=out, diffs=[d for d in (diff(*p) for p in pairs) if d])
 
-# old (E20, aroma_sim designs and physics) vs exact (E30b, re-optimised and scored exactly)
+# old (E20, aroma_sim designs and physics) vs exact (E30b, re-optimized and scored exactly)
 ove = {}
 for tn in res:
     ove[tn] = {}
@@ -72,7 +72,7 @@ res["old_vs_exact"] = ove
 json.dump(res, open("runs/v2/e30/fresh_summary.json", "w"), indent=1)
 
 f = lambda v, p=False: "–" if v is None else (f"{100 * v:.0f}%" if p else f"{v:.3f}")
-lines = ["| target | product | old: p50 / pass (E20) | old design, exact physics: p50 / pass | re-optimised exact: p50 / pass [95% CI] / FDA |",
+lines = ["| target | product | old: p50 / pass (E20) | old design, exact physics: p50 / pass | re-optimized exact: p50 / pass [95% CI] / FDA |",
          "|---|---|---|---|---|"]
 for tn in ove:
     for name, r in ove[tn].items():

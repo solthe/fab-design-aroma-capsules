@@ -50,7 +50,7 @@ L-BFGS-B and exact gradients (e32_gap machinery). H-R2-2: at least one target ge
 E32a/E30 optimum at the same K by > 1%. (Prediction: fail; E32a was exhaustive over materials.)
 
 ## R2-3. Fast relax-and-round with materials
-DP vectorised, QP jitted and batched, materials enumerated (3^K) with a front fixed-point. H-R2-3a: < 2 s per
+DP vectorized, QP jitted and batched, materials enumerated (3^K) with a front fixed-point. H-R2-3a: < 2 s per
 (target, K) after compilation. H-R2-3b: within 10% of the E32a optimum at K = 4..6 on all 4 targets, and within
 20% at K = 3. Fail otherwise.
 

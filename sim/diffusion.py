@@ -37,9 +37,9 @@ def make_transport(cfg, D=D_MAT):
     dt = cfg.T / (cfg.n_out * n_in)
     dx, Vw = cfg.dx, grid["Vw"]
     r = grid["R"]
-    a_rp = 2 * jnp.pi * (r + dx / 2) * dx                  # face towards r + dx
-    a_rm = 2 * jnp.pi * jnp.clip(r - dx / 2, 0.0) * dx      # towards r - dx (zero at the axis)
-    a_z = 2 * jnp.pi * r * dx                              # towards z +- dx
+    a_rp = 2 * jnp.pi * (r + dx / 2) * dx                  # face toward r + dx
+    a_rm = 2 * jnp.pi * jnp.clip(r - dx / 2, 0.0) * dx      # toward r - dx (zero at the axis)
+    a_z = 2 * jnp.pi * r * dx                              # toward z +- dx
     faces = ((1, 0, a_rp), (-1, 0, a_rm), (0, 1, a_z), (0, -1, a_z))
 
     def transport(mat_logits, A0, beta=8.0):

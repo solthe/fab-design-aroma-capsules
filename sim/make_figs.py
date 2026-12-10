@@ -1,4 +1,4 @@
-"""Figures from runs/baselines.json: loss bars + target-vs-design curves + topology-optimised capsule maps."""
+"""Figures from runs/baselines.json: loss bars + target-vs-design curves + topology-optimized capsule maps."""
 import json
 import numpy as np
 import matplotlib
@@ -48,7 +48,7 @@ for i, n in enumerate(names):
     ax[i, 2].imshow(np.where(mask, aro, np.nan).T, origin="lower", extent=ext,
                     cmap=matplotlib.colors.ListedColormap(["#dddddd", "#4caf50", "#9c27b0"]), vmin=0, vmax=2)
     ax[i, 2].set_xlabel("r (mm)")
-ax[0, 0].set_title("topology optimisation (solid) vs target (dashed)", fontsize=9)
+ax[0, 0].set_title("topology optimization (solid) vs target (dashed)", fontsize=9)
 ax[0, 1].set_title("best layered (Bayesian opt)", fontsize=9)
 ax[0, 2].set_title("topology design: lime green, lavender purple", fontsize=9)
 for a in ax[:, :2].ravel():

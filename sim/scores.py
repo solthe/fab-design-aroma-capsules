@@ -7,14 +7,14 @@ A score is a few lines, one per aroma, written like a musical part:
     lavender = pulse(24s, 3s)
 
 Primitives (all times carry units, s; weights are unitless):
-    pulse(t, width[, w])    Gaussian release-rate burst centred at t
+    pulse(t, width[, w])    Gaussian release-rate burst centered at t
     hold(t0, t1[, w])       constant release rate between t0 and t1 (soft edges)
     ramp(t0, t1[, w])       linearly increasing rate between t0 and t1
     decay(t0, tau[, w])     exponential decay starting at t0
 Parts are summed with '+'.
 
 Pipeline (as in the lecture's six phases): parse -> IR (typed nodes, units) -> validate
--> emit target curves (q*, R*, I*) for the optimiser.  The validator also checks a score
+-> emit target curves (q*, R*, I*) for the optimizer.  The validator also checks a score
 against the *temporal resolution* of a capsule: a feature of width w cannot be "played"
 by a printed layer of thickness l eroding at speed v unless w >= l / v (see resolution()).
 """

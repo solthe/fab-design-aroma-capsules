@@ -3,10 +3,10 @@
 
   voxel     per-cell logits + 0.45 mm filter (checkpoint method E)          -> not directly buildable
   bead      one logit per printed bead ring (nozzle width x layer height)   -> multi-nozzle extrusion
-  shells    K concentric shells, free thicknesses >= t_min                  -> panning / dip coating / moulding
+  shells    K concentric shells, free thicknesses >= t_min                  -> panning / dip coating / molding
   vec       a flat vector x in [0,1]^d of a K-shell design for gradient-free methods
 
-For shells the r-z map depends only on the distance to the centre, so every design is a
+For shells the r-z map depends only on the distance to the center, so every design is a
 sequence of coatings; thicknesses are continuous, so gradients flow through the boundaries.
 """
 import math

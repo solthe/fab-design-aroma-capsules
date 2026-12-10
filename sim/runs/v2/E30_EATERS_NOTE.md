@@ -10,7 +10,7 @@ paste-ready for EXPERIMENTS.md.
 ## E30b. Eaters, robustness and size charts on the exact solver (`e30_lib.py`, `e30_robust.py`, `e30_lloyd.py`, `e30_fresh.py`, `e30_analyse.py`, `e30_sobol.py`, `e30_lab.py`, `e30_certify.py`, `e30_figs.py`)
 
 **Why.** E24/E29 found that `aroma_sim` smears the erosion front: buried aromas release 3-4 s early. Every
-robust design, size chart and fresh-eater number in E9-E26 was optimised and scored in that smeared
+robust design, size chart and fresh-eater number in E9-E26 was optimized and scored in that smeared
 physics. This part re-establishes them with the exact concentric-coat solver.
 
 **Hypotheses** (from E30; pass/fail as originally stated):
@@ -43,7 +43,7 @@ physics. This part re-establishes them with the exact concentric-coat solver.
   - **old**: old design, old solver (E20);
   - **old design, exact physics**: the frozen E20 design rescored exactly, which shows what the smear did
     to the old claims;
-  - **re-optimised exact**: E30b's own design, which shows whether the conclusions hold once designs are
+  - **re-optimized exact**: E30b's own design, which shows whether the conclusions hold once designs are
     made for the real physics.
 - *"5-coat recipe" product.* Per target, the lowest nominal loss among the 10 seeds of the main session's
   core queue (`runs/v2/e30/core/{t3}_K5_t0.3_n1_s*.json`; chosen seeds: seq 8, lav 7, burst 2, alt 2).
@@ -81,7 +81,7 @@ single designs (E13 never banded burst).
 Each cell is median loss / pass share (all points). The exact column also gives the [95% CI] and the FDA-rule
 pass share.
 
-| product | target | old (E20) | old design, exact physics | re-optimised exact |
+| product | target | old (E20) | old design, exact physics | re-optimized exact |
 |---|---|---|---|---|
 | 5-coat recipe | seq | 0.072 / 18% | 0.103 / 18% | 0.092 / 23% [18-28] / 5% |
 | | lav | 0.092 / 20% | 0.161 / 16% | 0.107 / 20% [15-25] / 6% |
@@ -116,7 +116,7 @@ Paired differences on the same eaters, exact (old in brackets):
 | E9 mean-loss - loss-at-nominal, pass | -6* (+1) | -8* (-2) | -13* (-14*) | -4* (+3*) |
 | E9 mean-loss - loss-at-nominal, p90 | -0.070* | -0.027* | -0.080* | +0.017 |
 | E9 pass-share - mean-loss objective, pass | -5* (-5*) | -3* (-7*) | -1 (+1) | -4* (-7*) |
-| re-optimised - old design (both exact), 3 x 2 pass | +7* | +5* | +2 | – |
+| re-optimized - old design (both exact), 3 x 2 pass | +7* | +5* | +2 | – |
 
 **H4: PASS (confirmed).**
 - The best single capsule passes for 30% [25-34] (sequential, f2-at-nominal), 27% (lavender first), 18%
@@ -124,7 +124,7 @@ Paired differences on the same eaters, exact (old in brackets):
 - The robust mean-loss objective again cuts the p90 loss (significant on 3 of 4 targets) but does not
   raise the pass share. On the exact solver it LOWERS it significantly on all four targets (-4 to -13
   points; old: only alternating).
-- Optimising the pass share over 16 draws is still significantly worse on 3 of 4 targets.
+- Optimizing the pass share over 16 draws is still significantly worse on 3 of 4 targets.
 - The exact solver raises single-design pass shares modestly (old max 23% -> 30%). It does not change the
   conclusion: about 70% of eaters fail whatever the single design.
 
@@ -146,7 +146,7 @@ Paired differences on the same eaters, exact (old in brackets):
   0.161, chart medians up by 0.01-0.03.
 - Old pass shares mostly change by 4 points or less. The exception is alternating, where low old shares
   rise (E9 robust 2 -> 10%, 1 variant 4 -> 16%).
-- Re-optimising on the exact solver recovers the old medians and adds 0-7 points of pass share to the
+- Re-optimizing on the exact solver recovers the old medians and adds 0-7 points of pass share to the
   charts (3 x 2: +7*/+5*/+2; 3 variants +3*/+3*/+2).
 - One old claim flips. "One robust variant beats the 5-coat recipe" (E13 B1 - recipe, sequential +8*)
   becomes -1 (n.s.).
@@ -203,10 +203,10 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
   product and target, with 95% bootstrap CIs. The black ticks are the old E20 values. Look at the
   orange-to-red bars rising to the 6-variant chart on every target, and the right panel: charts cut the
   p90 roughly in half against single capsules, more than the old solver showed.
-- `figs/e30_old_vs_exact.png`. One row per product; grey circle = old (E20), light square = old design in
-  exact physics, red diamond = re-optimised exact. Look at the bottom row: squares sit right of the circles
+- `figs/e30_old_vs_exact.png`. One row per product; gray circle = old (E20), light square = old design in
+  exact physics, red diamond = re-optimized exact. Look at the bottom row: squares sit right of the circles
   (old designs are worse in true physics), and diamonds come back to or below the circles. In the top row
-  the charts gain pass share after re-optimisation.
+  the charts gain pass share after re-optimization.
 - `figs/e30_sobol.png`. Bias-corrected first-order indices of log loss for the exact recipes (bars, 95%
   CI) with the old E10 values as black ticks. Look at sequential: the bar moved from gelatin speed to the
   isomalt rates, because the recipe's spacer material changed.
@@ -214,7 +214,7 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
   passes, sequential. Look at how failures concentrate at low clearance for every product, and at how the
   charts fill in the passing region left by single capsules.
 - `figs/e30_lab.png`. E11: median loss at the hidden truth vs number of experiments, targeted (red) vs
-  random (grey), exact (solid) vs old (dotted). Look at k = 2-4, where the targeted curve drops to the
+  random (gray), exact (solid) vs old (dotted). Look at k = 2-4, where the targeted curve drops to the
   measure-everything level.
 - `figs/e30_certify.png`. E26: share of eaters servable with a certified pass rate (delta 0.1). It is near
   zero above 40%.
@@ -238,7 +238,7 @@ comes from the exact recipe's indices: seq c_iso, v_iso, lam, t_bite; lav v_gel,
 | E26 certify >= 50% | serves <= 0.4% | serves <= 1% | yes (negative) |
 
 **Negatives and caveats.**
-- The 5-coat recipe product is chosen by nominal loss among near-ties. Its fresh-eater behaviour depends
+- The 5-coat recipe product is chosen by nominal loss among near-ties. Its fresh-eater behavior depends
   on the inert-coat material that the nominal loss ignores. A robustness-aware tie-break (e.g. fresh pass
   on training eaters) would be a better product rule (not run).
 - 3 seeds per product, as originally. Seed spread is visible in `fresh_summary.json` (`pass_seeds`).

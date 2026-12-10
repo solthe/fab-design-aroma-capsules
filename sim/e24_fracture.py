@@ -6,10 +6,10 @@ axisymmetric speed-up model can represent (except a single equatorial plane).
 
 Scenarios (all at t_bite, worst case: a clean crack through every material)
   intact     no fracture (= the 2D model's assumption)
-  half       one plane through the centre (2 pieces)
-  quarter    two orthogonal planes through the centre (4 pieces)
-  octant     three planes through the centre (8 pieces)
-  offcentre  one plane 2 mm off the centre (a bite near the side)
+  half       one plane through the center (2 pieces)
+  quarter    two orthogonal planes through the center (4 pieces)
+  octant     three planes through the center (8 pieces)
+  offcenter  one plane 2 mm off the center (a bite near the side)
 For each scenario: loss, f2, onsets, max curve deviation from intact and when it occurs, and the loss
 after RE-DOSING (exact convex aroma placement, coats fixed) for that fracture: can dosing repair it?
 
@@ -75,7 +75,7 @@ if __name__ == "__main__":
     for sc, spec in SCEN.items():
         cfg = A3.Config3D.from_2d(cfgL, dx=a.dx, sym=spec["sym"])
         sims[sc] = A3.make_simulator(cfg)
-    # 2D reference as optimised (dx 0.15) for the curves figure
+    # 2D reference as optimized (dx 0.15) for the curves figure
     cfg2 = dataclasses.replace(cfgL, filter_radius=0.0)
     sim2, grid2 = A.make_simulator(cfg2)
     sim2j = jax.jit(lambda p: sim2(p, 8.0)["C"])

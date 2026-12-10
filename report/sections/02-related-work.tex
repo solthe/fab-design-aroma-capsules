@@ -5,14 +5,14 @@
 
 \paragraph{Design for a release curve.}
 PILL-CoDe~\citep{padhy2026pillcode} is the closest method. It represents a 2D pill as a continuous phase field of
-several excipients and optimises it by automatic differentiation so that the drug release rate follows a prescribed
-curve, reaching a normalised RMSE of 0.98\% with several materials against 17.4\% with
+several excipients and optimizes it by automatic differentiation so that the drug release rate follows a prescribed
+curve, reaching a normalized RMSE of 0.98\% with several materials against 17.4\% with
 one~\citep[p.~14]{padhy2026pillcode}. It works over hours in the gut with one drug and a continuous field, while
 we work over seconds in the mouth with two aromas, a mouth-air compartment and a few discrete coats that can be
 dip-coated. We re-implemented it on our solver (\cref{sec:comparison}). Yoo et al.~\citep{yoo2026multicompartment}
 print PLA/PVA capsules whose wall thickness sets the lag before a tablet is released, from 2.51\,h at 1.2\,mm to
-10.35\,h at 3.6\,mm~\citep[p.~6]{yoo2026multicompartment}, using an empirical fit and no optimisation.
-Madžarević et al.~\citep{madzarevic2019ibuprofen} train neural networks on printed tablet formulations and optimise
+10.35\,h at 3.6\,mm~\citep[p.~6]{yoo2026multicompartment}, using an empirical fit and no optimization.
+Madžarević et al.~\citep{madzarevic2019ibuprofen} train neural networks on printed tablet formulations and optimize
 the composition for an 8\,h release, with predictions at f2 of 52.15 and 44.91 against
 experiment~\citep[p.~13]{madzarevic2019ibuprofen}. Our model is physical and needs no training data.
 Novák et al.~\citep{novak2018virtual} design 3D-printed tablets for a target release profile by fitting a linear
@@ -21,10 +21,10 @@ Their linear fit over precomputed responses is close in spirit to our dose progr
 the time scale is hours. At the micro scale, release is sequenced by the choice of shell material:
 capsules-in-capsules with shells that degrade at different rates release two encapsulants one after the
 other~\citep{lee2018capsules}, and printed core/shell capsules with gold nanorods in the shell rupture when a laser of
-a chosen wavelength is applied~\citep{gupta2015printed}. Neither optimises the structure for a timeline.
+a chosen wavelength is applied~\citep{gupta2015printed}. Neither optimizes the structure for a timeline.
 
-\paragraph{Timed flavour in food.}
-Timed-flavour gum disperses a coated second flavour in the gum base so that it appears after 2 to 3 minutes of
+\paragraph{Timed flavor in food.}
+Timed-flavor gum disperses a coated second flavor in the gum base so that it appears after 2 to 3 minutes of
 chewing~\citep[pp.~6--7]{us4485118gum}. The coating is chosen by hand, with no model of release. Wang et
 al.~\citep{wang2026potatochips} measure how chip corrugation delays aroma, and Hayashi et
 al.~\citep{hayashi2022beefpate} measure release from a beef pâté in a chewing simulator, with time counted in chews.
@@ -35,7 +35,7 @@ These studies measure how structure changes timing. None designs structure for a
 Layer-by-layer protein and polyphenol shells encapsulate fragrance emulsions and release them over days, with
 encapsulation set by each ingredient's water solubility~\citep{sadovoy2013lbl}. In human-food interaction,
 AromaBite~\citep{li2025aromabite} is an edible container that stores an aroma and releases it into the mouth
-while eating, and a time-intensity study shows that this retronasal aroma strengthens the perceived flavour. Its
+while eating, and a time-intensity study shows that this retronasal aroma strengthens the perceived flavor. Its
 release follows the bite; it is not scheduled over a minute.
 
 \paragraph{Models of release in the mouth.}
@@ -46,12 +46,12 @@ interfacial mass transfer, saliva flow, chewing and swallowing, and find that th
 food while the later release depends on the eater's chewing and swallowing. digimouth~\citep{peltier2026digimouth}
 models the mouth, pharynx and nose as connected compartments and validates the model on 30 subjects with PTR-MS,
 including gelatin gummy discs. Ours is much simpler (uniform erosion, one well-mixed volume of mouth air) and runs
-inside an optimiser.
+inside an optimizer.
 
 \paragraph{Edible structure.}
-Souto et al.~\citep{souto2022edible} optimise the topology of printed chocolate to control how it fractures at the
+Souto et al.~\citep{souto2022edible} optimize the topology of printed chocolate to control how it fractures at the
 first bite: mechanics at one instant, where we design release over a minute. ChewTect~\citep{miyatake2026chewtect}
-computes the infill and shell thickness of moulded gummies so that the first bite and the later chewing have
+computes the infill and shell thickness of molded gummies so that the first bite and the later chewing have
 chosen hardnesses, from perceptual models fitted to a user study: a temporal food experience designed
 computationally, for texture rather than aroma. Core/shell capsules fail when the shell strain passes a critical
 value (0.48 for melamine-formaldehyde microcapsules~\citep[p.~1]{mercadeprieto2011failure}); we do not model
@@ -65,7 +65,7 @@ our solver with the same budget.
 
 The search over materials is discrete and has many local minima, so we use CMA-ES~\citep{hansen2016cmaes}, which
 needs no gradients, and solve the convex dose problem exactly. Gradient density methods, as in topology
-optimisation~\citep{sigmund2001topopt99} and PILL-CoDe, relax discrete materials into mixtures, and
+optimization~\citep{sigmund2001topopt99} and PILL-CoDe, relax discrete materials into mixtures, and
 \cref{sec:ablations} measures what that relaxation costs here. Our 3D check solver computes the arrival time of the
 erosion front from an eikonal equation, the problem that fast marching solves~\citep{sethian1996fastmarching}, by Godunov
 sweeps in each material's clock. Angeris et al.~\citep{angeris2019bounds} bound the optimal value of photonic design problems by Lagrange duality, so

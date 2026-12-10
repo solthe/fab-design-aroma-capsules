@@ -13,13 +13,13 @@ References were checked by web search on 2026-12-07. A DOI marked [DOI unverifie
 |---|---|
 | Robust, distributionally robust and mean-risk objectives; chance constraints / pass share | E5, E9, E20: "robustness cannot replace information" |
 | Sensitivity analysis, value of information (EVPPI/EVSI), measurement planning | E10, E11, E18 (running) |
-| Bayesian optimal experimental design of the calibration sweet | E19 (running) |
+| Bayesian optimal experimental design of the calibration candy | E19 (running) |
 | Product-line design / size charts, learned bands (Lloyd) | E13, E13b, E15b, E22 |
 | Perception models (power law, adaptation) and pre-compensation | E12 (negative result) |
 | LLM designers (zero-shot, OPRO-style), BO, surrogates | E3 |
 | Functionally graded doses / dilution inks | E2b, E17 (dilution changes nothing) |
 | Deconvolution through the clearance filter; physical bound | E17 (exact NNLS bound: burst needs lime layers of 0.22 mm or less) |
-| Topology optimisation / level sets / free voxels | checkpoint, E1, E2 |
+| Topology optimization / level sets / free voxels | checkpoint, E1, E2 |
 | QbD design space | E15 |
 | ADSR-like temporal score language | `scores.py` (pulse / hold / ramp / decay DSL) |
 | Model-form checks (diffusion, swelling, saliva) | E8, E14, E23 |
@@ -27,14 +27,14 @@ References were checked by web search on 2026-12-07. A DOI marked [DOI unverifie
 Ideas I considered and rank low:
 - **Diffusion or other generative models for inverse design.** The design space is about 20-D, and the dosing
   inside it is solved exactly by the QP. E16 is already checking how far cmaes_bl is from the optimum by
-  enumeration, so a generative model has little room to add value. Only worth it as amortisation (B3).
+  enumeration, so a generative model has little room to add value. Only worth it as amortization (B3).
 - **Wasserstein DRO.** A minor variation on E5/E9.
 - **Neural fields.** E2b showed that free voxels add nothing over 0.8 mm printed beads.
-- **Outer-shape optimisation** (torus or lozenge; Goyanes et al. 2015, Int. J. Pharm. 494:657,
+- **Outer-shape optimization** (torus or lozenge; Goyanes et al. 2015, Int. J. Pharm. 494:657,
   doi:10.1016/j.ijpharm.2015.04.069). The binding limits are clearance (E17) and inter-eater variability (E20),
   and the outer shape changes neither. Expected gain is low.
 
-The common thread of the new ideas: **E20 shows the bottleneck is the eater, not the optimiser.** So the
+The common thread of the new ideas: **E20 shows the bottleneck is the eater, not the optimizer.** So the
 ideas below change what can be controlled or guaranteed per eater, at little or no fabrication cost. They do
 not try to make the search better.
 
@@ -42,11 +42,11 @@ not try to make the search better.
 
 ## 1. DO NOW (each runs in 1 day or less of compute on rosetta13)
 
-### D1. The eater as an actuator: a personalised bite cue, co-designed with the capsule  (rank 1)
+### D1. The eater as an actuator: a personalized bite cue, co-designed with the capsule  (rank 1)
 - **Source fields:**
   - Model-informed precision dosing: the patient-specific *administration* is adjusted, not only the drug
     (Keizer et al. 2018, CPT:PSP 7:785, doi:10.1002/psp4.12353).
-  - Control co-design: optimise the plant and the controller together, not one after the other
+  - Control co-design: optimize the plant and the controller together, not one after the other
     (Garcia-Sanz 2019, "Control co-design: an engineering game changer", Adv. Control Appl. 1(1):e18 [DOI unverified]).
   - Oral processing: chewing rate shifts the timing of the aroma peak but not its height. See the
     gummy/jam nosespace studies, e.g. Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.623507. An imposed
@@ -54,7 +54,7 @@ not try to make the search better.
     cited via later reviews [primary text not seen]).
 - **Transfer.** The bite time `t_bite` is a simulator input (`Config.t_bite`). Today it is treated as an
   uncertain nuisance (`robust.RANGES`, 1.5-6 s). The idea is to make it a **free, zero-fabrication-cost control
-  input**: after the calibration sweet, an app (or a beep, see W2) tells each eater when to bite. This is a
+  input**: after the calibration candy, an app (or a beep, see W2) tells each eater when to bite. This is a
   feedforward policy t_b*(measured v_gel, measured lam). The capsule is then designed *for controllability*, so
   that the bite can move release in both directions.
 - **Evidence from a 1-minute probe** (frozen K5 recipes, nominal eater except gelatin speed; loss / min f2):
@@ -74,8 +74,8 @@ not try to make the search better.
   - This also explains why E10 found t_bite unimportant: the existing designs were never made bite-sensitive.
 - **Novelty.**
   - In our log: none (t_bite was always noise).
-  - In the literature: I found no work that uses eating instructions as a *designed, personalised control input*
-    co-optimised with a food structure. Chewing protocols have been used to *standardise* eaters, which is the
+  - In the literature: I found no work that uses eating instructions as a *designed, personalized control input*
+    co-optimized with a food structure. Chewing protocols have been used to *standardize* eaters, which is the
     opposite aim. Novel as far as these searches go.
 - **Experiment.**
   - **(a) Zero-redesign rescore.** Use the E20 fresh eaters (`RB.sample_cfgs(256, 2027)`, with the measurement
@@ -89,7 +89,7 @@ not try to make the search better.
     - Each training draw s gets the policy's t_b(s), so the robust dosing QP stays convex (a sum of quadratics,
       as in E5).
     - Alternate "policy given design" and "design given policy" for 3 rounds, Lloyd-style as in E22.
-    - Variant: optimise the nominal bite time t_b0 together with the coats.
+    - Variant: optimize the nominal bite time t_b0 together with the coats.
     - Settings: budget 1500, S = 8 draws x 8 bite options, 3 targets x 3 seeds.
     - Cost: about 4-8 h on 9 x 4 threads.
 - **Falsifiable criterion.** Measured on the paired E20 eaters:
@@ -112,18 +112,18 @@ not try to make the search better.
     43(1):40, doi:10.1287/mnsc.43.1.40).
   - Engineering design: product platforms and families (Simpson, Maier & Mistree 2001, Res. Eng. Des. 13:2,
     doi:10.1007/s001630100002).
-  - Point-of-care manufacturing of personalised dosage forms (pharmacy 3D printing; e.g. the 2025 RSC
+  - Point-of-care manufacturing of personalized dosage forms (pharmacy 3D printing; e.g. the 2025 RSC
     Pharmaceutics paper, doi:10.1039/D5PM00041F [DOI unverified]).
 - **Transfer.**
   - E13/E13b/E22 design every size-chart variant from scratch, which needs 3-6 complete production lines.
   - Fabrication reality: dip/pan coating goes inside-out, so the *outer* coats are the last process step and can be
-    added at the point of sale after the calibration sweet.
+    added at the point of sale after the calibration candy.
   - Design question: share the inner K - j coats (materials, thicknesses and their doses) across all B variants,
-    and personalise only the outer j coats.
+    and personalize only the outer j coats.
 - **Novelty.**
   - Our log has independent variants only (E13, E22).
   - The platform/postponement literature does not treat release-timing products. Pharma point-of-care work
-    personalises the dose or the whole print, not a shared-core-plus-last-coats split chosen by optimisation.
+    personalizes the dose or the whole print, not a shared-core-plus-last-coats split chosen by optimization.
   - Moderate novelty, and a strong fabrication story.
 - **Experiment.** New `e25_platform.py` on top of `e13_sizes.band_draws` and `robust.place_multi`.
   - One CMA-ES over [shared inner coats] + B x [outer j coats].
@@ -134,28 +134,28 @@ not try to make the search better.
   - Settings: budget 3000 (the search is higher-dimensional), 3 seeds, 3 targets.
   - Cost: about 45 runs, roughly the cost of E13 per run x 2, which is less than 1 day on 40 cores.
   - Evaluate on the E20 fresh eaters with the `assign()` rule.
-- **Falsifiable criterion.** If personalising only the outer 1-2 coats captures at least 70% of the E13b
-  pass-share gain over a single design, then "late differentiation works". If below 40%, the personalisation must
+- **Falsifiable criterion.** If personalizing only the outer 1-2 coats captures at least 70% of the E13b
+  pass-share gain over a single design, then "late differentiation works". If below 40%, the personalization must
   reach the inner timer coats, and a counter-side dip is not enough.
-- **Figure.** "Commonality curve": pass share and p90 against the number of personalised coats j (0 to 6), for each
-  target, with cartoon cross-sections showing the shared core in grey and the counter coats in colour.
+- **Figure.** "Commonality curve": pass share and p90 against the number of personalized coats j (0 to 6), for each
+  target, with cartoon cross-sections showing the shared core in gray and the counter coats in color.
 - **Risks.** The outer coats release first. v_gel stretches *all* gelatin timings, so the outer coats alone may not
   compensate: the result could be negative. That would still be informative, and D1 and D2 combine (bite = timing
   knob, outer coat = intensity knob).
 
-### D3. Certified personalisation: conformal risk control on the size chart  (rank 3; cheapest, no new simulations)
+### D3. Certified personalization: conformal risk control on the size chart  (rank 3; cheapest, no new simulations)
 - **Source field:** distribution-free uncertainty quantification.
   - Conformal risk control (Angelopoulos, Bates, Fisch, Lei, Schuster, ICLR 2024, arXiv:2208.02814).
   - Learn-then-Test (Angelopoulos, Bates, Candès, Jordan, Lei, arXiv:2110.01052).
 - **Transfer.**
-  - After the calibration sweet we know (measured v_gel, measured lam, assigned variant).
+  - After the calibration candy we know (measured v_gel, measured lam, assigned variant).
   - Train a predictor of the per-eater min f2 (or loss). Use kNN/GBM on draws *not* in the E20 test set, e.g. the
     E13 training draws or E18's 1024 draws once evaluated.
   - Use LTT/CRC to pick an abstention threshold. Then: "with probability >= 1 - delta, at least X% of the eaters we
     serve this capsule to will pass f2". The others get the "standard" variant, a bite instruction (D1), or an
     honest "this product is not for you".
 - **Novelty.**
-  - This turns the negative E20 result into a finite-sample guarantee, which is new for food/flavour design as far
+  - This turns the negative E20 result into a finite-sample guarantee, which is new for food/flavor design as far
     as I found.
   - The method itself is off-the-shelf: incremental methodologically, valuable as framing.
 - **Experiment.**
@@ -188,7 +188,7 @@ not try to make the search better.
 
 ## 2. BIGGER BETS (1-3 weeks; possible paper contributions)
 
-### B1. Closed-loop, multi-session personalisation (dual control / Thompson sampling)
+### B1. Closed-loop, multi-session personalization (dual control / Thompson sampling)
 - **Sources:**
   - Maier et al., "Reinforcement learning and Bayesian data assimilation for model-informed precision dosing in
     oncology", arXiv:2006.01061 (CPT 2021).
@@ -196,16 +196,16 @@ not try to make the search better.
   - Thompson sampling for adaptive allocation in mHealth (Sperger, Laber & Kosorok, introductory treatment
     [venue unverified]).
 - **Transfer.**
-  - E19 designs a one-shot calibration sweet. Here the *product is its own probe*: after each capsule, the eater
+  - E19 designs a one-shot calibration candy. Here the *product is its own probe*: after each capsule, the eater
     taps when they smell the lime-to-lavender switch (a time-to-event observation, as in E19's model).
-  - A particle posterior over the 10 rates is updated, and the next capsule is chosen from the catalogue by
+  - A particle posterior over the 10 rates is updated, and the next capsule is chosen from the catalog by
     Thompson sampling, or by a dual-control rule that trades enjoyment now against information.
 - **Cheap version.**
   - Once E18's `e18_eval_{t3}.npz` exists (loss matrix of 144 pool designs x 1024 draws), sequential policies can
     be simulated offline almost for free: observations come from `make_theta_sim`, and choices are rows of L.
   - Report regret and pass share against session number (1-5), compared with the E13b chart and an oracle.
 - **Novelty.** None for food. The bandit side is standard, but the "capsule = probe" duality is a nice angle.
-- **Figure.** Pass share against number of capsules eaten, converging towards the "measure everything" ceiling
+- **Figure.** Pass share against number of capsules eaten, converging toward the "measure everything" ceiling
   (E11: 31-44%).
 - **Risks.** Repeated sessions break the "first impression" product story, and self-report noise is large. The
   ceiling is capped by the 0.3 mm resolution (E11).
@@ -216,7 +216,7 @@ not try to make the search better.
     (doi:10.1039/B809446B).
   - In-mouth conductive melting simulation of chocolate designs: Watzke, Lenfant & Martin, COMSOL conference paper
     [details from abstract only].
-  - Metrology analogue: temperature-compensated oscillators, which combine two mechanisms with opposite
+  - Metrology analog: temperature-compensated oscillators, which combine two mechanisms with opposite
     sensitivities [analogy, no citation needed].
 - **Transfer.**
   - Every timer in the model today is saliva-driven erosion, and its speed varies across eaters by 3x (v_gel
@@ -226,7 +226,7 @@ not try to make the search better.
   - Add an enthalpy-method heat equation plus cocoa-butter melting to the JAX axisymmetric solver. Ask: what
     fraction of the E20 failures come from the timing mechanism, and does a melt-triggered timer widen the E15 pass
     band?
-- **Novelty.** High for flavour design. Designing for the *variance of the clock mechanism*, not the mean, is a
+- **Novelty.** High for flavor design. Designing for the *variance of the clock mechanism*, not the mean, is a
   physics-level answer to "robustness cannot replace information".
 - **Figure.** Spread of the onset-time distribution across the population for an erosion timer and a thermal
   timer, and the E15 pass map with each.
@@ -235,27 +235,27 @@ not try to make the search better.
     *hypersensitive* to small temperature differences: make this the falsifiable question.
   - New physics: about 1-2 weeks to implement and verify against an analytic Stefan problem.
 
-### B3. Amortised personalised inverse design for on-demand printing
+### B3. Amortized personalized inverse design for on-demand printing
 - **Sources:**
   - Amos, "Tutorial on amortized optimization", Found. Trends ML (arXiv:2202.00665).
-  - Personalised food printing reviews (npj Sci. Food 2024; Lin et al., "FoodFab", CHI 2020,
-    doi:10.1145/3313831.3376421: MIT CSAIL personalised food printing for satiety).
+  - Personalized food printing reviews (npj Sci. Food 2024; Lin et al., "FoodFab", CHI 2020,
+    doi:10.1145/3313831.3376421: MIT CSAIL personalized food printing for satiety).
 - **Transfer.** Train a network (target curve, measured rates) -> coat design + doses, using cmaes_bl solutions as
-  labels or the loss directly (objective-based amortisation). Fine-tune with a few CMA steps, a semi-amortised
+  labels or the loss directly (objective-based amortization). Fine-tune with a few CMA steps, a semi-amortized
   setup. This gives per-eater designs in milliseconds at the counter printer.
-- **Honest ceiling.** E11 says full personalisation reaches only 31-44% pass, because the 0.3 mm resolution binds.
+- **Honest ceiling.** E11 says full personalization reaches only 31-44% pass, because the 0.3 mm resolution binds.
   The contribution is speed and generality (any target from `scores.py`), not pass share.
 - **Cost.** About 20k cmaes_bl solves at about 3.5 s each, roughly 1 GPU-day.
-- **Novelty.** Moderate: amortised optimisation is standard, its use for release design is new.
+- **Novelty.** Moderate: amortized optimization is standard, its use for release design is new.
 
 ### B4. "Chord" dosing: a few small capsules combined, or staggered, per eater
 - **Sources:** combinatorial product lines, analogous to dose banding and combination tablets
   [no single canonical reference verified].
 - **Transfer.** Mouth air is well mixed and *linear*, so the curves of two capsules eaten together add. With B small
-  SKUs, the eater gets one of B(B+1)/2 pairs, plus a stagger delay as a free personalised knob (like D1).
+  SKUs, the eater gets one of B(B+1)/2 pairs, plus a stagger delay as a free personalized knob (like D1).
 - **Experiment.**
   - Simulate R = 3-4 mm capsules with the existing solver (`Config.R_cap`).
-  - Choose the catalogue and the pair assignment by the E22 Lloyd procedure.
+  - Choose the catalog and the pair assignment by the E22 Lloyd procedure.
 - **Risks.** Two objects in the mouth interact through chewing, which the model ignores. The gain over a 6-SKU
   chart may be small.
 
@@ -269,7 +269,7 @@ not try to make the search better.
   - Treat the capsule as a transmitter, clearance plus erosion as a low-pass channel with eater noise, and the nose
     as the receiver. Compute the **capacity**, i.e. how many distinguishable "aroma melodies" one capsule can play,
     as a function of t_min and lambda (water-filling over the clearance filter).
-  - This generalises E17's bound into one theory figure ("bits per capsule against process resolution").
+  - This generalizes E17's bound into one theory figure ("bits per capsule against process resolution").
   - Cheap (numpy). Novel framing. A risk of being seen as a gimmick unless tied to the E4 resolution law.
 - **W2. Music-synchronised capsules.** A soundtrack delivers D1's bite cue and frames perception ("sonic
   seasoning"; Spence et al., interdisciplinary review 2019, and Spence 2020 in *Foods*). It turns the aroma score
@@ -278,7 +278,7 @@ not try to make the search better.
   that it **anti-compensates**: a gelatin cue arrives early for fast eaters, who need a *later* bite (section 1
   probe), and in our independent-rate prior no material's speed correlates negatively with v_gel. Test it in two
   lines inside D1(a), and report it as a falsified idea if confirmed.
-- **W4. An adversarial or "jam-proof" capsule.** Design capsules whose aroma melody stays recognisable under the
+- **W4. An adversarial or "jam-proof" capsule.** Design capsules whose aroma melody stays recognizable under the
   worst eater (minimax over the E15 band). The game-theory framing is new, but it overlaps with E5/E9 and is
   likely to repeat their negative result.
 
@@ -288,17 +288,17 @@ not try to make the search better.
 
 | rank | idea | novelty | feasibility (our sim) | Matusik-group fit | paper potential |
 |---|---|---|---|---|---|
-| 1 | D1 bite-cue co-design | high | high (1 day) | high: human-in-the-loop fabrication, clear figure | **yes**, combined with D2 as "personalise by instruction, not by SKU" |
+| 1 | D1 bite-cue co-design | high | high (1 day) | high: human-in-the-loop fabrication, clear figure | **yes**, combined with D2 as "personalize by instruction, not by SKU" |
 | 2 | D2 platform / delayed differentiation | medium | high (1 day) | **highest**: fabrication-process-aware design | yes, as a section |
 | 3 | D3 conformal certificate | medium-low (method off-the-shelf) | trivial | medium | a strong section that turns E20 into a guarantee |
 | 4 | B2 thermal clock | high | medium (new physics) | high: physically grounded | yes, if the variance claim holds |
 | 5 | B1 closed-loop sessions | medium | high once E18 is done | medium | section |
-| 6 | B3 amortised design | low-medium | medium | high (Matusik ML-for-design taste) | weak alone |
+| 6 | B3 amortized design | low-medium | medium | high (Matusik ML-for-design taste) | weak alone |
 | 7 | W1 channel capacity | high framing | high | medium | could be the "theory" figure |
 
 - **Most impressive to a computational-fabrication audience:** D2, which ties design to the coating process order,
   together with D1, where the eater is part of the controller ("co-designing the capsule and the instructions").
-  The two make one story: *personalisation without personalised manufacturing*.
+  The two make one story: *personalization without personalized manufacturing*.
 - **Most likely paper contribution:** D1 + D2 + D3 as one section: "When the eater dominates: control, platform and
   certificate".
 - **Strongest physics-level bet:** B2.

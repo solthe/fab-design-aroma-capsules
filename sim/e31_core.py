@@ -1,7 +1,7 @@
 """E31 core: 3D unit-dose responses under bite-fracture scenarios, and the exact expected-loss dose QP.
 
 Extends aroma3d (E24) without changing its physics:
-  * arbitrary crack planes (any normal n, offset o from the centre) that open at the bite time t_bite;
+  * arbitrary crack planes (any normal n, offset o from the center) that open at the bite time t_bite;
     a crack may open FULLY (the whole plane through the capsule) or PARTLY (only where the plane is within
     depth d_lim of the outer surface: a crack started at the tooth indentation that has not run through,
     Agrawal & Lucas 2003); optionally it opens only in brittle material (isomalt), never in tough gelatin
@@ -202,7 +202,7 @@ class Solver:
 
 # ------------------------------------------------------------------ concentric fields
 def coat_fields(th, mats, depth, R=6.0):
-    """Coats from the surface inwards (last coat to the centre) -> material and region (coat index) fields."""
+    """Coats from the surface inward (last coat to the center) -> material and region (coat index) fields."""
     D = jnp.concatenate([jnp.zeros(1), jnp.cumsum(jnp.asarray(th, jnp.float32))])
     K = D.shape[0] - 1
     idx = jnp.clip(jnp.searchsorted(D[1:K], jnp.maximum(depth, 0.0), side="right"), 0, K - 1)
@@ -211,7 +211,7 @@ def coat_fields(th, mats, depth, R=6.0):
 
 # ------------------------------------------------------------------ expected-loss dose QP
 def place_aroma_multi(Gs, w, Ct, dt, amounts, iters=400):
-    """Exact convex QP: doses m (R, 2) >= 0, sum_r m[:, a] = amount_a, minimising sum_s w_s curve_loss(G_s^T m).
+    """Exact convex QP: doses m (R, 2) >= 0, sum_r m[:, a] = amount_a, minimizing sum_s w_s curve_loss(G_s^T m).
     Gs: (S, R, T, 2); w: (S,) weights; Ct: (T, 2) (or (S, T, 2) per-scenario targets)."""
     S, R = Gs.shape[0], Gs.shape[1]
     Ct = jnp.broadcast_to(Ct, (S,) + Ct.shape[-2:])

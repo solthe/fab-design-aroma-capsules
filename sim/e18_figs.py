@@ -61,7 +61,7 @@ def fig_e19():
             lo, hi = np.exp(TR[:, k].min()), np.exp(TR[:, k].max())
             ax.plot([lo, hi], [lo, hi], color=INK, lw=0.6); ax.set_xscale("log"); ax.set_yscale("log")
             ax.set_xlabel(f"true {key}", fontsize=8); ax.set_ylabel("posterior mean", fontsize=8); ax.tick_params(labelsize=7)
-    fig.suptitle("E19: calibration probes (L lime, V lavender; colours = material) and what one tasting reveals",
+    fig.suptitle("E19: calibration probes (L lime, V lavender; colors = material) and what one tasting reveals",
                  x=0.01, ha="left", fontsize=10)
     plt.tight_layout(); plt.savefig("runs/v2/figs/e19_probes.png", dpi=110); plt.close(fig)
 

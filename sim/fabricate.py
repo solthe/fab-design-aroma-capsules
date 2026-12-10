@@ -1,7 +1,7 @@
 """E7: from a design to manufacturing instructions (course L10: 'the loop closes when the design
 becomes a program a machine can run').
 
-1. shells_recipe(): a concentric-shell design -> an inside-out coating recipe (moulded core, then
+1. shells_recipe(): a concentric-shell design -> an inside-out coating recipe (molded core, then
    panning or dip coats), with per-coat aroma dose in mg and process notes.
 2. bead_gcode(): a bead-grid design (r-z map of rings) -> multi-tool G-code: each layer is a set of
    concentric circles, one tool per (material, aroma) ink; printed as two hemispheres, flat side
@@ -36,9 +36,9 @@ def shells_recipe(design, aroma_total_mg=(2.0, 2.0), R=6.0):
         else:
             dose = [aroma_total_mg[0] * (L["aroma"] == "lime"), aroma_total_mg[1] * (L["aroma"] == "lavender")]
         thick = d1 - d0
-        how = "mould a sphere" if i == 0 else (
+        how = "mold a sphere" if i == 0 else (
             f"panning, ~{max(1, round(thick / PAN_CHARGE_MM))} charges of {PAN_CHARGE_MM} mm" if thick < 0.3
-            else "dip coating (repeat dips to build thickness) or a two-part shell mould")
+            else "dip coating (repeat dips to build thickness) or a two-part shell mold")
         steps.append(dict(step=i + 1, operation=how, material=L["material"],
                           outer_diameter_mm=round(2 * r_out, 2), thickness_mm=round(thick if i else r_out, 3),
                           layer_mass_mg=round(mass_mg, 1),
@@ -83,8 +83,8 @@ def bead_gcode(mat, aro, bead_r=0.8, bead_z=0.4, R=6.0, feed=600, inks=None):
                 if tool != tool_of[key]:
                     tool = tool_of[key]; changes += 1
                     lines.append(f"T{tool}")
-                if j == 0:                                   # centre bead: a dot
-                    lines.append(f"G1 X0 Y0 F{feed}"); lines.append("G1 E0.2 ; centre dot"); continue
+                if j == 0:                                   # center bead: a dot
+                    lines.append(f"G1 X0 Y0 F{feed}"); lines.append("G1 E0.2 ; center dot"); continue
                 circ = 2 * math.pi * r
                 e = circ * bead_r * bead_z / (math.pi * 0.875 ** 2)   # 1.75 mm filament-equivalent
                 lines.append(f"G0 X{r:.3f} Y0")

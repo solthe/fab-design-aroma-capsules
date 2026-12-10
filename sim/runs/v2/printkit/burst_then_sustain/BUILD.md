@@ -5,18 +5,18 @@ Everything marked [ASSUMPTION] is not measured; check it on a test build. Masses
 `sim/fabricate.py` (E7: isomalt 1.45, gelatin 1.25, cocoa butter 0.91 g/cm^3); a hydrated gelatin gel is closer
 to ~1.05 g/cm^3 [ASSUMPTION], so weigh a blank gelatin sphere first and rescale the gelatin masses.
 Aroma: 2.0 mg lime + 2.0 mg lavender per capsule (E7 convention), on a pure-compound basis
-(d-limonene / linalool); scale by the assay of the flavour oil you use.
+(d-limonene / linalool); scale by the assay of the flavor oil you use.
 
-## Two ways to make the moulds
+## Two ways to make the molds
 
 1. **Food-safe (recommended): silicone from printed masters.** Print `silicone/*_master_A.stl`, `*_master_B.stl` and
    `*_frame.stl` (PLA, PETG or resin; 0.1-0.2 mm layers; sand or coat the dome smooth). Put the frame over master A,
    pour degassed food-grade platinum-cure silicone (rated for food contact, e.g. compliant with FDA 21 CFR 177.2600,
-   and for >= 150 C if the stage is isomalt) to the frame top, cure, demould. Repeat on master B (it carries the sprue
+   and for >= 150 C if the stage is isomalt) to the frame top, cure, demold. Repeat on master B (it carries the sprue
    and vent rods). The two silicone halves are identical in their keys (bump + dimple), so either one mates with the
    other when flipped. Printed plastic is porous and scratches; do not use it in repeated food contact.
    Platinum silicone shrinks < 0.1% linear [ASSUMPTION: typical datasheet value].
-2. **Quick prototype: print the mould directly** (`direct/*_half_A.stl`, `*_half_B.stl`). Only for one-off tests with
+2. **Quick prototype: print the mold directly** (`direct/*_half_A.stl`, `*_half_B.stl`). Only for one-off tests with
    food you do not eat. PLA softens near 60 C and PETG near 80 C, so neither takes isomalt (120-130 C); use a
    high-temperature resin or the silicone path for isomalt. Both halves print flat back down, parting face up, no
    supports (checked: no overhang > 45 deg off the bed). Half A has the pins, the needle hole and the lower
@@ -25,7 +25,7 @@ Aroma: 2.0 mg lime + 2.0 mg lavender per capsule (E7 convention), on a pure-comp
 
 Cavity diameters include a linear shrinkage allowance per material: **gelatin** +0.3% (water-based gel cast at ~45 C and chilled to 4 C: water density 0.9902 -> 0.99997 g/cm^3 (standard water tables) = 1.0% volume = 0.33% linear; gel assumed to contract like water [ASSUMPTION: no syneresis within the build time]); **isomalt** +0.3% (glassy isomalt contracts on cooling below its glass transition; no clean coefficient found [ASSUMPTION: 0.3% linear, measure and adjust]); **cocoa_butter** +2.0% (max. linear contraction ~2% for well-seeded cocoa butter solidified at 16 C, almost all within 30 min (Lovegren & Feuge 1965, JAOCS 42, doi 10.1007/BF02540135); the maximum is used, so a shell around a rigid core may end slightly thick or crack [measure and adjust]).
 FDM holes and cavities print ~0.1-0.2 mm undersize and resin ~0.05 mm, which is larger than these allowances for
-small parts: print the stage's mould, cast one blank sphere, measure it, and correct the scale in the slicer.
+small parts: print the stage's mold, cast one blank sphere, measure it, and correct the scale in the slicer.
 
 > **Load the aroma by metered mass, not by bath concentration (E32b, added 2026-12-08).** Weigh the part
 > before and after every coat; dose each coat's aroma as a mass (pipette or spray onto the fresh coat, or set
@@ -55,30 +55,30 @@ weigh-each-stage check below catches this.
 ### Stage 0: coat 5 from the surface, isomalt (blank)
 
 - Target: sphere D = **0.911 mm** (coat 0.456 mm); cavity D = 0.914 mm (allowance +0.3%).
-- Method: **drop-form or resin/silicone mould**. a 0.91 mm core is below FDM resolution: cast it in a resin-printed or silicone mould, or form it as a drop (gelatin: drip warm solution into chilled oil; cocoa butter/isomalt: a drop on a cold non-stick sheet, then roll) and check the diameter [ASSUMPTION: technique choice].
-- Mould: `direct/stage0_isomalt_D0.91_half_A.stl` + `direct/stage0_isomalt_D0.91_half_B.stl` (direct) or silicone from `silicone/stage0_isomalt_D0.91_master_A.stl`, `silicone/stage0_isomalt_D0.91_master_B.stl`, `silicone/stage0_isomalt_D0.91_frame.stl` (about 3 mL silicone per half); block 22 x 22 x 6.9 mm.
+- Method: **drop-form or resin/silicone mold**. a 0.91 mm core is below FDM resolution: cast it in a resin-printed or silicone mold, or form it as a drop (gelatin: drip warm solution into chilled oil; cocoa butter/isomalt: a drop on a cold non-stick sheet, then roll) and check the diameter [ASSUMPTION: technique choice].
+- Mold: `direct/stage0_isomalt_D0.91_half_A.stl` + `direct/stage0_isomalt_D0.91_half_B.stl` (direct) or silicone from `silicone/stage0_isomalt_D0.91_master_A.stl`, `silicone/stage0_isomalt_D0.91_master_B.stl`, `silicone/stage0_isomalt_D0.91_frame.stl` (about 3 mL silicone per half); block 22 x 22 x 6.9 mm.
 - Material prep: isomalt glass; aroma stirred in at 120-130 C (E7); pour: melt at 160 C, cool to 120-130 C BEFORE adding aroma (E7: limonene boils at 176 C, linalool at 198 C).
-- Centring: core stage: nothing to centre.
+- Centering: core stage: nothing to center.
 - Set: room temperature, 5-10 min until glassy and hard [ASSUMPTION].
 - Check: weigh the part, expect +0.6 mg (cumulative 0.6 mg, density-dependent); calipers: D = 0.911 mm, >=+-0.60 mm for timing (onsets +-1 s), and the coat within +-20% (D +-0.18 mm); two perpendicular readings; trim the sprue stub and fill standoff/needle pits with a drop of the same material.
 
 ### Stage 1: coat 4 from the surface, gelatin (blank)
 
 - Target: sphere D = **7.738 mm** (coat 3.413 mm around the 0.911 mm stage-0 part); cavity D = 7.761 mm (allowance +0.3%).
-- Method: **cast**. cast around the previous stage in this stage's mould.
-- Mould: `direct/stage1_gelatin_D7.74_half_A.stl` + `direct/stage1_gelatin_D7.74_half_B.stl` (direct) or silicone from `silicone/stage1_gelatin_D7.74_master_A.stl`, `silicone/stage1_gelatin_D7.74_master_B.stl`, `silicone/stage1_gelatin_D7.74_frame.stl` (about 5 mL silicone per half); block 24 x 24 x 13.8 mm.
+- Method: **cast**. cast around the previous stage in this stage's mold.
+- Mold: `direct/stage1_gelatin_D7.74_half_A.stl` + `direct/stage1_gelatin_D7.74_half_B.stl` (direct) or silicone from `silicone/stage1_gelatin_D7.74_master_A.stl`, `silicone/stage1_gelatin_D7.74_master_B.stl`, `silicone/stage1_gelatin_D7.74_frame.stl` (about 5 mL silicone per half); block 24 x 24 x 13.8 mm.
 - Material prep: 10-25% gelatin solution with the aroma emulsified in (E7); pour: 40-50 C (fabricate.py E7); cast as cool as it still pours (~35-37 C) when the core is gelatin or cocoa butter, so the core surface does not remelt [ASSUMPTION].
-- Centring: needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); no standoffs fit (core or gap too small): centre on the needle only.
+- Centering: needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); no standoffs fit (core or gap too small): center on the needle only.
 - Set: chill at 4-10 C (E7) for >= 20 min before opening [ASSUMPTION: conduction time r^2/alpha is ~4 min for r = 6 mm, alpha = 1.4e-7 m^2/s (water); gelation needs longer].
 - Check: weigh the part, expect +302.8 mg (cumulative 303.3 mg, density-dependent); calipers: D = 7.738 mm, >=+-0.60 mm for timing (onsets +-1 s), and the coat within +-20% (D +-1.37 mm); two perpendicular readings; trim the sprue stub and fill standoff/needle pits with a drop of the same material.
 
 ### Stage 2: coat 3 from the surface, isomalt + lavender
 
 - Target: sphere D = **10.660 mm** (coat 1.461 mm around the 7.738 mm stage-1 part); cavity D = 10.692 mm (allowance +0.3%).
-- Method: **cast**. cast around the previous stage in this stage's mould.
-- Mould: `direct/stage2_isomalt_D10.66_half_A.stl` + `direct/stage2_isomalt_D10.66_half_B.stl` (direct) or silicone from `silicone/stage2_isomalt_D10.66_master_A.stl`, `silicone/stage2_isomalt_D10.66_master_B.stl`, `silicone/stage2_isomalt_D10.66_frame.stl` (about 8 mL silicone per half); block 27 x 27 x 16.7 mm. Isomalt cup alternative: `direct/stage2_isomalt_D10.66_isomalt_cup_plug.stl`.
+- Method: **cast**. cast around the previous stage in this stage's mold.
+- Mold: `direct/stage2_isomalt_D10.66_half_A.stl` + `direct/stage2_isomalt_D10.66_half_B.stl` (direct) or silicone from `silicone/stage2_isomalt_D10.66_master_A.stl`, `silicone/stage2_isomalt_D10.66_master_B.stl`, `silicone/stage2_isomalt_D10.66_frame.stl` (about 8 mL silicone per half); block 27 x 27 x 16.7 mm. Isomalt cup alternative: `direct/stage2_isomalt_D10.66_isomalt_cup_plug.stl`.
 - Material prep: isomalt glass; aroma stirred in at 120-130 C (E7); pour: melt at 160 C, cool to 120-130 C BEFORE adding aroma (E7: limonene boils at 176 C, linalool at 198 C).
-- Centring: 3 standoffs in half A (1.00 mm posts touching the core at 2.13 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 2.24 mm from the axis).
+- Centering: 3 standoffs in half A (1.00 mm posts touching the core at 2.13 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 2.24 mm from the axis).
 - Set: room temperature, 5-10 min until glassy and hard [ASSUMPTION].
 - Check: weigh the part, expect +568.0 mg (cumulative 871.3 mg, density-dependent); calipers: D = 10.660 mm, +-0.05 mm for timing (onsets +-1 s), and the coat within +-20% (D +-0.58 mm); two perpendicular readings; trim the sprue stub and fill standoff/needle pits with a drop of the same material.
 - **Risk:** pour 125 C onto a gelatin part that softens near 33 C: pre-chill/freeze the part and pour minimal melt, or cast two isomalt cups with the plug and join them around the part with a dab of molten isomalt (as for chocolate shells, E7).
@@ -87,20 +87,20 @@ weigh-each-stage check below catches this.
 ### Stage 3: coat 2 from the surface, cocoa_butter (blank)
 
 - Target: sphere D = **11.383 mm** (coat 0.361 mm around the 10.660 mm stage-2 part); cavity D = 11.611 mm (allowance +2.0%).
-- Method: **dip coat; mould = gauge**. below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it).
-- Mould: `direct/stage3_cocoa_butter_D11.38_half_A.stl` + `direct/stage3_cocoa_butter_D11.38_half_B.stl` (direct) or silicone from `silicone/stage3_cocoa_butter_D11.38_master_A.stl`, `silicone/stage3_cocoa_butter_D11.38_master_B.stl`, `silicone/stage3_cocoa_butter_D11.38_frame.stl` (about 9 mL silicone per half); block 28 x 28 x 17.6 mm.
+- Method: **dip coat; mold = gauge**. below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, molding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it).
+- Mold: `direct/stage3_cocoa_butter_D11.38_half_A.stl` + `direct/stage3_cocoa_butter_D11.38_half_B.stl` (direct) or silicone from `silicone/stage3_cocoa_butter_D11.38_master_A.stl`, `silicone/stage3_cocoa_butter_D11.38_master_B.stl`, `silicone/stage3_cocoa_butter_D11.38_frame.stl` (about 9 mL silicone per half); block 28 x 28 x 17.6 mm.
 - Material prep: aroma dissolved in the fat (E7); pour: temper: melt 45 C, cool 27 C, rework 31-32 C (E7); pour at 31-32 C.
-- Centring: 3 standoffs in half A (1.00 mm posts touching the core at 2.93 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 2.93 mm from the axis).
+- Centering: 3 standoffs in half A (1.00 mm posts touching the core at 2.93 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 2.93 mm from the axis).
 - Set: 15-18 C (E7) for >= 30 min (contraction is mostly complete in 30 min at 16 C, Lovegren & Feuge 1965).
 - Check: weigh the part, expect +125.6 mg (cumulative 996.9 mg, density-dependent); calipers: D = 11.383 mm, +-0.10 mm for timing (onsets +-1 s), and the coat within +-20% (D +-0.14 mm); two perpendicular readings; trim the sprue stub and fill standoff/needle pits with a drop of the same material.
 
 ### Stage 4: coat 1 from the surface, gelatin + lime
 
 - Target: sphere D = **12.000 mm** (coat 0.308 mm around the 11.383 mm stage-3 part); cavity D = 12.036 mm (allowance +0.3%).
-- Method: **dip coat; mould = gauge**. below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, moulding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it).
-- Mould: `direct/stage4_gelatin_D12.00_half_A.stl` + `direct/stage4_gelatin_D12.00_half_B.stl` (direct) or silicone from `silicone/stage4_gelatin_D12.00_master_A.stl`, `silicone/stage4_gelatin_D12.00_master_B.stl`, `silicone/stage4_gelatin_D12.00_frame.stl` (about 9 mL silicone per half); block 28 x 28 x 18.0 mm.
+- Method: **dip coat; mold = gauge**. below ~0.5 mm a melt will not fill the gap reliably [ASSUMPTION, E4: 0.3 mm = dip coating, molding ~1.2 mm]: dip-coat (repeat dips), then use this cavity as a go/no-go gauge (the part must close in it).
+- Mold: `direct/stage4_gelatin_D12.00_half_A.stl` + `direct/stage4_gelatin_D12.00_half_B.stl` (direct) or silicone from `silicone/stage4_gelatin_D12.00_master_A.stl`, `silicone/stage4_gelatin_D12.00_master_B.stl`, `silicone/stage4_gelatin_D12.00_frame.stl` (about 9 mL silicone per half); block 28 x 28 x 18.0 mm.
 - Material prep: 10-25% gelatin solution with the aroma emulsified in (E7); pour: 40-50 C (fabricate.py E7); cast as cool as it still pours (~35-37 C) when the core is gelatin or cocoa butter, so the core surface does not remelt [ASSUMPTION].
-- Centring: 3 standoffs in half A (1.00 mm posts touching the core at 3.13 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 3.13 mm from the axis).
+- Centering: 3 standoffs in half A (1.00 mm posts touching the core at 3.13 mm from the axis); needle hole on the axis of half A (0.8 mm, for a 0.5-0.6 mm stainless pin); 3 standoffs in half B (hold the core down against buoyancy, 3.13 mm from the axis).
 - Set: chill at 4-10 C (E7) for >= 20 min before opening [ASSUMPTION: conduction time r^2/alpha is ~4 min for r = 6 mm, alpha = 1.4e-7 m^2/s (water); gelation needs longer].
 - Check: weigh the part, expect +165.6 mg (cumulative 1162.5 mg, density-dependent); calipers: D = 12.000 mm, +-0.20 mm for timing (onsets +-1 s), and the coat within +-20% (D +-0.12 mm); two perpendicular readings; trim the sprue stub and fill standoff/needle pits with a drop of the same material.
 - **Risk:** pour 45 C onto a cocoa_butter part that softens near 34 C: pre-chill the part, pour as cool as possible.
@@ -133,13 +133,13 @@ design value even when the onsets are on target. (Scan step 0.025 mm; '<' = fail
 Exact solver, nominal eater: lime onset 1.0 s, peak 4 s; lavender onset 13.6 s, peak 26 s (target onsets 1.0 / 12.8 s); loss 0.0216, f2 46 / 89.
 Over 256 fresh eaters (E20 draws), p10 / p50 / p90: lime onset 1.0/1.0/1.0 s, lavender onset 9.0/13.3/21.6 s, lime peak 2/3/5 s, lavender peak 18/26/36 s; both f2 >= 50 for 16% of eaters.
 
-## Display model (4x, multi-colour FDM)
+## Display model (4x, multi-color FDM)
 
-`model/burst_then_sustain_cutaway_x4.3mf`: the capsule at 4x (48 mm) cut in half, one body per coat, coloured by material
-and aroma; the same bodies as separate STLs in `model/`. Load the 3MF as one multi-part object, give each colour
-a filament, print flat (cut) face down, no supports. Colour key:
+`model/burst_then_sustain_cutaway_x4.3mf`: the capsule at 4x (48 mm) cut in half, one body per coat, colored by material
+and aroma; the same bodies as separate STLs in `model/`. Load the 3MF as one multi-part object, give each color
+a filament, print flat (cut) face down, no supports. Color key:
 
-| coat | body | colour |
+| coat | body | color |
 |---|---|---|
 | 1 | coat1_gelatin_lime | #94BC56 |
 | 2 | coat2_cocoa_butter_blank | #8D5B3E |
@@ -147,4 +147,4 @@ a filament, print flat (cut) face down, no supports. Colour key:
 | 4 | coat4_gelatin_blank | #F4A3A8 |
 | 5 | coat5_isomalt_blank | #E9C46A |
 
-Material base colours: isomalt #E9C46A, gelatin #F4A3A8, cocoa_butter #8D5B3E; aroma tints: lime #7CC242, lavender #9B6FD6 (tint strength grows with the coat's share of that aroma).
+Material base colors: isomalt #E9C46A, gelatin #F4A3A8, cocoa_butter #8D5B3E; aroma tints: lime #7CC242, lavender #9B6FD6 (tint strength grows with the coat's share of that aroma).

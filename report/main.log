@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 02:02
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  10 DEC 2026 02:19
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1200,8 +1200,8 @@ Package pdftex.def Info: figures/comparison_targets.pdf  used on input line 43.
 (pdftex.def)             Requested size: 469.75502pt x 187.90154pt.
 )
 (./sections/07-ablations.tex [13 <./figures/timing_map.pdf>] [14 <./figures/com
-parison_targets.pdf>]) (./sections/08-conclusions.tex)
-(./sections/09-future-work.tex [15]) (./sections/10-appendix-log.tex
+parison_targets.pdf>]) (./sections/08-conclusions.tex [15])
+(./sections/09-future-work.tex) (./sections/10-appendix-log.tex
 Underfull \hbox (badness 10000) in paragraph at lines 25--25
 \T1/lmr/m/n/10 (+20) ex-act
  []
@@ -1252,16 +1252,6 @@ Underfull \hbox (badness 10000) in paragraph at lines 48--48
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 48--48
-[]|\T1/lmr/m/n/10 (+20) old
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 48--48
-\T1/lmr/m/n/10 (+20) (E27b
- []
-
-
 ignored: Infinite glue shrinkage found in box being split [16]
 ignored: Infinite glue shrinkage fo
 und in box being split [17]) (./main.bbl [18] [19]
@@ -1279,11 +1269,11 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: E5F3F0134194840E06BDFD896B41212C;2788.
  ) 
 Here is how much of TeX's memory you used:
- 32895 strings out of 467525
- 662123 string characters out of 5418982
+ 32889 strings out of 467525
+ 662057 string characters out of 5418982
  1090280 words of memory out of 5000000
  60864 multiletter control sequences out of 15000+600000
- 729115 words of font info for 254 fonts, out of 8000000 for 9000
+ 728855 words of font info for 251 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,11n,94p,1001b,1236s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
@@ -1305,7 +1295,7 @@ exlive/2026/texmf-dist/fonts/type1/public/lm/lmsy6.pfb></usr/local/texlive/2026
 /fonts/type1/public/lm/lmsy8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type
 1/public/lm/lmtt10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/a
 msfonts/symbols/msbm10.pfb>
-Output written on main.pdf (21 pages, 734271 bytes).
+Output written on main.pdf (21 pages, 734421 bytes).
 PDF statistics:
  720 PDF objects out of 1000 (max. 8388607)
  572 compressed objects within 6 object streams

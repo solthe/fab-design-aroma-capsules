@@ -20,7 +20,7 @@ Design variables (the things you optimize), both as per-voxel logits:
     mat_logits    (M, nr, nz)  which material (isomalt, gelatin, cocoa butter, ...)
     aroma_logits  (3, nr, nz)  which aroma is loaded: [none, lime, lavender]
 The capsule outline (sphere of radius R_cap) is fixed. Total loaded mass of each aroma is fixed by
-normalisation, so every design carries equal aroma amounts.
+normalization, so every design carries equal aroma amounts.
 
 All speeds / leak rates below are PLACEHOLDERS, not measurements. Replace with fitted values.
 """
@@ -48,10 +48,10 @@ class Config:
     t_bite: float = 3.0                      # s
     chew_width: float = 0.5                  # s, smoothness of the step
     lam: float = 0.2                         # mouth-air clearance, 1/s
-    V_mouth: float = 1.0                     # normalisation volume for C
+    V_mouth: float = 1.0                     # normalization volume for C
     beta: float = 8.0                        # softmax sharpness of the design logits
     filter_radius: float = 0.0               # mm, density filter on logits (0 = off)
-    # --- v2 additions (defaults keep the v1 behaviour) ---
+    # --- v2 additions (defaults keep the v1 behavior) ---
     chew: tuple = None                       # per-material speed factor after the bite (overrides chew_boost)
     kappa: tuple = None                      # per-material (lime, lavender) fraction of released aroma reaching mouth air
 
@@ -188,7 +188,7 @@ def onset_times(sim, frac=0.1, sharp=0.02):
 
 
 def overlap(sim):
-    """Overlap of the two normalised release curves, 0 (separate) .. 1 (identical)."""
+    """Overlap of the two normalized release curves, 0 (separate) .. 1 (identical)."""
     a = sim["C"] / (sim["C"].max(0) + 1e-12)
     return jnp.minimum(a[:, 0], a[:, 1]).sum() / jnp.maximum(a.sum(0).min(), 1e-12)
 

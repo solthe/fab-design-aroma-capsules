@@ -24,13 +24,13 @@ Numbers come from `presentation/facts.md`, which lists each source.
 | 14 | Conclusions | Pablo | 25 | 9:05 |
 | 15 | Future work | Pablo | 25 | 9:30 |
 
-**2. Motivation.** This is the capsule we designed, next to the timeline it should follow. Flavour is mostly aroma, and it changes over a minute of chewing. Chip corrugation alone moves the aroma peak from 6 to 12 s. Today timing is set by trial and error (timed gum, 1984). Of 2,000 random capsules, one hits both onsets and both peaks within 3 s.
+**2. Motivation.** This is the capsule we designed, next to the timeline it should follow. Flavor is mostly aroma, and it changes over a minute of chewing. Chip corrugation alone moves the aroma peak from 6 to 12 s. Today timing is set by trial and error (timed gum, 1984). Of 2,000 random capsules, one hits both onsets and both peaks within 3 s.
 
 **3. Problem statement.** Find the coats, materials and doses whose simulated curves match the two targets. Coats at least 0.3 mm, radius 6 mm, fixed aroma totals.
 
 **4. Input and output.** Input: two target curves over 60 s and three edible materials with literature rates. Output: the recipe, its predicted curves and a print kit. The bottom row shows the sequential example. Budget 3,500 simulations, about one minute on one core.
 
-**5. State of the art.** PILL-CoDe designs pills for a release curve over hours, with a continuous field. Yoo fits wall thickness to drug lag, with no optimisation. Timed gum is hand-tuned. Shen simulates food aroma forward only. Nobody designs a two-aroma timeline in seconds.
+**5. State of the art.** PILL-CoDe designs pills for a release curve over hours, with a continuous field. Yoo fits wall thickness to drug lag, with no optimization. Timed gum is hand-tuned. Shen simulates food aroma forward only. Nobody designs a two-aroma timeline in seconds.
 
 *Hand-off (Pablo to Sol):* "Sol will show how we describe a capsule, score it and search."
 
@@ -54,12 +54,12 @@ Numbers come from `presentation/facts.md`, which lists each source.
 
 **14. Conclusions.** A designed 60 s timeline from five dip-coatable coats. Best in 15 of 16 same-budget cases, and within 10% of the best any concentric capsule can do. The limit: all of it is simulation with literature rates.
 
-**15. Future work.** Measure the rates on coupons, re-optimise in ten minutes, build with the print kit and taste against our registered prediction (lavender onset 12.7 s). One capsule fits 30% of simulated eaters, and a 3x2 size chart reaches 42%.
+**15. Future work.** Measure the rates on coupons, re-optimize in ten minutes, build with the print kit and taste against our registered prediction (lavender onset 12.7 s). One capsule fits 30% of simulated eaters, and a 3x2 size chart reaches 42%.
 
 ## Likely questions
 
 1. **Is the simulator right?** It agrees with an independent 3D voxel solver, converging at first order to within 0.0006 in loss, and with the analytic sphere. It is still a model with literature rates, so the lab test is the real check. *Slide 8.*
-2. **Could the optimiser exploit a model error?** The recipes keep their timing under ±10% of every rate and on the 3D solver. Over 256 simulated eaters the sequential capsule passes for 30%, which is the honest number. *Backup: one capsule does not fit every mouth.*
+2. **Could the optimizer exploit a model error?** The recipes keep their timing under ±10% of every rate and on the 3D solver. Over 256 simulated eaters the sequential capsule passes for 30%, which is the honest number. *Backup: one capsule does not fit every mouth.*
 3. **Why CMA-ES and not gradients?** Materials are discrete and the loss has many minima. A PILL-CoDe-style gradient method lost in 15 of 16 cases, mostly when hardening its soft materials. *Slide 13.*
 4. **How many evaluations, and what would random sampling need?** 3,500 per seed. Random or Sobol sampling with the same dose QP is 7–15% worse on three targets and 36% on alternating, so most of the gain comes from the exact doses. *Slide 13.*
 5. **Is the best run typical?** On sequential the 10 seeds end within 0.0002 of each other. An exhaustive search over all 243 material sequences found the same optimum. *Slide 11.*
@@ -71,7 +71,7 @@ Numbers come from `presentation/facts.md`, which lists each source.
 11. **What did the AI tools do, and how did you check them?** They wrote code and ran experiments. Every result was checked against an independent solver or an exhaustive search, and failures are kept in the log (E0–E34). *Backup: every experiment.*
 12. **What surprised you most?** Our first solver's smearing changed design rankings (Kendall τ as low as −0.93). We found it with the 3D solver, wrote an exact one and recomputed everything. *Slide 8.*
 
-13. **Is your optimiser finding the optimum?** A certified lower bound (convex relaxation plus branch and bound, each node an exact dual value) puts our best designs within 3–10% of the best any concentric capsule can do. It was checked on 2,400 designs with no violation. *Slide 12.*
+13. **Is your optimizer finding the optimum?** A certified lower bound (convex relaxation plus branch and bound, each node an exact dual value) puts our best designs within 3–10% of the best any concentric capsule can do. It was checked on 2,400 designs with no violation. *Slide 12.*
 
 ## Coverage
 

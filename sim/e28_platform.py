@@ -1,8 +1,8 @@
 """E28: a product platform. A shared core (inner K - j coats, with their doses) plus B = 6 sets of
-personalised outer j coats (the 3 x 2 size chart of E13b: 3 gelatin-speed x 2 clearance bands).
+personalized outer j coats (the 3 x 2 size chart of E13b: 3 gelatin-speed x 2 clearance bands).
 
 Fabrication reading: the core is made once for everybody; the outer j coats are dip-coated last (at the
-counter, after the calibration sweet), so only they differ between variants.
+counter, after the calibration candy), so only they differ between variants.
 Geometry: the capsule radius is fixed (6 mm). The depth of the core / outer-block boundary is SHARED; the
 j outer coats split the outer block differently per variant (thicknesses >= t_min = 0.3 mm each) and may
 use different materials. j = 0: one design for all bands (robust over the 48 pooled draws). j = K = 6:

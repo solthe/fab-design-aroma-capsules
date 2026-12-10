@@ -14,20 +14,20 @@ The v1 results below used placeholder rates and are kept for the record.
 
 | | sequential | lavender first | burst | alternating |
 |---|---|---|---|---|
-| checkpoint E (voxel topology optimisation) | 0.351 | 0.354 | 0.178 | 0.357 |
+| checkpoint E (voxel topology optimization) | 0.351 | 0.354 | 0.178 | 0.357 |
 | best black-box baseline (CMA-ES / BO / surrogate / LLM warm start) | 0.039 | 0.026 | 0.048 | 0.048 |
 | **ours: CMA-ES over coats + exact convex aroma placement** | **0.033** | **0.020** | **0.047** | **0.037** |
 | ours at dip-coating resolution, 5 coats (the recipe we would make) | 0.027 | 0.016 | 0.037 | 0.038 |
 
-1. With literature rates the checkpoint's voxel optimiser loses to everything (E1, E3). Its win came
+1. With literature rates the checkpoint's voxel optimizer loses to everything (E1, E3). Its win came
    from the placeholder rates.
 2. With the coats fixed, the mouth-air curve is linear in the aroma doses, so dosing is an exact
    convex problem (`bilevel.py`). Doing it exactly is worth more than the choice of search algorithm (E3).
 3. Price of fabricability: the loss roughly doubles per process step (panning 0.1 mm -> dip 0.3 ->
-   extrusion 0.8 -> moulding 1.2 mm) because a coat of thickness l eroding at v releases over l/v
+   extrusion 0.8 -> molding 1.2 mm) because a coat of thickness l eroding at v releases over l/v
    seconds (E4). Five coats is the knee of the fit-vs-steps trade-off (E6).
 4. Literature uncertainty in the rates makes held-out losses 2-5x the nominal ones. Robust design
-   helps the tail but not the f2 pass rate (E5), so measuring the rates comes before more optimisation.
+   helps the tail but not the f2 pass rate (E5), so measuring the rates comes before more optimization.
 5. Gradient refinement in a printable bead grid, started from the best coats, gains another 10-36% (E2);
    started from random layers it stays 10x worse.
 6. Designs hold up in an independent eikonal solver; a cellular-automaton solver is 0.01-0.04 worse,
@@ -36,7 +36,7 @@ The v1 results below used placeholder rates and are kept for the record.
    the best) removes the snap collapse of plain refinement (E2b).
 7. Robustness cannot replace information. On 256 fresh held-out eaters (E20), no single design passes
    the f2-style test for more than 2-23% of eaters under literature ranges. Robust objectives cut the
-   median and p90 loss but not the pass share, and optimising the pass share directly is significantly
+   median and p90 loss but not the pass share, and optimizing the pass share directly is significantly
    worse (E9, E20). Gelatin speed explains 27-35% of the log-loss variance (bias-corrected; clearance
    next) (E10). In a virtual lab, 4 measurements chosen by sensitivity beat 4 random ones (Holm-adjusted
    p = 0.03 and 0.008) (E11). Size charts help significantly:
@@ -68,7 +68,7 @@ The v1 results below used placeholder rates and are kept for the record.
 | `PARAMS.md` | Parameter sources and uncertainty ranges. |
 | `common.py` | Targets, `Problem`, metrics (loss, onset, overlap, FDA f2, peak ratio). |
 | `designspaces.py` | Fabricability ladder: voxels -> printable bead grid -> K concentric coats (min thickness). (The 4-layer checkpoint structure is in `baselines.py`.) |
-| `bilevel.py` | Exact aroma placement (FISTA on a simplex) and the bilevel optimiser. |
+| `bilevel.py` | Exact aroma placement (FISTA on a simplex) and the bilevel optimizer. |
 | `bench.py`, `rescore.py` | Matched-budget benchmark (random, CMA-ES, BoTorch BO, MLP surrogate, topology, LLM warm starts, ours). |
 | `llm_zero_shot.py`, `llm_round2.py` | LLM designs scored as-is, and a second round with simulator feedback. |
 | `e1_checkpoint_lit.py`, `e2_ladder.py`, `e4_resolution.py`, `e6_pareto.py`, `robust.py` | Experiments E1, E2, E4, E6, E5. |

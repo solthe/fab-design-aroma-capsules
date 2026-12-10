@@ -3,7 +3,7 @@
   A  mixed matrix      both aromas mixed uniformly in one material (best of 3 materials)
   B  coated particles  lavender core + lime shell, hand-picked thicknesses/materials (best of a small hand grid)
   C  trial and error   best of 20 random 4-layer designs (core lavender, barrier, lime layer, shell)
-  D  Bayesian opt.     GP + expected improvement over the same 4-layer parameterisation (60 evaluations)
+  D  Bayesian opt.     GP + expected improvement over the same 4-layer parameterization (60 evaluations)
   E  topology opt.     free-form per-voxel design, filtered (>= ~0.5 mm features), hard 0/1 result
 
 All layered designs keep layers >= 0.5 mm and total radius = R_cap.
@@ -105,7 +105,7 @@ def run_C(ev, seed=0, n=20):
 
 
 def run_D(ev, seed=0, n_init=10, n_total=60):
-    """Bayesian optimisation: GP (RBF) + expected improvement, on the same 8-D space as C."""
+    """Bayesian optimization: GP (RBF) + expected improvement, on the same 8-D space as C."""
     rng = np.random.default_rng(seed)
     X = [rng.random(8) for _ in range(n_init)]
     y = [ev.loss(layered_from_x(ev, x)) for x in X]

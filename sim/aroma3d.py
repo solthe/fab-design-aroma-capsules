@@ -16,14 +16,14 @@ Physics (identical to aroma_sim + literature_config)
 Numerics
     * Per-material time warp W_m(t) = int_0^t g_m (closed form, softplus). In a voxel of material m
       the front obeys |grad W_m(T)| = 1/v_m, a STATIC eikonal equation, so the smooth bite is
-      handled exactly (no time stepping). Neighbour times are mapped into the voxel's own clock,
+      handled exactly (no time stepping). Neighbor times are mapped into the voxel's own clock,
       the 3D Godunov upwind quadratic is solved, and the result is mapped back with W_m^{-1}
       (Newton, 6 iterations).
     * Jacobi iterations of the Godunov update (fully parallel on the GPU) until the update changes
       nothing (max |dT| < tol). The Godunov update is exact for plane fronts in any direction,
       so there is no 'metrication' error of graph (Dijkstra) stencils; the error is O(h).
     * Release: a voxel's solid is eroded linearly in its own warped clock between
-      U - h/(2v) and U + h/(2v) (U = W_m(T) at the voxel centre); the outer boundary is
+      U - h/(2v) and U + h/(2v) (U = W_m(T) at the voxel center); the outer boundary is
       anti-aliased exactly like aroma_sim (volume fraction phi0, ramp starts at U = 0).
     * Optional mirror symmetry about x = 0, y = 0, z = 0 (octant / quarter / half domains) for
       designs that have it: exact, and 8x / 4x / 2x cheaper.
@@ -167,7 +167,7 @@ def make_simulator(cfg: Config3D, grid=None):
     """Return simulate(mat, load, sources=()) -> dict(t, C, M, T, iters).
 
     mat:  (nx, ny, nz) int material index (ignored where phi0 = 0)
-    load: (2, nx, ny, nz) relative aroma loading per unit solid volume (normalised to cfg.amounts)
+    load: (2, nx, ny, nz) relative aroma loading per unit solid volume (normalized to cfg.amounts)
     exposed: optional (nx, ny, nz) bool; outer-surface voxels that are NOT exposed (e.g. held against
              the palate) get no initial front there.
     planes:  tuple of (axis, coord, t_open): a fracture plane (axis-aligned, snapped to a voxel face)
@@ -195,7 +195,7 @@ def make_simulator(cfg: Config3D, grid=None):
         # outer surface band: exact depth-based arrival in the voxel's clock (can be < 0 for partial voxels)
         band = solid & (depth < h) & exposed
         U0 = jnp.where(band, depth * slow, BIG)
-        # fracture planes: voxels whose centre lies h/2 from the plane start at the opening time
+        # fracture planes: voxels whose center lies h/2 from the plane start at the opening time
         for (ax, coord, t_open) in plane_info:
             dist = jnp.abs(axes[ax] - coord)
             near = dist < 0.5 * h + 1e-4 * h
@@ -264,13 +264,13 @@ def shells_fields(design, grid, R=6.0):
             k = ("none", "lime", "lavender").index(row["aroma"])
             if k > 0:
                 load[k - 1][sel] = 1.0
-    # normalise per aroma by the TOTAL: masses given per shell already sum to the amount;
-    # simulate() renormalises each aroma to cfg.amounts (identical to aroma_sim)
+    # normalize per aroma by the TOTAL: masses given per shell already sum to the amount;
+    # simulate() renormalizes each aroma to cfg.amounts (identical to aroma_sim)
     return mat, load
 
 
 def params2d_from_design(design, cfg2d, grid2d, R=6.0):
-    """Same design on aroma_sim's r-z grid (hard shells by cell-centre depth, exact masses)."""
+    """Same design on aroma_sim's r-z grid (hard shells by cell-center depth, exact masses)."""
     import bilevel as BL
     d = np.maximum(np.asarray(R - grid2d["rho"]), 0.0)
     K = len(design)

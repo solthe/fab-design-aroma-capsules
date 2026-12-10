@@ -1,7 +1,7 @@
 """E32b: manufacturing tolerance. How much do coat-thickness errors (dip coating: 10-20% thickness variation) cost,
 and can a tolerance-aware design absorb them?
 
-Error model (inside-out build): the moulded core radius gets a small error (CV 2%); every dipped coat k gets an
+Error model (inside-out build): the molded core radius gets a small error (CV 2%); every dipped coat k gets an
 independent multiplicative error h_k' = h_k exp(s e_k - s^2/2) (mean-preserving log-normal, CV ~ s). The outer
 radius is whatever results (R' = r_core' + sum h_k'). Two dose modes:
   conc: the aroma is dissolved in the dip bath, so a coat's dose scales with its actual volume (default; dip coating)

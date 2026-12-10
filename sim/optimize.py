@@ -43,7 +43,7 @@ def target_curves(spec, cfg, t):
 
 
 def curve_loss(C, Ct, dt):
-    """Normalised cumulative + pointwise curve mismatch, summed over aromas."""
+    """Normalized cumulative + pointwise curve mismatch, summed over aromas."""
     cum, cumt = jnp.cumsum(C, 0) * dt, jnp.cumsum(Ct, 0) * dt
     sc = cumt.max(0) + 1e-9
     sp = Ct.max(0) + 1e-9
@@ -135,7 +135,7 @@ def report(res, cfg, outdir, title=""):
     ax[1].set(title="material: " + ", ".join("%d=%s" % (k, n) for k, n in enumerate(MAT_NAMES)), xlabel="r (mm)")
     am = np.where(mask, aro, np.nan)
     ax[2].imshow(am.T, origin="lower", extent=ext, cmap=matplotlib.colors.ListedColormap(["#dddddd", "#4caf50", "#9c27b0"]), vmin=0, vmax=2)
-    ax[2].set(title="aroma: grey=none, green=lime, purple=lavender", xlabel="r (mm)")
+    ax[2].set(title="aroma: gray=none, green=lime, purple=lavender", xlabel="r (mm)")
     for a in ax[1:]:
         a.title.set_fontsize(8)
     plt.tight_layout()
@@ -149,7 +149,7 @@ def report(res, cfg, outdir, title=""):
 
 
 def fast_config(**kw):
-    """Coarser grid for optimisation (cheap forward+backward)."""
+    """Coarser grid for optimization (cheap forward+backward)."""
     return A.Config(dx=0.15, dt=0.05, n_out=60, **kw)
 
 

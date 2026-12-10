@@ -15,7 +15,7 @@ function run() {
   const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(8, 20, 12); dl.castShadow = true; dl.shadow.mapSize.set(2048, 2048);
   const c = dl.shadow.camera; c.left = c.bottom = -12; c.right = c.top = 12; c.near = 1; c.far = 80; dl.shadow.radius = 6; dl.shadow.bias = -0.0005; dl.shadow.normalBias = 0.05; sc.add(dl);
   const ground = new THREE.Mesh(new THREE.CircleGeometry(30, 96), new THREE.ShadowMaterial({opacity: 0.18})); ground.rotation.x = -Math.PI / 2; ground.position.y = -6.05; ground.receiveShadow = true; sc.add(ground);
-  // deck colour code: materials grey (isomalt light, gelatin mid), lime coat blue, lavender coats light blue
+  // deck color code: materials gray (isomalt light, gelatin mid), lime coat blue, lavender coats light blue
   const col = name => { const p = name.split("_"), aro = p[p.length - 1], mat = p.slice(1, -1).join(" ");
     if (aro === "lime") return 0x0072B2; if (aro === "lavender") return 0x6BAED6; return mat === "isomalt" ? 0xEDEDED : mat === "gelatin" ? 0xBDBDBD : 0x6E6E6E; };
   new THREE.GLTFLoader().load("sequential_capsule.gltf.json", g => {

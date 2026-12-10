@@ -1,7 +1,7 @@
 \section{Experiment log}
 \label{app:log}
 
-\Cref{tab:log} lists every experiment we ran, including the failed and the superseded ones. ``Old'' marks experiments
+\Cref{tab:log} lists every experiment we ran, including the failed, superseded and inconclusive ones. ``Old'' marks experiments
 run on our first, grid-based simulator, whose front smearing we found in E24 and fixed in E29
 (\cref{sec:simulation}). Their conclusions are used only where an exact rerun confirms them. The full log, with each
 hypothesis, pass/fail target, design choices and result files, is \texttt{sim/EXPERIMENTS.md} in the repository.
@@ -19,12 +19,12 @@ ID & Question & Solver & Outcome \\
 \midrule
 \endhead
 E0 & Do the simulator tests still pass after the changes? & old & 6 tests pass. One forward solve 11\,ms, a gradient step 5.8 solves. \\
-E1 & Does the checkpoint's comparison hold with literature rates? & old & No. The checkpoint's topology optimiser loses to a hand-tuned coated particle on all 4 targets. \\
+E1 & Does the checkpoint's comparison hold with literature rates? & old & No. The checkpoint's topology optimizer loses to a hand-tuned coated particle on all 4 targets. \\
 E2, E2b & Can refinement in a bead grid or free voxels improve the best coats? & old & Refining from coats helps (burst $-36\%$). From random layers it stays 10 times worse. Snapping soft designs collapsed some, fixed by keeping the best built design. \\
-E3 & Which search method is best at equal budget? & old & The exact dose program matters more than the search. The checkpoint optimiser is worst by 5--10 times. BO is the most sample-efficient, at 12\,s per design. \\
+E3 & Which search method is best at equal budget? & old & The exact dose program matters more than the search. The checkpoint optimizer is worst by 5--10 times. BO is the most sample-efficient, at 12\,s per design. \\
 E4 & What does fabrication resolution cost? & old, then exact (E30) & Exact: flat up to 0.3\,mm, 3.5--6 times worse at 1.2\,mm. The old rise below 0.3\,mm was smear. 80 runs with coats that did not fit were discarded. \\
 E5 & Does a robust objective help under rate uncertainty? & old & Held-out losses are 2--5 times the nominal. The robust design lowers the tail, not the pass rate. \\
-E6, E6b & How many coats are needed, and do seeds agree? & old (E6b running) & Knee at 4--5 coats. At $K \le 5$ single runs can miss the best basin, so we keep the best of 10 seeds. \\
+E6, E6b & How many coats are needed, and do seeds agree? & old & Knee at 4--5 coats. At $K \le 5$ single runs can miss the best basin, so we keep the best of 10 seeds. \\
 E7 & Can recipes be turned into build instructions? & old, then exact (E33) & Inside-out coating recipes and multi-tool G-code for bead designs. \\
 E8 & Do independent solvers agree with the main one? & old & An eikonal solver agrees. A cellular automaton is 0.01--0.04 higher, traced in E14 to its front rule. \\
 E9 & Can we design for the f2 pass rate directly? & old & No objective lifts the pass rate above about 28\%. Risk measures overfit their training eaters. \\
@@ -34,10 +34,10 @@ E12 & Should we design for the perceived curve? & old & No gain: inverting a com
 E13, E13b, E15b & Does a size chart of capsule variants help? & old, then exact (E30b) & Yes. Exact: a 3$\times$2 chart passes for 42 / 41 / 30\% against 30 / 27 / 18\% for one capsule. \\
 E14 & Does aroma diffusion inside a coat matter? & old & No (loss change $< 0.005$). E8's gap is numerical. \\
 E15 & Where in rate space does a capsule pass? & old & In a diagonal band of gelatin speed and clearance. Slow clearance is almost out of reach. \\
-E16 & Is the optimiser finding the optimum (enumeration)? & old (running) & Superseded by E32a on the exact solver. \\
+E16 & Is the optimizer finding the optimum (enumeration)? & old & Superseded by E32a on the exact solver. \\
 E17 & Can the burst target pass at all? & old and exact & No: lime f2 is at most 47.4 for any release schedule from these materials. \\
-E18 & Which rates have the highest value of information? & old (running) & Not concluded. \\
-E19 & Can the calibration sweet be designed? & old & A two-coat probe roughly halves the uncertainty of gelatin speed against a plain disc (SD of log speed 0.151 against 0.232). Optimisation not concluded. \\
+E18 & Which rates have the highest value of information? & old & Inconclusive. No claim rests on it. \\
+E19 & Can the calibration candy be designed? & old & A two-coat probe roughly halves the uncertainty of gelatin speed against a plain disc (SD of log speed 0.151 against 0.232). Optimizing the probe was inconclusive. \\
 E20 & Do the results hold on 256 fresh eaters? & old & E9's cap was optimistic (2--23\%). Size-chart gains hold but are smaller. \\
 E21 & Is the dose program scored at the right time resolution? & old & It was 1--14\% optimistic. At 16 sub-steps it matches, and designs change by under 3\%. \\
 E22 & Do learned size-chart bands beat equal bands? & old, then exact & No measurable gain. \\
@@ -45,13 +45,13 @@ E23 & Do swelling and saliva flow change the design ranking? & old & Saliva flow
 E24 & Does a 3D solver agree, and what do cracks do? & 3D & It exposed the smearing of the first solver. Cracks raise the loss of some optima several times. \\
 E25 & Are the proposal's success criteria met? & old, then exact (E30) & Yes: order, onsets and peaks within 3\,s, lowest f2 53 under $\pm 10\%$ changes. \\
 E26 & Can a shop certify a pass rate? & old, then exact & No: certifying 50\% would serve at most 1\% of eaters. \\
-E27, E27b & Can a timed bite cue raise the pass share? & old (E27b running) & +3--16 points on the old solver, partly a smear artefact. Needs an exact rerun. \\
-E28 & Can variants share a core and differ only in outer coats? & old (running) & Not concluded. \\
+E27, E27b & Can a timed bite cue raise the pass share? & old & +3--16 points on the old solver, partly a smear artifact. Not repeated on the exact solver, so we make no claim. \\
+E28 & Can variants share a core and differ only in outer coats? & old & Inconclusive. No claim rests on it. \\
 E29 & An exact solver for concentric coats & exact & Agrees with the 3D solver within 1--2\%. Every headline result was recomputed. \\
-E30 & Re-optimise everything on the exact solver & exact & The recipes of \cref{tab:recipes}. Optimised designs 1.5--2 times better than the old numbers said. \\
+E30 & Re-optimize everything on the exact solver & exact & The recipes of \cref{tab:recipes}. Optimized designs 1.5--2 times better than the old numbers said. \\
 E30b & Eaters, robustness and size charts, exact & exact & One capsule 30\% [25--34], chart 42\%. Two old claims did not survive. \\
-E31 & Cracks, 3D features and printing & 3D & Cracks triple two losses. Robust coats cut the expected loss by 33--66\%. Pockets and channels do not beat more coats. Print-aware optimisation recovers the printing loss. \\
-E32a & Is CMA-ES finished? & exact & At $K \ge 5$ it is within 0.1--5\%. At $K \le 4$ a parametrisation limit, and 4 coats suffice. \\
+E31 & Cracks, 3D features and printing & 3D & Cracks triple two losses. Robust coats cut the expected loss by 33--66\%. Pockets and channels do not beat more coats. Print-aware optimization recovers the printing loss. \\
+E32a & Is CMA-ES finished? & exact & At $K \ge 5$ it is within 0.1--5\%. At $K \le 4$ a parametrization limit, and 4 coats suffice. \\
 E32b & What do thickness errors do? & exact & Bath dosing: pass 8--25\%. Metered dosing: 82--95\%. \\
 E32c & Do new materials help? & exact & Gelatin whipped to 3 times the speed makes burst pass. A blend gains 0--3\%. \\
 E32d & Do more training eaters make a better single capsule? & exact & No. The train--test gap closes (22 to 4 points), the test pass share does not rise. \\

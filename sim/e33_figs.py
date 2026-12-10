@@ -1,5 +1,5 @@
-"""E33 figures: runs/v2/figs/e33_printkit.png (mould halves, silicone master, cut-away display models) and
-runs/v2/anim/e33_build.gif (the sequential capsule built inside out, one coat per stage, in its mould).
+"""E33 figures: runs/v2/figs/e33_printkit.png (mold halves, silicone master, cut-away display models) and
+runs/v2/anim/e33_build.gif (the sequential capsule built inside out, one coat per stage, in its mold).
 Geometry comes from e33_printkit (the same functions that wrote the STLs). usage: python e33_figs.py"""
 import json, math
 import numpy as np
@@ -27,7 +27,7 @@ def draw(ax, m, colour, alpha=1.0, offset=(0, 0, 0)):
 
 
 def draw_many(ax, items):
-    """items: list of (manifold, colour[, alpha]); one collection so triangles are depth-sorted together."""
+    """items: list of (manifold, color[, alpha]); one collection so triangles are depth-sorted together."""
     tris, cols = [], []
     lo, hi = np.full(3, np.inf), np.full(3, -np.inf)
     for it in items:
@@ -68,7 +68,7 @@ def figure():
     sm = K.silicone_master(md, s["r_in"], s["stage"])
     fig = plt.figure(figsize=(14, 7.2))
     grey, light = K.hexcol("#8E99A6"), K.hexcol("#C3CBD3")
-    panels = [(md["A"], grey, f"direct mould, half A (pins, needle hole,\nstandoffs), stage {s['stage']}: cavity D {md['rc'] * 2:.2f} mm"),
+    panels = [(md["A"], grey, f"direct mold, half A (pins, needle hole,\nstandoffs), stage {s['stage']}: cavity D {md['rc'] * 2:.2f} mm"),
               (md["B"], light, "half B (pin holes, sprue + funnel, vent,\nstandoffs); both print flat back down"),
               (sm["master_B"], K.hexcol("#D9A441"), "silicone path: printed master B\n(dome + sprue/vent rods + keys)")]
     for i, (m, c, ttl) in enumerate(panels):
@@ -84,7 +84,7 @@ def figure():
         items.append((cut(sh), K.coat_colour(c, tot)[0]))
     b = draw_many(ax, items)
     b[0][2] -= 0; b[1][2] -= 4
-    frame(ax, b[0], b[1] + np.array([0, 0, 4]), elev=12, azim=-80, title=f"section: stage-{s['stage'] - 1} part centred in the cavity,\ncoat {s['coat_from_surface']} ({s['material']} + {K.coat_colour(s, tot)[1]}) cast")
+    frame(ax, b[0], b[1] + np.array([0, 0, 4]), elev=12, azim=-80, title=f"section: stage-{s['stage'] - 1} part centered in the cavity,\ncoat {s['coat_from_surface']} ({s['material']} + {K.coat_colour(s, tot)[1]}) cast")
     for j, t in enumerate(K.TARGETS):
         dd, tt = recipe(t)
         pairs = [(K.R - c["depth_mm"][0], (K.R - c["depth_mm"][1]) if k < len(dd) - 1 else 0.0) for k, c in enumerate(dd)]
@@ -93,8 +93,8 @@ def figure():
         draw_many(ax, [(b_.rotate((-90, 0, 0)), K.coat_colour(c, tt)[0]) for c, b_ in zip(dd, bodies)])  # cut face to camera
         frame(ax, (-24, -6, -24), (24, 30, 24), elev=18, azim=-75,
               title=f"{t.replace('_', ' ')}: display model x4\n" + " | ".join(f"{c['material'][:3]}{'+' + K.coat_colour(c, tt)[1] if K.coat_colour(c, tt)[1] != 'blank' else ''}" for c in dd))
-    fig.suptitle("E33 print kit: moulds for building each capsule inside out, silicone masters, cut-away teaching models "
-                 "(colour = material, tinted green for lime and purple for lavender)", fontsize=10)
+    fig.suptitle("E33 print kit: molds for building each capsule inside out, silicone masters, cut-away teaching models "
+                 "(color = material, tinted green for lime and purple for lavender)", fontsize=10)
     fig.tight_layout()
     fig.savefig("runs/v2/figs/e33_printkit.png", dpi=130)
     plt.close(fig)
@@ -121,7 +121,7 @@ def anim(tn="sequential"):
                 b = draw_many(ax, items)
                 frame(ax, b[0], b[1] + np.array([0, 0, md["rc"]]), elev=15, azim=-80,
                       title=(f"stage {s['stage']}: " + ("part seated on standoffs / needle" if s["stage"] and not phase else
-                             ("empty mould" if not phase else f"cast {s['material']} coat, D {2 * s['r_out']:.2f} mm"))))
+                             ("empty mold" if not phase else f"cast {s['material']} coat, D {2 * s['r_out']:.2f} mm"))))
                 ax2 = fig.add_subplot(1, 2, 2, projection="3d")
                 n_have = s["stage"] + phase
                 its = []
@@ -136,7 +136,7 @@ def anim(tn="sequential"):
                 frame(ax2, (-6, -6, -6), (6, 6, 6), elev=25, azim=-60,
                       title=f"capsule so far ({n_have}/{len(st)} coats), last added:\n{lst['material']} {lab}, "
                             f"{lst['thickness']:.2f} mm" if n_have else "capsule so far: nothing yet")
-                fig.suptitle(f"E33: building the {tn.replace('_', ' ')} capsule inside out (one mould per coat)", fontsize=10)
+                fig.suptitle(f"E33: building the {tn.replace('_', ' ')} capsule inside out (one mold per coat)", fontsize=10)
                 w.grab_frame()
         for _ in range(2):
             w.grab_frame()

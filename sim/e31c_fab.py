@@ -6,10 +6,10 @@ fabricate.py (E7) covers concentric coat recipes (shells_recipe) and ring G-code
 fabricate.bead_gcode: two hemispheres printed flat side down and joined; one tool per ink; 1.75 mm
 filament-equivalent extrusion; the same stats):
   1. print grid: raster width w (0.4 mm) x layer height z (0.3 mm); each print cell takes the design's
-     material and dose region at its centre (an ink = material + aroma concentration of that region);
+     material and dose region at its center (an ink = material + aroma concentration of that region);
   2. G-code: per layer, per tool, serpentine raster segments; per-layer slice images; ink table with
      aroma concentrations (mg per g of matrix) from the region doses (2 mg of each aroma per capsule, E7);
-  3. as-built check: the quantised design (staircase outer surface, features snapped to the raster) is
+  3. as-built check: the quantized design (staircase outer surface, features snapped to the raster) is
      re-simulated at fine resolution (dx 0.05, octant) with the SAME ink concentrations, so region masses
      follow the as-built volumes. Loss gap = as-built - designed (H10: <= 0.005).
 
@@ -144,8 +144,8 @@ if __name__ == "__main__":
     vol_b = np.array([(solid_b * (reg_b == r)).sum() for r in range(K + 2)]) * a.dx ** 3 * 8
     m_b = m_np * (vol_b / np.maximum(vol_d, 1e-9))[:, None]                                # same inks, as-built volumes
     if "raster_mm" in d:
-        # print-aware design (e31b_print): its doses were optimised ON the printed geometry; use them unchanged,
-        # inks = those masses / as-printed region volumes; "designed" = the optimiser's own loss (dx 0.1)
+        # print-aware design (e31b_print): its doses were optimized ON the printed geometry; use them unchanged,
+        # inks = those masses / as-printed region volumes; "designed" = the optimizer's own loss (dx 0.1)
         fd = d["features_desc"]
         m_b = np.asarray([[c["lime_mass"], c["lavender_mass"]] for c in d["coats"]]
                          + [[fd[k]["lime_mass"], fd[k]["lavender_mass"]] for k in ("pockets", "channels")], np.float32)

@@ -5,14 +5,14 @@ Every number below names its file. `R` = `REPORT.md`, `X` = `sim/EXPERIMENTS.md`
 Numbers derived by arithmetic give the formula. MISSING = not in the material.
 
 ## 1. Motivation [motivation]
-- Most of flavour is aroma smelled from inside the mouth (retronasal) and it changes over 30–60 s of chewing
+- Most of flavor is aroma smelled from inside the mouth (retronasal) and it changes over 30–60 s of chewing
   (proposal.tex §1).
 - Structure sets timing: changing only the corrugation of a potato chip moved the fried-aroma peak dominance
   from 6 s (flat) to 10 s (fine) and 12 s (deep) (Wang et al. 2026, CRFS, p. 9; RW).
-- Today timing is set by trial and error: timed-flavour gum releases its second flavour only after about
+- Today timing is set by trial and error: timed-flavor gum releases its second flavor only after about
   2–3 min of chewing (Carroll et al., US 4,485,118, 1984, p. 6; RW); layered shells tuned by hand
   (Sadovoy 2013, not yet read: PDF pending).
-- Users: food designers, chefs, flavour houses; use case: a 12 mm capsule that tastes of lime first and of
+- Users: food designers, chefs, flavor houses; use case: a 12 mm capsule that tastes of lime first and of
   lavender ~11 s later.
 - Stake number: at random, 0 of 2,000 proposal-style 4-layer designs and 1 of 2,000 five-coat designs hit both
   timing windows (onsets and peaks within 3 s) (R §4.3; `sim/runs/v2/e30/checkup.json` map_share: 0.0005).
@@ -21,39 +21,39 @@ Numbers derived by arithmetic give the formula. MISSING = not in the material.
 Given two target release timelines C*_a(t), a ∈ {lime, lavender}, t ∈ [0, 60] s (four targets:
 sequential, lavender first, burst then sustain, alternating; `sim/targets/*.json`) and the nominal eater's
 rates θ, find a capsule of radius R = 6 mm made of K concentric coats, x = (thicknesses h_k, materials
-m_k ∈ {isomalt, gelatin, cocoa butter}, aroma doses q_{k,a} ≥ 0), that minimises the curve loss
+m_k ∈ {isomalt, gelatin, cocoa butter}, aroma doses q_{k,a} ≥ 0), that minimizes the curve loss
 L(C(x; θ), C*) subject to h_k ≥ t_min = 0.3 mm, Σ h_k = R, Σ_k q_{k,a} = Q_a (fixed total dose per aroma),
 with 3,500 forward simulations per run (R §1, §3; `sim/exact_bl.py`).
 Pass criteria (proposal, E25): FDA f2 ≥ 50 per aroma; correct order; onsets and peaks within 3 s.
 
 ## 3. Input and output [input-output]
-- Input: two target curves (60 samples each, 1 s grid, normalised); materials palette with literature rates:
+- Input: two target curves (60 samples each, 1 s grid, normalized); materials palette with literature rates:
   sucking speeds isomalt 0.005, gelatin 0.08, cocoa butter 0.015 mm/s; chew factors 10×, 1.25×, 2.5× after
   the bite at 3 s; fat retention κ (cocoa butter: lime 0.2, lavender 0.67); clearance λ = 0.2 /s; total dose
   per aroma (R §2; `walkthrough/capsule3d.js` LIT); K, t_min, budget.
 - Output: the recipe: K coats surface → core with thickness (mm), material and aroma mass per coat
-  (`sim/runs/v2/recipes_exact/*.json`), its predicted curves, onsets, peaks, f2; plus the print kit (moulds as
+  (`sim/runs/v2/recipes_exact/*.json`), its predicted curves, onsets, peaks, f2; plus the print kit (molds as
   STL, build sheet) (`sim/runs/v2/printkit/`), and the spread over 256 simulated eaters.
 
 ## 4. State of the art [sota] (RW; numbers checked on the PDF pages given)
 | Work | What it does | How we differ | Its number |
 |---|---|---|---|
-| Padhy et al. 2026, CAD (PILL-CoDe) | differentiable phase-field co-design of 2D pill shape + multi-excipient layout for a release curve | seconds not hours; two aromas + mouth air; discrete coats; exact solver; CMA-ES + QP | normalised RMSE 0.98% multi-material vs 17.4% single (p. 14) |
-| Yoo et al. 2026, DDTR | printed PLA/PVA capsule; wall thickness sets lag time (empirical fit) | continuous release over 60 s, physical erosion model, optimised | T_lag 2.51 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6) |
-| Madžarević et al. 2019, Pharmaceutics | neural-network surrogate + desirability optimisation of printed tablet composition | physics model, no training data; geometry and coats | f2 prediction vs experiment 52.15 / 44.91 (p. 13) |
-| Carroll et al. 1984, US 4,485,118 | gum with a second, encapsulated flavour | coated particles over minutes, no model, no target | second flavour after ~2–3 min (p. 6) |
+| Padhy et al. 2026, CAD (PILL-CoDe) | differentiable phase-field co-design of 2D pill shape + multi-excipient layout for a release curve | seconds not hours; two aromas + mouth air; discrete coats; exact solver; CMA-ES + QP | normalized RMSE 0.98% multi-material vs 17.4% single (p. 14) |
+| Yoo et al. 2026, DDTR | printed PLA/PVA capsule; wall thickness sets lag time (empirical fit) | continuous release over 60 s, physical erosion model, optimized | T_lag 2.51 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6) |
+| Madžarević et al. 2019, Pharmaceutics | neural-network surrogate + desirability optimization of printed tablet composition | physics model, no training data; geometry and coats | f2 prediction vs experiment 52.15 / 44.91 (p. 13) |
+| Carroll et al. 1984, US 4,485,118 | gum with a second, encapsulated flavor | coated particles over minutes, no model, no target | second flavor after ~2–3 min (p. 6) |
 | Wang et al. 2026, CRFS | chip shape changes aroma timing (measured) | forward observation, no design method | peak dominance 6 / 10 / 12 s (p. 9) |
 | Shen et al. 2026, Adv. Sci. | multiscale simulation + deep net predicting retronasal aroma for lamb | forward prediction of a fixed food, no inverse design | held-out R² 0.88 (p. 19); peak at 30 s (p. 6) |
-| Souto et al. 2022, Soft Matter | topology optimisation of printed chocolate for fracture/mouthfeel | mechanics of first bite, not release timing | J2/J1 = 14.85 (p. 8), not comparable |
+| Souto et al. 2022, Soft Matter | topology optimization of printed chocolate for fracture/mouthfeel | mechanics of first bite, not release timing | J2/J1 = 14.85 (p. 8), not comparable |
 Methods: Hansen 2016 (CMA-ES), FDA 1997 (f2, p. 11–12), Angelopoulos 2021 (Learn-then-Test), Sethian 1996
-(fast marching), Sigmund 2001 (99-line topology optimisation).
+(fast marching), Sigmund 2001 (99-line topology optimization).
 Pending downloads (not read, cannot be cited with numbers): Meng 2026, Sadovoy 2013, Harrison 1998, Peltier
 2026, Miyatake 2026, Li 2025, Mercadé-Prieto 2012, Novák 2018, Gupta 2015, Lee 2018, Saltelli 2010, Moore &
 Flanner 1996 (`related-work/DOWNLOADS_TODO.md`).
 No prior work reports a result on our metric (f2 vs a prescribed two-aroma timeline in seconds): the
 comparison uses (a) the prior DESIGN families evaluated under our model (mixed matrix ≈ gum/emulsion recipes,
 coated particle ≈ Sadovoy/Yoo/gum, trial and error = how it is done), and (b) the closest METHOD
-(PILL-CoDe-style gradient density optimisation) re-implemented on our solver (E34).
+(PILL-CoDe-style gradient density optimization) re-implemented on our solver (E34).
 
 ## 5. Design and representation [representation]
 - Fixed: sphere R = 6 mm, 3 materials, total dose per aroma (1 unit each; 2 mg in the kit, R §1).
@@ -65,12 +65,12 @@ coated particle ≈ Sadovoy/Yoo/gum, trial and error = how it is done), and (b) 
 - Every x is a valid capsule (no rejection). Not differentiable in materials (argmax); doses exact.
 - Cannot express: non-concentric features (covered by 3D voxel representation, E31b: pockets/channels give
   ≤ 0.0001 gain), graded doses within a coat (7–38% gain, logged, not used: a dip bath cannot make them).
-- Picture: the sequential recipe drawn as a cross-section with h_k, m_k, q_k labelled.
+- Picture: the sequential recipe drawn as a cross-section with h_k, m_k, q_k labeled.
 
 ## 6. Design space [design-space]
 - K = 5: 4 continuous depth variables + 5 ternary materials (3^5 = 243 sequences) + 10 dose variables
   (2 equality constraints) → 19-dim search vector, 10 doses by QP.
-- Constraints: h_k ≥ 0.3 mm (dip coating; E30: loss flat up to 0.3 mm, moulding at 1.2 mm costs 3.5–6×),
+- Constraints: h_k ≥ 0.3 mm (dip coating; E30: loss flat up to 0.3 mm, molding at 1.2 mm costs 3.5–6×),
   Σh = 6 mm, doses ≥ 0 and fixed totals. K × t_min ≤ R guarded (ValueError).
 - Sampling: uniform in x or scrambled Sobol (E34); 100% feasible by construction.
 - Feasible w.r.t. timing: 5 coats random → onset windows 1.1%, peaks 0.4%, both 0.05% (checkup.json map_share).
@@ -86,7 +86,7 @@ coated particle ≈ Sadovoy/Yoo/gum, trial and error = how it is done), and (b) 
   vs independent 2D eikonal max diff 0.0014, onsets within 0.19 s (R §2). JS port matches to 2e-6 of peak.
 - Correction found by the checks: the first (grid level set) simulator smeared fronts over ~1 mm; buried aroma
   released 3–4 s early; Kendall τ of rankings 0.14 to −0.93; everything recomputed (E29, E30, E30b).
-- Noise: deterministic for one eater; eater variability modelled by 256 fresh simulated eaters (log-uniform
+- Noise: deterministic for one eater; eater variability modeled by 256 fresh simulated eaters (log-uniform
   over literature ranges, 10% measurement noise) (R §4.4).
 
 ## 8. Performance objectives [objectives]
@@ -145,4 +145,4 @@ coated particle ≈ Sadovoy/Yoo/gum, trial and error = how it is done), and (b) 
 See R §9–10. Limitations: literature rates (not measured), simple model (uniform erosion, one compartment),
 gelatin swelling not absorbed (τ 0.60–0.90), assumed crack distribution, f2 a proxy for perception,
 eater population assumed. Next: coupon rate tests; build sequential capsule with the kit; closed-loop dip
-dosing; print-aware 3D; widen thickness parametrisation.
+dosing; print-aware 3D; widen thickness parametrization.

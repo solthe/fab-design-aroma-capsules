@@ -1,8 +1,8 @@
 """E12: design for what is SMELLED, not for what is in the air (perceptual pre-compensation).
 
-Perception model (time-intensity of odours; typical forms from flavour science, parameters approximate):
+Perception model (time-intensity of odors; typical forms from flavor science, parameters approximate):
     adaptation state   a' = (C - a) / tau            (habituation to continuous exposure)
-    perceived          P  = max(C - beta * a, 0) ** n    (Stevens power law, n about 0.3-0.7 for odours)
+    perceived          P  = max(C - beta * a, 0) ** n    (Stevens power law, n about 0.3-0.7 for odors)
 It is positively homogeneous in C (P(kC) = k^n P(C)), so curve SHAPES do not depend on absolute dose.
 It is exactly invertible:  C = P^(1/n) + beta * a,  integrated forward in time.
 

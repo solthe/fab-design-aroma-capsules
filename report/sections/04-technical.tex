@@ -4,8 +4,8 @@
 \subsection{The design and its representation}
 \label{sec:representation}
 
-The capsule is a sphere of radius $R = 6$\,mm made of $K$ concentric coats, numbered from the surface inwards, the
-last filling the centre. A design is
+The capsule is a sphere of radius $R = 6$\,mm made of $K$ concentric coats, numbered from the surface inward, the
+last filling the center. A design is
 \begin{equation}
   \mathbf{x} = (\mathbf{h}, \mathbf{m}, \mathbf{Q}), \qquad
   \mathbf{h} \in \mathbb{R}_{>0}^{K}, \quad \mathbf{m} \in \{1, 2, 3\}^{K}, \quad \mathbf{Q} \in \mathbb{R}_{\ge 0}^{K \times 2},
@@ -16,7 +16,7 @@ $Q_{k,a}$ the mass of aroma $a \in \{\text{lime}, \text{lavender}\}$ spread unif
 depths $[D_{k-1}, D_k)$ with $D_0 = 0$, $D_k = \sum_{j \le k} h_j$ and $D_K = R$. The radius, the materials and
 the total mass of each aroma are fixed.
 
-The optimiser searches $\mathbf{z} \in [0,1]^{(K-1) + 3K}$, mapped to coats by
+The optimizer searches $\mathbf{z} \in [0,1]^{(K-1) + 3K}$, mapped to coats by
 \begin{equation}
   \begin{gathered}
   \mathbf{w} = \operatorname{softmax}\bigl(6(z_1 - \tfrac12), \dots, 6(z_{K-1} - \tfrac12), 0\bigr), \\
@@ -36,8 +36,8 @@ which turned out to prevent thin coats on a thick core at $K \le 4$ (\cref{sec:a
 \begin{figure}[tbp]
   \centering
   \includegraphics{figures/representation.pdf}
-  \caption{The sequential recipe: a quarter section through the centre with each coat's thickness $h_k$, material
-  (grey level) and aroma (blue dots: lime, light blue lines: lavender, with its share of the lavender total). The
+  \caption{The sequential recipe: a quarter section through the center with each coat's thickness $h_k$, material
+  (gray level) and aroma (blue dots: lime, light blue lines: lavender, with its share of the lavender total). The
   4.34\,mm isomalt coat carries no aroma and delays the core.}
   \label{fig:representation}
 \end{figure}
@@ -54,8 +54,8 @@ which turned out to prevent thin coats on a thick core at $K \le 4$ (\cref{sec:a
 with $K = 5$, $t_{\min} = 0.3$\,mm and $\bar{Q}_a = 1$ mass unit (2\,mg in the build sheets). \Cref{tab:variables}
 lists the variables. The search has 19 dimensions (4 continuous, 15 encoding $3^5 = 243$ material sequences), and
 the 10 doses have 8 degrees of freedom. The bounds come from fabrication: dip coating makes coats of 0.3\,mm, and the
-loss of optimised designs is flat for $t_{\min}$ from 0.1 to 0.3\,mm and 3.5 to 6 times higher at 1.2\,mm, the
-resolution of moulding. Five coats is the knee of the loss against $K$ (\cref{sec:ablations}). We sample designs by
+loss of optimized designs is flat for $t_{\min}$ from 0.1 to 0.3\,mm and 3.5 to 6 times higher at 1.2\,mm, the
+resolution of molding. Five coats is the knee of the loss against $K$ (\cref{sec:ablations}). We sample designs by
 drawing $\mathbf{z}$ uniformly or from a scrambled Sobol sequence. Every sample is feasible but few are well timed:
 of 2,000 uniform samples with exact doses, one (0.05\%) has both onsets and both peaks within 3\,s of the target
 and 1.5\% pass f2 for both aromas. \Cref{fig:design-space} shows twelve.
@@ -80,7 +80,7 @@ and 1.5\% pass f2 for both aromas. \Cref{fig:design-space} shows twelve.
   \centering
   \includegraphics[width=0.85\linewidth]{figures/design_space.pdf}
   \caption{Twelve designs drawn uniformly from the design space, at the same scale (half sections, surface at the
-  top). Grey level: material (light isomalt, mid gelatin, dark cocoa butter). Hatching: aroma, as in
+  top). Gray level: material (light isomalt, mid gelatin, dark cocoa butter). Hatching: aroma, as in
   \cref{fig:representation}.}
   \label{fig:design-space}
 \end{figure}
@@ -88,7 +88,7 @@ and 1.5\% pass f2 for both aromas. \Cref{fig:design-space} shows twelve.
 \subsection{Design to performance: simulation}
 \label{sec:simulation}
 
-Saliva erodes the capsule from the surface inwards. In material $j$ the front moves at
+Saliva erodes the capsule from the surface inward. In material $j$ the front moves at
 $v_j(t) = v_j \bigl(1 + (c_j - 1)\, \sigma((t - t_b)/w)\bigr)$: a sucking speed $v_j$ in mm/s, multiplied by a chew
 factor $c_j$ after the first bite at $t_b = 3$\,s, smoothed over $w = 0.25$\,s ($\sigma$ is the logistic function).
 Its integral has a closed form,
@@ -103,7 +103,7 @@ released by time $t$ is
 \begin{equation}
   s_k(t) = \frac{V\bigl(\min(\max(d(t), D_{k-1}), D_k)\bigr) - V(D_{k-1})}{V(D_k) - V(D_{k-1})}.
 \end{equation}
-Released aroma enters one well-mixed volume of mouth air $V_m$ (a normalisation, $V_m = 1$), reduced by the fat
+Released aroma enters one well-mixed volume of mouth air $V_m$ (a normalization, $V_m = 1$), reduced by the fat
 retention $\kappa_{j,a}$ of the coat's material, and is cleared at rate $\lambda$:
 \begin{equation}
   \frac{\mathrm{d}C_a}{\mathrm{d}t} = \frac{1}{V_m}\sum_{k} \kappa_{m_k,a}\, Q_{k,a}\, \frac{\mathrm{d}s_k}{\mathrm{d}t} - \lambda\, C_a ,
@@ -157,7 +157,7 @@ The objective is the dimensionless curve loss
   \label{eq:loss}
 \end{equation}
 with $t_i = i$\,s, $n = 60$ and $\Sigma C$ the running integral of $C$. The cumulative term still gives a signal when
-the curves do not overlap in time, and the second term compares shapes. We also report, without optimising them,
+the curves do not overlap in time, and the second term compares shapes. We also report, without optimizing them,
 the f2 similarity factor of the FDA dissolution guidance~\citep[p.~11]{fda1997dissolution} on the cumulative release
 every 5\,s,
 \begin{equation}
@@ -174,7 +174,7 @@ target.
 \begin{figure}[tbp]
   \centering
   \includegraphics[width=0.9\linewidth]{figures/objectives_space.pdf}
-  \caption{Performance space of the sequential target, f2 of lime against f2 of lavender. Grey: 2,000 random
+  \caption{Performance space of the sequential target, f2 of lime against f2 of lavender. Gray: 2,000 random
   designs with exact optimal doses. Black: prior design families under our model. Blue star: our recipe. Shaded:
   both aromas pass. No sampled design exceeds a lime f2 of 57.4.}
   \label{fig:objectives}

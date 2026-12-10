@@ -1,5 +1,5 @@
 """E31b re-evaluation at finer resolution (dx 0.05, octant) with the designs' own doses (fixed), plus the
-concentric start simulated the same way (same discretisation bias), and robust 3D designs on the held-out
+concentric start simulated the same way (same discretization bias), and robust 3D designs on the held-out
 fracture sets (dx 0.1, full domain).
 
 usage: python e31b_eval.py  -> runs/v2/e31/b_eval.json

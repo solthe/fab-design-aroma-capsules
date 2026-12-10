@@ -64,7 +64,7 @@ if __name__ == "__main__":
             res["products"][name] = r
             for key, (x, y) in {"pass": ("pa_pol", "pa_own"), "fda": ("pf_pol", "pf_own"), "p50": ("L_pol", "L_own"), "mean": ("L_pol", "L_own")}.items():
                 res["diffs"].append(dict(a=name + " +policy", b=name, stat=key, **paired(a[x], a[y], key, B)))
-            # personalisation vs one later bite for everybody (fixed bite chosen in-sample: favours "fix")
+            # personalization vs one later bite for everybody (fixed bite chosen in-sample: favors "fix")
             for key, (x, y) in {"pass": ("pa_pol", "pa_fix"), "p50": ("L_pol", "L_fix")}.items():
                 res["diffs"].append(dict(a=name + " +policy", b=name + " +fixed", stat=key, **paired(a[x], a[y], key, B)))
         # cross-product comparisons (criterion (b) preview): one capsule + bite vs the 6-variant chart

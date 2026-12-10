@@ -138,11 +138,11 @@ def fig_3d():
     for f in glob.glob("runs/v2/e31/p/*.json"):
         r = json.load(open(f)); i = ORDER.index(r["target"])
         if r["features"]:
-            ax[0].plot([i + 0.3], [r["loss"]], "^", color="#ff7f0e", ms=7, label="3D, optimised as printed (0.4 x 0.3 mm)" if first["f"] else None); first["f"] = False
+            ax[0].plot([i + 0.3], [r["loss"]], "^", color="#ff7f0e", ms=7, label="3D, optimized as printed (0.4 x 0.3 mm)" if first["f"] else None); first["f"] = False
         elif r["K"] == 5:
-            ax[0].plot([i + 0.3], [r["loss"]], "v", color="#7f7f7f", ms=7, label="concentric K5, optimised as printed" if first["c"] else None); first["c"] = False
+            ax[0].plot([i + 0.3], [r["loss"]], "v", color="#7f7f7f", ms=7, label="concentric K5, optimized as printed" if first["c"] else None); first["c"] = False
         else:
-            ax[0].plot([i + 0.3], [r["loss"]], "v", color="#1f77b4", mfc="none", ms=7, label=f"concentric K8, optimised as printed" if first["k"] else None); first["k"] = False
+            ax[0].plot([i + 0.3], [r["loss"]], "v", color="#1f77b4", mfc="none", ms=7, label=f"concentric K8, optimized as printed" if first["k"] else None); first["k"] = False
     ax[0].set_xticks(range(4)); ax[0].set_xticklabels([TN[t] for t in ORDER]); ax[0].set_ylabel("nominal loss")
     ax[0].legend(fontsize=8); ax[0].set_title("(a) does 3D geometry beat concentric coats? (t_min 0.3 mm)", fontsize=9)
     import robust as RB
@@ -183,7 +183,7 @@ def fig_fab(adir):
         a.set_title(aro, fontsize=9); a.set_xlabel("time (s)")
         if k == 0:
             a.legend(fontsize=7)
-    fig.suptitle(f"{tn}: printed layers of one hemisphere (colour = ink: region "
+    fig.suptitle(f"{tn}: printed layers of one hemisphere (color = ink: region "
                  + ", ".join(f"{q}={inks[q]['material'][:3]}" for q in sorted(inks)) + f"); raster {r['raster_mm']} x {r['layer_mm']} mm; "
                  f"{r['gcode_stats']['inks']} inks, {r['gcode_stats']['print_min_per_hemisphere']} min per hemisphere", fontsize=9)
     fig.tight_layout(); fig.savefig(f"{FIG}/e31_fab_{os.path.basename(adir)}.png", dpi=150); plt.close(fig)

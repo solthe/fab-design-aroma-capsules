@@ -50,7 +50,7 @@ Losing them is harmless.
 | E16 optimality gap (fork) | 3842252-3842267 | `e16_optimality.py --target T --K {5,6} --tmin {0.3,0.5}` | `runs/v2/e16_<t3>_K<K>_t<tmin>.log`, JSON summaries | baselines done, enumeration stage 1 running |
 | E18 EVPPI pool evaluation (fork) | 3799592-3799594 | `e18_evppi.py eval --target {sequential,lavender_first,alternating}` | `runs/v2/e18_eval_<t3>.log` -> `runs/v2/e18_eval_<t3>.npz` | pool of 144 designs done; evaluation on 1024 draws running |
 | E19 calibration-probe design (fork) | 3865892-3865895 | `e19_probe.py opt --seed {0..3} --bank 1024 --evals 180` | `runs/v2/e19_opt_s<seed>.log` (n_evals, obj, sd_v, sd_lam) -> `runs/v2/e19_opt_s<seed>.json` | about 36/180 evals after 40 min |
-| E22 jointly optimised size chart | 3870535-3870552 | `e22_lloyd.py T S {lloyd3,lloyd3std}` (T in seq/lav/alt, S in 0-2) | `runs/v2/e22_<t3>_<mode>_s<S>.log` -> `runs/v2/e22/<t3>_<mode>_s<S>.json` | rounds 2-3 of 4 (round 0 + 3 redesigns), then fresh test |
+| E22 jointly optimized size chart | 3870535-3870552 | `e22_lloyd.py T S {lloyd3,lloyd3std}` (T in seq/lav/alt, S in 0-2) | `runs/v2/e22_<t3>_<mode>_s<S>.log` -> `runs/v2/e22/<t3>_<mode>_s<S>.json` | rounds 2-3 of 4 (round 0 + 3 redesigns), then fresh test |
 
 Check progress:
 ```
@@ -91,7 +91,7 @@ ls runs/v2/e22/*.json | wc -l           # 18 when E22 is done
   `runs/v2/e16_e17_HANDOFF.md`.
 
 ## Pending (in order)
-1. **When E22 finishes:** summarise it against E13 B3/B4/B3x2 on the same fresh eaters (in
+1. **When E22 finishes:** summarize it against E13 B3/B4/B3x2 on the same fresh eaters (in
    `runs/v2/e20_fresh_summary.json`), using p50/p90/pass_all/pass_fda. Then add an E22 section.
 2. **When E16 finishes:** build the gap table (handoff commands).
    - Also correct "seeds agree to < 0.001" in E4/E6: at K5 with t_min 0.5 on sequential, the
@@ -132,7 +132,7 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
   The E20 reference numbers are: 3 variants 0.047 / 34%, 0.048 / 33%, 0.071 / 17%; 4 variants
   0.047 / 35%, 0.048 / 33%, 0.065 / 24%; 3 x 2 variants 0.045 / 38%, 0.043 / 39%, 0.062 / 26%.
 
-  First reading: joint optimisation alone is about as good as the fixed bands. Adding the standard
+  First reading: joint optimization alone is about as good as the fixed bands. Adding the standard
   variant matches the 4-variant / 3 x 2 charts, and the 3 x 2 chart is still the best.
   Write this up as E22 after paired bootstrap tests.
 - **BO: 15 of 29 finished** (committed). The 14 runs that were STOPPED have to be rerun elsewhere:
@@ -144,7 +144,7 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
 - **STOPPED, no results, rerun elsewhere:**
   - E16: all 16 runs (5-seed cmaes_bl baselines are in the logs only);
   - E18 evaluation: 3 runs (the pool is done);
-  - E19 optimisation: 4 runs (partial best objectives are in the logs).
+  - E19 optimization: 4 runs (partial best objectives are in the logs).
 - **E17: finished.** Bound table: lime f2 can reach at most 56.2 (instant release), 51.5 (0.2 mm layer),
   47.4 (0.3 mm), 43.6 (0.4 mm); burst needs a lime layer of 0.22 mm or thinner.
 - **Seed spread (E16 baselines):** sequential K5 t_min 0.5 gives 0.033 for four seeds and 0.052 for
@@ -159,7 +159,7 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
 - **Running:**
   - 14 BO on GPUs 1, 5, 7, 0, 4;
   - 3 E18 evaluations;
-  - 4 E19 optimisations;
+  - 4 E19 optimizations;
   - E16: 16 configurations through an `xargs -P 8` queue (`runs/v2/e16_queue.log`).
 - All jobs have 4 threads each, are detached with `setsid nohup`, and write to the same log names as
   before. The script skips anything whose result file already exists, so rerunning it only relaunches
@@ -169,7 +169,7 @@ crashed. The E16 fork's report ("killed externally, maybe memory") is wrong abou
 
 ## STOPPED on rosetta21 (2026-12-07 19:31, user request: machine busy with other work)
 Everything of ours was stopped (`SIGTERM`, then `SIGKILL`): 14 BO, the E16 queue (8 running), 3 E18
-evaluations, 6 E19 optimisations, and the two fork waiters. Nothing had finished: BO 15/29 done (same
+evaluations, 6 E19 optimizations, and the two fork waiters. Nothing had finished: BO 15/29 done (same
 as before), E16 0/16, E18 eval 0/3, E19 0/6. Partial logs are in `runs/v2/stopped_1930_rosetta21/`.
 - `bo_K6_alternating_s1` had already crashed at 19:01 with a CUDA launch failure on GPU 5 (a driver
   fault, not a code bug); it reruns like the others.
@@ -211,5 +211,5 @@ After the 17:00 stop, the E18/E19 fork relaunched jobs on rosetta22, against the
   (`shell_exact.py`), which agree within 0.0004 loss. All E1-E28 numbers are old-solver numbers.
 - **User decision:** let the old-solver jobs finish (BO, E16, E18, E19, E6b, E27b, E28) and record them; then
   recompute per E30 in EXPERIMENTS.md. The README carries a correction banner (pushed, db82e89).
-- **E27b/E28 queue:** `runs/v2/e28/queue2.sh` (6 processes max, `runs/v2/e28/MAXP`); analyse with
+- **E27b/E28 queue:** `runs/v2/e28/queue2.sh` (6 processes max, `runs/v2/e28/MAXP`); analyze with
   `e27b_analyse.py`, `e28_analyse.py`.

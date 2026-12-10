@@ -1,4 +1,4 @@
-"""E30b step 1: E9 single-capsule objectives and E13/E13b/E15b size charts, re-optimised on the EXACT solver.
+"""E30b step 1: E9 single-capsule objectives and E13/E13b/E15b size charts, re-optimized on the EXACT solver.
 
 Mirrors chance.py (E9, `e9t03_*`: K 6, t_min 0.3, budget 1500, 3 seeds; training draws
 RB.sample_cfgs(8 or 16, 1000 + seed) or the nominal eater) and e13_sizes.py (bands on log v_gel [x clearance],

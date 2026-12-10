@@ -1,4 +1,4 @@
-"""E28 analysis: commonality curve (pass share and median loss vs number of personalised outer coats j),
+"""E28 analysis: commonality curve (pass share and median loss vs number of personalized outer coats j),
 paired bootstrap against E13b 3x2 and E13 B1 on the same 256 fresh eaters (E20; seeds paired), and the
 share of the single-design -> E13b pass gain captured. Writes runs/v2/e28/summary.json, runs/v2/figs/e28_commonality.png."""
 import glob, json, os
@@ -79,7 +79,7 @@ if __name__ == "__main__":
             ax.axhline(sc * rows["E13 B1"][k], color=cols[tn], ls=":", lw=1)
     axs[0].set_ylabel("f2 pass share, all points (%)"); axs[1].set_ylabel("median loss")
     for ax in axs:
-        ax.set_xlabel("personalised outer coats j (of 6)"); ax.set_xticks(J); ax.grid(alpha=0.3)
+        ax.set_xlabel("personalized outer coats j (of 6)"); ax.set_xticks(J); ax.grid(alpha=0.3)
     axs[0].legend(fontsize=8, title="dashed: E13b 3x2; dotted: E13 one robust", title_fontsize=7)
-    fig.suptitle("E28: shared core + j personalised outer coats (6 variants, 256 fresh eaters)")
+    fig.suptitle("E28: shared core + j personalized outer coats (6 variants, 256 fresh eaters)")
     fig.tight_layout(); fig.savefig("runs/v2/figs/e28_commonality.png", dpi=150)

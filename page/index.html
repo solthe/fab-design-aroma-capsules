@@ -71,8 +71,8 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <body>
 <header class="band" style="border-top:0">
 <div class="in">
-<div class="hd"><h1>Five dip coats with exactly dosed aroma follow the target 5–10× better than the checkpoint's voxel optimiser</h1>
-<div><p class="lede">Under literature dissolution rates, the per-voxel design from the checkpoint loses to every baseline. Searching over a few coats and placing the aroma by an exact convex solve wins on all four targets, with 5 seeds at equal budget, and turns directly into a coating recipe. The open problem is no longer the optimiser but uncertainty in the rates, which no robust objective we tried can design away. In a virtual lab, four well-chosen measurements bring a redesigned capsule close to the level of knowing every rate, and the first one to make is how fast gelatin dissolves.</p>
+<div class="hd"><h1>Five dip coats with exactly dosed aroma follow the target 5–10× better than the checkpoint's voxel optimizer</h1>
+<div><p class="lede">Under literature dissolution rates, the per-voxel design from the checkpoint loses to every baseline. Searching over a few coats and placing the aroma by an exact convex solve wins on all four targets, with 5 seeds at equal budget, and turns directly into a coating recipe. The open problem is no longer the optimizer but uncertainty in the rates, which no robust objective we tried can design away. In a virtual lab, four well-chosen measurements bring a redesigned capsule close to the level of knowing every rate, and the first one to make is how fast gelatin dissolves.</p>
 <p class="sm mut">6.4420 aroma capsules, simulator v2 (branch sim-v2). All numbers are simulated; nothing has been made or tasted yet.</p></div></div>
 <div class="seg" id="tseg" role="group" aria-label="Target"></div>
 <div class="seg" id="mseg" role="group" aria-label="Design method"></div>
@@ -87,10 +87,10 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 
 <section class="band" id="bench"><div class="in">
 <h2>Exact aroma dosing matters more than which search algorithm you use</h2>
-<p>Every method got 3500 forward simulations (one gradient step counts as 5.8), five seeds, and was scored on the design as it would be built. With the coats fixed, the aroma in the mouth is linear in the dose of each coat, so dosing is a small convex problem solved exactly inside the search. Even random search with exact dosing beats CMA-ES, Bayesian optimisation and the neural surrogate without it.</p>
+<p>Every method got 3500 forward simulations (one gradient step counts as 5.8), five seeds, and was scored on the design as it would be built. With the coats fixed, the aroma in the mouth is linear in the dose of each coat, so dosing is a small convex problem solved exactly inside the search. Even random search with exact dosing beats CMA-ES, Bayesian optimization and the neural surrogate without it.</p>
 <div class="seg" id="tseg2" role="group" aria-label="Target for benchmark"></div>
 <div class="strip" id="strip"></div>
-<p class="sm mut" style="margin-top:10px">Dots are seeds, the black bar is the median, value at right is the median loss (log scale; lower is better). Bayesian optimisation ran at 500 designs: its GP costs about 12 s per design against 2 ms for the simulator.</p>
+<p class="sm mut" style="margin-top:10px">Dots are seeds, the black bar is the median, value at right is the median loss (log scale; lower is better). Bayesian optimization ran at 500 designs: its GP costs about 12 s per design against 2 ms for the simulator.</p>
 <h3 style="margin-top:22px">Best loss after only 500 designs</h3>
 <div class="scroll"><table id="t500"></table></div>
 <p class="sm mut" style="margin-top:8px">BO is the most sample-efficient black-box method: at 500 designs it matches CMA-ES at 3500. That makes it the right tool when each evaluation is a lab batch, not a 2 ms simulation.</p>
@@ -102,19 +102,19 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <div><p>A coat of thickness ℓ eroding at speed v releases its aroma over ℓ/v seconds, so the thinnest coat a process can make sets the sharpest pulse it can play. The loss roughly doubles per process step.</p><div class="fig" style="min-height:300px"><svg id="e4"></svg></div></div>
 <div><p>Each coat is a manufacturing step. At dip-coating resolution (0.3 mm) the gain flattens after 4–5 coats on every target.</p><div class="fig" style="min-height:300px"><svg id="e6"></svg></div></div>
 </div>
-<p class="sm mut">Same optimiser everywhere (CMA-ES + exact dosing), 3 seeds per point (median); seeds agree to within 0.003. Both aromas pass the FDA similarity test (f2 ≥ 50) at t_min ≤ 0.3 mm on three targets; the sharp lime burst never does.</p>
+<p class="sm mut">Same optimizer everywhere (CMA-ES + exact dosing), 3 seeds per point (median); seeds agree to within 0.003. Both aromas pass the FDA similarity test (f2 ≥ 50) at t_min ≤ 0.3 mm on three targets; the sharp lime burst never does.</p>
 </div></section>
 
 <section class="band" id="refine"><div class="in">
-<h2>Global search first, gradients second: the checkpoint's optimiser only works from a good start</h2>
-<p>We refined the best 6-coat design with Adam in freer representations: a printable bead grid and free voxels. Started from coats, a printable bead grid gains another 10–36%, once refinement is made safe against snapping (rows marked safe). Started from the checkpoint's random layers, the same optimiser stays 10× worse, because a gradient cannot switch a cell from one material to another.</p>
+<h2>Global search first, gradients second: the checkpoint's optimizer only works from a good start</h2>
+<p>We refined the best 6-coat design with Adam in freer representations: a printable bead grid and free voxels. Started from coats, a printable bead grid gains another 10–36%, once refinement is made safe against snapping (rows marked safe). Started from the checkpoint's random layers, the same optimizer stays 10× worse, because a gradient cannot switch a cell from one material to another.</p>
 <div class="scroll"><table id="te2"></table></div>
 <p class="sm mut" id="e2note" style="margin-top:8px"></p>
 </div></section>
 
 <section class="band" id="robust"><div class="in">
 <h2>Uncertainty in the dissolution rates swamps design quality</h2>
-<p>We drew the uncertain parameters (dissolution speeds, chewing factors, fat retention, clearance, bite time) across their literature ranges and scored designs on 64 held-out draws. Every design's typical loss is 2–5× its nominal loss. A design optimised over 8 draws improves the bad tail but does not pass the f2 test more often. Three objectives aimed at the f2 test itself did no better (next section).</p>
+<p>We drew the uncertain parameters (dissolution speeds, chewing factors, fat retention, clearance, bite time) across their literature ranges and scored designs on 64 held-out draws. Every design's typical loss is 2–5× its nominal loss. A design optimized over 8 draws improves the bad tail but does not pass the f2 test more often. Three objectives aimed at the f2 test itself did no better (next section).</p>
 <div class="scroll"><table id="te5" class="stack"></table></div>
 </div></section>
 
@@ -123,13 +123,13 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <p>At dip-coating resolution, no single design passes the f2-style test for more than 2–23% of 256 fresh held-out eaters (E20, re-tested after review; the earlier 64-eater test said about 28%). That includes two risk measures built on an exact convex reformulation of the f2 test. The rates vary too much for one design to fit everyone. So we asked which rates matter, whether measuring them pays off, and whether a few capsule variants can cover the spread.</p>
 <div class="two">
 <div><h3>Which uncertain rate drives the error</h3><div id="sens"></div>
-<p class="sm mut" style="margin-top:8px">First-order sensitivity index of the log loss for the best design of the selected target, from 1024 random draws. Bias-corrected: zero means no effect; grey bars are not distinguishable from zero by a permutation test. Change the target in the explorer at the top.</p></div>
+<p class="sm mut" style="margin-top:8px">First-order sensitivity index of the log loss for the best design of the selected target, from 1024 random draws. Bias-corrected: zero means no effect; gray bars are not distinguishable from zero by a permutation test. Change the target in the explorer at the top.</p></div>
 <div><h3>Designing for the pass rate (held-out share passing f2)</h3><div class="scroll"><table id="te9"></table></div>
 <p class="sm mut" style="margin-top:8px">6 coats at 0.3 mm, 3 seeds, the same 64 held-out draws as above.</p></div>
 </div>
 <div class="two" style="margin-top:24px">
 <div><h3>Virtual lab: measure k rates, redesign, test at the hidden truth</h3><div class="scroll"><table id="te11"></table></div>
-<p class="sm mut" style="margin-top:8px">16 hidden truths per target; each experiment reads one rate with 10% error. Median loss at the truth, with the share passing f2 in brackets. With 4 experiments, targeted beats random in 75–81% of truths (Wilcoxon, Holm-adjusted p = 0.03 and 0.008). With 1–2 the medians favour targeting, but the difference is not significant.</p></div>
+<p class="sm mut" style="margin-top:8px">16 hidden truths per target; each experiment reads one rate with 10% error. Median loss at the truth, with the share passing f2 in brackets. With 4 experiments, targeted beats random in 75–81% of truths (Wilcoxon, Holm-adjusted p = 0.03 and 0.008). With 1–2 the medians favor targeting, but the difference is not significant.</p></div>
 <div><h3>A size chart: variants by gelatin speed</h3><div class="scroll"><table id="te13"></table></div>
 <p class="sm mut" style="margin-top:8px">Each held-out eater gets the variant for their measured gelatin speed (10% error). Held-out median loss, with pass share in brackets. Numbers here are on the original 64 eaters. On 256 fresh eaters (E20), three variants cut the median by 11–21% and raise the pass share by 8–13 points. Sorting by clearance too (3 × 2 = 6 variants, a second calibration) adds another 4–9 points and cuts the 90th percentile by 12–18%. All of these are significant.</p></div>
 </div>
@@ -142,14 +142,14 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <div class="two">
 <div><h2>An independent solver agrees; a second one was wrong, and we found out why</h2>
 <p>The final designs were re-simulated with solvers that share no code with the main one: an eikonal arrival-time solver (same physics, different numerics, as in Shape from Release) and a cellular automaton that adds aroma diffusion inside wet gelatin. The eikonal solver gives the same or lower loss. The automaton is 0.01–0.04 worse. We first blamed diffusion, but switching diffusion off changes its losses by at most 0.004. On a dissolving sphere with an exact answer, its front runs 10–15% fast, while our simulator is within 1.5%.</p>
-<p class="sm mut">Diffusion is linear in the aroma, so we also built a diffusion-aware version of the exact dosing. With diffusion off it matches the simulator to 1e-6; with it on, losses change by less than 0.005, so optimising with it was not worth running.</p></div>
+<p class="sm mut">Diffusion is linear in the aroma, so we also built a diffusion-aware version of the exact dosing. With diffusion off it matches the simulator to 1e-6; with it on, losses change by less than 0.005, so optimizing with it was not worth running.</p></div>
 <div class="scroll"><table id="te8"></table></div>
 </div></div></section>
 
 <section class="band" id="perception"><div class="in">
 <div class="two">
 <div><h2>Designing for what is smelled did not help</h2>
-<p>Odour perception compresses (a power law with exponent about 0.5) and adapts to steady exposure. That model can be inverted exactly, so a sketched <em>perceived</em> curve becomes the mouth-air curve that produces it, much as gamma correction works for displays. Our exact dosing then runs unchanged. It did not help: the inverse squares the peaks, asking for sharper pulses than coats can make. A sustain perceived as constant would need concentration still rising at 42 s. The compression also forgives, so designs for the raw target are already as good perceptually as they are in concentration.</p></div>
+<p>Odor perception compresses (a power law with exponent about 0.5) and adapts to steady exposure. That model can be inverted exactly, so a sketched <em>perceived</em> curve becomes the mouth-air curve that produces it, much as gamma correction works for displays. Our exact dosing then runs unchanged. It did not help: the inverse squares the peaks, asking for sharper pulses than coats can make. A sustain perceived as constant would need concentration still rising at 42 s. The compression also forgives, so designs for the raw target are already as good perceptually as they are in concentration.</p></div>
 <div class="scroll"><table id="te12"></table></div>
 </div></div></section>
 
@@ -165,7 +165,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <p id="recp"></p>
 <div class="seg" id="tseg3" role="group" aria-label="Target for recipe"></div>
 <div class="scroll"><table id="trec" class="stack"></table></div>
-<p class="sm mut" style="margin-top:8px">Inside-out order; masses from approximate densities, aroma dose 2 mg of each per capsule. Isomalt: add aroma below 130 °C (limonene boils at 176 °C). Gelatin: 10–25% solution at 40–50 °C, chill to gel. The thick isomalt coat is a timer, like the lag layer of pulsatile drug capsules (Bussemer & Bodmeier 2003). The optimiser found it; we did not design it.</p>
+<p class="sm mut" style="margin-top:8px">Inside-out order; masses from approximate densities, aroma dose 2 mg of each per capsule. Isomalt: add aroma below 130 °C (limonene boils at 176 °C). Gelatin: 10–25% solution at 40–50 °C, chill to gel. The thick isomalt coat is a timer, like the lag layer of pulsatile drug capsules (Bussemer & Bodmeier 2003). The optimizer found it; we did not design it.</p>
 </div></section>
 
 <section class="band" id="proposal"><div class="in">
@@ -175,7 +175,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <h3>What is new</h3>
 <ul>
 <li><b>Bilevel design with exact dosing.</b> Discrete coats are searched globally; aroma doses come from an exact convex solve. This is cheaper and better than any single-level method we tried.</li>
-<li><b>An explicit price of fabricability.</b> Loss as a function of the thinnest coat a process can make (panning, dipping, printing, moulding), explained by the ℓ/v rule. This answers "how much does fabricability cost".</li>
+<li><b>An explicit price of fabricability.</b> Loss as a function of the thinnest coat a process can make (panning, dipping, printing, molding), explained by the ℓ/v rule. This answers "how much does fabricability cost".</li>
 <li><b>A recipe compiler.</b> Design to coat-by-coat recipe with doses; G-code for printed bead designs.</li>
 <li><b>Measure what matters.</b> A sensitivity ranking of the uncertain rates, and a virtual lab showing that 4 targeted measurements match measuring everything.</li>
 <li><b>A capsule size chart.</b> Six variants by gelatin speed × mouth clearance, assigned by calibration (E13b, confirmed on fresh eaters in E20). With only one calibration, learned bands plus a standard variant are the next best (E22).</li>
@@ -186,7 +186,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <ul>
 <li>All results are simulated. Rates are from the literature, with wide ranges (E5).</li>
 <li>Mouth air is one well-mixed volume; there is no retronasal transport or saliva flow.</li>
-<li>Gel diffusion is negligible at this timescale (E14), but swelling and saliva flow are not modelled.</li>
+<li>Gel diffusion is negligible at this timescale (E14), but swelling and saliva flow are not modeled.</li>
 <li>No single design passes the f2-style test for more than 2–23% of fresh eaters under literature ranges (E20), and under the stricter FDA rule at most 12% pass, even with the best size chart. Perceptual pre-compensation did not help (E12).</li><li>Gelatin swelling is only partly absorbed by calibration (E23); the lab protocol tests for it first.</li>
 <li>The perception model has literature-typical, unfitted parameters.</li>
 </ul></div>
@@ -195,7 +195,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <ol style="padding-left:1.2em;max-width:72ch">
 <li><b>Measure four rates, in order of sensitivity.</b> First gelatin's dissolution speed (dissolve discs in artificial saliva with mild agitation and weigh at fixed times; 3 replicates), then clearance and the next two ranked rates.</li>
 <li><b>Narrow the ranges and redesign.</b> Use the robust mean-loss design over the measured ranges, as in the virtual lab.</li>
-<li><b>Six variants.</b> Make the 3 × 2 chart, plus a calibration sweet that picks one for each taster. A plain gelatin sweet is too imprecise for this; designing a better one is in progress (E19).</li><li><b>Pre-registered lab test.</b> The order of steps, the predictions and the failure criteria are fixed in advance in <code>docs/LAB_PROTOCOL.md</code>; it starts with a swelling check, the one mechanism calibration cannot absorb (E23).</li>
+<li><b>Six variants.</b> Make the 3 × 2 chart, plus a calibration candy that picks one for each taster. A plain gelatin sweet is too imprecise for this; designing a better one is in progress (E19).</li><li><b>Pre-registered lab test.</b> The order of steps, the predictions and the failure criteria are fixed in advance in <code>docs/LAB_PROTOCOL.md</code>; it starts with a swelling check, the one mechanism calibration cannot absorb (E23).</li>
 <li><b>Make the sequential capsule.</b> Use the 5-coat recipe at 0.3 mm: a gelatin core, an isomalt timer and three gelatin coats.</li>
 <li><b>Check release.</b> Collect headspace at timed intervals in a chewing simulator, or with a simple sniff-panel timeline; compare onset times with the simulation.</li>
 <li><b>If time allows:</b> try a printed bead design, with dilution inks, for a pattern that coats cannot make.</li>
@@ -213,7 +213,7 @@ svg text{font:13px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:va
 <tr><td>Layer constraint, fabricability</td><td>Coats with minimum thickness, printable bead grid, recipe and G-code output</td><td>Loss doubles per process step; 5 coats is the knee (E4, E6, E7)</td></tr>
 <tr><td>Surrogate, BO, LLM from class</td><td>MLP ensemble, BoTorch GP + qLogEI, LLM warm starts and a feedback round</td><td>BO is most sample-efficient; the LLM is a useful prior (E3)</td></tr>
 </tbody></table></div>
-<p class="foot" style="margin-top:18px">Simulator: axisymmetric level-set erosion in JAX, mouth-air clearance 0.2 /s, bite at 3 s. Loss = normalised cumulative mismatch + 0.5 × pointwise mismatch.</p>
+<p class="foot" style="margin-top:18px">Simulator: axisymmetric level-set erosion in JAX, mouth-air clearance 0.2 /s, bite at 3 s. Loss = normalized cumulative mismatch + 0.5 × pointwise mismatch.</p>
 </div></section>
 
 <script src="data.js"></script>
@@ -314,7 +314,7 @@ function drawStrip(){
   document.getElementById("strip").innerHTML = o;
 }
 function t500(){
-  const R = [["random|6","Random, 6 coats","1 ms"],["cmaes|6","CMA-ES, 6 coats","2 ms"],["bo|6","Bayesian optimisation","12 s"],["llm_bo|4","LLM warm start + BO","11 s"],["cmaes_bl|6","Ours (inner-solve loss)","3 ms"]];
+  const R = [["random|6","Random, 6 coats","1 ms"],["cmaes|6","CMA-ES, 6 coats","2 ms"],["bo|6","Bayesian optimization","12 s"],["llm_bo|4","LLM warm start + BO","11 s"],["cmaes_bl|6","Ours (inner-solve loss)","3 ms"]];
   let o = `<thead><tr><th>Method</th>${T.map(t=>`<th class="n">${TN[t]}</th>`).join("")}<th class="n">Time per design</th></tr></thead><tbody>`;
   for(const [k,lab,tm] of R){
     o += `<tr><td>${lab}</td>${T.map(t=>{const L=(D.at500[k]||[]).filter(r=>r[0]===t).map(r=>r[2]); return `<td class="n${k==="cmaes_bl|6"?" best":""}">${L.length?f3(med(L)):"–"}</td>`;}).join("")}<td class="n">${tm}</td></tr>`;
@@ -350,7 +350,7 @@ function drawE4(){
   const g = {}; D.e4.forEach(([tm,t,s,l]) => ((g[t] ??= {})[tm] ??= []).push(l));
   const xs = [...new Set(D.e4.map(r=>r[0]))].sort((a,b)=>a-b);
   lines(document.getElementById("e4"), T.map(t => ({t, xs, ys: xs.map(x => med(g[t][x]))})), xs, "thinnest coat, t_min (mm)",
-    [[0.1,"0.1 pan"],[0.3,"0.3 dip"],[0.5,"0.5"],[0.8,"0.8 print"],[1.2,"1.2 mould"]]);
+    [[0.1,"0.1 pan"],[0.3,"0.3 dip"],[0.5,"0.5"],[0.8,"0.8 print"],[1.2,"1.2 mold"]]);
 }
 function drawE6(){
   const g = {}; D.e6.forEach(([K,t,s,l]) => ((g[t] ??= {})[K] ??= []).push(l));
@@ -376,7 +376,7 @@ function tables(){
   o = `<thead><tr><th>Target</th><th>Design</th><th class="n">Nominal loss</th><th class="n">Held-out median</th><th class="n">Held-out 90th pct</th><th class="n">f2 pass rate</th></tr></thead><tbody>`;
   for(const t of T) for(const k of ["nominal","robust"]){
     const R = D.e5.filter(r=>r.target===t&&r.kind===k), av = f => R.reduce((a,r)=>a+r[f],0)/R.length;
-    o += `<tr><td>${k==="nominal"?TN[t]:""}</td><td>${k==="nominal"?"Optimised at nominal rates":"Optimised over 8 draws"}</td><td class="n">${f3(av("nominal"))}</td><td class="n">${f3(av("p50"))}</td><td class="n">${f3(av("p90"))}</td><td class="n">${Math.round(av("f2pass")*100)}%</td></tr>`;
+    o += `<tr><td>${k==="nominal"?TN[t]:""}</td><td>${k==="nominal"?"Optimized at nominal rates":"Optimized over 8 draws"}</td><td class="n">${f3(av("nominal"))}</td><td class="n">${f3(av("p50"))}</td><td class="n">${f3(av("p90"))}</td><td class="n">${Math.round(av("f2pass")*100)}%</td></tr>`;
   }
   document.getElementById("te5").innerHTML = o + "</tbody>";
   // E8
@@ -400,7 +400,7 @@ function recipe(){
   document.getElementById("rech").textContent = `From design to recipe: ${TN[st.t].toLowerCase()} in five dip coats`;
   document.getElementById("recp").textContent = `The recommended operating point (5 coats at 0.3 mm) for this target, compiled by fabricate.py into inside-out steps. Simulated loss ${f3(r.loss)}; f2 ${r.f2.map(x=>Math.round(x)).join(" / ")} for lime / lavender.`;
   let o = `<thead><tr><th class="n">Step</th><th>Operation</th><th>Material</th><th class="n">Outer Ø mm</th><th class="n">Thickness mm</th><th class="n">Lime mg</th><th class="n">Lavender mg</th></tr></thead><tbody>`;
-  for(const s of r.steps) o += `<tr><td class="n">${s.step}</td><td>${esc(s.operation.replace(" (repeat dips to build thickness) or a two-part shell mould",", repeated"))}</td><td><i class="sw" style="background:var(--${{isomalt:"iso",gelatin:"gel",cocoa_butter:"coc"}[s.material]})"></i>${esc(s.material.replace("_"," "))}</td><td class="n">${s.outer_diameter_mm}</td><td class="n">${s.thickness_mm}</td><td class="n">${s.lime_mg}</td><td class="n">${s.lavender_mg}</td></tr>`;
+  for(const s of r.steps) o += `<tr><td class="n">${s.step}</td><td>${esc(s.operation.replace(" (repeat dips to build thickness) or a two-part shell mold",", repeated"))}</td><td><i class="sw" style="background:var(--${{isomalt:"iso",gelatin:"gel",cocoa_butter:"coc"}[s.material]})"></i>${esc(s.material.replace("_"," "))}</td><td class="n">${s.outer_diameter_mm}</td><td class="n">${s.thickness_mm}</td><td class="n">${s.lime_mg}</td><td class="n">${s.lavender_mg}</td></tr>`;
   document.getElementById("trec").innerHTML = o + "</tbody>";
 }
 
@@ -443,7 +443,7 @@ function drawDS(){
   el.innerHTML = Object.keys(LB).filter(n=>E.maps[n]).map(n=>{ const P = E.maps[n].passed; let cells="", np=0;
     for(let i=0;i<N;i++) for(let j=0;j<N;j++){ if(P[i][j]) np++; cells += `<rect x="${j*c}" y="${W-(i+1)*c}" width="${c}" height="${c}" style="fill:${P[i][j]?"var(--ours)":"var(--rule)"}"/>`; }
     return `<figure><figcaption class="sm"><b>${LB[n]}</b> · passes ${Math.round(100*np/(N*N))}%</figcaption><svg viewBox="-34 -4 ${W+40} ${W+30}" role="img" aria-label="${LB[n]} pass map">${cells}<circle cx="${px(E.nominal_point[0])}" cy="${py(E.nominal_point[1])}" r="4" style="fill:var(--ink);stroke:var(--bg);stroke-width:1.5"/><text x="${W/2}" y="${W+20}" text-anchor="middle" class="ax">gelatin speed 0.05–0.15 mm/s →</text><text transform="translate(-10 ${W/2}) rotate(-90)" text-anchor="middle" class="ax">clearance 0.1–0.5 /s →</text></svg></figure>`; }).join("");
-  document.getElementById("dsnote").textContent = "Slow clearance (bottom rows) is almost out of reach: the mouth itself blurs the pulses. The size charts more than double the region but miss the typical eater, because each variant was trained with the other eight rates randomised; adding the typical eater as one of each variant's eight training draws only partly closes the hole (E15b).";
+  document.getElementById("dsnote").textContent = "Slow clearance (bottom rows) is almost out of reach: the mouth itself blurs the pulses. The size charts more than double the region but miss the typical eater, because each variant was trained with the other eight rates randomized; adding the typical eater as one of each variant's eight training draws only partly closes the hole (E15b).";
 }
 function render(){ bindSeg(); drawDS(); drawSection(); drawCurves(); drawStrip(); drawE4(); drawE6(); recipe(); drawSens(); }
 tables(); t500(); tablesNew(); render();

@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timed Aroma Capsules</title>
-<meta name="claude:search" content="An illustrated walkthrough of a 12 mm edible capsule that releases lime and then lavender on a schedule as it dissolves in the mouth. Readers drag coat thicknesses, materials and aroma doses in a live simulator, crack a voxel capsule in a 3D simulation, roll random eaters, turn a 3D cut-away model, and follow step-by-step mould and build instructions. Like an interactive science explainer crossed with a confectioner's recipe card.">
+<meta name="claude:search" content="An illustrated walkthrough of a 12 mm edible capsule that releases lime and then lavender on a schedule as it dissolves in the mouth. Readers drag coat thicknesses, materials and aroma doses in a live simulator, crack a voxel capsule in a 3D simulation, roll random eaters, turn a 3D cut-away model, and follow step-by-step mold and build instructions. Like an interactive science explainer crossed with a confectioner's recipe card.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday science explainer with a lab's precision; calm, exact, a little playful
-   IDEA a confectioner's cross-section card: the capsule cut in half, each coat a coloured ring, with the release plot beneath like a recipe's timing chart
+   IDEA a confectioner's cross-section card: the capsule cut in half, each coat a colored ring, with the release plot beneath like a recipe's timing chart
    PICTURE the live cut capsule eroding beside its mouth-air curves against the target; the same simulator drives every section
-   COLOUR white ground; deep plum #2b1638 bands; lime #6fae2e and lavender #8a5cd0 as the two aromas; isomalt amber, gelatin pink, cocoa brown as materials
+   COLOR white ground; deep plum #2b1638 bands; lime #6fae2e and lavender #8a5cd0 as the two aromas; isomalt amber, gelatin pink, cocoa brown as materials
    TYPE Fraunces 600 for titles, Inter for text and numbers
    LAYOUT plum hero band: title and figures above, capsule left and curves right (stack under 760px); then white sections, each a graphic beside its text */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#140b1b);--ink:light-dark(#1d1424,#f1ebf5);--mut:light-dark(#5e5367,#b6a9c0);--line:light-dark(#e6dfeb,#33253f);--panel:light-dark(#f7f3fa,#1d1227);--plum:#2b1638;--plum2:#3d2150;--lime:#6fae2e;--lav:#8a5cd0;--iso:#e9c46a;--gel:#f4a3a8;--coc:#8d5b3e;--bad:#d9480f;--ok:light-dark(#2f7d1e,#8fd36a)}
@@ -82,13 +82,13 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 </head>
 <body>
 <nav><div class="scroll">
-<a href="#start">Start</a><a href="#goal">The goal</a><a href="#physics">How it dissolves</a><a href="#lab">Design one</a><a href="#design">How we optimise</a><a href="#correction">A correction</a><a href="#eaters">Every mouth</a><a href="#bite">The bite</a><a href="#lab3d">3D lab</a><a href="#model">3D model</a><a href="#build">Build it</a><a href="#next">What next</a>
+<a href="#start">Start</a><a href="#goal">The goal</a><a href="#physics">How it dissolves</a><a href="#lab">Design one</a><a href="#design">How we optimize</a><a href="#correction">A correction</a><a href="#eaters">Every mouth</a><a href="#bite">The bite</a><a href="#lab3d">3D lab</a><a href="#model">3D model</a><a href="#build">Build it</a><a href="#next">What next</a>
 </div></nav>
 
 <header class="band hero" id="start"><div class="wrap">
 <div class="top">
 <div>
-<h1>A sweet that tells time with smell</h1>
+<h1>A candy that tells time with smell</h1>
 <p>A 12 mm capsule of five edible coats. As it dissolves on the tongue, lime arrives first and lavender takes over twelve seconds later. Every number on this page comes from the exact simulator used to design it, running live in your browser.</p>
 <p class="doclinks"><a target="_blank" rel="noopener" href="docs/timed-aroma-capsules-report.pdf">Read the report (PDF)</a> · Talk slides: <a target="_blank" rel="noopener" href="docs/timed-aroma-capsules-talk.pdf">PDF</a> or <a target="_blank" rel="noopener" href="https://solthe.github.io/fab-design-aroma-capsules/docs/timed-aroma-capsules-talk.pptx">PowerPoint</a></p>
 </div>
@@ -135,7 +135,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 
 <section class="band" id="lab"><div class="wrap">
 <h2>Design one yourself</h2>
-<p>Here is the full simulator. Change a coat's thickness, material or aroma share, or change the eater, and the capsule and curves update at once. Start from an optimised recipe, or break it to see why it works.</p>
+<p>Here is the full simulator. Change a coat's thickness, material or aroma share, or change the eater, and the capsule and curves update at once. Start from an optimized recipe, or break it to see why it works.</p>
 <div class="two">
 <div class="panel" style="position:sticky;top:64px">
 <div class="fig" style="min-height:230px"><canvas id="labCap" aria-label="Capsule cross-section of your design"></canvas></div>
@@ -146,11 +146,11 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div>
 <div class="ctl" style="margin-top:0">
 <select id="labTgt" aria-label="Target timeline"></select>
-<button id="labLoad">Load optimised recipe</button>
+<button id="labLoad">Load optimized recipe</button>
 <button id="labAdd">Add coat</button>
 <button id="labDel">Remove inner coat</button>
 </div>
-<p class="note" style="margin:8px 0">Coats run from the surface (top) to the core (bottom); the last one fills the centre. Aroma sliders are shares of each aroma's total, normalised over the coats.</p>
+<p class="note" style="margin:8px 0">Coats run from the surface (top) to the core (bottom); the last one fills the center. Aroma sliders are shares of each aroma's total, normalized over the coats.</p>
 <div id="coats"></div>
 <h3 style="margin-top:18px">The eater</h3>
 <div class="ctl" style="margin-top:0"><button id="eNom" class="on">Average eater</button><button id="eRand">Roll a random eater</button><span class="note" id="eInfo"></span></div>
@@ -165,8 +165,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 </div></section>
 
 <section class="band" id="design" style="background:var(--panel)"><div class="wrap">
-<h2>How we optimise: geometry by evolution, doses by convex maths</h2>
-<p>The design vector holds coat depths and materials (discrete and bumpy, so a CMA-ES evolution strategy searches it). For each candidate, the best aroma doses are an exact convex quadratic programme, solved inside. One evaluation takes 4 ms, so 3,500 designs per run, 10 seeds each, 480 runs in all.</p>
+<h2>How we optimize: geometry by evolution, doses by convex math</h2>
+<p>The design vector holds coat depths and materials (discrete and bumpy, so a CMA-ES evolution strategy searches it). For each candidate, the best aroma doses are an exact convex quadratic program, solved inside. One evaluation takes 4 ms, so 3,500 designs per run, 10 seeds each, 480 runs in all.</p>
 <div class="pipe">
 <div><b>1. Target</b>two sketched curves, 60 s</div>
 <div><b>2. Geometry</b>CMA-ES picks depths and materials</div>
@@ -177,30 +177,30 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div class="leg" id="tLeg" style="margin-bottom:10px"></div>
 <div class="two">
 <figure class="panel"><h3>Four to five coats is the knee</h3><div class="fig" style="min-height:260px"><svg id="kPlot" role="img" aria-label="Loss against number of coats"></svg></div>
-<figcaption>Best loss of 10 CMA-ES seeds against the number of coats (coats at least 0.3 mm). Gains flatten after 5; 2 coats cannot make a timeline. Exhaustive enumeration later found 4 coats already enough for three targets (E32a): the optimiser could not reach thin coats at small K.</figcaption></figure>
+<figcaption>Best loss of 10 CMA-ES seeds against the number of coats (coats at least 0.3 mm). Gains flatten after 5; 2 coats cannot make a timeline. Exhaustive enumeration later found 4 coats already enough for three targets (E32a): the optimizer could not reach thin coats at small K.</figcaption></figure>
 <figure class="panel"><h3>Thin coats are free up to 0.3 mm</h3><div class="fig" style="min-height:260px"><svg id="tPlot" role="img" aria-label="Loss against minimum coat thickness"></svg></div>
-<figcaption>Best loss against the thinnest coat a process can make (8 coats; 6 at 0.8 mm and 4 at 1.2 mm, because more do not fit). Dip coating (0.3 mm) loses nothing against panning; moulding (1.2 mm) costs 3–6×.</figcaption></figure>
+<figcaption>Best loss against the thinnest coat a process can make (8 coats; 6 at 0.8 mm and 4 at 1.2 mm, because more do not fit). Dip coating (0.3 mm) loses nothing against panning; molding (1.2 mm) costs 3–6×.</figcaption></figure>
 </div>
 <div class="scroll" style="margin-top:16px"><table id="recTable"></table></div>
-<p class="note" style="margin-top:8px">The four optimised five-coat recipes on the exact solver. Burst-then-sustain is the hard one: its lime f2 stays below 50 because no coat dissolves fast enough to make a sharp burst (E17 bound).</p>
+<p class="note" style="margin-top:8px">The four optimized five-coat recipes on the exact solver. Burst-then-sustain is the hard one: its lime f2 stays below 50 because no coat dissolves fast enough to make a sharp burst (E17 bound).</p>
 </div></section>
 
 <section class="band" id="correction"><div class="wrap two">
 <div>
 <h2>A correction we made along the way</h2>
-<p>Our first simulator worked on a grid. When we built a 3D voxel simulator to check it (E24), the two disagreed. The grid code smeared each erosion front over about a millimetre, so buried aromas leaked out 3–4 s early. Designs tuned on it were partly exploiting that smear.</p>
-<p>We wrote the exact solver (E29), matched it against the finest 3D runs to within 1–2%, and re-ran every optimisation on it (E30). The old recipes score worse under exact physics; new ones are 1.5–2× better than the old numbers claimed. The main conclusions held: five coats is the knee, and the sequential capsule meets the proposal's timing.</p>
+<p>Our first simulator worked on a grid. When we built a 3D voxel simulator to check it (E24), the two disagreed. The grid code smeared each erosion front over about a millimeter, so buried aromas leaked out 3–4 s early. Designs tuned on it were partly exploiting that smear.</p>
+<p>We wrote the exact solver (E29), matched it against the finest 3D runs to within 1–2%, and re-ran every optimization on it (E30). The old recipes score worse under exact physics; new ones are 1.5–2× better than the old numbers claimed. The main conclusions held: five coats is the knee, and the sequential capsule meets the proposal's timing.</p>
 <div class="scroll"><table id="corrTable"></table></div>
 </div>
-<figure class="panel"><h3>Old recipe vs re-optimised, both under exact physics</h3>
+<figure class="panel"><h3>Old recipe vs re-optimized, both under exact physics</h3>
 <div class="fig" style="min-height:300px"><svg id="corrPlot" role="img" aria-label="Old and new recipe curves under exact physics"></svg></div>
-<figcaption>Dashed: target. Thin: the old recipe designed on the smeared simulator. Thick: the recipe re-optimised on the exact solver. Pick the timeline in the hero or the lab.</figcaption></figure>
+<figcaption>Dashed: target. Thin: the old recipe designed on the smeared simulator. Thick: the recipe re-optimized on the exact solver. Pick the timeline in the hero or the lab.</figcaption></figure>
 </div></section>
 
 <section class="band" id="eaters" style="background:var(--panel)"><div class="wrap two">
 <div>
 <h2>Every mouth is different</h2>
-<p>Saliva flow, chewing and breathing vary a lot between people. We draw eaters by spreading each rate over its literature range (gelatin speed 0.05–0.15 mm/s, bite at 1.5–6 s, clearance 0.1–0.5 /s, and so on). Each grey line is one eater, all simulated here and now.</p>
+<p>Saliva flow, chewing and breathing vary a lot between people. We draw eaters by spreading each rate over its literature range (gelatin speed 0.05–0.15 mm/s, bite at 1.5–6 s, clearance 0.1–0.5 /s, and so on). Each gray line is one eater, all simulated here and now.</p>
 <p>A capsule tuned to the average eater is not tuned to you. The exact solver makes testing thousands of eaters cheap. That is how we build size charts (a few variants, each for a band of eaters) and robust recipes.</p>
 <div class="score" id="eatScore"></div>
 <button id="eatGo">Draw 48 new eaters</button>
@@ -216,7 +216,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div class="two">
 <div>
 <div class="scroll"><table id="fracTable"></table></div>
-<p class="note" style="margin-top:8px">Expected loss over held-out fracture scenarios (0–3 cracks with probabilities 25/35/25/15%), dx 0.1 mm. Robust designs were optimised over a separate training set of crack scenarios (E31a).</p>
+<p class="note" style="margin-top:8px">Expected loss over held-out fracture scenarios (0–3 cracks with probabilities 25/35/25/15%), dx 0.1 mm. Robust designs were optimized over a separate training set of crack scenarios (E31a).</p>
 <p>The sequential capsule shrugs off cracks (only 18% worse) because its buried lavender sits in slow isomalt. Lavender-first is fragile: a crack makes it 4.7× worse. Re-designing against cracks cuts that by two thirds and costs little on an intact capsule. Burst and alternating stay hard either way.</p>
 </div>
 <figure><img class="anim" src="anim/e31_robust_alternating.gif" alt="Two cracked capsules side by side in a 3D simulation" loading="lazy">
@@ -226,7 +226,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 
 <section class="band plumband" id="lab3d"><div class="wrap">
 <h2>3D lab: crack it and watch</h2>
-<p>A voxel simulator of the whole capsule, running in your browser. Intact erosion from the surface uses the exact arrival times. A crack opens at the bite and lets saliva in along its plane; erosion away from the crack faces is a time-dependent shortest-path computation on the voxel grid, in each material's own clock. Pick the cracks, then press Run and scrub time. The surface you see is the erosion front itself: the place where the simulated arrival time equals the current time, interpolated between voxel centres (with light smoothing for display), and the cut face shows each coat at its exact radius.</p>
+<p>A voxel simulator of the whole capsule, running in your browser. Intact erosion from the surface uses the exact arrival times. A crack opens at the bite and lets saliva in along its plane; erosion away from the crack faces is a time-dependent shortest-path computation on the voxel grid, in each material's own clock. Pick the cracks, then press Run and scrub time. The surface you see is the erosion front itself: the place where the simulated arrival time equals the current time, interpolated between voxel centers (with light smoothing for display), and the cut face shows each coat at its exact radius.</p>
 <div class="two lab3">
 <div>
 <div class="viewer" id="v3d" aria-label="3D voxel capsule eroding" style="min-height:440px;position:relative"></div>
@@ -240,12 +240,12 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <label class="note" style="color:#dccfe6">Which materials crack <select id="cm3d" aria-label="Materials that crack"><option value="all">all</option><option value="iso">brittle isomalt only</option></select></label>
 </div>
 <label class="note" style="color:#dccfe6;display:block;margin-top:8px">Crack depth from the surface <b id="cdv">100%</b><input type="range" id="cd3d" min="0.1" max="1" step="0.05" value="1"></label>
-<label class="note" style="color:#dccfe6;display:block">Crack offset from the centre <b id="cov">0.0 mm</b><input type="range" id="co3d" min="0" max="4" step="0.25" value="0"></label>
+<label class="note" style="color:#dccfe6;display:block">Crack offset from the center <b id="cov">0.0 mm</b><input type="range" id="co3d" min="0" max="4" step="0.25" value="0"></label>
 <div class="ctl"><button id="run3d" class="on">Run 3D simulation</button></div>
 <div class="card" style="margin-top:12px"><div class="fig" style="min-height:230px"><svg id="plot3d" role="img" aria-label="3D cracked curves against intact and target"></svg></div>
 <div class="leg"><span><i style="background:#93d356"></i>lime, cracked</span><span><i style="background:#b48cf0"></i>lavender, cracked</span><span><i style="background:none;border:2px dashed #cdbad9"></i>intact (exact)</span></div></div>
 <div class="score" id="sc3d" style="color:var(--ink)"></div>
-<p class="note" style="color:#cdbad9">Checks against the exact solver (intact, dx 0.25 mm): loss within 0.0004–0.0013 on the four recipes. With every front forced through the voxel graph, within 0.001–0.006. Full-depth cracks through the centre are the worst case; the E31 study averages over random crack sets, so its losses are lower.</p>
+<p class="note" style="color:#cdbad9">Checks against the exact solver (intact, dx 0.25 mm): loss within 0.0004–0.0013 on the four recipes. With every front forced through the voxel graph, within 0.001–0.006. Full-depth cracks through the center are the worst case; the E31 study averages over random crack sets, so its losses are lower.</p>
 </div>
 </div>
 </div></section>
@@ -253,8 +253,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <section class="band plumband" id="model"><div class="wrap two">
 <div>
 <h2>Hold it in 3D</h2>
-<p>The cut-away model shows every coat at true proportion: drag to turn it, scroll or pinch to zoom. Colour shows the material, tinted green for lime and purple for lavender. The same files print as a 4× teaching model in multi-colour FDM.</p>
-<div class="ctl"><select id="mSel" aria-label="Recipe for the 3D model"></select><button id="mCap" class="on">Capsule</button><button id="mMould">Outer mould</button></div>
+<p>The cut-away model shows every coat at true proportion: drag to turn it, scroll or pinch to zoom. Color shows the material, tinted green for lime and purple for lavender. The same files print as a 4× teaching model in multi-color FDM.</p>
+<div class="ctl"><select id="mSel" aria-label="Recipe for the 3D model"></select><button id="mCap" class="on">Capsule</button><button id="mMould">Outer mold</button></div>
 <div id="mLeg" class="leg" style="margin-top:12px"></div>
 <p class="note" id="mStat" style="color:#cdbad9;margin-top:10px">Loading the 3D viewer…</p>
 </div>
@@ -262,15 +262,15 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 </div></section>
 
 <section class="band" id="build"><div class="wrap">
-<h2>Build it: moulds, coats and checks</h2>
-<p>The print kit builds the capsule from the inside out: a core, then each coat cast or dip-coated around the last. Each stage has its own two-part spherical mould: registration pins, a pour sprue with funnel, an air vent, and posts that keep the core centred and stop it floating.</p>
+<h2>Build it: molds, coats and checks</h2>
+<p>The print kit builds the capsule from the inside out: a core, then each coat cast or dip-coated around the last. Each stage has its own two-part spherical mold: registration pins, a pour sprue with funnel, an air vent, and posts that keep the core centered and stop it floating.</p>
 <div class="two">
 <div>
 <ol class="steps">
 <li><b>Print masters, cast silicone.</b> Printed plastic is not food-safe. Print the master and frame in PLA, PETG or resin (0.1–0.2 mm layers, sanded smooth). Pour food-grade platinum silicone over it; it must be rated for 150 °C if the stage is isomalt.</li>
-<li><b>Check the scale first.</b> Printers make cavities 0.05–0.2 mm small. Cast one blank sphere per mould, measure it with calipers, and correct the slicer scale.</li>
-<li><b>Make the core.</b> Small cores (about 1 mm) are below FDM resolution: drop-form them, or use a resin-printed or silicone mould.</li>
-<li><b>Coat by stage.</b> Thick coats (1 mm or more) are cast in the stage mould around the previous part, centred on its needle and posts. Coats under 0.5 mm are dip-coated, and the mould becomes a go/no-go gauge.</li>
+<li><b>Check the scale first.</b> Printers make cavities 0.05–0.2 mm small. Cast one blank sphere per mold, measure it with calipers, and correct the slicer scale.</li>
+<li><b>Make the core.</b> Small cores (about 1 mm) are below FDM resolution: drop-form them, or use a resin-printed or silicone mold.</li>
+<li><b>Coat by stage.</b> Thick coats (1 mm or more) are cast in the stage mold around the previous part, centered on its needle and posts. Coats under 0.5 mm are dip-coated, and the mold becomes a go/no-go gauge.</li>
 <li><b>Dose the aroma by weight, not by bath.</b> Weigh the part after each coat and add that coat's aroma as a measured mass. A bath of fixed concentration ties the dose to the coat's thickness: with 15% thickness variation the pass rate at the typical eater falls to 8–25%, against 82–95% with metered doses (E32b). Add aroma to isomalt only after cooling it from 160 °C to 120–130 °C (limonene boils at 176 °C).</li>
 <li><b>Weigh and measure every stage.</b> The build sheet gives each stage's expected mass and diameter; gelatin pours at 35–50 °C and sets at 4–10 °C. Coat boundaries next to an aroma coat need ±25–50 µm to keep f2; the onsets tolerate far more.</li>
 </ol>
@@ -280,7 +280,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <figure><img class="anim" src="anim/e33_build.gif" alt="Animation of the capsule being built coat by coat" loading="lazy"><figcaption>Build sequence of the sequential capsule: core, then each coat around it (E33).</figcaption></figure>
 <div class="scroll" style="margin-top:14px"><table id="bomTable"></table></div>
 <p class="note" style="margin-top:8px" id="bomNote"></p>
-<p><a id="kitLink" href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit">Download the print kit on GitHub</a>. Each kit holds STL moulds (direct and silicone masters), 3MF display models and a BUILD.md sheet per recipe.</p>
+<p><a id="kitLink" href="https://github.com/solthe/fab-design-aroma-capsules/tree/sim-v2/sim/runs/v2/printkit">Download the print kit on GitHub</a>. Each kit holds STL molds (direct and silicone masters), 3MF display models and a BUILD.md sheet per recipe.</p>
 </div>
 </div>
 </div></section>
@@ -299,9 +299,9 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <div>
 <h2>What is solid, what is not</h2>
 <ul>
-<li><b>Solid:</b> the physics is exact for concentric coats and matches the 3D solver; the optimiser finds the same answer from most seeds; five coats at 0.3 mm meet the proposal's timing.</li>
+<li><b>Solid:</b> the physics is exact for concentric coats and matches the 3D solver; the optimizer finds the same answer from most seeds; five coats at 0.3 mm meet the proposal's timing.</li>
 <li><b>Assumed:</b> material speeds and fat retention come from the literature, not our own measurements. One lab calibration (docs/LAB_PROTOCOL.md) would pin them down.</li>
-<li><b>Hard:</b> a sharp burst needs a faster-dissolving material than any of the three (whipped gelatin at 3× speed would do it, untested), and personalisation only helps if an eater's rates can be measured.</li>
+<li><b>Hard:</b> a sharp burst needs a faster-dissolving material than any of the three (whipped gelatin at 3× speed would do it, untested), and personalization only helps if an eater's rates can be measured.</li>
 </ul>
 </div>
 <div>
@@ -441,7 +441,7 @@ function coatsUI() {
   const totL = lab.reduce((a, k) => a + k.lime, 0) || 1, totV = lab.reduce((a, k) => a + k.lav, 0) || 1;
   $("coats").innerHTML = lab.map((k, i) => `<div class="coat" data-i="${i}">
 <div class="sw" style="background:${MC[k.m]}"></div>
-<label>${i === lab.length - 1 ? "core" : "coat " + (i + 1)} <b>${i === lab.length - 1 ? "fills centre" : k.t.toFixed(2) + " mm"}</b><input type="range" min="0.1" max="5" step="0.01" value="${k.t}" data-k="t" ${i === lab.length - 1 ? "disabled" : ""} aria-label="Thickness of coat ${i + 1}"></label>
+<label>${i === lab.length - 1 ? "core" : "coat " + (i + 1)} <b>${i === lab.length - 1 ? "fills center" : k.t.toFixed(2) + " mm"}</b><input type="range" min="0.1" max="5" step="0.01" value="${k.t}" data-k="t" ${i === lab.length - 1 ? "disabled" : ""} aria-label="Thickness of coat ${i + 1}"></label>
 <div class="mat">${MN.map((n, j) => `<button data-m="${j}" class="${k.m === j ? "on" : ""}" aria-pressed="${k.m === j}">${n.split(" ")[0]}</button>`).join("")}</div>
 <label class="dose">lime <b>${Math.round(100 * k.lime / totL)}%</b><input type="range" min="0" max="1" step="0.01" value="${k.lime}" data-k="lime" aria-label="Lime share of coat ${i + 1}"></label>
 <label class="dose">lavender <b>${Math.round(100 * k.lav / totV)}%</b><input type="range" min="0" max="1" step="0.01" value="${k.lav}" data-k="lav" aria-label="Lavender share of coat ${i + 1}"></label></div>`).join("");
@@ -500,7 +500,7 @@ function recTable() {
   $("recTable").innerHTML = head + T.map(n => { const d = D.targets[n];
     const cs = d.coats.map(k => `${k.t.toFixed(2)} ${MN[k.m].split(" ")[0]}${k.lime > .5 ? " +lime" : k.lav > .5 ? " +lav" : ""}`).join(" · ");
     return `<tr><td>${TN[n]}</td><td style="white-space:normal;text-align:left;font-size:13px">${cs}</td><td>${d.loss.toFixed(4)}</td><td><span class="${d.f2[0] >= 50 ? "pass" : "fail"}">${d.f2[0].toFixed(0)}</span> / <span class="${d.f2[1] >= 50 ? "pass" : "fail"}">${d.f2[1].toFixed(0)}</span></td><td>${d.onset[0].toFixed(1)} / ${d.onset[1].toFixed(1)}</td><td>${d.peak[0].toFixed(0)} / ${d.peak[1].toFixed(0)}</td></tr>`; }).join("");
-  $("corrTable").innerHTML = "<tr><th>5 coats</th><th>Old claim</th><th>Old design, exact</th><th>Re-optimised</th></tr>" + T.map(n => { const e = D.tables.E6[`${n}|5`];
+  $("corrTable").innerHTML = "<tr><th>5 coats</th><th>Old claim</th><th>Old design, exact</th><th>Re-optimized</th></tr>" + T.map(n => { const e = D.tables.E6[`${n}|5`];
     return `<tr><td>${TN[n]}</td><td>${e.old.toFixed(3)}</td><td>${e.old_exact.toFixed(3)}</td><td><b>${e.best.toFixed(3)}</b></td></tr>`; }).join("");
 }
 function corrDraw() {
@@ -588,8 +588,8 @@ function viewerInit() {
 }
 function viewerLoad() {
   if (!V) return; const n = $("mSel").value; const rec = D.printkit.recipes[n]; if (!rec) return;
-  // only the concentric recipes have a mould model; for the others, show the capsule and say why
-  $("mMould").disabled = !rec.mould_glb; $("mMould").title = rec.mould_glb ? "" : "No mould model for the E31 3D designs";
+  // only the concentric recipes have a mold model; for the others, show the capsule and say why
+  $("mMould").disabled = !rec.mould_glb; $("mMould").title = rec.mould_glb ? "" : "No mold model for the E31 3D designs";
   if (!rec.mould_glb && V.kind === "mould") { V.kind = "capsule"; $("mCap").classList.add("on"); $("mMould").classList.remove("on"); }
   const file = (V.kind === "mould" ? rec.mould_glb : rec.capsule_glb).replace(".glb", ".gltf.json");
   $("mStat").textContent = "Loading model…";
@@ -610,7 +610,7 @@ function viewerLoad() {
     const b = new THREE.Box3().setFromObject(V.obj), c = b.getCenter(new THREE.Vector3()), s = b.getSize(new THREE.Vector3()).length();
     V.obj.position.sub(c); V.cam.position.set(s * .75, s * .55, s * 1.1); V.oc.target.set(0, 0, 0);
     V.ground.position.y = b.min.y - c.y - 0.4;
-    $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mould: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.` + (rec.mould_glb ? "" : " The print kit has no mould model for this 3D design.");
+    $("mStat").textContent = V.kind === "mould" ? "Outer coat's two-part mold: half A (pins, needle hole) and half B (sprue, vent), shown apart." : `${names.length} bodies, true scale (12 mm). Drag to turn.` + (rec.mould_glb ? "" : " The print kit has no mold model for this 3D design.");
     names.sort(); $("mLeg").innerHTML = V.kind === "mould" ? "" : names.map(x => { const p = x.split("_"); const mat = p.slice(1, -1).join(" "); const aro = p[p.length - 1];
       const col = {isomalt: "#e9c46a", gelatin: "#f4a3a8", "cocoa butter": "#8d5b3e"}[mat] || "#ccc";
       return `<span><i style="background:${col}"></i>${esc(p[0])}: ${esc(mat)}${aro !== "blank" ? ", " + esc(aro) : ""}</span>`; }).join("");
@@ -636,7 +636,7 @@ function lab3dInit() {
   const size = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
   const ro3 = new ResizeObserver(size); ro3.observe(box); size();
   let vis = false; new IntersectionObserver(es => { vis = es[0].isIntersecting; }).observe(box);
-  // cut plane through the centre, at 50-80 degrees to all three crack planes so a crack never runs along the cut
+  // cut plane through the center, at 50-80 degrees to all three crack planes so a crack never runs along the cut
   const nC = new THREE.Vector3(1, 0, -1).normalize(), cu = [-Math.SQRT1_2, 0, -Math.SQRT1_2], cw = [0, 1, 0];
   const clip = new THREE.Plane(nC.clone().negate(), 0), side = THREE.DoubleSide;
   // isomalt: glassy candy; gelatin: soft gloss; cocoa butter: matte fat
@@ -687,7 +687,7 @@ function lab3dDone(res) {
     disc.add(new THREE.Mesh(new THREE.RingGeometry(6.74, 6.8, 128), new THREE.MeshBasicMaterial({color: 0xbfe6ff, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false})));
     disc.lookAt(n); disc.position.copy(n.clone().multiplyScalar(c.o)); L3.sc.add(disc); L3.planes.push(disc);
   }
-  // per-coat colour: material, tinted by the coat's aroma (sRGB for the cut texture, linear for the mesh)
+  // per-coat color: material, tinted by the coat's aroma (sRGB for the cut texture, linear for the mesh)
   const totL = d.coats.reduce((a, k) => a + k.lime, 0) || 1, totV = d.coats.reduce((a, k) => a + k.lav, 0) || 1;
   L3.coatCol = d.coats.map(k => { const c = new THREE.Color(MC[k.m]), fl = k.lime / totL, fv = k.lav / totV;
     if (fl > 0.01 || fv > 0.01) c.lerp(new THREE.Color(fl >= fv ? LIME : LAV), Math.min(0.75, 0.25 + 0.6 * Math.max(fl, fv))); return c; });

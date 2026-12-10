@@ -1,7 +1,7 @@
 """E32d: robust single-capsule design with MANY training eaters (now cheap on the exact solver).
 
 E5/E9/E20 used S = 8 (mean loss) or 16 (pass share) training eaters and found that the pass-share objective
-overfits and robust designs do not raise the pass share. Is that a sample-size artefact? Same pipeline as E30's
+overfits and robust designs do not raise the pass share. Is that a sample-size artifact? Same pipeline as E30's
 E9 rerun (e30_lib.design_shells: K 6, t_min 0.3, CMA-ES budget 1500, exact responses, doses shared across
 eaters by the exact convex program), only S changes: nested training sets RB.sample_cfgs(512, 6000 + seed)[:S].
 Kinds: lossrobust (mean loss) and f2pass (outer CMA-ES ranks by the training pass share, inner hinge program).
@@ -17,7 +17,7 @@ tn, kind, S, seed = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 budget = int(sys.argv[5]) if len(sys.argv) > 5 else 1500
 os.makedirs("runs/v2/e32/bigS", exist_ok=True)
 OUTF = f"runs/v2/e32/bigS/{L.SHORT[tn]}_{kind}_S{S}_s{seed}.json"
-if os.path.exists(OUTF) or os.path.exists(OUTF + ".running"):      # a second queue runs the list backwards
+if os.path.exists(OUTF) or os.path.exists(OUTF + ".running"):      # a second queue runs the list backward
     sys.exit(0)
 open(OUTF + ".running", "w").write(str(os.getpid()))
 t0 = time.time()

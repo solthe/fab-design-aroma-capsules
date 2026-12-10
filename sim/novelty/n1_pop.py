@@ -1,7 +1,7 @@
 """N1d: population ceiling. For each of the 256 fresh test eaters (RB.sample_cfgs(256, 2027), the E20/E30 test
 set), the certified upper bound on f2 of ANY concentric capsule (speed-limited relaxation, h 0.3) and of ANY
 release mechanism (clearance-only), per aroma. An eater is 'servable' if both aromas' bounds reach 50.
-The share of servable eaters is a ceiling for every product (single capsule, size chart, personalised capsule).
+The share of servable eaters is a ceiling for every product (single capsule, size chart, personalized capsule).
 Run from fab/sim: python novelty/n1_pop.py TARGET [n_eaters]  ->  runs/v2/novelty/n1_pop_{target}.json"""
 import sys, os, json, time
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

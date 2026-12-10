@@ -1,11 +1,11 @@
-"""E31b/c: print-aware 3D design: the AS-PRINTED voxels are simulated inside the optimiser.
+"""E31b/c: print-aware 3D design: the AS-PRINTED voxels are simulated inside the optimizer.
 
 Same design vector as e31b_3d (5 coats + octahedral pockets + radial channels), but every candidate is first
-rasterised to the printer grid (raster width w x layer height lz, a print cell takes the design at its centre),
-the outer surface is the printed staircase (print cells whose centre lies in the 12 mm sphere), and each fine
+rasterized to the printer grid (raster width w x layer height lz, a print cell takes the design at its center),
+the outer surface is the printed staircase (print cells whose center lies in the 12 mm sphere), and each fine
 simulation voxel (dx, octant) takes the material and dose region of its print cell. The dose QP then gives the
-mass per region, i.e. the ink concentration = mass / as-printed region volume. What is optimised is what the
-printer builds. `--features 0` optimises the printed concentric design (features off) for a fair comparison.
+mass per region, i.e. the ink concentration = mass / as-printed region volume. What is optimized is what the
+printer builds. `--features 0` optimizes the printed concentric design (features off) for a fair comparison.
 
 usage: python e31b_print.py TARGET SEED [--w 0.4 --lz 0.3 --dx 0.1 --budget 3000 --features 1]
 """

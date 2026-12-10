@@ -1,8 +1,8 @@
 # E33: a print kit for the capsules
 
 **What it is.** Everything needed to build the four 5-coat exact recipes (`runs/v2/recipes_exact/{target}_K5.json`,
-E29/E30 solver) from the inside out. One two-part spherical mould per coat, in two forms: food-safe silicone
-from printed masters, or the mould printed directly. A coloured 4x cut-away teaching model per recipe. A build
+E29/E30 solver) from the inside out. One two-part spherical mold per coat, in two forms: food-safe silicone
+from printed masters, or the mold printed directly. A colored 4x cut-away teaching model per recipe. A build
 sheet per recipe, with bill of materials, step order, quality checks and predicted release timing. Web assets
 for the page. Display models of the E31b non-concentric designs are included as well (`runs/v2/e31/b/` existed;
 they are printed, not cast).
@@ -18,8 +18,8 @@ booleans, and its output is manifold by construction. trimesh is used for checks
 
 ## Design choices, and why
 
-- **One mould per coat, built inside out.** Stage 0 is the core sphere. Stage s casts coat s around the stage s-1
-  part, in a cavity of that coat's outer diameter. This follows the "moulded core, then coats" route of
+- **One mold per coat, built inside out.** Stage 0 is the core sphere. Stage s casts coat s around the stage s-1
+  part, in a cavity of that coat's outer diameter. This follows the "molded core, then coats" route of
   `fabricate.shells_recipe` (E7) and LAB_PROTOCOL stage C.
 - **Two halves with a flat parting plane, both printed flat back down with the parting face up.** The cavity is
   then a bowl, so no supports are needed. This is checked on every printed part: there is no face steeper than
@@ -29,10 +29,10 @@ booleans, and its output is manifold by construction. trimesh is used for checks
 - **Half B** has pin holes (+0.3 mm clearance for FDM), a sprue at the pole with a 35 deg funnel (no support needed
   on the bed side), an air vent at 0.6 r, and 3 standoffs that hold the part down. The sprue is never wider than
   half the cavity. Dots on the parting face count the stage.
-- **Core centring.** The standoffs are vertical posts, so they print without support. Their tips touch the
+- **Core centering.** The standoffs are vertical posts, so they print without support. Their tips touch the
   previous part's sphere at 0.55 r_core from the axis, which gives a 3-point cradle (unique, concentric seat).
   Those in B also stop a light core floating up in a denser melt: gelatin 1.25 in isomalt 1.45, or cocoa butter
-  0.91 in gelatin. Where posts do not fit (core < 0.8 mm radius, or gap < 0.2 mm), the core is centred on a
+  0.91 in gelatin. Where posts do not fit (core < 0.8 mm radius, or gap < 0.2 mm), the core is centered on a
   0.5-0.6 mm stainless pin through the needle hole instead.
 - **Silicone path (recommended, food-safe).** Print a master plate per stage: a hemisphere of the cavity size on a
   base. It has blind holes that become silicone standoffs, plus bump and dimple keys placed so that the two
@@ -42,22 +42,22 @@ booleans, and its output is manifold by construction. trimesh is used for checks
   silicone.
 - **Direct-print path: test only.** Printed plastic is porous and scratches, so it is not food-safe for repeated
   contact. PLA (~60 C) and PETG (~80 C) also cannot take isomalt at 120-130 C.
-- **Method per coat.** Thickness >= 1 mm: cast. 0.5-1 mm: cast in a resin or silicone mould, or dip. < 0.5 mm:
-  dip-coat, and use the mould cavity as a go/no-go gauge. Cores < 3 mm across are drop-formed or cast in resin or
-  silicone. These thresholds are [ASSUMPTION], based on E4's process table (0.3 mm = dip, ~1.2 mm = moulding).
+- **Method per coat.** Thickness >= 1 mm: cast. 0.5-1 mm: cast in a resin or silicone mold, or dip. < 0.5 mm:
+  dip-coat, and use the mold cavity as a go/no-go gauge. Cores < 3 mm across are drop-formed or cast in resin or
+  silicone. These thresholds are [ASSUMPTION], based on E4's process table (0.3 mm = dip, ~1.2 mm = molding).
   Result: most coats in these recipes are thin. Of the 16 coats around the cores, 4 are cast, 4 are "cast or dip" and 8 are dip.
-  The moulds for the thin coats serve as gauges and finishing moulds.
+  The molds for the thin coats serve as gauges and finishing molds.
 - **Isomalt on a soft core.** Isomalt is poured at about 125 C; gelatin softens at ~33 C and cocoa butter at
   ~34 C [ASSUMPTION]. Each such stage is flagged with options: freeze the part and pour minimal melt, or cast two
   isomalt cups with the supplied plug (`*_isomalt_cup_plug.stl`) and join them around the part. Joining two
   hemispheres is the same idea as `fabricate.bead_gcode` (E7).
-- **Display model.** Each coat is a separate half-shell body at 4x (48 mm). They are written as one coloured
+- **Display model.** Each coat is a separate half-shell body at 4x (48 mm). They are written as one colored
   multi-body 3MF (basematerials plus components, imported as one multi-part object) and as one STL per coat. The
-  colour shows the material (isomalt amber, gelatin rose, cocoa butter brown), tinted green for lime or purple for
+  color shows the material (isomalt amber, gelatin rose, cocoa butter brown), tinted green for lime or purple for
   lavender, more strongly for a larger share of that aroma. All coats printed together are watertight and need no
   supports. Single shells printed alone would need support.
 - **Volume-preserving tessellation.** Every sphere radius is scaled so that the faceted volume equals 4/3 pi r^3.
-  The volume check therefore measures the mould, not the facets. Sphere facets are chosen so the sagitta is
+  The volume check therefore measures the mold, not the facets. Sphere facets are chosen so the sagitta is
   <= 0.02 mm.
 
 ## Assumptions (marked [ASSUMPTION] in the sheets)
@@ -86,12 +86,12 @@ booleans, and its output is manifold by construction. trimesh is used for checks
 - **Meshes.** 154/154 are watertight, consistently wound, manifold (manifold3d status NoError), have positive
   volume, and have no overhang off the bed (max 0.0 mm^2). That is 150 STLs plus the 4 combined display models.
 - **Cavity volume.** It is measured on the assembled meshes: block minus both halves, intersected with a sphere 1%
-  larger. All 20 moulds are within 2% of the intended cavity sphere; the worst is -1.48%.
+  larger. All 20 molds are within 2% of the intended cavity sphere; the worst is -1.48%.
   - The negative part is the standoffs, which displace up to ~1.4% in small gaps. Without them the max error is
     0.31%.
   - The cavity is larger than the nominal coat sphere by exactly the allowance: about +0.9% in volume for gelatin
     and isomalt, +6.1% for cocoa butter.
-- **Web assets.** Capsule GLBs are 55 KB, mould GLBs 49 KB and E31 GLBs 136-225 KB (all < 300 KB). They reload in
+- **Web assets.** Capsule GLBs are 55 KB, mold GLBs 49 KB and E31 GLBs 136-225 KB (all < 300 KB). They reload in
   trimesh, and so does the 3MF.
 
 ## Build tolerance and timing (`e33_predict.py`, `printkit/predictions.json`)
@@ -130,8 +130,8 @@ largest delta that keeps both onsets within 1 s, which is half the protocol's +-
 - `runs/v2/printkit/e31/{target}/`: E31b display models (STL per body, 3MF) and `BUILD.md` (region volumes, masses,
   doses)
 - `runs/v2/printkit/web/`:
-  - per recipe: `{target}.json` (coat geometry, materials, colours, predictions, GitHub download links),
-    `{target}_capsule.glb` (quarter cut-away, 1x, mm) and `{target}_mould_outer.glb` (open final-coat mould);
+  - per recipe: `{target}.json` (coat geometry, materials, colors, predictions, GitHub download links),
+    `{target}_capsule.glb` (quarter cut-away, 1x, mm) and `{target}_mould_outer.glb` (open final-coat mold);
   - for the E31 designs: `{target}_e31.json` and `{target}_e31_capsule.glb`;
   - `index.json`
 - `runs/v2/figs/e33_printkit.png`, `runs/v2/anim/e33_build.gif`
@@ -166,9 +166,9 @@ Figures: figs/e33_printkit.png, anim/e33_build.gif. Kit: runs/v2/printkit/ (READ
 
 ## Three sentences for the page
 
-Every capsule comes with a ready-to-print kit: one two-part mould per coat, for building the capsule from the
-inside out. The moulds come as masters for casting food-safe silicone moulds, or as quick test moulds to print
-directly, with pins, a pour hole, a vent and small posts that keep the core centred. Each recipe also has a
-coloured 4x cut-away model for multi-colour printing and a step-by-step build sheet. The sheet lists what to
+Every capsule comes with a ready-to-print kit: one two-part mold per coat, for building the capsule from the
+inside out. The molds come as masters for casting food-safe silicone molds, or as quick test molds to print
+directly, with pins, a pour hole, a vent and small posts that keep the core centered. Each recipe also has a
+colored 4x cut-away model for multi-color printing and a step-by-step build sheet. The sheet lists what to
 weigh, the diameter to measure after each coat, and the release timing to compare against. The files can be
 downloaded from the repository.

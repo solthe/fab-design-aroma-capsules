@@ -14,17 +14,17 @@ New files:
 
 The exact solver makes four things cheap. They are ranked by what a computational-fabrication reader would
 care about:
-1. **Is the optimiser finished?** (E32a) All 3^K material sequences, each polished with exact gradients. This
+1. **Is the optimizer finished?** (E32a) All 3^K material sequences, each polished with exact gradients. This
    asks whether CMA-ES leaves loss on the table, and whether fewer coats (fewer dips) would do.
 2. **Can the recipes actually be built?** (E32b) Dip coating gives 10-20% thickness variation. No earlier
-   experiment modelled the process error.
+   experiment modeled the process error.
 3. **Would a new material help?** (E32c) Aerated gelatin, a buildable "fast" coat for the burst target, and a
    hypothetical isomalt/gelatin blend.
-4. **Was "robustness cannot replace information" (E5, E9, E20) a small-sample artefact?** (E32d) Robust design
+4. **Was "robustness cannot replace information" (E5, E9, E20) a small-sample artifact?** (E32d) Robust design
    with 512 training eaters instead of 8-16.
 
 Not run, and why:
-- Fisher-information calibration overlaps E19, which designs the calibration sweet.
+- Fisher-information calibration overlaps E19, which designs the calibration candy.
 - The TDS objective was proposed before and needs a perception panel to validate.
 - Interval branch-and-bound was replaced by a dense grid for K <= 3. A rigorous bound on this piecewise-smooth
   loss would take much longer to build than it is worth.
@@ -82,7 +82,7 @@ re-scored with the same QP, and the same 10 designs polished. Cost: 0.5-40 min p
 The dense grids agree with the polished optimum to within 0.0005 for every K <= 3 cell.
 
 **H-a1 fails.** CMA-ES is 13-63% above the optimum in 4 cells (sequential K 2 and 4, burst K 3 and 4), and 2-5% in 4
-more. The cause is not the search but the parametrisation. `exact_bl` maps x in [0,1] to logits in [-3, 3]. When
+more. The cause is not the search but the parametrization. `exact_bl` maps x in [0,1] to logits in [-3, 3]. When
 the core is thick and K is small, no coat can then be thinner than about 0.55 mm. The optima need logits of -4.6
 to -9: a 0.30-0.34 mm lime coat on a 4-5 mm core.
 
@@ -110,7 +110,7 @@ The 4-coat sequential recipe, outside in:
 
 This is E30's 5-coat design with the two inner coats merged.
 
-Fix for the pipeline: widen the logit box (for example (x - 0.5) x 18) or parametrise the thicknesses directly. E6/E30
+Fix for the pipeline: widen the logit box (for example (x - 0.5) x 18) or parametrize the thicknesses directly. E6/E30
 K <= 4 entries are pessimistic.
 
 Figures:
@@ -120,7 +120,7 @@ Figures:
 
 ### E32b. Manufacturing tolerance: coat-thickness errors (`e32_tol.py`)
 **Error model.**
-- The moulded core has a radius CV of 2%.
+- The molded core has a radius CV of 2%.
 - Each dipped coat has an independent log-normal thickness error with CV s.
 - The outer radius follows from the build.
 
@@ -144,7 +144,7 @@ baseline is the same code with s = 0.
   typical eater, and 5% CV already halves it on sequential.
 - The damage is almost all **dose** error, not timing error:
   - with metered doses the loss rises only 1.3-1.8x and the pass probability stays 82-95%;
-  - f2 normalises by the target's total, so a coat 15% too thick that carries 15% too much aroma fails f2 by
+  - f2 normalizes by the target's total, so a coat 15% too thick that carries 15% too much aroma fails f2 by
     itself.
 - **H-b3 fails for the dip bath** (-15 to -19 points of eater pass share, all CIs exclude 0) and **holds with metered
   doses** (0 to -3 points).
@@ -246,7 +246,7 @@ the E30 single, 3-variant and 3x2 chart levels. Look at the two lines converging
 
 ### What E32 changes
 - Use **4 coats** for sequential, lavender first and burst. Widen the cmaes_bl logit box: the E6/E30 knee at 5
-  was a parametrisation artefact.
+  was a parametrization artifact.
 - **Meter the aroma per coat.** Bath-concentration dosing with 10-20% dip-coat variation destroys the pass rate
   (100% -> 8-25% at the typical eater). This is the largest fabrication risk found so far, and it is cheap to
   avoid.

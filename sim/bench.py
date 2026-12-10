@@ -1,13 +1,13 @@
 """E3: matched-budget, multi-seed comparison (answers the checkpoint feedback).
 
 Every method gets the same budget in forward-simulation equivalents (FSE). A forward run is 1 FSE,
-a forward+backward is RATIO FSE (measured: 5.8 on the optimisation grid). The checkpoint's method E
+a forward+backward is RATIO FSE (measured: 5.8 on the optimization grid). The checkpoint's method E
 (3 starts x 200 Adam steps) costs 600 x 5.8 ~ 3500 FSE; that is the budget for everyone.
 
 Methods (all scored on the HARD design, same simulator and loss):
   random     random K-shell designs
   cmaes      CMA-ES on the K-shell vector
-  bo         Bayesian optimisation (BoTorch GP + qLogEI) on the K-shell vector (GP refit cost not counted)
+  bo         Bayesian optimization (BoTorch GP + qLogEI) on the K-shell vector (GP refit cost not counted)
   surrogate  MLP-ensemble surrogate + guarded CMA-ES, verified by the simulator each round (L8/L17)
   llm_cmaes  CMA-ES warm-started from LLM-proposed designs (L15/L16, LLAMBO-style)
   topo       checkpoint method E: per-voxel Adam, 3 starts x 200 steps

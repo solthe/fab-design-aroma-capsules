@@ -5,16 +5,16 @@ No existing file was edited, and nothing was written to `runs/v2/bench`.
 
 ## What they do
 - **E18 (`e18_evppi.py`)**: ranks which rates to measure by value of information, as EVPPI/EVSI, instead of by the E10 Sobol index.
-  - Pool: 48 designs per target, each optimised (cmaes_bl exact dosing, 0.3 mm coats, budget 800) for one random eater (`theta_draws(64, 31337)[i]`), plus the existing recipe, E9 (`e9t03_*`) and E13 variant designs.
-  - The pool is evaluated on 1024 draws (`theta_draws(1024, 2718)`) with a new rate-vectorised simulator (`make_theta_sim`). The `check` mode showed it matches `RB.evaluate` exactly: losses identical to 5 decimals, f2 within 2e-5.
-  - EVPPI(S) = min_d E[L_d] − E[L of the design chosen from a cross-fitted kNN estimate of E[L_d | theta_S]]. The choice is scored on the realised losses, so the estimate has no optimism bias. A standard error comes from the per-draw improvement.
+  - Pool: 48 designs per target, each optimized (cmaes_bl exact dosing, 0.3 mm coats, budget 800) for one random eater (`theta_draws(64, 31337)[i]`), plus the existing recipe, E9 (`e9t03_*`) and E13 variant designs.
+  - The pool is evaluated on 1024 draws (`theta_draws(1024, 2718)`) with a new rate-vectorized simulator (`make_theta_sim`). The `check` mode showed it matches `RB.evaluate` exactly: losses identical to 5 decimals, f2 within 2e-5.
+  - EVPPI(S) = min_d E[L_d] − E[L of the design chosen from a cross-fitted kNN estimate of E[L_d | theta_S]]. The choice is scored on the realized losses, so the estimate has no optimism bias. A standard error comes from the per-draw improvement.
   - EVSI uses the same estimator with 10% log-normal measurement noise.
   - Also computed: greedy sets of up to 4 rates, a pass-share version, a GBM check of the top 4, and Sobol plus debiased Sobol (minus 15/1023) for comparison.
-- **E19 (`e19_probe.py`)**: designs the calibration sweet by Bayesian experimental design.
+- **E19 (`e19_probe.py`)**: designs the calibration candy by Bayesian experimental design.
   - Probe: 3 coats plus a core (x in [0,1]^23: thicknesses 0.3–2.5 mm, materials, lime/lavender loading).
   - Observable: rise and fall times of each aroma crossing an absolute threshold, 4 numbers, noise σ = 1 s. The threshold is 10% of the peak the gelatin-disc probe gives the typical eater.
   - Estimator: nested Monte Carlo / importance weights over a prior bank (all 10 rates; the other 8 are nuisance). It reports the RMS posterior SD of log v_gel and log lam (≈ relative SD) and the EIG over all rates.
-  - Objective: sd_v²/0.1² + sd_lam²/0.2², minimised by CMA-ES (popsize 12). Success: sd_v ≤ 0.10 and sd_lam ≤ 0.20.
+  - Objective: sd_v²/0.1² + sd_lam²/0.2², minimized by CMA-ES (popsize 12). Success: sd_v ≤ 0.10 and sd_lam ≤ 0.20.
 
 ## Jobs still running (do not restart)
 - `e18_evppi.py eval --target {sequential,lavender_first,alternating}`. Logs: `runs/v2/e18_eval_{seq,lav,alt}.log`. Output: `runs/v2/e18_eval_{t3}.npz` (L, F, TH, names). They had run for 24+ min with no npz yet; the machine is saturated (load ~265).
@@ -30,7 +30,7 @@ No existing file was edited, and nothing was written to `runs/v2/bench`.
   | naive 2-coat (1 mm lime gelatin over lavender gelatin core) | 0.151 | 0.093 | 4.06 |
 
   The disc fails both criteria. The naive 2-coat probe meets lam but not v_gel.
-- E19 optimisation, partial after 12 evals: s0 objective 2.82 (sd_v 0.153, sd_lam 0.136). Seeds 1–3 are at 7.5–9.3, worse than the naive probe so far.
+- E19 optimization, partial after 12 evals: s0 objective 2.82 (sd_v 0.153, sd_lam 0.136). Seeds 1–3 are at 7.5–9.3, worse than the naive probe so far.
 
 ## Commands after the jobs finish
 ```
@@ -39,10 +39,10 @@ for t in sequential lavender_first alternating; do python e18_evppi.py analyze -
 # E18 virtual lab: only if the EVPPI/EVSI order (rank_evsi / greedy_noisy) differs from Sobol (v_gel, lam, ...).
 # Same protocol as e11_measure.run (truths 0-15, budget 800, t_min 0.3).
 python e18_evppi.py vlab --target sequential --plan <k1>,<k2> --ks 1 2 --ids 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 --tag evppi
-#   (parallelise by splitting --ids). Compare loss_at_truth paired per truth with the existing E11 'sensitivity'
+#   (parallelize by splitting --ids). Compare loss_at_truth paired per truth with the existing E11 'sensitivity'
 #   rows in runs/v2/e11_{seq,lav}_*.json (same k): Wilcoxon signed-rank, Holm over the k x target tests.
 #   Also re-run --plan v_gel,lam --tag sobolcheck for 2 truths to confirm the results reproduce the E11 rows.
-# E19: rescore all probes (baselines + optimised) on a larger bank, to check that bank resolution is not limiting
+# E19: rescore all probes (baselines + optimized) on a larger bank, to check that bank resolution is not limiting
 python e19_probe.py rescore --bank 8192
 ```
 Not yet written:
@@ -53,7 +53,7 @@ Not yet written:
 - E19 CMA-ES starts from random x. It should also be seeded near the naive 2-coat probe; three of four seeds start far worse.
 - E19 bank 1024 limits posterior resolution: median ESS for the naive probe was 31 at bank 2048. Report final numbers only from the bank-8192 rescore.
 - Thresholds are absolute and lam-dependent, so the probe's information on lam partly comes from the overall intensity level. That is intended, but it assumes a fixed detection threshold per person.
-- The EVPPI is limited to the pool's designs (a catalogue choice), so it is a lower bound on the value of redesign. kNN uses k = 40 with 5 folds.
+- The EVPPI is limited to the pool's designs (a catalog choice), so it is a lower bound on the value of redesign. kNN uses k = 40 with 5 folds.
 
 ## Draft EXPERIMENTS.md text
 ```

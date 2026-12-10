@@ -16,6 +16,6 @@ numbers, not a value read in a paper. All are uncertain; the robust-design exper
 | First bite | 3 s (smooth step, width 0.25 s) | 1.5–6 | checkpoint assumption; chewing frequency 1.46 ± 0.21 Hz (Farella) |
 | Aroma diffusion in gelatin (hifi only) | 5e-10 m²/s | — | limonene 6.8e-10, linalool 6.3e-10 m²/s in water (Niinemets & Reichstein 2002), ×0.5–0.9 in gel [INF] |
 | Capsule radius | 6 mm | — | proposal (≤ 12 mm across) |
-| Grid | optimisation dx = 0.15 mm, dt = 0.05 s (checkpoint fast_config); verification dx = 0.1 mm | — | — |
+| Grid | optimization dx = 0.15 mm, dt = 0.05 s (checkpoint fast_config); verification dx = 0.1 mm | — | — |
 | Printed bead | 0.8 mm × 0.4 mm | 1.2 × 0.6 | extrusion food printing nozzles 0.5–2 mm, layer ≈ 0.8 × nozzle; chocolate 0.78 mm at 32 °C (Mantihal 2017) |
 | Panned / dipped shell | ≥ 0.5 mm per shell in design | — | panning adds ~10–50 µm per charge [INF] |

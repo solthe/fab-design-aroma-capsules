@@ -132,7 +132,7 @@ def gcode(mat, aro, lvl, L, bead_r, bead_z, R=6.0, feed=600):
                 if tool != tool_of[key(j, k)]:
                     tool = tool_of[key(j, k)]; changes += 1; lines.append(f"T{tool}")
                 if j == 0:
-                    lines += [f"G1 X0 Y0 F{feed}", "G1 E0.2 ; centre dot"]; continue
+                    lines += [f"G1 X0 Y0 F{feed}", "G1 E0.2 ; center dot"]; continue
                 circ = 2 * math.pi * r
                 e = circ * bead_r * bead_z / (math.pi * 0.875 ** 2)
                 lines += [f"G0 X{r:.3f} Y0", f"G2 X{r:.3f} Y0 I{-r:.3f} J0 E{e:.4f} F{feed} ; ring r={r:.2f}"]

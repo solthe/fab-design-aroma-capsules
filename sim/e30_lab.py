@@ -8,7 +8,7 @@ permutation as E11), all; k in {1, 2, 4}. The only changes: exact solver for des
 sensitivity order comes from the exact E10 redo (runs/v2/e30/eaters/sobol.json, bias-corrected index of
 the design named by --order_from).
 Usage: python e30_lab.py TARGET TRUTH [ORDER_FROM]    -> runs/v2/e30/eaters/lab/{t3}_{truth}.json
-       python e30_lab.py analyse                     -> paired one-sided Wilcoxon + Holm, lab_summary.json"""
+       python e30_lab.py analyze                     -> paired one-sided Wilcoxon + Holm, lab_summary.json"""
 import glob, json, os, sys, time
 import numpy as np
 import robust as RB, e11_measure as E11, e30_lib as L

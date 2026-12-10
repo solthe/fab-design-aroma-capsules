@@ -1,8 +1,8 @@
-"""Render the sequential capsule in 3D, in the deck's colours, for the motivation slide.
+"""Render the sequential capsule in 3D, in the deck's colors, for the motivation slide.
 
 Input: walkthrough/printkit/web/sequential_capsule.gltf.json (print kit web model) and walkthrough/capsule3d-render.js
 (mesh refinement), drawn by render_capsule3d.html with three.js r128 (CDN) in headless Chromium.
-Colours: lime coat blue #0072B2, lavender coats light blue #6BAED6, plain isomalt #EDEDED, plain gelatin #BDBDBD.
+Colors: lime coat blue #0072B2, lavender coats light blue #6BAED6, plain isomalt #EDEDED, plain gelatin #BDBDBD.
 Output: presentation/figures/capsule3d_render.png (1400 x 1200, transparent background).
 Usage (Playwright env): PLAYWRIGHT_BROWSERS_PATH=... python -I render_capsule3d.py"""
 import os, shutil, subprocess, sys, tempfile, time

@@ -2,7 +2,7 @@
 
 Input -> output: two designs from runs/v2/e32/pal (e.g. the best base-palette and best aerated-gelatin burst designs)
 -> per-coat rates for the nominal eater (aerated gelatin: v_gel / (1 - E)) -> exact front depth d(t) and exact
-mouth-air curves (e32_lib.resp + dose) -> frames: both cross-sections side by side (coats coloured by material,
+mouth-air curves (e32_lib.resp + dose) -> frames: both cross-sections side by side (coats colored by material,
 aroma-loaded coats tinted, dissolved part blank) and the lime / lavender curves filling in against the target.
 usage: python e32_anim.py bur base foam0.67 -> runs/v2/anim/e32_burst_aerated.gif"""
 import json, sys, glob

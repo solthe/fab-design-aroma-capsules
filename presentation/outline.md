@@ -12,13 +12,13 @@ items: motivation
 seconds: 40
 figure: figures/motivation_target.png
 text:
-- Flavour is mostly aroma, timed over **60 s**
+- Flavor is mostly aroma, timed over **60 s**
 - Goal: lime first, lavender **11 s** later
 - Random designs hit the timing **1 in 2,000**
 notes:
-Flavour is mostly aroma smelled from inside the mouth, changing over a minute. Structure sets the timing:
+Flavor is mostly aroma smelled from inside the mouth, changing over a minute. Structure sets the timing:
 changing only the corrugation of a potato chip moves its aroma peak from 6 to 12 s (Wang et al. 2026, CRFS, p. 9).
-But nobody designs structure for a chosen time: timed-flavour gum releases a second flavour after 2 to 3
+But nobody designs structure for a chosen time: timed-flavor gum releases a second flavor after 2 to 3
 minutes and is tuned by hand (US patent 4,485,118, p. 6). Our case, pictured: a 12 mm capsule that tastes of
 lime first and of lavender about 11 s later. Of 2,000 random five-coat capsules, only 1 hits both onsets and
 peaks within 3 s (sim/runs/v2/e30/checkup.json, map_share 0.0005). Trial and error does not work here.
@@ -52,7 +52,7 @@ figure: figures/io_example.png
 notes:
 Input: two target release curves over 60 s and three edible materials (isomalt, gelatin, cocoa butter) with
 literature rates. Output: the recipe, a table of coats with thickness, material and doses, its predicted curves,
-onsets and f2, and a print kit with moulds. Below, the sequential example: input on the left, output on the right.
+onsets and f2, and a print kit with molds. Below, the sequential example: input on the left, output on the right.
 Budget: 3,500 simulations per run, 10 seeds.
 
 ## State of the art
@@ -62,13 +62,13 @@ table:
 | Work | Theirs | Ours |
 | Padhy et al., CAD 2026 | pill, hours, NRMSE 1% | seconds, 2 aromas |
 | Yoo et al., DDTR 2026 | lag 2.5–10 h | full timeline |
-| Carroll et al., patent 1984 | gum, 2–3 min, by hand | optimised |
+| Carroll et al., patent 1984 | gum, 2–3 min, by hand | optimized |
 | Meng et al., FH 2026 | order by emulsifier | designed |
 notes:
 Closest method: PILL-CoDe (Padhy et al., CAD 2026), differentiable phase-field design of a 2D pill for a drug
-release curve over hours, normalised RMSE 0.98% with several materials (p. 14). Yoo et al. 2026 set a capsule's
-lag by wall thickness, 2.5 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6), from an empirical fit. Timed-flavour gum
-(Carroll et al., US patent 4,485,118, 1984) releases a second flavour after 2 to 3 minutes, tuned by hand (p. 6).
+release curve over hours, normalized RMSE 0.98% with several materials (p. 14). Yoo et al. 2026 set a capsule's
+lag by wall thickness, 2.5 h at 1.2 mm to 10.35 h at 3.6 mm (p. 6), from an empirical fit. Timed-flavor gum
+(Carroll et al., US patent 4,485,118, 1984) releases a second flavor after 2 to 3 minutes, tuned by hand (p. 6).
 Shen et al. 2026 simulate aroma release forward only (R2 0.88, p. 19). Meng et al. 2026 get two aromas in sequence from emulsifiers that break down in saliva at different rates, with no model. Nobody reports our metric, a two-aroma
 timeline in seconds, so on slide 13 we run their design families and a PILL-CoDe-style method on our solver.
 
@@ -81,9 +81,9 @@ text:
 - Every vector is a valid capsule
 - Doses solved exactly, not searched
 notes:
-A sphere of radius 6 mm made of K = 5 concentric coats, from the surface inwards. The last fills the centre.
+A sphere of radius 6 mm made of K = 5 concentric coats, from the surface inward. The last fills the center.
 Coat k has a thickness h_k, a material (isomalt, gelatin or cocoa butter) and a dose of each aroma. The
-optimiser sees 19 numbers in [0,1]: 4 map by a softmax to thicknesses of at least 0.3 mm, so every vector is a
+optimizer sees 19 numbers in [0,1]: 4 map by a softmax to thicknesses of at least 0.3 mm, so every vector is a
 valid capsule, and 15 are material scores. Doses are not searched: the curves are linear in them, so we solve
 them exactly. Shown: the final sequential capsule. Pockets and channels cannot be expressed, and our 3D study (E31)
 found they add nothing.
@@ -99,7 +99,7 @@ table:
 figure: figures/design_space.png
 notes:
 Twelve random designs from the space, same scale (sim/exact_bl.py describe of uniform samples). Every one is
-buildable: 100% feasible by construction. 0.3 mm is what dip coating makes. Moulding at 1.2 mm costs 3.5 to 6
+buildable: 100% feasible by construction. 0.3 mm is what dip coating makes. Molding at 1.2 mm costs 3.5 to 6
 times in loss (E30). Five coats is the knee of the loss (E30, and E32a shows 4 suffice for three targets). Only
 0.05% of random designs hit the timing windows.
 
@@ -128,10 +128,10 @@ seconds: 40
 math: L = \sum_a\; \mathrm{mean}_t\,(\Delta\,\mathrm{cum}\,C_a)^2 + \frac{1}{2}\,\mathrm{mean}_t\,(\Delta C_a)^2
 figure: figures/objectives_space.png
 notes:
-The loss compares the cumulative release and the curve itself with the target, per aroma, normalised by the
-target's maximum (sim/optimize.py curve_loss). Pass criteria are reported, not optimised: FDA f2 of each
+The loss compares the cumulative release and the curve itself with the target, per aroma, normalized by the
+target's maximum (sim/optimize.py curve_loss). Pass criteria are reported, not optimized: FDA f2 of each
 aroma's cumulative release at least 50 (FDA 1997, p. 11-12), the right order, onsets and peaks within 3 s. The
-plot is the performance space for sequential: 2,000 random designs with exact doses in grey, prior design
+plot is the performance space for sequential: 2,000 random designs with exact doses in gray, prior design
 families in black, ours in blue. The shaded square is where both aromas pass. 1.5% of random designs pass and
 none exceeds lime f2 57.4 (presentation/data/perfspace.json). Ours (57.3) sits at that ceiling, set by how fast
 gelatin releases lime.
@@ -172,7 +172,7 @@ lime and 75 for lavender, both pass (recipes_exact/sequential_K5.json). Three of
 median and min-max band over 10 seeds. Seeds agree within 0.0002 on sequential. Verification: under +-10%
 change of every rate all timing criteria hold (min f2 53), and the 3D solver agrees within 0.0006 in loss.
 
-## Results: within 3–10% of the best possible
+## Results: 6–8 coats come within 3–10% of best
 items: results
 seconds: 35
 figure: figures/results_table.png
@@ -204,25 +204,25 @@ figure: figures/capsule3d_final.png
 text:
 - Five coats hit a **60 s** timeline
 - Beats baselines in **15 of 16**
-- Within **10%** of the best possible
+- 6–8 coats: within **10%** of best possible
 - Simulation only: rates not yet measured
 notes:
 A five-coat dip-coated capsule hits the sequential timeline (onsets 1.0 and 12.7 s, f2 57 and 75) with 3,500
-simulations. It beats every same-budget baseline in 15 of 16 cases, and the certified bound puts our designs
-within 3 to 10% of the best any concentric capsule can do. All of this is in simulation, with rates from the literature.
+simulations. It beats every same-budget baseline in 15 of 16 cases, and the certified bound puts our best designs, with 6 or 8 coats,
+within 3 to 10% of the best any concentric capsule can do (5-coat recipes: 5 to 9% on three targets, 53% on alternating). All of this is in simulation, with rates from the literature.
 
 ## Future work
 items: future-work
 seconds: 25
 flow:
 - in: Measure rates
-- box: Re-optimise
+- box: Re-optimize
 - box: Build (print kit)
 - out: Taste vs. prediction
 figure: figures/future_eaters.png
 notes:
 Limits set the next steps. The rates are from the literature, not measured, so we measure the three dissolution
-speeds and fracture on coupons and re-optimise. Then we build the sequential capsule with the print kit and test
+speeds and fracture on coupons and re-optimize. Then we build the sequential capsule with the print kit and test
 our pre-registered prediction, lavender onset 12.7 s (p10 to p90, 8.2 to 26.8 s). One capsule fits 30% of
 simulated eaters, and a 3x2 size chart reaches 42%.
 
@@ -257,7 +257,7 @@ alternating 0.0201 (61/67).
 ## Backup: which timelines can be made
 figure: figures/timing_map.png
 notes:
-225 sequential-type targets. Grey: the relaxation's f2 bound is under 50, so no concentric capsule can pass
+225 sequential-type targets. Gray: the relaxation's f2 bound is under 50, so no concentric capsule can pass
 (all have lime peaking at or before 3.7 s). Blue: a 5-coat capsule passes. One open. The lavender delay never
 limits. The proposal's target passes with f2 59.6 and 75.0.
 
@@ -286,7 +286,7 @@ Angelopoulos, A. N., Bates, S., Candès, E. J., Jordan, M. I., Lei, L. Learn the
 ## Backup: every experiment, E0 to E35
 table:
 | Group | Experiments | Outcome |
-| Search, bounds | E1–E3, E16, E34, E35 | QP is key, within 3–10% |
+| Search, bounds | E1–E3, E16, E34, E35 | QP is key, 6–8 coats within 10% |
 | Fabrication | E4, E6, E7, E32, E33 | 0.3 mm, 4–5 coats |
 | Eaters | E5, E9–E15, E20–E28, E30b | 30% one, 42% chart |
 | Physics, 3D | E8, E14, E17, E23, E24, E29, E31 | solver fixed |

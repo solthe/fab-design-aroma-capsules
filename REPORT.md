@@ -11,10 +11,10 @@ lime and lavender, so that their concentrations in the mouth's air follow a targ
 capsule dissolves. The main deliverable is the *sequential* capsule: lime from 1 s, lavender from 12.7 s
 (target 11.4 s), peaks at 4 and 20 s, FDA f2 similarity 57/75 (pass is 50). Five coats of at least 0.3 mm,
 made by dip coating, are enough (four give the same curve, E32a). The aroma must be loaded by metered mass,
-not by bath concentration (E32b). The capsule comes with a print kit: two-part moulds for every stage,
+not by bath concentration (E32b). The capsule comes with a print kit: two-part molds for every stage,
 silicone-master files, build sheets and pre-registered lab predictions.
 
-Method: an exact closed-form erosion solver for concentric coats (E29), a bilevel optimiser (CMA-ES over coat
+Method: an exact closed-form erosion solver for concentric coats (E29), a bilevel optimizer (CMA-ES over coat
 depths and materials, an exact convex QP for the doses inside), a 3D voxel eikonal solver for cracks and
 non-concentric designs (E24, E31), and statistics over simulated eaters (fresh test sets, paired bootstrap,
 Holm correction, Sobol indices, Learn-then-Test).
@@ -23,11 +23,11 @@ Six results matter most:
 
 1. **Simulator correction.** Our first simulator (grid level set) smeared every erosion front over about 1 mm,
    so buried aromas released 3–4 s early. The 3D solver exposed it (E24). We replaced it with an exact solver
-   (E29), validated against the 3D solver to 1–2%, and recomputed the project (E30, E30b). Optimised capsules
+   (E29), validated against the 3D solver to 1–2%, and recomputed the project (E30, E30b). Optimized capsules
    are 1.5–2× better than the old numbers said; old designs score up to 3.6× worse under exact physics.
 2. **Four or five coats at 0.3 mm suffice; thicker coats are expensive.** The loss knee is at 4 coats
    (5 for alternating; exhaustive enumeration, E32a). Up to
-   0.3 mm minimum thickness there is no cost (dip coating = panning); moulding at 1.2 mm costs 3.5–6×.
+   0.3 mm minimum thickness there is no cost (dip coating = panning); molding at 1.2 mm costs 3.5–6×.
 3. **One capsule cannot fit every mouth.** Across 256 fresh simulated eaters the best single capsule passes
    for 30% [25–34]. A 3×2 size chart of variants reaches 42%. No pass rate can be certified with the
    calibration data available (E26, E30b).
@@ -38,15 +38,15 @@ Six results matter most:
    thickness. With 15% thickness variation that drops the pass probability at the typical eater from 100% to
    8–25%; metered doses keep 82–95% (E32b). This matters more than any design change tested.
 6. **3D geometry does not beat more coats.** Printable pockets and channels match but do not beat a concentric
-   capsule with 8 coats. A 3D design must be optimised as the printer will build it.
+   capsule with 8 coats. A 3D design must be optimized as the printer will build it.
 
 ## 1. Problem and targets
 
-- **Capsule:** sphere, R = 6 mm; K coats from the surface inwards, the last fills the centre. Each coat is one
+- **Capsule:** sphere, R = 6 mm; K coats from the surface inward, the last fills the center. Each coat is one
   material and carries a share of each aroma's total dose (2 mg lime, 2 mg lavender per capsule).
 - **Targets** (`sim/targets/*.json`): four sketched timelines for lime and lavender: *sequential*, *lavender
   first*, *burst then sustain*, *alternating*.
-- **Scores:** the loss compares cumulative (normalised) and instantaneous curves (`optimize.curve_loss`; lower
+- **Scores:** the loss compares cumulative (normalized) and instantaneous curves (`optimize.curve_loss`; lower
   is better). f2 is the FDA dissolution-similarity metric on cumulative release every 5 s, ≥ 50 = similar.
   Onset is the time at 10% of an aroma's peak.
 - **Proposal criteria** (E25): correct order, onsets within 3 s of target, peaks within 3 s.
@@ -88,7 +88,7 @@ doses (each aroma's total fixed) → loss → CMA-ES updates x. One evaluation t
 **Why bilevel.** Geometry and materials are discrete and multimodal, so a global evolution strategy searches
 them. For fixed geometry the doses enter linearly, so their optimum is a convex QP: exact, fast and
 reproducible. E3 (old solver) found this split better than voxel gradient descent, random search, Bayesian
-optimisation and an LLM-in-the-loop baseline.
+optimization and an LLM-in-the-loop baseline.
 
 ## 4. Results on the exact solver
 
@@ -116,7 +116,7 @@ best loss against the minimum coat thickness (8 coats; 6 at 0.8 mm and 4 at 1.2 
 | alternating | 0.013 | 0.014 | 0.014 | 0.015 | 0.033 | 0.046 |
 
 - **H3, knee at 4–5 coats: holds, and is lower.** Exhaustive enumeration (E32a) shows the K ≤ 4 entries
-  below are pessimistic: the optimiser's logit box (±3) cannot reach a 0.3 mm coat on a thick core at small K.
+  below are pessimistic: the optimizer's logit box (±3) cannot reach a 0.3 mm coat on a thick core at small K.
   The true optima are sequential K 4 = 0.0137 and burst K 4 = 0.0213, so the knee is at 4 coats except for
   alternating.
 - **H2, loss doubles per process step: holds only above 0.3 mm.** Below that the loss is flat. The old
@@ -204,7 +204,7 @@ distribution P(0..3) = 25/35/25/15% is an assumption, so results are also given 
 - **Non-axisymmetric designs (E31b):** pockets and channels act only as extra dose regions. Alternating scores
   0.0145 against 0.0144 for the best concentric design with up to 8 coats; other targets gain nothing. Under
   fracture they beat the robust concentric design by only 1–3%.
-- **Printing a 3D design (E31c):** a fine-grid design sliced at 0.4 × 0.3 mm loses +0.052. Optimising the
+- **Printing a 3D design (E31c):** a fine-grid design sliced at 0.4 × 0.3 mm loses +0.052. Optimizing the
   as-printed object instead brings the printed design within 0.0011 of the exact optimum. A raster slicer
   writes G-code and ink tables. The printed alternating design needs 242 mg/g lime in its pockets, too
   concentrated to print as is.
@@ -213,20 +213,20 @@ distribution P(0..3) = 25/35/25/15% is an assumption, so results are also given 
 
 ![Print kit](sim/runs/v2/figs/e33_printkit.png)
 
-*Top: the two halves of a direct-print mould (pins, needle hole, standoffs; sprue, funnel, vent), a silicone
-master, and a section with the previous stage centred in the cavity. Bottom: 4× cut-away teaching models of
+*Top: the two halves of a direct-print mold (pins, needle hole, standoffs; sprue, funnel, vent), a silicone
+master, and a section with the previous stage centered in the cavity. Bottom: 4× cut-away teaching models of
 the four recipes.*
 
-- **Inside-out build:** core, then each coat cast in its own two-part spherical mould around the previous
-  part. The mould has registration pins, a sprue with funnel, an air vent, a needle hole and three posts in
-  each half, which centre the part and hold it down against buoyancy.
+- **Inside-out build:** core, then each coat cast in its own two-part spherical mold around the previous
+  part. The mold has registration pins, a sprue with funnel, an air vent, a needle hole and three posts in
+  each half, which center the part and hold it down against buoyancy.
 - **Food safety:** printed plastic is porous, so it is not used in contact with food. The kit's main route is
-  printed masters → food-grade platinum silicone moulds, rated for 150 °C on isomalt stages. Directly printed
-  moulds are for tests only (PLA and PETG cannot take isomalt).
+  printed masters → food-grade platinum silicone molds, rated for 150 °C on isomalt stages. Directly printed
+  molds are for tests only (PLA and PETG cannot take isomalt).
 - **Checks:** 154/154 meshes are watertight, manifold and print without supports. All 20 cavities are within
   1.5% of the intended volume (0.3% without the posts).
 - **Findings:** only 4 of 16 coats are thick enough to cast (≥ 1 mm). 8 are under 0.5 mm and should be
-  dip-coated, with the mould as a go/no-go gauge. Pouring isomalt at about 125 °C onto gelatin or cocoa butter
+  dip-coated, with the mold as a go/no-go gauge. Pouring isomalt at about 125 °C onto gelatin or cocoa butter
   melts the part's surface; the kit offers isomalt cups joined around the part instead.
 - **Tolerance:** onsets stay within 1 s for coat-boundary errors of 25 µm to more than 0.3 mm, tightest next to
   the inner aroma coat. f2 is more sensitive: 25–50 µm costs about 5 points. Measured f2 should be expected
@@ -241,7 +241,7 @@ For the sequential capsule at literature rates: lime onset 1.0 s, lavender onset
 Across 256 simulated eaters the lavender onset spans p10–p90 of 8.2–26.8 s (median 13.3 s), and the lavender peak 12–41 s. Gelatin speed is the least
 certain rate, so predictions are also given at ±25%. The protocol measures the three dissolution speeds on
 coupons first. If measured onsets fall far outside these ranges, the material rates are wrong, not the design
-method, and the recipes should be re-optimised with the measured rates (about 10 minutes of compute).
+method, and the recipes should be re-optimized with the measured rates (about 10 minutes of compute).
 
 ## 7. Improvements investigated (E32; pre-registration `sim/runs/v2/e32/PREREG.md`)
 
@@ -251,7 +251,7 @@ failed, and the failures are informative. Figures: `sim/runs/v2/figs/e32_gap.png
 
 | Question | Hypothesis (pre-registered) | Verdict | What it changes |
 |---|---|---|---|
-| **a. Is CMA-ES finished?** Every material sequence (3^K) × 64 starts, polished by L-BFGS-B with exact gradients (Danskin for the QP); dense grid check for K ≤ 3 | best of 10 seeds within 2% of the optimum for K 3–6; gradient polish lowers the K 5 median ≥ 5% | **Both fail.** CMA-ES is 13–63% above the optimum in 4 cells (sequential K 4, burst K 3–4), because the logit box (±3) cannot reach thin coats; polish gains 0.2–2.8% (13% on burst) | **4 coats suffice** for sequential, lavender first and burst (same loss and eater pass share as 5); one dip fewer. Widen the box or parametrise thickness directly |
+| **a. Is CMA-ES finished?** Every material sequence (3^K) × 64 starts, polished by L-BFGS-B with exact gradients (Danskin for the QP); dense grid check for K ≤ 3 | best of 10 seeds within 2% of the optimum for K 3–6; gradient polish lowers the K 5 median ≥ 5% | **Both fail.** CMA-ES is 13–63% above the optimum in 4 cells (sequential K 4, burst K 3–4), because the logit box (±3) cannot reach thin coats; polish gains 0.2–2.8% (13% on burst) | **4 coats suffice** for sequential, lavender first and burst (same loss and eater pass share as 5); one dip fewer. Widen the box or parametrize thickness directly |
 | **b. Manufacturing tolerance.** Log-normal coat-thickness error (CV s), core CV 2%, 4,096 draws; aroma by bath concentration or by metered mass | at s = 0.15, loss rises ≤ 25% and pass ≥ 80% (bath); a tolerance-aware design cuts the mean loss ≥ 15% at ≤ 15% nominal cost; ≤ 3 points of eater pass share lost | **Fail for the bath; hold for metered doses.** Bath: pass at the typical eater 8–25%, −15 to −19 points of eater pass share. Metered: 82–95%, 0 to −3 points. Tolerance-aware designs (all gelatin, lavender spread over 3 coats) cut mean loss 8–63% but cost 19–71% nominal | **Meter the aroma per coat.** Lab protocol and build sheets updated |
 | **c. New materials.** Aerated (whipped) gelatin, speed v/(1 − void fraction); a hypothetical isomalt–gelatin blend | ×2 aerated gelatin makes burst pass; alternating gains > 10%; the blend gains > 5% | **Fail** at ×2 (lime f2 48.5); at ×3 every burst seed passes at the nominal eater, the first passing burst design. Alternating −26% at ×1.5. Blend: 0–3%. Eater pass share does not rise | A whipped-gelatin dissolution test is the only route found to a burst capsule; it does not fix eater spread |
 | **d. Robust design with many training eaters.** S = 8, 64, 512; tested on 256 + 2,048 fresh eaters | overfitting gap falls ≥ 10 points; S = 512 beats the best single design by ≥ 5 points; reaches the 3-variant chart | **First passes, others fail.** Train–test gap 22 → 4 points; test pass stays flat (26.6 / 27.5 / 11.2% against 30 / 27 / 18%) | More eaters make estimates honest, not capsules better. **The size chart stays the product** |
@@ -260,7 +260,7 @@ failed, and the failures are informative. Figures: `sim/runs/v2/figs/e32_gap.png
 
 Run on `aroma_sim` before the correction, and recorded as old-solver results: E3 (search-method benchmark,
 including BO), E16 (optimality check), E18/E19, E6b (seed spread), E27 (the bite as a control input: +3–16
-points of pass share, partly a smear artefact until rerun exactly), E28 (shared core with personalised outer
+points of pass share, partly a smear artifact until rerun exactly), E28 (shared core with personalized outer
 coats). Their conclusions are not used for the deliverables unless E30 confirms them.
 
 ## 9. Limitations
@@ -278,12 +278,12 @@ coats). Their conclusions are not used for the deliverables unless E30 confirms 
 ## 10. Next steps
 
 1. Coupon tests of the three dissolution speeds (isomalt first for the sequential recipe), of fracture (which
-   materials crack) and of whipped gelatin, then re-optimise. Weigh every coat and meter the aroma.
+   materials crack) and of whipped gelatin, then re-optimize. Weigh every coat and meter the aroma.
 2. Closed-loop dip coating: after each dip, weigh it and re-solve the dose QP for the remaining coats (E32b).
-3. Build the sequential capsule (4 or 5 coats) with silicone moulds from the kit, and test the onset predictions.
+3. Build the sequential capsule (4 or 5 coats) with silicone molds from the kit, and test the onset predictions.
 4. Recipe rule with a robustness tie-break (spacer material), and a joint eater + crack objective.
-5. Print-aware 3D optimisation at dx 0.05, and print 8 coats against the 3D alternating design.
-6. Widen the optimiser's thickness parametrisation and rerun the small-K and size-chart variants (E32a).
+5. Print-aware 3D optimization at dx 0.05, and print 8 coats against the 3D alternating design.
+6. Widen the optimizer's thickness parametrization and rerun the small-K and size-chart variants (E32a).
 
 ## Reproduce
 

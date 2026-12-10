@@ -1,4 +1,4 @@
-"""E30b (E22 redone): jointly optimised size charts (Lloyd-style bands + variants) on the EXACT solver.
+"""E30b (E22 redone): jointly optimized size charts (Lloyd-style bands + variants) on the EXACT solver.
 
 Same procedure as e22_lloyd.py: 64 training eaters RB.sample_cfgs(64, 3000 + seed), measured gelatin speed
 with 10% error (rng 3100 + seed); warm start from this run's exact E13 B3 designs (same seed); per round:

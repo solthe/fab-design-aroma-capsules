@@ -4,7 +4,7 @@ Pharma Quality by Design reports the region of conditions in which a product mee
 specification. Here: a 20 x 20 map over the two parameters that matter most (E10): gelatin sucking
 speed v_gel and mouth clearance lam (log grid over their literature ranges); all other parameters
 nominal. Spec: f2 >= 50 for both aromas. Designs (sequential target, 0.3 mm coats):
-  nominal   the 5-coat recipe (E6/E7), optimised at nominal parameters
+  nominal   the 5-coat recipe (E6/E7), optimized at nominal parameters
   robust    mean loss over 8 draws (E9, seed 0)
   sizes3    the 3-variant size chart (E13 B = 3, seed 0): each eater gets the variant of their v_gel band
   sizes3x2  the 6-variant 2D chart (E13b: 3 gelatin-speed x 2 clearance bands), if it has been run

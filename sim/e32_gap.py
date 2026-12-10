@@ -25,7 +25,7 @@ N1 = 64
 t3 = L.SHORT[tn]
 os.makedirs("runs/v2/e32/gap", exist_ok=True)
 OUTF = f"runs/v2/e32/gap/{t3}_K{K}.json"
-if os.path.exists(OUTF) or os.path.exists(OUTF + ".running"):      # a second queue runs the list backwards
+if os.path.exists(OUTF) or os.path.exists(OUTF + ".running"):      # a second queue runs the list backward
     sys.exit(0)
 open(OUTF + ".running", "w").write(str(os.getpid()))
 er = {k: jnp.asarray(v) for k, v in L.eater_rates(L.BASE).items()}

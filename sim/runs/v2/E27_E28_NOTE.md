@@ -1,4 +1,4 @@
-# E27 and E28: the bite as a control input; a shared core with personalised outer coats
+# E27 and E28: the bite as a control input; a shared core with personalized outer coats
 
 Status (2026-12-07, 22:00): **E27a done. E27b and E28 are running** (queues described at the end). This note
 has the final E27a results. The E27b/E28 sections give the design, the pre-registered criteria and the commands;
@@ -31,7 +31,7 @@ capsule designed together with the bite cue raises it more.
 - failure if (a) gains < 2 points and (b) does not beat E13b.
 
 **End to end, for one eater.**
-1. In: the eater's measured gelatin speed v_gel and clearance lam (calibration sweet + breath puff, 10% error).
+1. In: the eater's measured gelatin speed v_gel and clearance lam (calibration candy + breath puff, 10% error).
 2. Variant: the size-chart rule (`assign`) picks the variant from the measured rates (single products: no choice).
 3. Bite cue: the plug-in policy simulates the NOMINAL model (all 8 other rates at their literature values,
    v_gel and lam at the measured values) for that variant at each bite time of the grid
@@ -91,7 +91,7 @@ The median and mean loss fall significantly for every product and target (mean l
 FDA-rule pass share rises by 1-6 points (significant for 7 of 12 cells; the recipe on lavender first falls by 2,
 n.s.).
 
-Policy minus the best fixed bite for everybody (is it *personalisation*, or just "bite later"?):
+Policy minus the best fixed bite for everybody (is it *personalization*, or just "bite later"?):
 
 | product | sequential | lavender first | alternating |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Policy + chart vs. the chart alone (criterion (b) preview with frozen designs): 
   12 product x target cells are positive and 11 are significant. E27b is therefore run.
 - **The cue rescues the simplest product most.** The nominal 5-coat recipe with a bite cue (34 / 34 / 27%)
   matches the 3-variant size chart with the usual bite (34 / 33 / 17%), with ONE product and no chart. Here the
-  gain is personalisation, not just a later bite: the policy beats the best fixed bite by 5-7 points.
+  gain is personalization, not just a later bite: the policy beats the best fixed bite by 5-7 points.
 - **For the robust designs much of the gain is "bite later".** One fixed bite of 7.5-10 s for everybody gets most
   of it (the robust designs were trained with bites of 1.5-6 s, so they are not tuned to their own best bite). On
   alternating, the plug-in policy is significantly worse than a fixed bite for the one robust capsule (-4.4).
@@ -122,8 +122,8 @@ Policy + chart vs. the chart alone (criterion (b) preview with frozen designs): 
   but the gain over the chart is 3-4 points, below the 5-point bar of criterion (b).
 
 Figures:
-- `runs/v2/figs/e27_rescore.png`: pass share per product and target for own bite (grey), policy (blue), best
-  fixed bite (orange) and oracle (green). Look at the grey-to-blue step: largest for the recipe; and at the
+- `runs/v2/figs/e27_rescore.png`: pass share per product and target for own bite (gray), policy (blue), best
+  fixed bite (orange) and oracle (green). Look at the gray-to-blue step: largest for the recipe; and at the
   green bars: how much a better policy could still add.
 - `runs/v2/figs/e27_map_{seq,lav,alt}_{recipe,e13B1s0}.png`: E15's QbD pass map (v_gel x lam, other rates
   nominal) with the usual 3 s bite and with the personal bite; third panel: which bite is chosen; fourth panel:
@@ -153,16 +153,16 @@ Figure: `runs/v2/figs/e27_codesign.png`.
 
 ---------------------------------------------------------------------------------------------------------------
 
-## E28. A shared core with personalised outer coats (`e28_platform.py`; running)
+## E28. A shared core with personalized outer coats (`e28_platform.py`; running)
 
 **Hypothesis (from IDEAS_cross_field.md D2).** Dip coating goes inside out, so the outer coats are the last
-step and could be added at the counter after the calibration. If personalising only the outer 1-2 coats
+step and could be added at the counter after the calibration. If personalizing only the outer 1-2 coats
 captures most of the size chart's gain, a shop needs ONE core production line.
-**Pass/fail (pre-registered):** "late differentiation works" if personalising the outer 1-2 coats captures
->= 70% of the E13b pass-share gain over a single design; below 40%, personalisation must reach the inner
+**Pass/fail (pre-registered):** "late differentiation works" if personalizing the outer 1-2 coats captures
+>= 70% of the E13b pass-share gain over a single design; below 40%, personalization must reach the inner
 timer coats and a counter-side dip is not enough.
 `captured(j) = (pass(j) - pass(single)) / (pass(E13b) - pass(single))`, with single = our j = 0 (same
-optimiser) and, as a check, E13's one robust capsule.
+optimizer) and, as a check, E13's one robust capsule.
 
 **End to end.** Measured (v_gel, lam) -> one of 6 variants (3 gelatin-speed x 2 clearance bands, E13b's bands
 and `assign` rule) -> that variant = shared core + its own j outer coats -> simulator at the true rates (own
@@ -171,7 +171,7 @@ bite) -> curves -> loss, f2 pass.
 **Design choices and why.**
 - K = 6 coats at t_min = 0.3 mm (E13/E13b). The capsule radius is fixed at 6 mm, so the depth of the core /
   outer-block boundary is SHARED and the j outer coats split the outer block differently per variant (each
-  >= 0.3 mm) and may use different materials. j = 1 therefore personalises only the outer coat's material and
+  >= 0.3 mm) and may use different materials. j = 1 therefore personalizes only the outer coat's material and
   dose. This is what a fixed-size counter dip can do.
 - Doses: one convex QP per aroma over [shared-coat doses, each variant's outer doses]; every variant carries
   the full aroma amount (sum of shared + its own outer doses = 1). Exact projection onto that set by a 1-D
@@ -208,8 +208,8 @@ in a paired test). The nominal 5-coat recipe with a bite cue (34 / 34 / 27%) doe
 chart, with one product; on the designed products much of the gain comes from simply biting later, and a
 perfect cue would add another 10-20 points, so the simple plug-in cue is a lower bound.
 
-**E28 (shared core).** Pending (runs in progress): pass share vs. the number of personalised outer coats.
+**E28 (shared core).** Pending (runs in progress): pass share vs. the number of personalized outer coats.
 
-The sections above ("E27. The bite as a control input", "E28. A shared core with personalised outer coats") are
+The sections above ("E27. The bite as a control input", "E28. A shared core with personalized outer coats") are
 written to be pasted into `sim/EXPERIMENTS.md`; the E27b and E28 result tables are to be added when the queues
 finish.

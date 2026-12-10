@@ -1,7 +1,7 @@
 """E31b: non-axisymmetric capsules that 3D enables and a printer can build.
 
 Design = K concentric coats (the exact_bl vector) + two printable 3D feature sets with octahedral symmetry:
-  pockets  : n_p spheres of radius a_p (>= t_min/2) centred at depth d_p along n_p directions, one material
+  pockets  : n_p spheres of radius a_p (>= t_min/2) centered at depth d_p along n_p directions, one material
   channels : n_c radial cylinders of radius a_c (>= t_min/2) from the surface down to depth L_c, one material
 n_p, n_c in {0, 6, 8, 12, 14, 18, 20, 26} (axes / cube corners / edge midpoints and their unions), so the
 design keeps mirror symmetry about x=0, y=0, z=0 and is simulated on an octant (exact).
@@ -39,7 +39,7 @@ def decode(x, K, R=6.0, t_min=0.3):
     th, mats = RA.design(x[:(K - 1) + 3 * K], K, R, t_min)
     y = x[(K - 1) + 3 * K:]
     i_p = jnp.clip((y[0] * 8).astype(jnp.int32), 0, 7)
-    d_p = t_min + y[1] * (R - 2 * t_min)                              # pocket centre depth
+    d_p = t_min + y[1] * (R - 2 * t_min)                              # pocket center depth
     a_p = 0.5 * t_min + y[2] * (1.5 - 0.5 * t_min)                    # pocket radius 0.15..1.5
     m_p = jnp.argmax(y[3:6])
     i_c = jnp.clip((y[6] * 8).astype(jnp.int32), 0, 7)

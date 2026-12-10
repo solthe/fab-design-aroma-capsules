@@ -3,7 +3,7 @@
 Input -> output: target curves Ct (T, 2) at the nominal eater, K ->
  1. relaxed optimal release r (N, 2): round-1 relaxation (h 0.3), solved by fully corrective Frank-Wolfe;
  2. for every material sequence (3^K): front d(t) of that sequence (closed form), release -> depth bins
-    (0.05 mm), dynamic programme for the K-segment piecewise-constant fit (segments >= 0.3 mm), two fixed-point
+    (0.05 mm), dynamic program for the K-segment piecewise-constant fit (segments >= 0.3 mm), two fixed-point
     passes (front recomputed with the new thicknesses);
  3. all sequences scored at once: exact responses (e32_lib, float64, vmapped) + exact dose QP (vmapped FISTA);
  4. the best 5 sequences polished by L-BFGS-B on the thickness logits with exact gradients (Danskin for the QP),

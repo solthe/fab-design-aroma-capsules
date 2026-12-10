@@ -1,4 +1,4 @@
-| target | product | old: p50 / pass (E20) | old design, exact physics: p50 / pass | re-optimised exact: p50 / pass [95% CI] / FDA |
+| target | product | old: p50 / pass (E20) | old design, exact physics: p50 / pass | re-optimized exact: p50 / pass [95% CI] / FDA |
 |---|---|---|---|---|
 | sequential | recipe K5 (nominal) | 0.072 / 18% | 0.103 / 18% | 0.092 / 23% [18-28] / 5% |
 | sequential | E9 lossnominal | 0.071 / 18% | 0.102 / 20% | 0.073 / 27% [21-32] / 9% |

@@ -5,7 +5,7 @@ same band-assignment rule (e20_fresh.assign) and the same two f2 versions (e20_f
 FDA rule) as E20. Products:
   exact designs (E30b): "recipe K5 (nominal)" = best of the 10 seeds of runs/v2/e30/core/{t3}_K5_t0.3_n1_s*.json
       (the nominal-eater 5-coat recipe, lowest nominal loss), "E9 <kind>" and "E13 <tag>" from runs/v2/e30/eaters/;
-  old designs rescored exactly: "old| <name>", the frozen E20 products (aroma_sim-optimised designs, exact physics).
+  old designs rescored exactly: "old| <name>", the frozen E20 products (aroma_sim-optimized designs, exact physics).
 Writes runs/v2/e30/eaters/fresh/{t3}.json in E20's chunk format ({name: [{seed, L, f2_all, f2_fda}]}).
 Usage: python e30_fresh.py [TARGET ...]"""
 import glob, json, os, sys

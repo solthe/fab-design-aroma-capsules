@@ -1,12 +1,12 @@
-"""Independent check simulator (not used by any optimiser).
+"""Independent check simulator (not used by any optimizer).
 
 Different numerics and extra physics compared with the eikonal design model:
   * explicit time stepping (dt = 0.02 s) of a cellular-automaton erosion: a cell's solid
-    fraction phi decreases at v/h while any face neighbour is (partly) dissolved
+    fraction phi decreases at v/h while any face neighbor is (partly) dissolved
     (Goepferich-style voxel erosion, as used to check pharma release designs); a cell starts
-    eroding once a face (rate v/h) or diagonal (rate v/(sqrt2 h)) neighbour is fully dissolved;
+    eroding once a face (rate v/h) or diagonal (rate v/(sqrt2 h)) neighbor is fully dissolved;
   * aroma DIFFUSES inside hydrated material (gelatin, D = 5e-10 m^2/s) and leaks into
-    dissolved neighbours before the front arrives; glassy isomalt and solid fat ~0;
+    dissolved neighbors before the front arrives; glassy isomalt and solid fat ~0;
   * optional per-cell random rate heterogeneity (lognormal), Monte-Carlo over seeds.
 Bite: speeds switch to the chewing values at t_bite, as in the design model.
 """
@@ -37,7 +37,7 @@ def simulate_hifi(pm, pa, grid, dt=0.02, rate_cv=0.0, seed=0, t_end=None):
     a_rp = 2 * np.pi * (r + h / 2) * h
     a_rm = 2 * np.pi * jnp.clip(r - h / 2, 0) * h
     a_z = 2 * np.pi * r * h
-    # aroma mass per cell, normalised
+    # aroma mass per cell, normalized
     load = pa[..., 1:] * vol[..., None] * ins[..., None]
     A0 = load / load.sum((0, 1), keepdims=True)
     phi0 = ins.astype(jnp.float32)
@@ -52,23 +52,23 @@ def simulate_hifi(pm, pa, grid, dt=0.02, rate_cv=0.0, seed=0, t_end=None):
         phi, A, rel, relair = state
         t = k * dt
         v = jnp.where(t < p.t_bite, v0, v1)
-        # a cell erodes once a neighbour is FULLY dissolved (otherwise the front runs ahead);
+        # a cell erodes once a neighbor is FULLY dissolved (otherwise the front runs ahead);
         # diagonal exposure at 1/sqrt(2) rate so diagonal fronts also move at v (less anisotropy)
         done = (phi <= 1e-6).astype(phi.dtype)
-        # mirror at the axis: the neighbour across r = 0 is the cell itself (shift fill 0 = solid)
+        # mirror at the axis: the neighbor across r = 0 is the cell itself (shift fill 0 = solid)
         face = jnp.maximum(jnp.maximum(nb(done, 1, 0, 1.0), nb(done, -1, 0, 1.0)),
                            jnp.maximum(nb(done, 0, 1, 1.0), nb(done, 0, -1, 0.0)))
         diag = jnp.maximum(jnp.maximum(nb(done, 1, 1, 1.0), nb(done, -1, 1, 1.0)),
                            jnp.maximum(nb(done, 1, -1, 0.0), nb(done, -1, -1, 0.0)))
         expo = jnp.maximum(face, diag / np.sqrt(2.0))
-        # mirror at the axis: neighbour j=-1 is cell j=0 itself (same phi) -> handled by _shift
+        # mirror at the axis: neighbor j=-1 is cell j=0 itself (same phi) -> handled by _shift
         dphi = jnp.where(ins, jnp.minimum(phi, dt * v / h * expo), 0.0)
         # aroma released by erosion: proportional to solid fraction removed
         frac = jnp.where(phi > 1e-9, dphi / jnp.maximum(phi, 1e-9), 0.0)
         e_rel = A * frac[..., None]
         A = A - e_rel
         phi = phi - dphi
-        # diffusion inside the solid; dissolved neighbours are a perfect sink
+        # diffusion inside the solid; dissolved neighbors are a perfect sink
         c = A / (vol[..., None] * jnp.maximum(phi, 1e-6)[..., None] + 1e-12)
         solid = (phi > 1e-6) & ins
         def flux(di, dj, area):

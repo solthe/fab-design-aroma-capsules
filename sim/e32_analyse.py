@@ -161,7 +161,7 @@ def pal():
         ax.set_title(NICE[tn], color=INK); ax.set_ylim(0, 1.12 * max(allv))
         if ai == 0:
             ax.set_ylabel("loss at the nominal eater")
-    fig.text(0.01, 0.01, "grey: each seed; large dot: best seed (green = passes f2 for both aromas at the nominal eater)",
+    fig.text(0.01, 0.01, "gray: each seed; large dot: best seed (green = passes f2 for both aromas at the nominal eater)",
              fontsize=7, color=INK2)
     fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(FIG + "e32_palette.png", dpi=160); plt.close(fig)
     OUT["pal"] = res
